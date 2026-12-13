@@ -6,8 +6,8 @@
 
 | 方式 | 地址 / 文件 | 说明 |
 |---|---|---|
-| 电脑版（在线） | `https://<你的账号>.github.io/<仓库名>/` | 开通 GitHub Pages 后可用 |
-| 手机版（在线） | `https://<你的账号>.github.io/<仓库名>/m/` | iPhone 用 Safari 打开 → 分享 → 添加到主屏幕，就像 App 一样全屏打开，第一次打开后离线也能用 |
+| 电脑版（在线） | https://gavin-gu-oss.github.io/global-procurement-english/ | 浏览器直接打开 |
+| 手机版（在线） | https://gavin-gu-oss.github.io/global-procurement-english/m/ | iPhone 用 Safari 打开 → 分享 → 添加到主屏幕，就像 App 一样全屏打开，第一次打开后离线也能用 |
 | 离线单文件 | `web/index.html`（电脑）、`web/mobile.html`（手机布局） | 双击即用，不需要网络 |
 
 电脑版和手机版在同一网址下，同一台设备上进度共用。换设备时用「设置 · 音频 · 备份」导出、导入备份。
