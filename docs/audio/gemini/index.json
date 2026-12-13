@@ -1,0 +1,173 @@
+{
+ "engine": "gemini",
+ "voices": {
+  "Alex": "Charon",
+  "Sarah": "Kore",
+  "Priya": "Zephyr",
+  "Marcus": "Puck",
+  "Kenji": "Orus",
+  "Elena": "Aoede"
+ },
+ "episodes": {
+  "EP01": {
+   "lines": 15,
+   "seconds": 77.35
+  },
+  "EP02": {
+   "lines": 17,
+   "seconds": 97.56
+  },
+  "EP03": {
+   "lines": 18,
+   "seconds": 94.89
+  },
+  "EP04": {
+   "lines": 18,
+   "seconds": 100.65
+  },
+  "EP05": {
+   "lines": 17,
+   "seconds": 87.42
+  },
+  "EP06": {
+   "lines": 17,
+   "seconds": 91.97
+  },
+  "EP07": {
+   "lines": 17,
+   "seconds": 98.26
+  },
+  "EP08": {
+   "lines": 17,
+   "seconds": 107.14
+  },
+  "EP09": {
+   "lines": 17,
+   "seconds": 91.48
+  },
+  "EP10": {
+   "lines": 17,
+   "seconds": 106.68
+  },
+  "EP11": {
+   "lines": 17,
+   "seconds": 93.49
+  },
+  "EP12": {
+   "lines": 18,
+   "seconds": 94.82
+  },
+  "EP13": {
+   "lines": 18,
+   "seconds": 94.61
+  },
+  "EP14": {
+   "lines": 17,
+   "seconds": 93.87
+  },
+  "EP15": {
+   "lines": 19,
+   "seconds": 106.86
+  },
+  "EP16": {
+   "lines": 17,
+   "seconds": 106.03
+  },
+  "EP17": {
+   "lines": 18,
+   "seconds": 110.93
+  },
+  "EP18": {
+   "lines": 18,
+   "seconds": 105.15
+  },
+  "EP19": {
+   "lines": 18,
+   "seconds": 89.05
+  },
+  "EP20": {
+   "lines": 18,
+   "seconds": 97.0
+  },
+  "EP21": {
+   "lines": 18,
+   "seconds": 128.31
+  },
+  "EP22": {
+   "lines": 17,
+   "seconds": 100.29
+  },
+  "EP23": {
+   "lines": 17,
+   "seconds": 102.09
+  },
+  "EP24": {
+   "lines": 16,
+   "seconds": 90.52
+  },
+  "EP25": {
+   "lines": 16,
+   "seconds": 92.49
+  },
+  "EP26": {
+   "lines": 16,
+   "seconds": 118.27
+  },
+  "EP27": {
+   "lines": 16,
+   "seconds": 98.39
+  },
+  "EP28": {
+   "lines": 16,
+   "seconds": 89.69
+  },
+  "EP29": {
+   "lines": 16,
+   "seconds": 85.9
+  },
+  "EP30": {
+   "lines": 16,
+   "seconds": 98.21
+  },
+  "EP31": {
+   "lines": 20,
+   "seconds": 114.1
+  },
+  "EP32": {
+   "lines": 20,
+   "seconds": 104.42
+  },
+  "EP33": {
+   "lines": 19,
+   "seconds": 115.16
+  },
+  "EP34": {
+   "lines": 18,
+   "seconds": 109.61
+  },
+  "EP35": {
+   "lines": 18,
+   "seconds": 91.41
+  },
+  "EP36": {
+   "lines": 18,
+   "seconds": 97.86
+  },
+  "EP37": {
+   "lines": 16,
+   "seconds": 84.13
+  },
+  "EP38": {
+   "lines": 17,
+   "seconds": 99.52
+  },
+  "EP39": {
+   "lines": 16,
+   "seconds": 87.62
+  },
+  "EP40": {
+   "lines": 18,
+   "seconds": 100.21
+  }
+ }
+}

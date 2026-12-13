@@ -443,3 +443,9 @@
 .v3-set input { padding: 6px 10px; font-size: 12px; }
 .ai-zh { color: #94A3B8; font-size: 12px; }
 .tabs-bar { flex-wrap: wrap; }
+
+/* v3.2.0 whole-episode audio links */
+.full-audio { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 10px; font-size: 12px; }
+.full-audio .fa-label { color: #94A3B8; }
+.full-audio .fa-link { color: #6EE7B7; text-decoration: none; border: 1px solid rgba(110,231,183,.35); border-radius: 999px; padding: 3px 10px; }
+.full-audio .fa-link:hover { background: rgba(110,231,183,.12); }

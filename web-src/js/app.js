@@ -259,6 +259,7 @@ function renderAll() {
   renderScriptList();
   renderCatalog();
   updateProgress();
+  v3RenderFullAudio();
 }
 
 document.getElementById("stageViewport").onclick = togglePlayPause;
@@ -1210,6 +1211,32 @@ function exportAnkiCsv(allEpisodes) {
 
 const K_AUDIO_BASE = "gpe_v3_audio_base";
 
+// v3.2.0: the Gemini voice recordings ship with the site (docs/audio/gemini). Their address is worked out
+// from where app.js was loaded, so the desktop page (/) and the phone page (/m/) both find them.
+// The offline single-file HTML has no audio folder next to it, so it keeps using the browser's voice.
+const V3_BUILTIN_AUDIO = (function () {
+  try {
+    const src = document.currentScript && document.currentScript.src;
+    if (!src || !/^https?:/i.test(src) || !/\/assets\/app\.js/.test(src)) return "";
+    return src.replace(/\/assets\/app\.js.*$/, "/audio/gemini");
+  } catch (e) { return ""; }
+})();
+const v3Builtin = { base: V3_BUILTIN_AUDIO, eps: null, failed: 0 };
+if (v3Builtin.base && typeof fetch === "function") {
+  fetch(v3Builtin.base + "/index.json").then(r => r.ok ? r.json() : null).then(j => {
+    if (j && j.episodes) { v3Builtin.eps = j.episodes; v3RenderAudioStatus(); v3RenderFullAudio(); renderScriptList(); }
+    else v3Builtin.base = "";
+  }).catch(() => {});
+} else if (v3Builtin.base) {
+  v3Builtin.base = "";
+}
+
+function v3BuiltinUrl(epId, line) {
+  if (!v3Builtin.base || v3Builtin.failed >= 3) return null;
+  if (v3Builtin.eps && !v3Builtin.eps[epId]) return null;
+  return `${v3Builtin.base}/${epId}/${v3ClipKey(epId, line, false)}.mp3`;
+}
+
 const v3Audio = { urls: {}, el: new Audio(), db: null, count: 0 };
 
 function v3IdbOpen() {
@@ -1227,7 +1254,7 @@ function v3ClipKey(epId, line, slow) {
   return `${epId}_L${num}${slow ? "_slow" : ""}`;
 }
 
-function v3HasAudio(epId, line) { return !!(line && (v3Audio.urls[v3ClipKey(epId, line)] || localStorage.getItem(K_AUDIO_BASE))); }
+function v3HasAudio(epId, line) { return !!(line && (v3Audio.urls[v3ClipKey(epId, line)] || localStorage.getItem(K_AUDIO_BASE) || (v3Builtin.eps && v3BuiltinUrl(epId, line)))); }
 
 function v3ClipUrl(epId, line, slow) {
   const k = v3ClipKey(epId, line, slow);
@@ -1235,7 +1262,8 @@ function v3ClipUrl(epId, line, slow) {
   if (slow && v3Audio.urls[v3ClipKey(epId, line, false)]) return null; // slow clip missing: caller slows normal clip
   const base = localStorage.getItem(K_AUDIO_BASE);
   if (base) return `${base.replace(/\/$/, "")}/${epId}/${k}.mp3`;
-  return null;
+  if (slow) return null; // the built-in set has one clip per line: the caller plays it at 0.8x
+  return v3BuiltinUrl(epId, line);
 }
 
 async function v3LoadAudioFiles(fileList) {
@@ -1276,8 +1304,22 @@ function v3RenderAudioStatus() {
   const el = document.getElementById("v3AudioStatus"); if (!el) return;
   const base = localStorage.getItem(K_AUDIO_BASE);
   const eps = new Set(Object.keys(v3Audio.urls).map(k => k.slice(0, 4)));
-  el.innerHTML = v3Audio.count ? `已载入 <b>${v3Audio.count}</b> 段神经语音（覆盖 ${eps.size} 集），没有音频的句子自动用浏览器朗读。`
-    : base ? `按地址加载：${V3.esc(base)}/EPxx/EPxx_L001.mp3` : `还没有载入神经语音，目前用浏览器自带朗读（音色因设备而异）。`;
+  const builtin = v3Builtin.base && v3Builtin.eps ? `已内置 Gemini 真人感语音（${Object.keys(v3Builtin.eps).length} 集，6 个角色各用固定音色），打开就用；` : "";
+  el.innerHTML = v3Audio.count ? `${builtin}另载入 <b>${v3Audio.count}</b> 段本地音频（覆盖 ${eps.size} 集，优先播放），没有音频的句子自动用浏览器朗读。`
+    : base ? `按地址加载：${V3.esc(base)}/EPxx/EPxx_L001.mp3` : builtin ? `${builtin}断网或加载失败时自动改用浏览器朗读。` : `还没有载入神经语音，目前用浏览器自带朗读（音色因设备而异）。`;
+}
+
+function v3RenderFullAudio() {
+  const el = document.getElementById("v3FullAudio"); if (!el) return;
+  try { if (!v3Builtin) return; } catch (e) { return; }
+  const ep = state.epId;
+  if (!v3Builtin.base || !v3Builtin.eps || !v3Builtin.eps[ep]) { el.innerHTML = ""; el.style.display = "none"; return; }
+  const u = n => `${v3Builtin.base}/full/${ep}_${n}.mp3`;
+  el.style.display = "";
+  el.innerHTML = `<span class="fa-label">本集整集音频（通勤听）</span>
+    <a class="fa-link" href="${u("normal")}" target="_blank" rel="noopener" download="${ep}_常速.mp3">常速</a>
+    <a class="fa-link" href="${u("slow080")}" target="_blank" rel="noopener" download="${ep}_0.8倍速.mp3">0.8 倍速</a>
+    <a class="fa-link" href="${u("roleplay")}" target="_blank" rel="noopener" download="${ep}_对练版.mp3" title="Alex 的台词换成提示音和留白，由你来说">对练版</a>`;
 }
 
 function v3PlayClip(epId, line, slow, onEnd) {
@@ -1287,9 +1329,11 @@ function v3PlayClip(epId, line, slow, onEnd) {
   const a = v3Audio.el;
   a.onended = null; a.onerror = null; a.pause();
   a.src = url; a.playbackRate = rate;
+  try { a.preservesPitch = true; a.webkitPreservesPitch = true; } catch (e) {}
+  const builtin = v3Builtin.base && url.indexOf(v3Builtin.base) === 0;
   let done = false; const fin = () => { if (done) return; done = true; onEnd && onEnd(); };
-  a.onended = fin;
-  a.onerror = () => { if (!done) { done = true; v3SpeakTts(line, slow ? 0.78 : 0.96, onEnd); } };
+  a.onended = () => { if (builtin) v3Builtin.failed = 0; fin(); };
+  a.onerror = () => { if (builtin) v3Builtin.failed += 1; if (!done) { done = true; v3SpeakTts(line, slow ? 0.78 : 0.96, onEnd); } };
   a.play().catch(() => { if (!done) { done = true; v3SpeakTts(line, slow ? 0.78 : 0.96, onEnd); } });
   return true;
 }

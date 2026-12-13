@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-<title>Global Procurement English · v3.1.0 视听精学、复习、口语与写作</title>
-<link rel="stylesheet" href="assets/app.css?v=22a7f13bee" />
+<title>Global Procurement English · v3.2.0 视听精学、复习、口语与写作</title>
+<link rel="stylesheet" href="assets/app.css?v=c1602b0b28" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="theme-color" content="#0B1120" />
@@ -15,7 +15,7 @@
 <body>
   <header class="topbar">
     <div class="brand">
-      <span class="brand-badge">V3.1.0</span>
+      <span class="brand-badge">V3.2.0</span>
       <h1>Global Procurement English</h1>
     </div>
     <div class="top-actions">
@@ -76,6 +76,7 @@
           <span>随时点画面 / 空格暂停</span>
           <label class="mp4-label">载入本地成片 MP4<input id="mp4Upload" type="file" accept="video/mp4,video/webm" style="display:none" /></label>
         </div>
+        <div id="v3FullAudio" class="full-audio" style="display:none"></div>
       </div>
     </section>
 
@@ -265,7 +266,7 @@
   <div id="syncModal" class="modal-backdrop" onclick="if(event.target===this) closeSyncModal()">
     <div class="modal-panel">
       <div style="display:flex;justify-content:space-between;align-items:center;">
-        <h3 style="font-size:16px;color:var(--gold);">备份同步 · 词包 · 音频 · AI 设置 (v3.1.0)</h3>
+        <h3 style="font-size:16px;color:var(--gold);">备份同步 · 词包 · 音频 · AI 设置 (v3.2.0)</h3>
         <button class="btn" onclick="closeSyncModal()">关闭</button>
       </div>
       <div class="modal-row">
@@ -285,7 +286,7 @@
         </div>
       </div>
       <div class="modal-row">
-        <div style="font-size:13px;font-weight:700;color:#F8FAFC;">3. 神经语音音频（可选，本地生成后载入）</div>
+        <div style="font-size:13px;font-weight:700;color:#F8FAFC;">3. 语音音频（已内置 Gemini 语音；也可载入你自己生成的）</div>
         <div style="font-size:12px;color:#94A3B8;margin:4px 0 10px;">在电脑上运行 <code>scripts/04_build_line_audio.py</code>（默认用开源 Kokoro，也可选 edge-tts 保留澳/新/爱口音）生成每句一个 mp3，命名 EP01_L001.mp3。把整个文件夹选进来即可，浏览器会缓存，下次打开不用重选。没有音频的句子仍用浏览器朗读。</div>
         <div class="v3-row">
           <label class="btn emerald" style="cursor:pointer;">选音频文件夹<input id="v3AudioDir" type="file" webkitdirectory multiple style="display:none" /></label>
@@ -313,7 +314,7 @@
 <script src="assets/ts-fsrs.umd.js?v=7b043274af"></script>
 <script src="assets/dict_email.js?v=a172a99b25"></script>
 <script src="assets/data.js?v=15b8ad06ef"></script>
-<script src="assets/app.js?v=461efefba1"></script>
+<script src="assets/app.js?v=a6645ff505"></script>
 <script>
 if ('serviceWorker' in navigator && location.protocol === 'https:') {
   navigator.serviceWorker.register('sw.js', { scope: './' }).catch(function () {});

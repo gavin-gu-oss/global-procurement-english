@@ -164,3 +164,8 @@ body.ios[data-group]:not([data-group="me"]) .ios-list { display: none; }
 @media (display-mode: standalone) {
   body.ios .topbar { padding-top: calc(10px + env(safe-area-inset-top)); }
 }
+
+/* v3.2.0 whole-episode audio links */
+body.ios .full-audio { margin: 10px 2px 0; }
+body.ios .full-audio .fa-label { color: #8E8E93; }
+body.ios .full-audio .fa-link { color: #0A84FF; border-color: rgba(10,132,255,.4); padding: 5px 12px; }

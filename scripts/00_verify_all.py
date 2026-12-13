@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Step 0 (v3.1.0): release gate. GitHub Actions runs it after 03_build_web_pack.py and stops the
+Step 0 (v3.2.0): release gate. GitHub Actions runs it after 03_build_web_pack.py and stops the
 Pages deploy when anything fails. Run it locally before every push:  python3 scripts/00_verify_all.py
 
  1) Config: 6 characters, each with a voice; the TTS voice maps cover all of them

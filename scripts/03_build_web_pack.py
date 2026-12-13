@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Step 3 (v3.1.0): one clean build for every web output.
+Step 3 (v3.2.0): one clean build for every web output.
 
 Sources (edit these, never the outputs):
   episodes/EPxx/EPxx_script.json   40 episode scripts (single source of truth for the dialogue)
@@ -29,7 +29,7 @@ import json
 import shutil
 from pathlib import Path
 
-VERSION = "3.1.0"
+VERSION = "3.2.0"
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "web-src"
 EPISODES_DIR = ROOT / "episodes"
@@ -201,6 +201,9 @@ self.addEventListener("activate", e => {{
 self.addEventListener("fetch", e => {{
   const req = e.request;
   if (req.method !== "GET" || new URL(req.url).origin !== self.location.origin) return;
+  // Voice clips (audio/) go straight to the network: iOS Safari needs real byte-range replies for audio,
+  // which a cached copy cannot give. Offline, the app falls back to the browser's own voice.
+  if (new URL(req.url).pathname.indexOf("/audio/") !== -1) return;
   if (req.mode === "navigate") {{
     e.respondWith(fetch(req).then(r => {{ const copy = r.clone(); caches.open(CACHE).then(c => c.put(req, copy)); return r; }})
       .catch(() => caches.match(req, {{ ignoreSearch: true }}).then(r => r || caches.match("./m/index.html"))));
