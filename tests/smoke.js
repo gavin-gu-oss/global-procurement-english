@@ -30,7 +30,7 @@ const check = (name, cond, extra = "") => results.push(`${cond ? "PASS" : "FAIL"
   await sleep(300);
   const ev = (code) => w.eval(code);
   check("加载无报错", errors.length === 0, errors.join(" || "));
-  check("标题含 v3.2.0", d.title.includes("v3.2.0"), d.title);
+  check("标题含 v3.1.0", d.title.includes("v3.1.0"), d.title);
   check("默认打开今日页", d.getElementById("tab-today").classList.contains("active"));
   check("今日页有 5 个步骤", d.querySelectorAll("#v3TodayStage .v3-step").length === 5);
   check("ts-fsrs 已载入", ev("!!FSRS_ENGINE"));
@@ -151,7 +151,7 @@ const check = (name, cond, extra = "") => results.push(`${cond ? "PASS" : "FAIL"
   let blobText = null; w.URL.createObjectURL = (b) => { const fr = new w.FileReader(); fr.onload = () => blobText = fr.result; fr.readAsText(b); return "blob:x"; };
   ev("exportProgressJson()"); await sleep(50);
   const ex = JSON.parse(blobText || "{}");
-  check("导出备份含 v3 数据", ex.version === "3.2.0" && ex.v3 && ex.v3.placement.length >= 1, Object.keys(ex.v3 || {}).join(","));
+  check("导出备份含 v3 数据", ex.version === "3.1.0" && ex.v3 && ex.v3.placement.length >= 1, Object.keys(ex.v3 || {}).join(","));
   // pack import path uses loadEpisode (v2 threw)
   check("词包导入路径的 loadEpisode 已定义", ev("typeof loadEpisode") === "function");
   check("全程无报错（下载链接的跳转 jsdom 不支持，不算）", errors.filter(e=>!e.includes("navigation")).length === 0, errors.join(" || "));

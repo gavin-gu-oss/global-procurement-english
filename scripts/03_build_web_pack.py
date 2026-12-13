@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Step 3 (v3.2.0): one clean build for every web output.
+Step 3 (v3.1.0): one clean build for every web output.
 
 Sources (edit these, never the outputs):
   episodes/EPxx/EPxx_script.json   40 episode scripts (single source of truth for the dialogue)
@@ -29,7 +29,7 @@ import json
 import shutil
 from pathlib import Path
 
-VERSION = "3.2.0"
+VERSION = "4.3.0"
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "web-src"
 EPISODES_DIR = ROOT / "episodes"
@@ -85,8 +85,9 @@ def build():
         "dict_email.js": read(SRC / "js" / "dict_email.js"),
         "data.js": build_data_js(eps),
         "app.js": read(SRC / "js" / "app.js").replace("{{VERSION}}", VERSION),
+        "v4_engine.js": read(SRC / "js" / "v4_engine.js"),
     }
-    js_order = ["ts-fsrs.umd.js", "dict_email.js", "data.js", "app.js"]
+    js_order = ["ts-fsrs.umd.js", "dict_email.js", "data.js", "app.js", "v4_engine.js"]
     css = read(SRC / "style.css")
     mcss = read(SRC / "mobile.css")
     mjs = read(SRC / "mobile.js")
@@ -107,7 +108,7 @@ def build():
         if mode == "mobile":
             head = head.replace(viewport_old, viewport_mobile)
             head = head.replace("<title>Global Procurement English", "<title>GP English 手机版")
-            head = head.replace('content="#0B1120"', 'content="#000000"')
+            head = head.replace('content="#0B1120"', 'content="#FFFFFF"')
             extra_head.append('  <meta name="apple-mobile-web-app-title" content="GP English" />')
         if not inline:
             extra_head.append(f'  <link rel="manifest" href="{root_prefix}manifest.webmanifest" />')
@@ -173,8 +174,8 @@ def build():
         "scope": "./",
         "display": "standalone",
         "orientation": "portrait",
-        "background_color": "#000000",
-        "theme_color": "#000000",
+        "background_color": "#FFFFFF",
+        "theme_color": "#FFFFFF",
         "icons": [
             {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
             {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
@@ -201,9 +202,6 @@ self.addEventListener("activate", e => {{
 self.addEventListener("fetch", e => {{
   const req = e.request;
   if (req.method !== "GET" || new URL(req.url).origin !== self.location.origin) return;
-  // Voice clips (audio/) go straight to the network: iOS Safari needs real byte-range replies for audio,
-  // which a cached copy cannot give. Offline, the app falls back to the browser's own voice.
-  if (new URL(req.url).pathname.indexOf("/audio/") !== -1) return;
   if (req.mode === "navigate") {{
     e.respondWith(fetch(req).then(r => {{ const copy = r.clone(); caches.open(CACHE).then(c => c.put(req, copy)); return r; }})
       .catch(() => caches.match(req, {{ ignoreSearch: true }}).then(r => r || caches.match("./m/index.html"))));

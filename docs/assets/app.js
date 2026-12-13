@@ -259,7 +259,6 @@ function renderAll() {
   renderScriptList();
   renderCatalog();
   updateProgress();
-  v3RenderFullAudio();
 }
 
 document.getElementById("stageViewport").onclick = togglePlayPause;
@@ -429,7 +428,7 @@ function renderDictationViewBase() {
       </div>
     </div>
     <div class="dict-cloze">${clozeHtml}</div>
-    ${dictState.showZh ? `<div style="font-size:13px;color:#CBD5E1;margin-bottom:8px;">中文语境：${item.line.zh}</div>` : ''}
+    ${dictState.showZh ? `<div class="txt-muted" style="margin-bottom:8px;">中文语境：${item.line.zh}</div>` : ''}
     ${inputArea}
     <div id="dictFeedbackBox"></div>
     <div style="display:flex;justify-content:space-between;margin-top:16px;">
@@ -525,7 +524,7 @@ function renderMindMapView() {
   document.getElementById("mmContainer").innerHTML = `
     <div class="mm-root-banner">
       <div style="font-size:16px;font-weight:800;color:var(--gold);">${active.name}</div>
-      <div style="font-size:12px;color:#CBD5E1;margin-top:4px;">${active.subtitle}（点击金色术语或右侧「朗读」直接发音，点「跳至 EP」直达对应实战剧情）</div>
+      <div class="txt-muted" style="margin-top:4px;">${active.subtitle}（点击金色术语或右侧「朗读」直接发音，点「跳至 EP」直达对应实战剧情）</div>
     </div>
     <div class="mm-tree">${branchesHtml}</div>
   `;
@@ -598,7 +597,7 @@ function renderDictationView() {
       </div>
     </div>
     <div class="ew-slots">${slotsHtml}</div>
-    ${dictState.showZh ? `<div style="font-size:13px;color:#CBD5E1;margin-bottom:8px;">中文提示：${line.zh}</div>` : ''}
+    ${dictState.showZh ? `<div class="txt-muted" style="margin-bottom:8px;">中文提示：${line.zh}</div>` : ''}
     <div class="dict-input-row">
       <input id="ewInput" class="dict-input" type="text" placeholder="听原声后完整敲出整句英文，按 Enter 实时逐词校验..." oninput="onEwInput(this.value)" onkeydown="if(event.key==='Enter') submitEwSentence()" />
       <button class="btn primary" onclick="submitEwSentence()">校验整句</button>
@@ -751,7 +750,7 @@ function switchTabBase(tabName) {
 
 function switchTab(t) { switchTabBase(t); if (t === "today") v3RenderToday(); if (t === "placement") v3RenderPlacement(); if (t === "email") v3RenderEmail(); }
 
-const APP_VERSION = "3.2.0";
+const APP_VERSION = "4.3.0";
 
 const V3 = {
   store(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
@@ -946,7 +945,7 @@ function renderFullReviewAndQuiz() {
   const box = document.getElementById("v3CheatBox");
   if (!box) return;
   const cs = state.script?.cheatsheet_phrases || [];
-  box.innerHTML = cs.length ? cs.map(c => `<div class="mm-phrase-item"><div><div class="mm-phrase-en">${V3.esc(c.en)}</div><div class="mm-phrase-zh">${V3.esc(c.zh)} · <span style="color:#FCD34D">${V3.esc(c.scenario || "")}</span></div></div><div class="mm-phrase-actions"><button class="btn" style="padding:5px 10px;font-size:11px;" onclick="speakWord('${V3.jsq(c.en)}')">朗读</button></div></div>`).join("") : `<div class="empty-state">本集无速查句。</div>`;
+  box.innerHTML = cs.length ? cs.map(c => `<div class="mm-phrase-item"><div><div class="mm-phrase-en">${V3.esc(c.en)}</div><div class="mm-phrase-zh">${V3.esc(c.zh)} · <span class="txt-accent">${V3.esc(c.scenario || "")}</span></div></div><div class="mm-phrase-actions"><button class="btn" style="padding:5px 10px;font-size:11px;" onclick="speakWord('${V3.jsq(c.en)}')">朗读</button></div></div>`).join("") : `<div class="empty-state">本集无速查句。</div>`;
 }
 
 window.answerQuiz = function (qIdx, oIdx) {
@@ -1155,8 +1154,8 @@ function renderSrsView() {
       <div class="srs-card-meta"><span>${c.epId} · ${V3.esc(c.pos)} · ${statusTag}</span><span>${srsState.idx + 1} / ${srsState.queue.length}</span></div>
       <div>
         <div class="srs-front-zh">${V3.esc(c.zh)}</div>
-        ${c.exampleEn ? `<div class="srs-front-hint">语境：${v3Mask(c.exampleEn, target)}<br><span style="color:#94A3B8;font-size:12px;">${V3.esc(c.exampleZh)}</span></div>` : ""}
-        <div style="font-size:12px;color:#94A3B8;margin-top:8px;">先在心里说出英文，再翻卡。</div>
+        ${c.exampleEn ? `<div class="srs-front-hint">语境：${v3Mask(c.exampleEn, target)}<br><span class="txt-muted">${V3.esc(c.exampleZh)}</span></div>` : ""}
+        <div class="txt-muted" style="margin-top:8px;">先在心里说出英文，再翻卡。</div>
       </div>
       <div style="display:flex;justify-content:center;gap:10px;margin-top:16px;">
         <button class="btn primary" onclick="event.stopPropagation();flipSrsCard()">翻卡看答案</button>
@@ -1172,7 +1171,7 @@ function renderSrsView() {
         <div class="srs-back-ipa">${V3.esc(c.ipa)} · ${V3.esc(c.zh)}</div>
         <div class="srs-back-explain">
           <div>${V3.esc(c.explain)}</div>
-          ${c.exampleEn ? `<div style="margin-top:8px;color:#FCD34D;">原剧例句：${V3.esc(c.exampleEn)}</div><div style="color:#94A3B8;font-size:12px;">${V3.esc(c.exampleZh)}</div>` : ""}
+          ${c.exampleEn ? `<div class="txt-accent" style="margin-top:8px;">原剧例句：${V3.esc(c.exampleEn)}</div><div class="txt-muted">${V3.esc(c.exampleZh)}</div>` : ""}
           ${exts ? `<div class="we-ext-box" style="margin-top:8px;"><span class="we-ext-label">${c.isChunk ? "也可以说" : "延伸搭配"}:</span>${exts}</div>` : ""}
         </div>
       </div>`;
@@ -1181,7 +1180,7 @@ function renderSrsView() {
       const pv = FSRS_ENGINE.repeat(v3GetCard(c.key), new Date());
       const lab = [null, ["忘了", "Again"], ["模糊", "Hard"], ["记得", "Good"], ["秒懂", "Easy"]];
       const cls = [null, "forgot", "hard", "easy", "easy"];
-      rateBar.innerHTML = [1, 2, 3, 4].map(g => `<button class="srs-rate-btn ${cls[g]}" ${g === 4 ? 'style="border-color:rgba(56,189,248,0.6);color:#7DD3FC;"' : ""} onclick="rateFsrsCard(${g})">${lab[g][0]} (${lab[g][1]})<span class="srs-rate-sub">下次：${v3FmtInterval(new Date(pv[g].card.due).getTime() - now)}后</span></button>`).join("");
+      rateBar.innerHTML = [1, 2, 3, 4].map(g => `<button class="srs-rate-btn ${g === 4 ? 'easy-blue' : cls[g]}" onclick="rateFsrsCard(${g})">${lab[g][0]} (${lab[g][1]})<span class="srs-rate-sub">下次：${v3FmtInterval(new Date(pv[g].card.due).getTime() - now)}后</span></button>`).join("");
     }
     rateBar.style.display = "grid";
   }
@@ -1211,32 +1210,6 @@ function exportAnkiCsv(allEpisodes) {
 
 const K_AUDIO_BASE = "gpe_v3_audio_base";
 
-// v3.2.0: the Gemini voice recordings ship with the site (docs/audio/gemini). Their address is worked out
-// from where app.js was loaded, so the desktop page (/) and the phone page (/m/) both find them.
-// The offline single-file HTML has no audio folder next to it, so it keeps using the browser's voice.
-const V3_BUILTIN_AUDIO = (function () {
-  try {
-    const src = document.currentScript && document.currentScript.src;
-    if (!src || !/^https?:/i.test(src) || !/\/assets\/app\.js/.test(src)) return "";
-    return src.replace(/\/assets\/app\.js.*$/, "/audio/gemini");
-  } catch (e) { return ""; }
-})();
-const v3Builtin = { base: V3_BUILTIN_AUDIO, eps: null, failed: 0 };
-if (v3Builtin.base && typeof fetch === "function") {
-  fetch(v3Builtin.base + "/index.json").then(r => r.ok ? r.json() : null).then(j => {
-    if (j && j.episodes) { v3Builtin.eps = j.episodes; v3RenderAudioStatus(); v3RenderFullAudio(); renderScriptList(); }
-    else v3Builtin.base = "";
-  }).catch(() => {});
-} else if (v3Builtin.base) {
-  v3Builtin.base = "";
-}
-
-function v3BuiltinUrl(epId, line) {
-  if (!v3Builtin.base || v3Builtin.failed >= 3) return null;
-  if (v3Builtin.eps && !v3Builtin.eps[epId]) return null;
-  return `${v3Builtin.base}/${epId}/${v3ClipKey(epId, line, false)}.mp3`;
-}
-
 const v3Audio = { urls: {}, el: new Audio(), db: null, count: 0 };
 
 function v3IdbOpen() {
@@ -1254,7 +1227,7 @@ function v3ClipKey(epId, line, slow) {
   return `${epId}_L${num}${slow ? "_slow" : ""}`;
 }
 
-function v3HasAudio(epId, line) { return !!(line && (v3Audio.urls[v3ClipKey(epId, line)] || localStorage.getItem(K_AUDIO_BASE) || (v3Builtin.eps && v3BuiltinUrl(epId, line)))); }
+function v3HasAudio(epId, line) { return !!(line && (v3Audio.urls[v3ClipKey(epId, line)] || localStorage.getItem(K_AUDIO_BASE))); }
 
 function v3ClipUrl(epId, line, slow) {
   const k = v3ClipKey(epId, line, slow);
@@ -1262,8 +1235,7 @@ function v3ClipUrl(epId, line, slow) {
   if (slow && v3Audio.urls[v3ClipKey(epId, line, false)]) return null; // slow clip missing: caller slows normal clip
   const base = localStorage.getItem(K_AUDIO_BASE);
   if (base) return `${base.replace(/\/$/, "")}/${epId}/${k}.mp3`;
-  if (slow) return null; // the built-in set has one clip per line: the caller plays it at 0.8x
-  return v3BuiltinUrl(epId, line);
+  return null;
 }
 
 async function v3LoadAudioFiles(fileList) {
@@ -1304,22 +1276,8 @@ function v3RenderAudioStatus() {
   const el = document.getElementById("v3AudioStatus"); if (!el) return;
   const base = localStorage.getItem(K_AUDIO_BASE);
   const eps = new Set(Object.keys(v3Audio.urls).map(k => k.slice(0, 4)));
-  const builtin = v3Builtin.base && v3Builtin.eps ? `已内置 Gemini 真人感语音（${Object.keys(v3Builtin.eps).length} 集，6 个角色各用固定音色），打开就用；` : "";
-  el.innerHTML = v3Audio.count ? `${builtin}另载入 <b>${v3Audio.count}</b> 段本地音频（覆盖 ${eps.size} 集，优先播放），没有音频的句子自动用浏览器朗读。`
-    : base ? `按地址加载：${V3.esc(base)}/EPxx/EPxx_L001.mp3` : builtin ? `${builtin}断网或加载失败时自动改用浏览器朗读。` : `还没有载入神经语音，目前用浏览器自带朗读（音色因设备而异）。`;
-}
-
-function v3RenderFullAudio() {
-  const el = document.getElementById("v3FullAudio"); if (!el) return;
-  try { if (!v3Builtin) return; } catch (e) { return; }
-  const ep = state.epId;
-  if (!v3Builtin.base || !v3Builtin.eps || !v3Builtin.eps[ep]) { el.innerHTML = ""; el.style.display = "none"; return; }
-  const u = n => `${v3Builtin.base}/full/${ep}_${n}.mp3`;
-  el.style.display = "";
-  el.innerHTML = `<span class="fa-label">本集整集音频（通勤听）</span>
-    <a class="fa-link" href="${u("normal")}" target="_blank" rel="noopener" download="${ep}_常速.mp3">常速</a>
-    <a class="fa-link" href="${u("slow080")}" target="_blank" rel="noopener" download="${ep}_0.8倍速.mp3">0.8 倍速</a>
-    <a class="fa-link" href="${u("roleplay")}" target="_blank" rel="noopener" download="${ep}_对练版.mp3" title="Alex 的台词换成提示音和留白，由你来说">对练版</a>`;
+  el.innerHTML = v3Audio.count ? `已载入 <b>${v3Audio.count}</b> 段神经语音（覆盖 ${eps.size} 集），没有音频的句子自动用浏览器朗读。`
+    : base ? `按地址加载：${V3.esc(base)}/EPxx/EPxx_L001.mp3` : `还没有载入神经语音，目前用浏览器自带朗读（音色因设备而异）。`;
 }
 
 function v3PlayClip(epId, line, slow, onEnd) {
@@ -1329,11 +1287,9 @@ function v3PlayClip(epId, line, slow, onEnd) {
   const a = v3Audio.el;
   a.onended = null; a.onerror = null; a.pause();
   a.src = url; a.playbackRate = rate;
-  try { a.preservesPitch = true; a.webkitPreservesPitch = true; } catch (e) {}
-  const builtin = v3Builtin.base && url.indexOf(v3Builtin.base) === 0;
   let done = false; const fin = () => { if (done) return; done = true; onEnd && onEnd(); };
-  a.onended = () => { if (builtin) v3Builtin.failed = 0; fin(); };
-  a.onerror = () => { if (builtin) v3Builtin.failed += 1; if (!done) { done = true; v3SpeakTts(line, slow ? 0.78 : 0.96, onEnd); } };
+  a.onended = fin;
+  a.onerror = () => { if (!done) { done = true; v3SpeakTts(line, slow ? 0.78 : 0.96, onEnd); } };
   a.play().catch(() => { if (!done) { done = true; v3SpeakTts(line, slow ? 0.78 : 0.96, onEnd); } });
   return true;
 }
@@ -1483,8 +1439,8 @@ function renderSpeakingView() {
   if (spkState.transcript && spkState.align) {
     const al = spkState.align;
     diff = `<div class="diff-box">
-      <div style="font-size:12px;color:#94A3B8;margin-bottom:6px;">识别对齐分 <b style="color:${al.score >= 80 ? "#34D399" : "#FCD34D"}">${al.score}</b>（按顺序逐词比对，${al.ok}/${al.n} 词对上；这是语音识别结果，不是发音评测）</div>
-      <div style="font-size:12px;color:#CBD5E1;margin-bottom:6px;">识别到："${V3.esc(spkState.transcript)}"</div>
+      <div class="txt-muted" style="margin-bottom:6px;">识别对齐分 <b class="${al.score >= 80 ? 'txt-emerald' : 'txt-amber'}">${al.score}</b>（按顺序逐词比对，${al.ok}/${al.n} 词对上；这是语音识别结果，不是发音评测）</div>
+      <div class="txt-muted" style="margin-bottom:6px;">识别到："${V3.esc(spkState.transcript)}"</div>
       <div>${v3AlignHtml(al)}</div>
       <div class="diff-legend"><span class="diff-ok">对</span> <span class="diff-sub">说错<sup>实际</sup></span> <span class="diff-miss">漏读</span> <span class="diff-ins">+多读</span></div></div>`;
   }
@@ -1760,7 +1716,7 @@ function v3RenderEmail() {
   host.innerHTML = `
     <div class="v3-row">${EMAIL_TASKS.map((x, i) => `<button class="btn ${i === v3Email.idx ? "active" : ""}" onclick="v3Email.idx=${i};v3Email.result=null;v3Email.ai='';v3Email.showModel=false;v3RenderEmail()">${V3.esc(x.title)}${drafts[x.id]?.best != null ? ` · ${drafts[x.id].best}` : ""}</button>`).join("")}</div>
     <div class="v3-card"><div class="v3-h">任务（${V3.esc(t.season)}）</div><div>${V3.esc(t.brief_zh)}</div>
-      <div style="margin-top:8px;font-size:12px;color:#94A3B8;">可以用上的说法：${t.phrases.map(p => `<span class="we-ext-chip">${V3.esc(p)}</span>`).join("")}</div></div>
+      <div class="txt-muted" style="margin-top:8px;">可以用上的说法：${t.phrases.map(p => `<span class="we-ext-chip">${V3.esc(p)}</span>`).join("")}</div></div>
     <textarea id="v3EmailText" class="v3-textarea" placeholder="Subject: ...&#10;&#10;Hi ...," oninput="v3EmailSave(this.value)">${V3.esc(drafts[t.id]?.text || "")}</textarea>
     <div class="v3-row">
       <button class="btn primary" onclick="v3EmailRun()">离线检查</button>
@@ -1769,8 +1725,8 @@ function v3RenderEmail() {
     </div>
     ${res ? `<div class="v3-card"><div class="v3-h">离线检查：${res.score} 分 · ${res.words} 词</div>
       ${res.rows.map(r => `<div class="${r.ok ? "v3-ok" : "v3-bad"}">${r.ok ? "✓" : "✗"} ${V3.esc(r.label)}</div>`).join("")}
-      ${res.banned.length ? `<div style="margin-top:6px;color:#FCA5A5;">不地道的写法：${res.banned.map(V3.esc).join("；")}</div>` : `<div class="v3-ok" style="margin-top:6px;">没有发现常见的中式/套路写法</div>`}
-      <div style="font-size:12px;color:#94A3B8;margin-top:6px;">离线检查只看结构和关键要素，不判断语法；语法和语气用 AI 批改。</div></div>` : ""}
+      ${res.banned.length ? `<div class="txt-danger" style="margin-top:6px;">不地道的写法：${res.banned.map(V3.esc).join("；")}</div>` : `<div class="v3-ok" style="margin-top:6px;">没有发现常见的中式/套路写法</div>`}
+      <div class="txt-muted" style="margin-top:6px;">离线检查只看结构和关键要素，不判断语法；语法和语气用 AI 批改。</div></div>` : ""}
     ${v3Email.ai ? `<div class="v3-card"><div class="v3-h">AI 批改</div><div>${V3.esc(v3Email.ai).replace(/\n/g, "<br>")}</div></div>` : ""}
     ${v3Email.showModel ? `<div class="v3-card"><div class="v3-h">范文（一种写法，不是唯一答案）</div><pre class="v3-pre">${V3.esc(t.model)}</pre></div>` : ""}`;
 }
@@ -1849,7 +1805,7 @@ function v3RenderPlacement() {
       <div class="v3-row" style="margin-top:10px;"><button class="btn primary" onclick="v3PlaceStart()">开始测试</button></div></div>
       ${last ? `<div class="v3-card"><div class="v3-h">上次结果（${new Date(last.t).toLocaleDateString()}）：${last.score}/20 · ${last.lv}</div>
         <div>${V3.esc(last.plan)}</div><div class="v3-row" style="margin-top:8px;"><button class="btn emerald" onclick="selectEpisode('${last.start}')">从 ${last.start} 开始</button></div>
-        <div style="font-size:12px;color:#94A3B8;margin-top:6px;">历次：${hist.map(h => `${new Date(h.t).toLocaleDateString()} ${h.score}/20`).join(" · ")}</div></div>` : ""}`;
+        <div class="txt-muted" style="margin-top:6px;">历次：${hist.map(h => `${new Date(h.t).toLocaleDateString()} ${h.score}/20`).join(" · ")}</div></div>` : ""}`;
     return;
   }
   if (v3Place.idx >= v3Place.items.length) {
@@ -1863,7 +1819,7 @@ function v3RenderPlacement() {
       <div class="v3-kpis">${Object.entries(byType).map(([k, v]) => `<div class="v3-kpi"><b>${v[0]}/${v[1]}</b><span>${k}</span></div>`).join("")}</div>
       <div style="margin-top:8px;">${V3.esc(lv.plan)}</div>
       <div class="v3-row" style="margin-top:10px;"><button class="btn primary" onclick="selectEpisode('${lv.start}')">从 ${lv.start} 开始</button><button class="btn" onclick="v3RenderPlacement()">返回</button></div></div>
-      <div class="v3-card"><div class="v3-h">逐题核对</div>${v3Place.items.map((it, i) => `<div class="${v3Place.answers[i] === it.ans ? "v3-ok" : "v3-bad"}">${i + 1}. [${it.type}] ${V3.esc(it.audio ? it.audio.en : it.q)} → ${V3.esc(it.opts[it.ans])}${it.explain ? `<div style="color:#94A3B8;font-size:12px;">${V3.esc(it.explain)}</div>` : ""}</div>`).join("")}</div>`;
+      <div class="v3-card"><div class="v3-h">逐题核对</div>${v3Place.items.map((it, i) => `<div class="${v3Place.answers[i] === it.ans ? "v3-ok" : "v3-bad"}">${i + 1}. [${it.type}] ${V3.esc(it.audio ? it.audio.en : it.q)} → ${V3.esc(it.opts[it.ans])}${it.explain ? `<div class="txt-muted">${V3.esc(it.explain)}</div>` : ""}</div>`).join("")}</div>`;
     return;
   }
   const it = v3Place.items[v3Place.idx];
@@ -1918,7 +1874,7 @@ function v3RenderToday() {
   const days = Array.from({ length: 14 }, (_, i) => { const d = new Date(); d.setDate(d.getDate() - 13 + i); const k = V3.dayKey(d); const a = act[k] || {}; return { k, n: a.min || 0, a, plan: v3DayPlan(a, 1, false).filter(x => x.done).length }; });
   const max = Math.max(10, ...days.map(d => d.n));
   const W = 520, H = 120, bw = W / 14;
-  const svg = `<svg viewBox="0 0 ${W} ${H + 22}" class="v3-chart">${days.map((d, i) => { const h = Math.round(d.n / max * H); return `<g><title>${d.k}：学习 ${d.n} 分钟；词卡 ${d.a.srs || 0}、听写 ${d.a.dictation || 0}、跟读 ${d.a.speaking || 0}、邮件 ${d.a.email || 0}、测验 ${d.a.quiz_ok || 0}/${d.a.quiz || 0}；每日任务 ${d.plan}/5</title><rect x="${i * bw + 4}" y="${H - h}" width="${bw - 8}" height="${Math.max(1, h)}" rx="3" fill="${d.plan >= 3 ? "#10B981" : "#F59E0B"}" opacity="${d.n ? 1 : .25}"/><text x="${i * bw + bw / 2}" y="${H + 16}" text-anchor="middle" font-size="10" fill="#94A3B8">${d.k.slice(5)}</text></g>`; }).join("")}</svg>`;
+  const svg = `<svg viewBox="0 0 ${W} ${H + 22}" class="v3-chart">${days.map((d, i) => { const h = Math.round(d.n / max * H); return `<g><title>${d.k}：学习 ${d.n} 分钟；词卡 ${d.a.srs || 0}、听写 ${d.a.dictation || 0}、跟读 ${d.a.speaking || 0}、邮件 ${d.a.email || 0}、测验 ${d.a.quiz_ok || 0}/${d.a.quiz || 0}；每日任务 ${d.plan}/5</title><rect x="${i * bw + 4}" y="${H - h}" width="${bw - 8}" height="${Math.max(1, h)}" rx="3" fill="${d.plan >= 3 ? "#16A34A" : "#2563EB"}" opacity="${d.n ? 0.9 : 0.18}"/><text x="${i * bw + bw / 2}" y="${H + 16}" text-anchor="middle" font-size="10" fill="#8F959E">${d.k.slice(5)}</text></g>`; }).join("")}</svg>`;
   const seasons = [...new Set(EPISODES_CATALOG.map(e => e.season))];
   const seasonRows = seasons.map(s => { const ids = EPISODES_CATALOG.filter(e => e.season === s).map(e => e.id); const d = ids.filter(x => state.doneEps.includes(x)).length; return `<div class="v3-srow"><span>${V3.esc(s)}</span><div class="progress-bar-wrap"><div class="progress-bar-fill" style="width:${Math.max(2, d / ids.length * 100)}%"></div></div><b>${d}/${ids.length}</b></div>`; }).join("");
   // projection: episodes done per day over the active span
@@ -1933,22 +1889,69 @@ function v3RenderToday() {
   }
   const next = v3NextEpisode();
   const go = { srs: "switchTab('srs')", ep: `selectEpisode('${next}')`, spk: "switchTab('speaking')", dict: "switchTab('dictation')", email: "switchTab('email')" };
+  const todayStr = new Date().toLocaleDateString("zh-CN", { year: "numeric", month: "2-digit", day: "2-digit", weekday: "short" });
+  const pctEp = Math.round(state.doneEps.length / 40 * 100);
+  const pctWord = Math.round(mastered / Math.max(1, TOTAL_TARGETS) * 100);
+  const calloutTag = doneN >= 3 ? "已达标" : "进行中";
+  const calloutTitle = doneN >= 3 ? "今日达标，保持节奏" : `今日完成 ${doneN}/5 项，再做 ${3 - doneN} 项达标`;
+  const calloutSub = `当前推荐继续 ${next} · 到期词卡 ${due} 张 · 连续达标 ${streak} 天`;
   host.innerHTML = `
-    <div class="v3-kpis">
-      <div class="v3-kpi"><b>${state.doneEps.length}/40</b><span>已打卡集数</span></div>
-      <div class="v3-kpi"><b>${mastered}</b><span>进入长期复习 / ${TOTAL_TARGETS}</span></div>
-      <div class="v3-kpi"><b>${due}</b><span>今日到期词卡</span></div>
-      <div class="v3-kpi"><b>${streak}</b><span>连续达标天数</span></div>
-      <div class="v3-kpi"><b>${spkAvg}</b><span>最近 50 句跟读均分</span></div>
-      <div class="v3-kpi"><b>${wkMin}</b><span>最近 7 天学习分钟</span></div>
-      <div class="v3-kpi"><b>${quizPct}</b><span>剧集测验正确率</span></div>
+    <div class="bento-outer">
+      <div class="bento-top-grid">
+        <div class="bento-hero-col">
+          <div class="bento-date-line">${todayStr} · 今日学习状态</div>
+          <div class="bento-callout">
+            <div class="bento-callout-head">
+              <span class="bento-pill-tag">${calloutTag}</span>
+              <div class="bento-callout-title">${calloutTitle}</div>
+            </div>
+            <div class="bento-callout-sub">${calloutSub}</div>
+          </div>
+          <div class="bento-quick-grid">
+            <div class="bento-quick-tile">
+              <div class="bento-quick-head"><i class="dot-blue"></i>下一集新内容</div>
+              <div class="bento-quick-val">${next}</div>
+              <button class="bento-quick-link" onclick="selectEpisode('${next}');switchTab('live');">进入剧场学习 →</button>
+            </div>
+            <div class="bento-quick-tile">
+              <div class="bento-quick-head"><i class="dot-violet"></i>待复习词卡</div>
+              <div class="bento-quick-val">${due} 张</div>
+              <button class="bento-quick-link" onclick="switchTab('srs');">开始 FSRS 复习 →</button>
+            </div>
+          </div>
+        </div>
+        <div class="bento-kpi-grid">
+          <div class="bento-tile">
+            <div class="bento-tile-label">剧集打卡进度</div>
+            <div class="bento-tile-num">${pctEp}%</div>
+            <div class="bento-ratio-bar"><div class="bento-ratio-a" style="width:${Math.max(4, pctEp)}%"></div></div>
+            <div class="bento-tile-sub">已完成 ${state.doneEps.length} / 40 集</div>
+          </div>
+          <div class="bento-tile">
+            <div class="bento-tile-label">长期记忆词条</div>
+            <div class="bento-tile-num">${mastered}</div>
+            <div class="bento-ratio-bar"><div class="bento-ratio-b" style="width:${Math.max(4, pctWord)}%"></div></div>
+            <div class="bento-tile-sub">总词库 ${TOTAL_TARGETS} 条 (${pctWord}%)</div>
+          </div>
+          <div class="bento-tile">
+            <div class="bento-tile-label">最近 7 天学习</div>
+            <div class="bento-tile-num">${wkMin} <small style="font-size:13px;font-weight:500;color:var(--muted);">分钟</small></div>
+            <div class="bento-tile-sub">连续达标 ${streak} 天 · 测验 ${quizPct}</div>
+          </div>
+          <div class="bento-tile">
+            <div class="bento-tile-label">开口跟读均分</div>
+            <div class="bento-tile-num">${spkAvg}</div>
+            <div class="bento-tile-sub">最近 50 句语音对齐统计</div>
+          </div>
+        </div>
+      </div>
     </div>
-    <div class="v3-card"><div class="v3-h">今天 20 分钟（完成 ${doneN}/5，做到 3 项算达标）</div>
+    <div class="v3-card"><div class="v3-h">今日 20 分钟执行清单（完成 ${doneN}/5，做到 3 项即达标）</div>
       ${plan.map(p => `<div class="v3-step ${p.done ? "ok" : ""}"><span class="v3-dot">${p.done ? "✓" : "○"}</span><div><b>${p.name}</b>${p.k === "ep" ? `：${next}` : ""}<div class="v3-sub">${p.goal} · 今天 ${p.cnt}</div></div><button class="btn ${p.done ? "" : "primary"}" onclick="${go[p.k]}">${p.done ? "再练" : "去做"}</button></div>`).join("")}
     </div>
-    <div class="v3-card"><div class="v3-h">最近 14 天学习分钟（绿色 = 当天达标；鼠标停在柱子上看明细）</div>${svg}</div>
-    <div class="v3-card"><div class="v3-h">各季进度</div>${seasonRows}</div>
-    <div class="v3-card"><div class="v3-h">目标日期</div>
+    <div class="v3-card"><div class="v3-h">最近 14 天学习分钟（绿色 = 当天达标，蓝色 = 进行中）</div>${svg}</div>
+    <div class="v3-card"><div class="v3-h">四季剧集进度</div>${seasonRows}</div>
+    <div class="v3-card"><div class="v3-h">完课目标日期</div>
       <div class="v3-row"><input type="date" class="dict-input" style="max-width:180px" value="${target}" onchange="localStorage.setItem('${K_TARGET}',this.value);v3RenderToday()"><span>${V3.esc(proj)}</span></div></div>
     <div class="v3-row"><button class="btn" onclick="switchTab('placement')">入学测试 / 重测</button><button class="btn" onclick="openSyncModal()">设置 · 音频 · 备份</button></div>`;
 }

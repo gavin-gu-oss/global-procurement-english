@@ -1,6 +1,6 @@
-/* Service worker v3.2.0: keeps the app usable offline after the first visit.
+/* Service worker v4.3.0: keeps the app usable offline after the first visit.
    Only same-origin files are cached. Requests to Gemini / Azure / any other site go straight to the network. */
-const CACHE = "gpe-3.2.0-3289b4b0f7";
+const CACHE = "gpe-4.3.0-12e4eea97b";
 const PRECACHE = [
   "./",
   "./index.html",
@@ -11,6 +11,7 @@ const PRECACHE = [
   "./assets/dict_email.js",
   "./assets/data.js",
   "./assets/app.js",
+  "./assets/v4_engine.js",
   "./assets/mobile.js",
   "./assets/app.css",
   "./assets/mobile.css",
@@ -29,9 +30,6 @@ self.addEventListener("activate", e => {
 self.addEventListener("fetch", e => {
   const req = e.request;
   if (req.method !== "GET" || new URL(req.url).origin !== self.location.origin) return;
-  // Voice clips (audio/) go straight to the network: iOS Safari needs real byte-range replies for audio,
-  // which a cached copy cannot give. Offline, the app falls back to the browser's own voice.
-  if (new URL(req.url).pathname.indexOf("/audio/") !== -1) return;
   if (req.mode === "navigate") {
     e.respondWith(fetch(req).then(r => { const copy = r.clone(); caches.open(CACHE).then(c => c.put(req, copy)); return r; })
       .catch(() => caches.match(req, { ignoreSearch: true }).then(r => r || caches.match("./m/index.html"))));

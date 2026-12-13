@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Step 0 (v3.2.0): release gate. GitHub Actions runs it after 03_build_web_pack.py and stops the
+Step 0 (v4.2.0): release gate. GitHub Actions runs it after 03_build_web_pack.py and stops the
 Pages deploy when anything fails. Run it locally before every push:  python3 scripts/00_verify_all.py
 
  1) Config: 6 characters, each with a voice; the TTS voice maps cover all of them
@@ -26,7 +26,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 
 TEXT_EXT = {".py", ".js", ".json", ".html", ".css", ".md", ".yml", ".yaml", ".txt", ".sh", ".webmanifest", ".csv"}
-SKIP_DIRS = {".git", "node_modules", "__pycache__", "commute_audio", "line_audio"}
+SKIP_DIRS = {".git", "node_modules", "__pycache__", "commute_audio", "line_audio", "audio"}
 KEY_PATTERNS = {
     "Google API key": r"AIza[0-9A-Za-z_\-]{35}",
     "OpenAI key": r"sk-[A-Za-z0-9]{20,}",
@@ -177,7 +177,7 @@ def main() -> None:
         import contextlib, io
         with contextlib.redirect_stdout(io.StringIO()):
             build.build()
-        for rel in ["web/index.html", "web/mobile.html", "docs/index.html", "docs/m/index.html", "docs/sw.js", "docs/assets/data.js", "docs/assets/app.js"]:
+        for rel in ["web/index.html", "web/mobile.html", "docs/index.html", "docs/m/index.html", "docs/sw.js", "docs/assets/data.js", "docs/assets/app.js", "docs/assets/v4_engine.js"]:
             fresh = (Path(td) / rel).read_bytes()
             cur = (ROOT / rel).read_bytes() if (ROOT / rel).exists() else b""
             if fresh != cur:
