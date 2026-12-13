@@ -463,3 +463,433 @@ window.v3RpSpeak = async function(text) {
     }, 0);
   }
 })();
+
+/* ==========================================================================
+   v4.4.0 Zero-Backend GitHub Gist Cloud Sync (Auto-Discover + Conflict-Free Merge)
+   ========================================================================== */
+(function initV4GistSync() {
+  const K_TOKEN = "gpe_gist_token";
+  const K_GIST_ID = "gpe_gist_id";
+  const K_AUTO = "gpe_gist_auto";
+  const K_LAST = "gpe_gist_last";
+  const GIST_FILE = "gpe_progress_backup.json";
+  let syncInFlight = false;
+  let debounceTimer = null;
+
+  function setStatus(msg, isErr) {
+    const el = document.getElementById("v4GistStatus");
+    if (el) {
+      el.textContent = msg;
+      el.style.color = isErr ? "var(--danger)" : "var(--emerald)";
+    }
+    const qbtn = document.getElementById("btnQuickCloudSync");
+    if (qbtn) {
+      const hasTok = !!(localStorage.getItem(K_TOKEN) || "").trim();
+      qbtn.style.display = hasTok ? "inline-flex" : "none";
+      if (!isErr && msg.includes("已同步")) {
+        const tm = new Date().toTimeString().slice(0, 5);
+        qbtn.textContent = "已云同步 " + tm;
+      }
+    }
+  }
+
+  function buildPayload() {
+    return {
+      version: typeof APP_VERSION !== "undefined" ? APP_VERSION : "4.4.0",
+      updatedAt: new Date().toISOString(),
+      doneEps: Array.isArray(state.doneEps) ? [...new Set(state.doneEps)] : [],
+      srsStore: typeof srsStore === "object" && srsStore ? srsStore : {},
+      v3: {
+        activity: V3.load(K_ACT, {}),
+        placement: V3.load(K_PLACE, []),
+        emailDrafts: V3.load(K_EMAIL, {}),
+        speakingHistory: V3.load(K_SPKHIST, []),
+        targetDate: localStorage.getItem(K_TARGET) || ""
+      }
+    };
+  }
+
+  function mergePayloads(localP, remoteP) {
+    if (!remoteP || typeof remoteP !== "object") return localP;
+    const doneEps = [...new Set([...(localP.doneEps || []), ...(remoteP.doneEps || [])])].sort();
+
+    // Merge FSRS cards: prefer whichever has newer last_review or more reps
+    const srs = { ...(remoteP.srsStore || {}) };
+    for (const [k, lv] of Object.entries(localP.srsStore || {})) {
+      const rv = srs[k];
+      if (!rv) { srs[k] = lv; continue; }
+      const lt = new Date(lv.last_review || 0).getTime();
+      const rt = new Date(rv.last_review || 0).getTime();
+      if (lt > rt || (lt === rt && (lv.reps || 0) >= (rv.reps || 0))) srs[k] = lv;
+    }
+
+    // Merge daily activity: per day, per metric take max
+    const la = (localP.v3 && localP.v3.activity) || {};
+    const ra = (remoteP.v3 && remoteP.v3.activity) || {};
+    const act = {};
+    for (const day of new Set([...Object.keys(la), ...Object.keys(ra)])) {
+      const ld = la[day] || {}, rd = ra[day] || {};
+      const m = {};
+      for (const mk of new Set([...Object.keys(ld), ...Object.keys(rd)])) {
+        m[mk] = Math.max(Number(ld[mk] || 0), Number(rd[mk] || 0));
+      }
+      act[day] = m;
+    }
+
+    // Merge email drafts: prefer non-empty / longer text
+    const le = (localP.v3 && localP.v3.emailDrafts) || {};
+    const re = (remoteP.v3 && remoteP.v3.emailDrafts) || {};
+    const emailDrafts = { ...re };
+    for (const [k, v] of Object.entries(le)) {
+      if (!emailDrafts[k] || String(v || "").length >= String(emailDrafts[k] || "").length) {
+        emailDrafts[k] = v;
+      }
+    }
+
+    // Merge speaking history & placement history deduplicated by timestamp
+    const dedupArr = (a, b, cap) => {
+      const map = new Map();
+      [...(b || []), ...(a || [])].forEach(it => {
+        const key = it && (it.t || JSON.stringify(it));
+        if (key) map.set(key, it);
+      });
+      return [...map.values()].sort((x, y) => (x.t || 0) - (y.t || 0)).slice(-cap);
+    };
+
+    const speakingHistory = dedupArr(localP.v3 && localP.v3.speakingHistory, remoteP.v3 && remoteP.v3.speakingHistory, 200);
+    const placement = dedupArr(localP.v3 && localP.v3.placement, remoteP.v3 && remoteP.v3.placement, 50);
+    const targetDate = (localP.v3 && localP.v3.targetDate) || (remoteP.v3 && remoteP.v3.targetDate) || "";
+
+    return {
+      version: localP.version,
+      updatedAt: new Date().toISOString(),
+      doneEps,
+      srsStore: srs,
+      v3: { activity: act, placement, emailDrafts, speakingHistory, targetDate }
+    };
+  }
+
+  function applyPayload(p) {
+    if (!p || typeof p !== "object") return;
+    if (Array.isArray(p.doneEps)) {
+      state.doneEps = [...new Set(p.doneEps)];
+      localStorage.setItem("gpe_done_eps_v12", JSON.stringify(state.doneEps));
+    }
+    if (p.srsStore && typeof p.srsStore === "object") {
+      Object.keys(srsStore).forEach(k => delete srsStore[k]);
+      Object.assign(srsStore, p.srsStore);
+      localStorage.setItem(SRS_STORAGE_KEY, JSON.stringify(srsStore));
+    }
+    if (p.v3) {
+      V3.store(K_ACT, p.v3.activity || {});
+      V3.store(K_PLACE, p.v3.placement || []);
+      V3.store(K_EMAIL, p.v3.emailDrafts || {});
+      V3.store(K_SPKHIST, p.v3.speakingHistory || []);
+      if (p.v3.targetDate) localStorage.setItem(K_TARGET, p.v3.targetDate);
+    }
+    try { updateProgress(); } catch (e) {}
+    try { v3RenderToday(); } catch (e) {}
+    try { renderSrsView(); } catch (e) {}
+    try { renderEpisodesGrid(); } catch (e) {}
+  }
+
+  async function ghReq(url, token, opts) {
+    const resp = await fetch(url, {
+      ...(opts || {}),
+      headers: {
+        "Accept": "application/vnd.github+json",
+        "Authorization": "Bearer " + token,
+        "Content-Type": "application/json",
+        ...((opts && opts.headers) || {})
+      }
+    });
+    if (!resp.ok) {
+      const txt = await resp.text().catch(() => "");
+      throw new Error(`GitHub API ${resp.status}: ${txt.slice(0, 120)}`);
+    }
+    return resp.json();
+  }
+
+  async function findOrCreateGist(token, existingId, initialPayload) {
+    if (existingId) return existingId;
+    const list = await ghReq("https://api.github.com/gists?per_page=30", token);
+    const found = Array.isArray(list) ? list.find(g => g.files && g.files[GIST_FILE]) : null;
+    if (found && found.id) {
+      localStorage.setItem(K_GIST_ID, found.id);
+      const idEl = document.getElementById("v4GistId");
+      if (idEl) idEl.value = found.id;
+      return found.id;
+    }
+    const created = await ghReq("https://api.github.com/gists", token, {
+      method: "POST",
+      body: JSON.stringify({
+        description: "Global Procurement English - Private Progress Cloud Sync",
+        public: false,
+        files: { [GIST_FILE]: { content: JSON.stringify(initialPayload, null, 2) } }
+      })
+    });
+    localStorage.setItem(K_GIST_ID, created.id);
+    const idEl = document.getElementById("v4GistId");
+    if (idEl) idEl.value = created.id;
+    return created.id;
+  }
+
+  window.v4GistSync = async function(mode = "merge", silent = false) {
+    if (syncInFlight) return;
+    const tokEl = document.getElementById("v4GistToken");
+    const idEl = document.getElementById("v4GistId");
+    const autoEl = document.getElementById("v4GistAuto");
+
+    const token = (tokEl && tokEl.value.trim()) || (localStorage.getItem(K_TOKEN) || "").trim();
+    let gistId = (idEl && idEl.value.trim()) || (localStorage.getItem(K_GIST_ID) || "").trim();
+    if (autoEl) localStorage.setItem(K_AUTO, autoEl.checked ? "1" : "0");
+
+    if (!token) {
+      if (!silent) setStatus("请先填入带 gist 权限的 GitHub Token", true);
+      return;
+    }
+    localStorage.setItem(K_TOKEN, token);
+    if (gistId) localStorage.setItem(K_GIST_ID, gistId);
+
+    syncInFlight = true;
+    if (!silent) setStatus("正在连接 GitHub 云端同步…", false);
+    try {
+      const localP = buildPayload();
+      gistId = await findOrCreateGist(token, gistId, localP);
+
+      let finalPayload = localP;
+      if (mode === "pull" || mode === "merge") {
+        const remoteGist = await ghReq(`https://api.github.com/gists/${gistId}`, token);
+        const fileObj = remoteGist && remoteGist.files && remoteGist.files[GIST_FILE];
+        if (fileObj && fileObj.content) {
+          const remoteP = JSON.parse(fileObj.content);
+          finalPayload = mode === "pull" ? remoteP : mergePayloads(localP, remoteP);
+          applyPayload(finalPayload);
+        }
+      }
+      if (mode === "push" || mode === "merge") {
+        await ghReq(`https://api.github.com/gists/${gistId}`, token, {
+          method: "PATCH",
+          body: JSON.stringify({
+            files: { [GIST_FILE]: { content: JSON.stringify(finalPayload, null, 2) } }
+          })
+        });
+      }
+      const nowStr = new Date().toLocaleTimeString("zh-CN", { hour12: false });
+      localStorage.setItem(K_LAST, nowStr);
+      const actionLabel = mode === "pull" ? "已从云端拉取" : (mode === "push" ? "已上传覆盖云端" : "已同步");
+      setStatus(`${actionLabel}（${nowStr} · ${finalPayload.doneEps.length}/40 集 · ${Object.keys(finalPayload.srsStore || {}).length} 张词卡）`, false);
+      if (!silent && typeof v3Toast === "function") v3Toast("云端进度同步完成");
+    } catch (e) {
+      console.warn("Gist sync failed:", e);
+      if (!silent) setStatus("同步失败：" + e.message, true);
+    } finally {
+      syncInFlight = false;
+    }
+  };
+
+  function scheduleAutoSync() {
+    if (localStorage.getItem(K_AUTO) === "0") return;
+    if (!(localStorage.getItem(K_TOKEN) || "").trim()) return;
+    if (debounceTimer) clearTimeout(debounceTimer);
+    debounceTimer = setTimeout(() => { v4GistSync("merge", true); }, 10000);
+  }
+
+  // Hydrate saved Gist settings
+  const tok = localStorage.getItem(K_TOKEN) || "";
+  const gid = localStorage.getItem(K_GIST_ID) || "";
+  const auto = localStorage.getItem(K_AUTO) !== "0";
+  const last = localStorage.getItem(K_LAST) || "";
+  const tokEl = document.getElementById("v4GistToken"); if (tokEl) tokEl.value = tok;
+  const idEl = document.getElementById("v4GistId"); if (idEl) idEl.value = gid;
+  const autoEl = document.getElementById("v4GistAuto"); if (autoEl) autoEl.checked = auto;
+  if (tok) {
+    setStatus(last ? `已配置自动云同步（上次同步 ${last}）` : "已配置自动云同步", false);
+    if (auto) setTimeout(() => v4GistSync("merge", true), 1800);
+  }
+
+  // Hook study mutations for automatic background cloud sync
+  ["v3Log", "saveSrsStore", "rateFsrsCard"].forEach(fn => {
+    const orig = window[fn];
+    if (typeof orig === "function") {
+      window[fn] = function() {
+        const ret = orig.apply(this, arguments);
+        scheduleAutoSync();
+        return ret;
+      };
+    }
+  });
+  document.getElementById("btnMarkDone")?.addEventListener("click", scheduleAutoSync);
+})();
+
+/* ==========================================================================
+   v4.5.0 Commute Season Loop (S1-S4 Auto-Advance + Loop + MediaSession + WakeLock)
+   ========================================================================== */
+(function initV4CommuteMode() {
+  const K_COMMUTE = "gpe_commute_mode";
+  const SEASON_EPS = {
+    S1: ["EP01","EP02","EP03","EP04","EP05","EP06","EP07","EP08","EP09","EP10"],
+    S2: ["EP11","EP12","EP13","EP14","EP15","EP16","EP17","EP18","EP19","EP20"],
+    S3: ["EP21","EP22","EP23","EP24","EP25","EP26","EP27","EP28","EP29","EP30"],
+    S4: ["EP31","EP32","EP33","EP34","EP35","EP36","EP37","EP38","EP39","EP40"]
+  };
+  let commuteOn = localStorage.getItem(K_COMMUTE) === "1";
+  let wakeLockObj = null;
+
+  function epToSeason(epId) {
+    for (const [s, arr] of Object.entries(SEASON_EPS)) {
+      if (arr.includes(epId)) return s;
+    }
+    return "S1";
+  }
+
+  function renderCommuteUI() {
+    const bar = document.getElementById("commuteBar");
+    const btn = document.getElementById("btnCommuteMode");
+    const curS = epToSeason((typeof state !== "undefined" && state.epId) || "EP01");
+    if (bar) bar.classList.toggle("commute-on", commuteOn);
+    if (btn) {
+      btn.classList.toggle("on", commuteOn);
+      btn.textContent = commuteOn ? `通勤连播：${curS} 循环` : "通勤连播：关";
+    }
+    document.querySelectorAll("#commuteSeasonGroup .commute-s-btn").forEach(b => {
+      b.classList.toggle("active", b.dataset.season === curS);
+    });
+  }
+
+  async function syncWakeLock(want) {
+    try {
+      if (want && "wakeLock" in navigator && !wakeLockObj) {
+        wakeLockObj = await navigator.wakeLock.request("screen");
+        wakeLockObj.addEventListener("release", () => { wakeLockObj = null; });
+      } else if (!want && wakeLockObj) {
+        await wakeLockObj.release();
+        wakeLockObj = null;
+      }
+    } catch (e) {}
+  }
+
+  function updateMediaSession() {
+    if (!("mediaSession" in navigator) || typeof state === "undefined") return;
+    try {
+      const epMeta = (typeof EPISODES_CATALOG !== "undefined" ? EPISODES_CATALOG.find(e => e.id === state.epId) : null) || {};
+      const curS = epToSeason(state.epId || "EP01");
+      const lines = (state.script && state.script.dialogue) || [];
+      const line = lines[state.lineIdx] || {};
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: `${state.epId || "EP01"} · ${epMeta.title || "全球采购英语"}`,
+        artist: `${line.speaker || "Alex"} (${curS} 通勤连播)`,
+        album: epMeta.season || "Global Procurement English"
+      });
+      navigator.mediaSession.playbackState = state.isPlaying ? "playing" : "paused";
+    } catch (e) {}
+  }
+
+  async function jumpSeasonEpisode(delta) {
+    const curEp = (typeof state !== "undefined" && state.epId) || "EP01";
+    const s = epToSeason(curEp);
+    const list = SEASON_EPS[s];
+    const idx = Math.max(0, list.indexOf(curEp));
+    const nextEp = list[(idx + delta + list.length) % list.length];
+    pausePlayback();
+    await window.selectEpisode(nextEp);
+    state.lineIdx = 0;
+    renderCommuteUI();
+    state.timer = setTimeout(() => {
+      startPlayback();
+      updateMediaSession();
+    }, 600);
+    if (typeof v3Toast === "function") v3Toast(`通勤连播 · ${s} 循环：切换至 ${nextEp}`);
+  }
+
+  if ("mediaSession" in navigator) {
+    try {
+      navigator.mediaSession.setActionHandler("play", () => { if (!state.isPlaying) startPlayback(); });
+      navigator.mediaSession.setActionHandler("pause", () => { if (state.isPlaying) pausePlayback(); });
+      navigator.mediaSession.setActionHandler("nexttrack", () => { jumpSeasonEpisode(1); });
+      navigator.mediaSession.setActionHandler("previoustrack", () => { jumpSeasonEpisode(-1); });
+    } catch (e) {}
+  }
+
+  // Override onEpisodeCompleted so Commute Mode seamlessly loops inside the current season
+  const origComplete = window.onEpisodeCompleted;
+  window.onEpisodeCompleted = function() {
+    if (commuteOn) {
+      jumpSeasonEpisode(1);
+      return;
+    }
+    if (typeof origComplete === "function") return origComplete.apply(this, arguments);
+  };
+
+  // Keep UI & WakeLock synced on play/pause/episode change
+  const origStart2 = window.startPlayback;
+  if (typeof origStart2 === "function") {
+    window.startPlayback = function() {
+      const r = origStart2.apply(this, arguments);
+      if (commuteOn) syncWakeLock(true);
+      updateMediaSession();
+      renderCommuteUI();
+      return r;
+    };
+  }
+  const origPause2 = window.pausePlayback;
+  if (typeof origPause2 === "function") {
+    window.pausePlayback = function() {
+      const r = origPause2.apply(this, arguments);
+      syncWakeLock(false);
+      updateMediaSession();
+      return r;
+    };
+  }
+  const origSelect2 = window.selectEpisode;
+  if (typeof origSelect2 === "function") {
+    window.selectEpisode = async function() {
+      const r = await origSelect2.apply(this, arguments);
+      renderCommuteUI();
+      updateMediaSession();
+      return r;
+    };
+  }
+
+  document.getElementById("btnCommuteMode")?.addEventListener("click", () => {
+    commuteOn = !commuteOn;
+    localStorage.setItem(K_COMMUTE, commuteOn ? "1" : "0");
+    renderCommuteUI();
+    const curS = epToSeason((typeof state !== "undefined" && state.epId) || "EP01");
+    if (commuteOn) {
+      if (typeof v3Toast === "function") v3Toast(`已开启通勤连播：${curS}（${SEASON_EPS[curS][0]}–${SEASON_EPS[curS][9]}）自动循环`);
+      if (!state.isPlaying) startPlayback();
+      else syncWakeLock(true);
+    } else {
+      syncWakeLock(false);
+      if (typeof v3Toast === "function") v3Toast("已关闭通勤连播（播完将进入复盘测试）");
+    }
+  });
+
+  document.getElementById("commuteSeasonGroup")?.addEventListener("click", async (e) => {
+    const b = e.target.closest(".commute-s-btn");
+    if (!b) return;
+    const targetS = b.dataset.season;
+    if (!SEASON_EPS[targetS]) return;
+    commuteOn = true;
+    localStorage.setItem(K_COMMUTE, "1");
+    const curS = epToSeason((typeof state !== "undefined" && state.epId) || "EP01");
+    if (curS !== targetS) {
+      pausePlayback();
+      await window.selectEpisode(SEASON_EPS[targetS][0]);
+      state.lineIdx = 0;
+    }
+    renderCommuteUI();
+    if (!state.isPlaying) startPlayback();
+    else syncWakeLock(true);
+    if (typeof v3Toast === "function") v3Toast(`开始通勤连播 ${targetS}（${SEASON_EPS[targetS][0]}–${SEASON_EPS[targetS][9]} 循环）`);
+  });
+
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "visible" && commuteOn && typeof state !== "undefined" && state.isPlaying) {
+      syncWakeLock(true);
+    }
+  });
+
+  renderCommuteUI();
+})();

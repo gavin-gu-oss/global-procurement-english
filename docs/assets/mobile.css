@@ -70,9 +70,16 @@ body.ios .status-pill { padding: 3px 9px; font-size: 11px; }
 body.ios .layout {
   display: flex;
   flex-direction: column;
+  align-items: stretch;
   gap: 14px;
   padding: 6px 14px 16px;
 }
+body.ios .player-card,
+body.ios .workspace {
+  width: 100%;
+  min-width: 0;
+}
+body.ios .subs-dock-hint { display: none; }
 body.ios[data-theater="closed"] .player-card { display: none; }
 body.ios[data-group="learn"] .player-card { display: flex; }
 body.ios[data-group="today"] .player-card,

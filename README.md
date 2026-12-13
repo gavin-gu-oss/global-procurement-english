@@ -1,4 +1,4 @@
-# Global Procurement English（v4.3.1）
+# Global Procurement English（v4.5.0）
 
 面向全球间接采购经理的零后端职场英语学习引擎：40 集跨国采购实战微短剧（692 句真人多角色对白）、400 个岗位核心词 + 582 个地道商务搭配 + 3,048 条真人发音词库，覆盖剧情精听、点词查义、FSRS 4 档记忆词卡、盲听听写、逐词对齐跟读打分、BYOK Gemini AI 角色扮演、商务邮件写作与思维导图。所有学习进度仅保存在本机浏览器中。
 
@@ -10,7 +10,7 @@
 | 手机版（在线） | `https://gavin-gu-oss.github.io/global-procurement-english/m/` | iPhone Safari 打开 → 分享 → 添加到主屏幕，首次访问后支持离线 |
 | 离线单文件 | `web/index.html`（电脑版）、`web/mobile.html`（手机版） | 双击即可离线运行，无需后端或网络 |
 
-## v4.3.1 核心升级（在线版零导入，打开即真人发音）
+## v4.5.0 核心升级（在线版零导入，打开即真人发音）
 
 1. **全站真人配音体系（彻底告别系统电脑音）**
    - **692 句剧集对白**：Gemini TTS 六角色固定音色（Alex / Sarah / Priya / Marcus / Kenji / Elena），兼容 `EP01_L001.mp3` 与 `EP01_L01_Sarah.wav` 双格式。
@@ -41,10 +41,10 @@ python3 scripts/lint_scripts.py EP05   # 检查单集剧本格式
 
 ## 音频包导入说明（配套离线包）
 
-大体积真人音频包不直接提交进 Git 源码树（推荐作为 GitHub Release 附件或存于 Google Drive `App音频包_v4.3.1`）：
-- **剧集对白包（4 个分包，共 692 句）**：`GP_Dialogue_Audio_EP01-10_v4.3.1.zip` .. `EP31-40`
-- **单词短语包（3 个分包，共 3,048 条）**：`GP_Word_Audio_Part1_v4.3.1.zip` .. `Part3`
-- **通勤磨耳 MP3**：`通勤磨耳_1.0x_v4.3.1/`（40 集）与 `通勤跟读_0.8x_v4.3.1/`（40 集）
+大体积真人音频包不直接提交进 Git 源码树（推荐作为 GitHub Release 附件或存于 Google Drive `App音频包_v4.5.0`）：
+- **剧集对白包（4 个分包，共 692 句）**：`GP_Dialogue_Audio_EP01-10_v4.5.0.zip` .. `EP31-40`
+- **单词短语包（3 个分包，共 3,048 条）**：`GP_Word_Audio_Part1_v4.5.0.zip` .. `Part3`
+- **通勤磨耳 MP3**：`通勤磨耳_1.0x_v4.5.0/`（40 集）与 `通勤跟读_0.8x_v4.5.0/`（40 集）
 
 在 App 顶部点击「导入音频包（ZIP / 文件夹）」，一次性全选上述 7 个 ZIP 即可完成全站离线真人配音导入。
 

@@ -505,6 +505,8 @@ body[data-theater="closed"] .player-card {
   box-shadow: var(--shadow-card);
 }
 .player-card {
+  width: 100%;
+  min-width: 0;
   padding: 16px;
   position: sticky;
   top: 20px;
@@ -1741,4 +1743,65 @@ body.theme-dark .ep-tag, body.theme-dark .speaker-pill {
 body.ios .subview-bar,
 body.ios .theater-inline-bar .tab-btn {
   display: none !important;
+}
+
+/* ==========================================================================
+   v4.5.0 Commute Season Loop Bar
+   ========================================================================== */
+.commute-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.commute-toggle {
+  flex: 1;
+  font-size: 12px;
+  padding: 6px 10px;
+  justify-content: center;
+}
+.commute-toggle.on {
+  background: var(--charcoal);
+  color: var(--bg);
+  border-color: var(--charcoal);
+  font-weight: 600;
+}
+.commute-toggle.on::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--emerald);
+  display: inline-block;
+  flex-shrink: 0;
+}
+.commute-seasons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 3px;
+  background: var(--surface-sub);
+  border: 1px solid var(--border-subtle);
+  padding: 3px;
+  border-radius: var(--r-ctrl);
+  flex-shrink: 0;
+}
+.commute-s-btn {
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+.commute-s-btn:hover { color: var(--ink-strong); }
+.commute-s-btn.active {
+  background: var(--surface);
+  color: var(--ink-strong);
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
+}
+.commute-bar.commute-on .commute-s-btn.active {
+  background: var(--charcoal);
+  color: var(--bg);
 }

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
-<title>GP English 手机版 · v4.3.1 全球采购英语工作台</title>
+<title>GP English 手机版 · v4.5.0 全球采购英语工作台</title>
 <style>
 /* ==========================================================================
    Global Procurement English · v4.3.0 Swiss Editorial Design System
@@ -512,6 +512,8 @@ body[data-theater="closed"] .player-card {
   box-shadow: var(--shadow-card);
 }
 .player-card {
+  width: 100%;
+  min-width: 0;
   padding: 16px;
   position: sticky;
   top: 20px;
@@ -1751,6 +1753,67 @@ body.ios .theater-inline-bar .tab-btn {
 }
 
 /* ==========================================================================
+   v4.5.0 Commute Season Loop Bar
+   ========================================================================== */
+.commute-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.commute-toggle {
+  flex: 1;
+  font-size: 12px;
+  padding: 6px 10px;
+  justify-content: center;
+}
+.commute-toggle.on {
+  background: var(--charcoal);
+  color: var(--bg);
+  border-color: var(--charcoal);
+  font-weight: 600;
+}
+.commute-toggle.on::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--emerald);
+  display: inline-block;
+  flex-shrink: 0;
+}
+.commute-seasons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 3px;
+  background: var(--surface-sub);
+  border: 1px solid var(--border-subtle);
+  padding: 3px;
+  border-radius: var(--r-ctrl);
+  flex-shrink: 0;
+}
+.commute-s-btn {
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+.commute-s-btn:hover { color: var(--ink-strong); }
+.commute-s-btn.active {
+  background: var(--surface);
+  color: var(--ink-strong);
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
+}
+.commute-bar.commute-on .commute-s-btn.active {
+  background: var(--charcoal);
+  color: var(--bg);
+}
+
+/* ==========================================================================
    Global Procurement English · v4.3.0 Mobile Shell (Swiss Editorial Light)
    Clean iOS-inspired navigation with zero overlap & 1.5px stroke icons
    ========================================================================== */
@@ -1822,9 +1885,16 @@ body.ios .status-pill { padding: 3px 9px; font-size: 11px; }
 body.ios .layout {
   display: flex;
   flex-direction: column;
+  align-items: stretch;
   gap: 14px;
   padding: 6px 14px 16px;
 }
+body.ios .player-card,
+body.ios .workspace {
+  width: 100%;
+  min-width: 0;
+}
+body.ios .subs-dock-hint { display: none; }
 body.ios[data-theater="closed"] .player-card { display: none; }
 body.ios[data-group="learn"] .player-card { display: flex; }
 body.ios[data-group="today"] .player-card,
@@ -2034,7 +2104,7 @@ body.ios #v3Toast { bottom: calc(var(--tabbar-h) + var(--safe-b) + 14px); }
             </svg>
           </span>
           <span class="sb-brand-name">采购英语台</span>
-          <span class="sb-ver">v4.3.1</span>
+          <span class="sb-ver">v4.5.0</span>
         </div>
         <button id="btnTogglePlayer" class="sb-icon-btn" type="button" title="展开或收起剧场播放器" aria-label="切换剧场播放器">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
@@ -2104,7 +2174,7 @@ body.ios #v3Toast { bottom: calc(var(--tabbar-h) + var(--safe-b) + 14px); }
             </svg>
           </span>
           <h1 id="deskPageTitle">今日与进度</h1>
-          <span class="brand-badge mobile-only-badge">v4.3.1</span>
+          <span class="brand-badge mobile-only-badge">v4.5.0</span>
         </div>
         <div class="top-actions status-pills-row">
           <span class="status-pill"><i class="status-dot"></i><span id="deskAudioStatusPill">真人语音就绪</span></span>
@@ -2113,6 +2183,7 @@ body.ios #v3Toast { bottom: calc(var(--tabbar-h) + var(--safe-b) + 14px); }
             <span id="progressText">0/40 集</span>
             <div class="progress-bar-wrap"><div id="progressBar" class="progress-bar-fill"></div></div>
           </div>
+          <button id="btnQuickCloudSync" class="status-pill status-pill-btn" type="button" style="display:none;" onclick="v4GistSync('merge')">云端同步</button>
           <button id="btnHeaderTheater" class="status-pill status-pill-btn" type="button">展开剧场</button>
         </div>
       </header>
@@ -2165,6 +2236,15 @@ body.ios #v3Toast { bottom: calc(var(--tabbar-h) + var(--safe-b) + 14px); }
               <button class="seg-btn active" data-sub="bilingual">双语精学</button>
               <button class="seg-btn" data-sub="en">纯英进阶</button>
               <button class="seg-btn" data-sub="blind">盲听模式</button>
+            </div>
+            <div class="commute-bar" id="commuteBar">
+              <button id="btnCommuteMode" class="btn commute-toggle" type="button" title="开启后播完本集自动切本季下一集，整季循环播放">通勤连播：关</button>
+              <div class="commute-seasons" id="commuteSeasonGroup" role="group" aria-label="选择通勤循环季">
+                <button class="commute-s-btn" type="button" data-season="S1">S1</button>
+                <button class="commute-s-btn" type="button" data-season="S2">S2</button>
+                <button class="commute-s-btn" type="button" data-season="S3">S3</button>
+                <button class="commute-s-btn" type="button" data-season="S4">S4</button>
+              </div>
             </div>
             <div class="hint-bar">
               <span>随时点画面 / 空格暂停</span>
@@ -2422,16 +2502,27 @@ body.ios #v3Toast { bottom: calc(var(--tabbar-h) + var(--safe-b) + 14px); }
   <div id="syncModal" class="modal-backdrop" onclick="if(event.target===this) closeSyncModal()">
     <div class="modal-panel">
       <div class="modal-header">
-        <h3 class="modal-title">设置 · 真人音频 · 进度备份 · AI (v4.3.1)</h3>
+        <h3 class="modal-title">设置 · 真人音频 · 进度备份 · AI (v4.5.0)</h3>
         <button class="btn" onclick="closeSyncModal()">关闭</button>
       </div>
 
       <div class="modal-row">
-        <div class="modal-row-title">1. 手机与电脑 3 秒进度同步（零后端 JSON 备份）</div>
-        <div class="modal-row-desc">包含全部 40 集打卡进度、FSRS 艾宾浩斯复习排期、错题池与开口打分记录。</div>
-        <div class="btn-group-inline">
-          <button class="btn emerald" onclick="exportProgressJson()">一键导出进度备份 JSON</button>
-          <label class="btn primary" style="cursor:pointer;">导入备份恢复进度<input id="importProgressInput" type="file" accept=".json" style="display:none" /></label>
+        <div class="modal-row-title">1. 跨端无感云同步（GitHub 私有 Gist · 手机与电脑自动同步）</div>
+        <div class="modal-row-desc">填一次带 <code>gist</code> 权限的 GitHub Personal Access Token（仅存本机浏览器），首次同步自动创建私有 Gist；另一台设备填同一个 Token 即自动发现并双向合并全部 40 集打卡、FSRS 词卡、听写与邮件草稿。</div>
+        <div class="v3-set">
+          <span>GitHub Token</span><input id="v4GistToken" class="dict-input" type="password" placeholder="ghp_... 或 github_pat_...（仅需 gist 权限）" />
+          <span>Gist ID（可选）</span><input id="v4GistId" class="dict-input" type="text" placeholder="留空则自动创建或自动发现已有云端备份" />
+        </div>
+        <div class="v3-row">
+          <button id="btnGistSync" class="btn primary" type="button" onclick="v4GistSync('merge')">保存并智能同步</button>
+          <button id="btnGistPush" class="btn" type="button" onclick="v4GistSync('push')">上传覆盖云端</button>
+          <button id="btnGistPull" class="btn" type="button" onclick="v4GistSync('pull')">从云端拉取</button>
+          <label class="v3-check"><input type="checkbox" id="v4GistAuto" checked> 打开/学习后自动静默同步</label>
+        </div>
+        <div id="v4GistStatus" class="status-ok-text"></div>
+        <div class="v3-row" style="margin-top:12px;padding-top:10px;border-top:1px dashed var(--divider);">
+          <button class="btn emerald" onclick="exportProgressJson()">手动导出 JSON 备份</button>
+          <label class="btn" style="cursor:pointer;">手动导入 JSON 恢复<input id="importProgressInput" type="file" accept=".json" style="display:none" /></label>
         </div>
       </div>
 
@@ -8458,7 +8549,7 @@ function switchTabBase(tabName) {
 
 function switchTab(t) { switchTabBase(t); if (t === "today") v3RenderToday(); if (t === "placement") v3RenderPlacement(); if (t === "email") v3RenderEmail(); }
 
-const APP_VERSION = "4.3.1";
+const APP_VERSION = "4.5.0";
 
 const V3 = {
   store(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
@@ -10299,6 +10390,436 @@ window.v3RpSpeak = async function(text) {
       if (!document.body.classList.contains("ios")) window.switchTab("today");
     }, 0);
   }
+})();
+
+/* ==========================================================================
+   v4.4.0 Zero-Backend GitHub Gist Cloud Sync (Auto-Discover + Conflict-Free Merge)
+   ========================================================================== */
+(function initV4GistSync() {
+  const K_TOKEN = "gpe_gist_token";
+  const K_GIST_ID = "gpe_gist_id";
+  const K_AUTO = "gpe_gist_auto";
+  const K_LAST = "gpe_gist_last";
+  const GIST_FILE = "gpe_progress_backup.json";
+  let syncInFlight = false;
+  let debounceTimer = null;
+
+  function setStatus(msg, isErr) {
+    const el = document.getElementById("v4GistStatus");
+    if (el) {
+      el.textContent = msg;
+      el.style.color = isErr ? "var(--danger)" : "var(--emerald)";
+    }
+    const qbtn = document.getElementById("btnQuickCloudSync");
+    if (qbtn) {
+      const hasTok = !!(localStorage.getItem(K_TOKEN) || "").trim();
+      qbtn.style.display = hasTok ? "inline-flex" : "none";
+      if (!isErr && msg.includes("已同步")) {
+        const tm = new Date().toTimeString().slice(0, 5);
+        qbtn.textContent = "已云同步 " + tm;
+      }
+    }
+  }
+
+  function buildPayload() {
+    return {
+      version: typeof APP_VERSION !== "undefined" ? APP_VERSION : "4.4.0",
+      updatedAt: new Date().toISOString(),
+      doneEps: Array.isArray(state.doneEps) ? [...new Set(state.doneEps)] : [],
+      srsStore: typeof srsStore === "object" && srsStore ? srsStore : {},
+      v3: {
+        activity: V3.load(K_ACT, {}),
+        placement: V3.load(K_PLACE, []),
+        emailDrafts: V3.load(K_EMAIL, {}),
+        speakingHistory: V3.load(K_SPKHIST, []),
+        targetDate: localStorage.getItem(K_TARGET) || ""
+      }
+    };
+  }
+
+  function mergePayloads(localP, remoteP) {
+    if (!remoteP || typeof remoteP !== "object") return localP;
+    const doneEps = [...new Set([...(localP.doneEps || []), ...(remoteP.doneEps || [])])].sort();
+
+    // Merge FSRS cards: prefer whichever has newer last_review or more reps
+    const srs = { ...(remoteP.srsStore || {}) };
+    for (const [k, lv] of Object.entries(localP.srsStore || {})) {
+      const rv = srs[k];
+      if (!rv) { srs[k] = lv; continue; }
+      const lt = new Date(lv.last_review || 0).getTime();
+      const rt = new Date(rv.last_review || 0).getTime();
+      if (lt > rt || (lt === rt && (lv.reps || 0) >= (rv.reps || 0))) srs[k] = lv;
+    }
+
+    // Merge daily activity: per day, per metric take max
+    const la = (localP.v3 && localP.v3.activity) || {};
+    const ra = (remoteP.v3 && remoteP.v3.activity) || {};
+    const act = {};
+    for (const day of new Set([...Object.keys(la), ...Object.keys(ra)])) {
+      const ld = la[day] || {}, rd = ra[day] || {};
+      const m = {};
+      for (const mk of new Set([...Object.keys(ld), ...Object.keys(rd)])) {
+        m[mk] = Math.max(Number(ld[mk] || 0), Number(rd[mk] || 0));
+      }
+      act[day] = m;
+    }
+
+    // Merge email drafts: prefer non-empty / longer text
+    const le = (localP.v3 && localP.v3.emailDrafts) || {};
+    const re = (remoteP.v3 && remoteP.v3.emailDrafts) || {};
+    const emailDrafts = { ...re };
+    for (const [k, v] of Object.entries(le)) {
+      if (!emailDrafts[k] || String(v || "").length >= String(emailDrafts[k] || "").length) {
+        emailDrafts[k] = v;
+      }
+    }
+
+    // Merge speaking history & placement history deduplicated by timestamp
+    const dedupArr = (a, b, cap) => {
+      const map = new Map();
+      [...(b || []), ...(a || [])].forEach(it => {
+        const key = it && (it.t || JSON.stringify(it));
+        if (key) map.set(key, it);
+      });
+      return [...map.values()].sort((x, y) => (x.t || 0) - (y.t || 0)).slice(-cap);
+    };
+
+    const speakingHistory = dedupArr(localP.v3 && localP.v3.speakingHistory, remoteP.v3 && remoteP.v3.speakingHistory, 200);
+    const placement = dedupArr(localP.v3 && localP.v3.placement, remoteP.v3 && remoteP.v3.placement, 50);
+    const targetDate = (localP.v3 && localP.v3.targetDate) || (remoteP.v3 && remoteP.v3.targetDate) || "";
+
+    return {
+      version: localP.version,
+      updatedAt: new Date().toISOString(),
+      doneEps,
+      srsStore: srs,
+      v3: { activity: act, placement, emailDrafts, speakingHistory, targetDate }
+    };
+  }
+
+  function applyPayload(p) {
+    if (!p || typeof p !== "object") return;
+    if (Array.isArray(p.doneEps)) {
+      state.doneEps = [...new Set(p.doneEps)];
+      localStorage.setItem("gpe_done_eps_v12", JSON.stringify(state.doneEps));
+    }
+    if (p.srsStore && typeof p.srsStore === "object") {
+      Object.keys(srsStore).forEach(k => delete srsStore[k]);
+      Object.assign(srsStore, p.srsStore);
+      localStorage.setItem(SRS_STORAGE_KEY, JSON.stringify(srsStore));
+    }
+    if (p.v3) {
+      V3.store(K_ACT, p.v3.activity || {});
+      V3.store(K_PLACE, p.v3.placement || []);
+      V3.store(K_EMAIL, p.v3.emailDrafts || {});
+      V3.store(K_SPKHIST, p.v3.speakingHistory || []);
+      if (p.v3.targetDate) localStorage.setItem(K_TARGET, p.v3.targetDate);
+    }
+    try { updateProgress(); } catch (e) {}
+    try { v3RenderToday(); } catch (e) {}
+    try { renderSrsView(); } catch (e) {}
+    try { renderEpisodesGrid(); } catch (e) {}
+  }
+
+  async function ghReq(url, token, opts) {
+    const resp = await fetch(url, {
+      ...(opts || {}),
+      headers: {
+        "Accept": "application/vnd.github+json",
+        "Authorization": "Bearer " + token,
+        "Content-Type": "application/json",
+        ...((opts && opts.headers) || {})
+      }
+    });
+    if (!resp.ok) {
+      const txt = await resp.text().catch(() => "");
+      throw new Error(`GitHub API ${resp.status}: ${txt.slice(0, 120)}`);
+    }
+    return resp.json();
+  }
+
+  async function findOrCreateGist(token, existingId, initialPayload) {
+    if (existingId) return existingId;
+    const list = await ghReq("https://api.github.com/gists?per_page=30", token);
+    const found = Array.isArray(list) ? list.find(g => g.files && g.files[GIST_FILE]) : null;
+    if (found && found.id) {
+      localStorage.setItem(K_GIST_ID, found.id);
+      const idEl = document.getElementById("v4GistId");
+      if (idEl) idEl.value = found.id;
+      return found.id;
+    }
+    const created = await ghReq("https://api.github.com/gists", token, {
+      method: "POST",
+      body: JSON.stringify({
+        description: "Global Procurement English - Private Progress Cloud Sync",
+        public: false,
+        files: { [GIST_FILE]: { content: JSON.stringify(initialPayload, null, 2) } }
+      })
+    });
+    localStorage.setItem(K_GIST_ID, created.id);
+    const idEl = document.getElementById("v4GistId");
+    if (idEl) idEl.value = created.id;
+    return created.id;
+  }
+
+  window.v4GistSync = async function(mode = "merge", silent = false) {
+    if (syncInFlight) return;
+    const tokEl = document.getElementById("v4GistToken");
+    const idEl = document.getElementById("v4GistId");
+    const autoEl = document.getElementById("v4GistAuto");
+
+    const token = (tokEl && tokEl.value.trim()) || (localStorage.getItem(K_TOKEN) || "").trim();
+    let gistId = (idEl && idEl.value.trim()) || (localStorage.getItem(K_GIST_ID) || "").trim();
+    if (autoEl) localStorage.setItem(K_AUTO, autoEl.checked ? "1" : "0");
+
+    if (!token) {
+      if (!silent) setStatus("请先填入带 gist 权限的 GitHub Token", true);
+      return;
+    }
+    localStorage.setItem(K_TOKEN, token);
+    if (gistId) localStorage.setItem(K_GIST_ID, gistId);
+
+    syncInFlight = true;
+    if (!silent) setStatus("正在连接 GitHub 云端同步…", false);
+    try {
+      const localP = buildPayload();
+      gistId = await findOrCreateGist(token, gistId, localP);
+
+      let finalPayload = localP;
+      if (mode === "pull" || mode === "merge") {
+        const remoteGist = await ghReq(`https://api.github.com/gists/${gistId}`, token);
+        const fileObj = remoteGist && remoteGist.files && remoteGist.files[GIST_FILE];
+        if (fileObj && fileObj.content) {
+          const remoteP = JSON.parse(fileObj.content);
+          finalPayload = mode === "pull" ? remoteP : mergePayloads(localP, remoteP);
+          applyPayload(finalPayload);
+        }
+      }
+      if (mode === "push" || mode === "merge") {
+        await ghReq(`https://api.github.com/gists/${gistId}`, token, {
+          method: "PATCH",
+          body: JSON.stringify({
+            files: { [GIST_FILE]: { content: JSON.stringify(finalPayload, null, 2) } }
+          })
+        });
+      }
+      const nowStr = new Date().toLocaleTimeString("zh-CN", { hour12: false });
+      localStorage.setItem(K_LAST, nowStr);
+      const actionLabel = mode === "pull" ? "已从云端拉取" : (mode === "push" ? "已上传覆盖云端" : "已同步");
+      setStatus(`${actionLabel}（${nowStr} · ${finalPayload.doneEps.length}/40 集 · ${Object.keys(finalPayload.srsStore || {}).length} 张词卡）`, false);
+      if (!silent && typeof v3Toast === "function") v3Toast("云端进度同步完成");
+    } catch (e) {
+      console.warn("Gist sync failed:", e);
+      if (!silent) setStatus("同步失败：" + e.message, true);
+    } finally {
+      syncInFlight = false;
+    }
+  };
+
+  function scheduleAutoSync() {
+    if (localStorage.getItem(K_AUTO) === "0") return;
+    if (!(localStorage.getItem(K_TOKEN) || "").trim()) return;
+    if (debounceTimer) clearTimeout(debounceTimer);
+    debounceTimer = setTimeout(() => { v4GistSync("merge", true); }, 10000);
+  }
+
+  // Hydrate saved Gist settings
+  const tok = localStorage.getItem(K_TOKEN) || "";
+  const gid = localStorage.getItem(K_GIST_ID) || "";
+  const auto = localStorage.getItem(K_AUTO) !== "0";
+  const last = localStorage.getItem(K_LAST) || "";
+  const tokEl = document.getElementById("v4GistToken"); if (tokEl) tokEl.value = tok;
+  const idEl = document.getElementById("v4GistId"); if (idEl) idEl.value = gid;
+  const autoEl = document.getElementById("v4GistAuto"); if (autoEl) autoEl.checked = auto;
+  if (tok) {
+    setStatus(last ? `已配置自动云同步（上次同步 ${last}）` : "已配置自动云同步", false);
+    if (auto) setTimeout(() => v4GistSync("merge", true), 1800);
+  }
+
+  // Hook study mutations for automatic background cloud sync
+  ["v3Log", "saveSrsStore", "rateFsrsCard"].forEach(fn => {
+    const orig = window[fn];
+    if (typeof orig === "function") {
+      window[fn] = function() {
+        const ret = orig.apply(this, arguments);
+        scheduleAutoSync();
+        return ret;
+      };
+    }
+  });
+  document.getElementById("btnMarkDone")?.addEventListener("click", scheduleAutoSync);
+})();
+
+/* ==========================================================================
+   v4.5.0 Commute Season Loop (S1-S4 Auto-Advance + Loop + MediaSession + WakeLock)
+   ========================================================================== */
+(function initV4CommuteMode() {
+  const K_COMMUTE = "gpe_commute_mode";
+  const SEASON_EPS = {
+    S1: ["EP01","EP02","EP03","EP04","EP05","EP06","EP07","EP08","EP09","EP10"],
+    S2: ["EP11","EP12","EP13","EP14","EP15","EP16","EP17","EP18","EP19","EP20"],
+    S3: ["EP21","EP22","EP23","EP24","EP25","EP26","EP27","EP28","EP29","EP30"],
+    S4: ["EP31","EP32","EP33","EP34","EP35","EP36","EP37","EP38","EP39","EP40"]
+  };
+  let commuteOn = localStorage.getItem(K_COMMUTE) === "1";
+  let wakeLockObj = null;
+
+  function epToSeason(epId) {
+    for (const [s, arr] of Object.entries(SEASON_EPS)) {
+      if (arr.includes(epId)) return s;
+    }
+    return "S1";
+  }
+
+  function renderCommuteUI() {
+    const bar = document.getElementById("commuteBar");
+    const btn = document.getElementById("btnCommuteMode");
+    const curS = epToSeason((typeof state !== "undefined" && state.epId) || "EP01");
+    if (bar) bar.classList.toggle("commute-on", commuteOn);
+    if (btn) {
+      btn.classList.toggle("on", commuteOn);
+      btn.textContent = commuteOn ? `通勤连播：${curS} 循环` : "通勤连播：关";
+    }
+    document.querySelectorAll("#commuteSeasonGroup .commute-s-btn").forEach(b => {
+      b.classList.toggle("active", b.dataset.season === curS);
+    });
+  }
+
+  async function syncWakeLock(want) {
+    try {
+      if (want && "wakeLock" in navigator && !wakeLockObj) {
+        wakeLockObj = await navigator.wakeLock.request("screen");
+        wakeLockObj.addEventListener("release", () => { wakeLockObj = null; });
+      } else if (!want && wakeLockObj) {
+        await wakeLockObj.release();
+        wakeLockObj = null;
+      }
+    } catch (e) {}
+  }
+
+  function updateMediaSession() {
+    if (!("mediaSession" in navigator) || typeof state === "undefined") return;
+    try {
+      const epMeta = (typeof EPISODES_CATALOG !== "undefined" ? EPISODES_CATALOG.find(e => e.id === state.epId) : null) || {};
+      const curS = epToSeason(state.epId || "EP01");
+      const lines = (state.script && state.script.dialogue) || [];
+      const line = lines[state.lineIdx] || {};
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: `${state.epId || "EP01"} · ${epMeta.title || "全球采购英语"}`,
+        artist: `${line.speaker || "Alex"} (${curS} 通勤连播)`,
+        album: epMeta.season || "Global Procurement English"
+      });
+      navigator.mediaSession.playbackState = state.isPlaying ? "playing" : "paused";
+    } catch (e) {}
+  }
+
+  async function jumpSeasonEpisode(delta) {
+    const curEp = (typeof state !== "undefined" && state.epId) || "EP01";
+    const s = epToSeason(curEp);
+    const list = SEASON_EPS[s];
+    const idx = Math.max(0, list.indexOf(curEp));
+    const nextEp = list[(idx + delta + list.length) % list.length];
+    pausePlayback();
+    await window.selectEpisode(nextEp);
+    state.lineIdx = 0;
+    renderCommuteUI();
+    state.timer = setTimeout(() => {
+      startPlayback();
+      updateMediaSession();
+    }, 600);
+    if (typeof v3Toast === "function") v3Toast(`通勤连播 · ${s} 循环：切换至 ${nextEp}`);
+  }
+
+  if ("mediaSession" in navigator) {
+    try {
+      navigator.mediaSession.setActionHandler("play", () => { if (!state.isPlaying) startPlayback(); });
+      navigator.mediaSession.setActionHandler("pause", () => { if (state.isPlaying) pausePlayback(); });
+      navigator.mediaSession.setActionHandler("nexttrack", () => { jumpSeasonEpisode(1); });
+      navigator.mediaSession.setActionHandler("previoustrack", () => { jumpSeasonEpisode(-1); });
+    } catch (e) {}
+  }
+
+  // Override onEpisodeCompleted so Commute Mode seamlessly loops inside the current season
+  const origComplete = window.onEpisodeCompleted;
+  window.onEpisodeCompleted = function() {
+    if (commuteOn) {
+      jumpSeasonEpisode(1);
+      return;
+    }
+    if (typeof origComplete === "function") return origComplete.apply(this, arguments);
+  };
+
+  // Keep UI & WakeLock synced on play/pause/episode change
+  const origStart2 = window.startPlayback;
+  if (typeof origStart2 === "function") {
+    window.startPlayback = function() {
+      const r = origStart2.apply(this, arguments);
+      if (commuteOn) syncWakeLock(true);
+      updateMediaSession();
+      renderCommuteUI();
+      return r;
+    };
+  }
+  const origPause2 = window.pausePlayback;
+  if (typeof origPause2 === "function") {
+    window.pausePlayback = function() {
+      const r = origPause2.apply(this, arguments);
+      syncWakeLock(false);
+      updateMediaSession();
+      return r;
+    };
+  }
+  const origSelect2 = window.selectEpisode;
+  if (typeof origSelect2 === "function") {
+    window.selectEpisode = async function() {
+      const r = await origSelect2.apply(this, arguments);
+      renderCommuteUI();
+      updateMediaSession();
+      return r;
+    };
+  }
+
+  document.getElementById("btnCommuteMode")?.addEventListener("click", () => {
+    commuteOn = !commuteOn;
+    localStorage.setItem(K_COMMUTE, commuteOn ? "1" : "0");
+    renderCommuteUI();
+    const curS = epToSeason((typeof state !== "undefined" && state.epId) || "EP01");
+    if (commuteOn) {
+      if (typeof v3Toast === "function") v3Toast(`已开启通勤连播：${curS}（${SEASON_EPS[curS][0]}–${SEASON_EPS[curS][9]}）自动循环`);
+      if (!state.isPlaying) startPlayback();
+      else syncWakeLock(true);
+    } else {
+      syncWakeLock(false);
+      if (typeof v3Toast === "function") v3Toast("已关闭通勤连播（播完将进入复盘测试）");
+    }
+  });
+
+  document.getElementById("commuteSeasonGroup")?.addEventListener("click", async (e) => {
+    const b = e.target.closest(".commute-s-btn");
+    if (!b) return;
+    const targetS = b.dataset.season;
+    if (!SEASON_EPS[targetS]) return;
+    commuteOn = true;
+    localStorage.setItem(K_COMMUTE, "1");
+    const curS = epToSeason((typeof state !== "undefined" && state.epId) || "EP01");
+    if (curS !== targetS) {
+      pausePlayback();
+      await window.selectEpisode(SEASON_EPS[targetS][0]);
+      state.lineIdx = 0;
+    }
+    renderCommuteUI();
+    if (!state.isPlaying) startPlayback();
+    else syncWakeLock(true);
+    if (typeof v3Toast === "function") v3Toast(`开始通勤连播 ${targetS}（${SEASON_EPS[targetS][0]}–${SEASON_EPS[targetS][9]} 循环）`);
+  });
+
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "visible" && commuteOn && typeof state !== "undefined" && state.isPlaying) {
+      syncWakeLock(true);
+    }
+  });
+
+  renderCommuteUI();
 })();
 
 </script>
