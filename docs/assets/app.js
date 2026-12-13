@@ -485,7 +485,54 @@ function stepDictation(delta) {
   speakDictationLine(1.0);
 }
 
+function v46EnsureMindMaps() {
+  if (typeof V46_EXPANSION === "undefined") return;
+  if (!SCENARIO_MINDMAPS.some(m => m.id === "soft_expressions") && Array.isArray(V46_EXPANSION.soft_expressions)) {
+    const groups = {};
+    for (const x of V46_EXPANSION.soft_expressions) {
+      if (!groups[x.cat]) groups[x.cat] = [];
+      groups[x.cat].push(x);
+    }
+    const subMap = {
+      "会议控场与澄清": "跨国视频会开场、礼貌打断、拉回议程、澄清数据与收尾确认",
+      "委婉拒绝与异议": "面对供应商或内部需求方，用制度与边界柔和说不、避免生硬对抗",
+      "谈判施压与条件交换": "不动声色抛出底价、BAFO 截止、账期换折扣与二供筹码",
+      "邮件推进与商务寒暄": "催进度、升级抄送、约会、致谢与地道跨国职场寒暄"
+    };
+    SCENARIO_MINDMAPS.push({
+      id: "soft_expressions",
+      name: "职场软表达 (150)",
+      subtitle: "补齐跨国采购会议、拒绝、谈判与邮件高频润滑表达：逐条对照「生硬直说 → 委婉坚定版」并支持 100% 真人发音",
+      branches: Object.entries(groups).map(([cat, arr]) => ({
+        title: `${cat}（${arr.length} 条）`,
+        sub: subMap[cat] || "",
+        terms: [],
+        phrases: arr.map(x => ({ en: x.polite, zh: x.zh, direct: x.direct, tone: x.tone || "", ep: "" }))
+      }))
+    });
+  }
+  if (!SCENARIO_MINDMAPS.some(m => m.id === "ops_terms") && Array.isArray(V46_EXPANSION.ops_terms)) {
+    const groups = {};
+    for (const x of V46_EXPANSION.ops_terms) {
+      if (!groups[x.cat]) groups[x.cat] = [];
+      groups[x.cat].push(x);
+    }
+    SCENARIO_MINDMAPS.push({
+      id: "ops_terms",
+      name: "品类运营术语 (55)",
+      subtitle: "补齐间接采购日常高频的品类战略、支出分析、P2P 运营与跨境合同红线术语，点击即听真人美音",
+      branches: Object.entries(groups).map(([cat, arr]) => ({
+        title: `${cat}（${arr.length} 词）`,
+        sub: "点击顶部蓝色术语筹码或下方「朗读」均可播放真人发音",
+        terms: arr.map(x => x.en),
+        phrases: arr.map(x => ({ en: x.en, zh: `${x.ipa ? x.ipa + " · " : ""}${x.zh}${x.exampleEn ? "｜例句：" + x.exampleEn : ""}`, ep: "" }))
+      }))
+    });
+  }
+}
+
 function renderMindMapView() {
+  v46EnsureMindMaps();
   const sel = document.getElementById("mmMapSelector");
   sel.innerHTML = SCENARIO_MINDMAPS.map(m =>
     `<button class="btn ${m.id === mmState.activeMapId ? 'active' : ''}" onclick="mmState.activeMapId='${m.id}';renderMindMapView()">${m.name}</button>`
@@ -508,12 +555,13 @@ function renderMindMapView() {
         ${b.phrases.map(p => `
           <div class="mm-phrase-item">
             <div>
-              <div class="mm-phrase-en">${p.en}</div>
-              <div class="mm-phrase-zh">${p.zh}</div>
+              ${p.direct ? `<div class="v46-direct-pill">直说：<s>${V3.esc(p.direct)}</s>${p.tone ? `<span class="v46-tone-tag">${V3.esc(p.tone)}</span>` : ""}</div>` : ""}
+              <div class="mm-phrase-en">${V3.esc(p.en)}</div>
+              <div class="mm-phrase-zh">${V3.esc(p.zh)}</div>
             </div>
             <div class="mm-phrase-actions">
               <button class="btn" style="padding:5px 10px;font-size:11px;" onclick="speakWord('${p.en.replace(/'/g, "\\'")}')">朗读</button>
-              <button class="btn primary" style="padding:5px 10px;font-size:11px;" onclick="jumpToEpisode('${p.ep}')">跳至 ${p.ep}</button>
+              ${p.ep ? `<button class="btn primary" style="padding:5px 10px;font-size:11px;" onclick="jumpToEpisode('${p.ep}')">跳至 ${p.ep}</button>` : ""}
             </div>
           </div>
         `).join("")}
@@ -750,7 +798,7 @@ function switchTabBase(tabName) {
 
 function switchTab(t) { switchTabBase(t); if (t === "today") v3RenderToday(); if (t === "placement") v3RenderPlacement(); if (t === "email") v3RenderEmail(); }
 
-const APP_VERSION = "4.5.0";
+const APP_VERSION = "4.6.0";
 
 const V3 = {
   store(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
@@ -1066,6 +1114,32 @@ const ANCHOR_WORDS = ["vendor","supplier","budget","cost","savings","contract","
 
 function collectSrsDeck(scope) {
   const cards = []; const seen = new Set();
+  if ((scope === "soft" || scope === "mistakes") && typeof V46_EXPANSION !== "undefined" && Array.isArray(V46_EXPANSION.soft_expressions)) {
+    for (const x of V46_EXPANSION.soft_expressions) {
+      const key = "soft:" + x.id;
+      if (seen.has(key)) continue; seen.add(key);
+      cards.push({ key, word: x.polite, surface: x.polite, epId: x.cat, pos: x.tone || "职场软表达", ipa: "", zh: x.zh, direct: x.direct, isSoft: true, explain: "避免直说（偏生硬）：" + x.direct, extensions: [x.cat], exampleEn: "", exampleZh: "", isChunk: true, isAnchor: false });
+    }
+    if (scope === "soft") {
+      const now = Date.now();
+      const rank = c => { const r = srsStore[c.key]; if (!r) return 1; if (v3IsDue(r, now)) return 0; return 2; };
+      cards.sort((a, b) => rank(a) - rank(b) || ((srsStore[a.key]?.dueAt || 0) - (srsStore[b.key]?.dueAt || 0)));
+      return cards;
+    }
+  }
+  if ((scope === "ops" || scope === "mistakes") && typeof V46_EXPANSION !== "undefined" && Array.isArray(V46_EXPANSION.ops_terms)) {
+    for (const x of V46_EXPANSION.ops_terms) {
+      const key = "ops:" + x.id;
+      if (seen.has(key)) continue; seen.add(key);
+      cards.push({ key, word: x.en, surface: x.en, epId: x.cat, pos: "品类运营术语", ipa: x.ipa || "", zh: x.zh, isOps: true, explain: x.zh, extensions: [x.cat], exampleEn: x.exampleEn || "", exampleZh: x.exampleZh || "", isChunk: false, isAnchor: false });
+    }
+    if (scope === "ops") {
+      const now = Date.now();
+      const rank = c => { const r = srsStore[c.key]; if (!r) return 1; if (v3IsDue(r, now)) return 0; return 2; };
+      cards.sort((a, b) => rank(a) - rank(b) || ((srsStore[a.key]?.dueAt || 0) - (srsStore[b.key]?.dueAt || 0)));
+      return cards;
+    }
+  }
   const eps = (scope === "ep") ? [state.epId] : Object.keys(BUILTIN_SCRIPTS).sort();
   for (const eid of eps) {
     const sc = BUILTIN_SCRIPTS[eid];
@@ -1154,8 +1228,9 @@ function renderSrsView() {
       <div class="srs-card-meta"><span>${c.epId} · ${V3.esc(c.pos)} · ${statusTag}</span><span>${srsState.idx + 1} / ${srsState.queue.length}</span></div>
       <div>
         <div class="srs-front-zh">${V3.esc(c.zh)}</div>
+        ${c.isSoft && c.direct ? `<div class="v46-srs-direct"><span class="v46-direct-label">避免直说</span><span class="v46-direct-txt">${V3.esc(c.direct)}</span></div>` : ""}
         ${c.exampleEn ? `<div class="srs-front-hint">语境：${v3Mask(c.exampleEn, target)}<br><span class="txt-muted">${V3.esc(c.exampleZh)}</span></div>` : ""}
-        <div class="txt-muted" style="margin-top:8px;">先在心里说出英文，再翻卡。</div>
+        <div class="txt-muted" style="margin-top:8px;">${c.isSoft ? "先在心里组织一句更委婉、专业且坚定的表达，再翻卡。" : "先在心里说出英文，再翻卡。"}</div>
       </div>
       <div style="display:flex;justify-content:center;gap:10px;margin-top:16px;">
         <button class="btn primary" onclick="event.stopPropagation();flipSrsCard()">翻卡看答案</button>
@@ -1167,8 +1242,8 @@ function renderSrsView() {
       <div class="srs-card-meta"><span>${c.epId} · ${V3.esc(c.pos)} · ${statusTag}</span>
         <button class="btn" style="padding:4px 10px;font-size:11px;" onclick="event.stopPropagation();speakWord('${V3.jsq(target)}')">朗读</button></div>
       <div>
-        <div class="srs-back-word">${V3.esc(target)}</div>
-        <div class="srs-back-ipa">${V3.esc(c.ipa)} · ${V3.esc(c.zh)}</div>
+        <div class="srs-back-word ${c.isSoft ? 'v46-soft-word' : ''}">${V3.esc(target)}</div>
+        <div class="srs-back-ipa">${c.ipa ? `${V3.esc(c.ipa)} · ` : ""}${V3.esc(c.zh)}</div>
         <div class="srs-back-explain">
           <div>${V3.esc(c.explain)}</div>
           ${c.exampleEn ? `<div class="txt-accent" style="margin-top:8px;">原剧例句：${V3.esc(c.exampleEn)}</div><div class="txt-muted">${V3.esc(c.exampleZh)}</div>` : ""}

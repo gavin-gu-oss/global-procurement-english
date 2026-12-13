@@ -29,7 +29,7 @@ import json
 import shutil
 from pathlib import Path
 
-VERSION = "4.5.0"
+VERSION = "4.6.0"
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "web-src"
 EPISODES_DIR = ROOT / "episodes"
@@ -70,6 +70,7 @@ def build_data_js(eps: dict) -> str:
         "const EPISODES_CATALOG = " + compact(json.loads(read(d / "episodes_catalog.json"))) + ";",
         "const BUILTIN_SCRIPTS = " + compact(eps) + ";",
         "const CAST_META = " + compact(json.loads(read(d / "cast_meta.json"))) + ";",
+        "const V46_EXPANSION = " + compact(json.loads(read(d / "v46_expansion.json"))) + ";",
     ]
     return "\n".join(parts) + "\n"
 

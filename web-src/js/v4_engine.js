@@ -160,18 +160,32 @@ window.v3RenderAudioStatus = function() {
   const wKeys = keys.filter(k => k.startsWith("w_"));
   const eps = new Set(epKeys.map(k => k.slice(0, 4)));
   if (epKeys.length || wKeys.length) {
-    el.innerHTML = `<span class="v4-audio-pill">真人语音已就绪</span> 台词 <b>${epKeys.length}</b>/692 句（${eps.size} 集） · 单词/搭配 <b>${wKeys.length}</b>/3048 条`;
+    el.innerHTML = `<span class="v4-audio-pill">真人语音已就绪</span> 台词 <b>${epKeys.length}</b>/692 句（${eps.size} 集） · 单词/搭配 <b>${wKeys.length}</b>/3253 条`;
   } else if (base) {
     el.innerHTML = `按地址加载：${V3.esc(base)}/EPxx/EPxx_L001.mp3`;
   } else if (v4OnlineAudioRoot()) {
-    el.innerHTML = `<span class="v4-audio-pill">在线真人语音已自动就绪</span> 692 句对白 + 3,048 条单词/搭配（无需手动导入，打开即播）`;
+    el.innerHTML = `<span class="v4-audio-pill">在线真人语音已自动就绪</span> 692 句对白 + 3,253 条单词/搭配/软表达（无需手动导入，打开即播）`;
   } else {
-    el.innerHTML = `离线单文件模式：请点击上方蓝紫色按钮导入 <b>App音频包_v4.0.0</b> 中的 7 个 ZIP（只需导入一次）。`;
+    el.innerHTML = `离线单文件模式：请点击上方蓝紫色按钮导入 <b>App音频包_v4.0.0</b> 中的 8 个 ZIP（只需导入一次）。`;
   }
 };
 
 /* v4.3.1 Full 692-Line Sentence Index for Mindmap / Review CheatBox / Anywhere */
 let V4_SENTENCE_INDEX = null;
+/* v4.6.0 Register 150 Soft Expressions + 55 Category Ops Terms (w_3049..w_3253) into V4_WORD_INDEX */
+(function registerV46AudioIndex() {
+  if (typeof V46_EXPANSION === "undefined" || typeof V4_WORD_INDEX === "undefined") return;
+  const reg = (txt, key) => {
+    if (!txt || !key) return;
+    const k1 = String(txt).trim().toLowerCase().replace(/^[^a-z0-9]+|[^a-z0-9]+$/g, "");
+    const k2 = String(txt).toLowerCase().replace(/[^a-z0-9']+/g, " ").trim();
+    if (k1) V4_WORD_INDEX[k1] = key;
+    if (k2) V4_WORD_INDEX[k2] = key;
+  };
+  for (const x of (V46_EXPANSION.soft_expressions || [])) reg(x.polite, x.audioKey);
+  for (const x of (V46_EXPANSION.ops_terms || [])) reg(x.en, x.audioKey);
+})();
+
 function v4NormSentence(s) {
   return String(s || "")
     .toLowerCase()

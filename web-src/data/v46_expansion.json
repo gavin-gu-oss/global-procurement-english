@@ -1,0 +1,1907 @@
+{
+  "version": "4.6.0",
+  "soft_expressions": [
+    {
+      "id": "se_001",
+      "cat": "会议控场与澄清",
+      "direct": "Wait, stop talking.",
+      "polite": "Sorry to jump in, could we pause for a second to align on that point?",
+      "zh": "礼貌打断并拉齐重点，避免直接喊停",
+      "tone": "会议控场",
+      "audioKey": "w_3049"
+    },
+    {
+      "id": "se_002",
+      "cat": "会议控场与澄清",
+      "direct": "What do you mean?",
+      "polite": "Just to clarify, are you referring to the unit rate or the total landed cost?",
+      "zh": "用具体二选一替代生硬反问，显得专业",
+      "tone": "会议控场",
+      "audioKey": "w_3050"
+    },
+    {
+      "id": "se_003",
+      "cat": "会议控场与澄清",
+      "direct": "Do you understand?",
+      "polite": "Just to make sure we're on the same page, let me recap the three agreed points.",
+      "zh": "把“你懂了吗”换成“确保我们理解一致”",
+      "tone": "会议控场",
+      "audioKey": "w_3051"
+    },
+    {
+      "id": "se_004",
+      "cat": "会议控场与澄清",
+      "direct": "Next topic.",
+      "polite": "In the interest of time, shall we move on to the SLA review?",
+      "zh": "用时间管理为由优雅推进议程",
+      "tone": "会议控场",
+      "audioKey": "w_3052"
+    },
+    {
+      "id": "se_005",
+      "cat": "会议控场与澄清",
+      "direct": "Don't talk about that now.",
+      "polite": "That's a great point — could we park it for now and circle back right after the pricing review?",
+      "zh": "把跑题内容体面挂起（parking lot 控场术）",
+      "tone": "会议控场",
+      "audioKey": "w_3053"
+    },
+    {
+      "id": "se_006",
+      "cat": "会议控场与澄清",
+      "direct": "Who is doing what?",
+      "polite": "Before we wrap up, could we quickly lock down the action items and owners?",
+      "zh": "会尾明确行动项与责任人",
+      "tone": "会议控场",
+      "audioKey": "w_3054"
+    },
+    {
+      "id": "se_007",
+      "cat": "会议控场与澄清",
+      "direct": "You're off topic.",
+      "polite": "If I may bring us back to the main agenda, we still need a decision on the shortlist.",
+      "zh": "礼貌拉回主议题，不伤对方颜面",
+      "tone": "会议控场",
+      "audioKey": "w_3055"
+    },
+    {
+      "id": "se_008",
+      "cat": "会议控场与澄清",
+      "direct": "Repeat that.",
+      "polite": "Could you run that by me one more time? I want to make sure I captured the numbers accurately.",
+      "zh": "请对方复述关键数据时的得体表达",
+      "tone": "会议控场",
+      "audioKey": "w_3056"
+    },
+    {
+      "id": "se_009",
+      "cat": "会议控场与澄清",
+      "direct": "Let's start.",
+      "polite": "Thanks everyone for joining — shall we dive right into today's agenda?",
+      "zh": "跨国视频会自然开场",
+      "tone": "会议控场",
+      "audioKey": "w_3057"
+    },
+    {
+      "id": "se_010",
+      "cat": "会议控场与澄清",
+      "direct": "We're running out of time.",
+      "polite": "Mindful of everyone's time, let's spend the last five minutes confirming next steps.",
+      "zh": "高情商提醒时间快到了",
+      "tone": "会议控场",
+      "audioKey": "w_3058"
+    },
+    {
+      "id": "se_011",
+      "cat": "会议控场与澄清",
+      "direct": "Can Sarah speak?",
+      "polite": "I'd love to bring Sarah in here to get Finance's perspective on the accrual impact.",
+      "zh": "主动点名请关键干系人发言",
+      "tone": "会议控场",
+      "audioKey": "w_3059"
+    },
+    {
+      "id": "se_012",
+      "cat": "会议控场与澄清",
+      "direct": "I don't hear you clearly.",
+      "polite": "You broke up slightly on my end — would you mind repeating the last sentence?",
+      "zh": "视频会议信号卡顿时的地道表达",
+      "tone": "会议控场",
+      "audioKey": "w_3060"
+    },
+    {
+      "id": "se_013",
+      "cat": "会议控场与澄清",
+      "direct": "Let's check the deck.",
+      "polite": "Could we pull up slide four so everyone can look at the same benchmark figures?",
+      "zh": "引导全场聚焦同一页数据",
+      "tone": "会议控场",
+      "audioKey": "w_3061"
+    },
+    {
+      "id": "se_014",
+      "cat": "会议控场与澄清",
+      "direct": "That's not what we agreed.",
+      "polite": "My understanding from our last call was slightly different — could we double-check the meeting notes?",
+      "zh": "温和纠偏，以会议纪要为依据而非直接指责",
+      "tone": "会议控场",
+      "audioKey": "w_3062"
+    },
+    {
+      "id": "se_015",
+      "cat": "会议控场与澄清",
+      "direct": "We need a decision today.",
+      "polite": "Ideally, we'd walk out of this call with a clear go or no-go so we don't slip the launch date.",
+      "zh": "设定会议产出目标，不显强迫",
+      "tone": "会议控场",
+      "audioKey": "w_3063"
+    },
+    {
+      "id": "se_016",
+      "cat": "会议控场与澄清",
+      "direct": "Let's summarize.",
+      "polite": "To quickly summarize where we stand, we're aligned on scope and still working through payment terms.",
+      "zh": "中场或收尾的结构化小结",
+      "tone": "会议控场",
+      "audioKey": "w_3064"
+    },
+    {
+      "id": "se_017",
+      "cat": "会议控场与澄清",
+      "direct": "Is there any question?",
+      "polite": "Before we move forward, does anyone have any questions or concerns we should surface now?",
+      "zh": "鼓励暴露隐患，比单纯问有没有问题更有效",
+      "tone": "会议控场",
+      "audioKey": "w_3065"
+    },
+    {
+      "id": "se_018",
+      "cat": "会议控场与澄清",
+      "direct": "You forgot one thing.",
+      "polite": "If I could add one quick point to what Marcus mentioned, we also need to factor in data migration.",
+      "zh": "借力补充，而非指出对方遗漏",
+      "tone": "会议控场",
+      "audioKey": "w_3066"
+    },
+    {
+      "id": "se_019",
+      "cat": "会议控场与澄清",
+      "direct": "Let's talk privately later.",
+      "polite": "Since this gets quite detailed, perhaps Priya and I could take it offline and report back by Thursday.",
+      "zh": "把细节讨论移出大会（take it offline）",
+      "tone": "会议控场",
+      "audioKey": "w_3067"
+    },
+    {
+      "id": "se_020",
+      "cat": "会议控场与澄清",
+      "direct": "Let's check the timeline.",
+      "polite": "Could we walk through the critical milestones backwards from our go-live date?",
+      "zh": "倒排工期确认关键节点",
+      "tone": "会议控场",
+      "audioKey": "w_3068"
+    },
+    {
+      "id": "se_021",
+      "cat": "会议控场与澄清",
+      "direct": "Wait for Legal.",
+      "polite": "It might be worth looping Legal in early so we don't hit surprises during redlining.",
+      "zh": "建议尽早拉法务介入",
+      "tone": "会议控场",
+      "audioKey": "w_3069"
+    },
+    {
+      "id": "se_022",
+      "cat": "会议控场与澄清",
+      "direct": "Are we done?",
+      "polite": "If there's nothing else to cover, I'll give everyone five minutes back.",
+      "zh": "外企高管极常用的体面散会金句",
+      "tone": "会议控场",
+      "audioKey": "w_3070"
+    },
+    {
+      "id": "se_023",
+      "cat": "会议控场与澄清",
+      "direct": "Explain this number.",
+      "polite": "Could you help us unpack the assumptions behind that fifteen percent uplift?",
+      "zh": "请对方拆解报价或预算假设",
+      "tone": "会议控场",
+      "audioKey": "w_3071"
+    },
+    {
+      "id": "se_024",
+      "cat": "会议控场与澄清",
+      "direct": "Who owns the budget?",
+      "polite": "Just to clarify governance, who will be signing off as the final budget owner on this?",
+      "zh": "委婉确认最终签批权归属",
+      "tone": "会议控场",
+      "audioKey": "w_3072"
+    },
+    {
+      "id": "se_025",
+      "cat": "会议控场与澄清",
+      "direct": "We didn't finish.",
+      "polite": "Given the complexity here, would it make sense to set up a focused thirty-minute follow-up?",
+      "zh": "提议单独拉短会深挖",
+      "tone": "会议控场",
+      "audioKey": "w_3073"
+    },
+    {
+      "id": "se_026",
+      "cat": "会议控场与澄清",
+      "direct": "Slow down.",
+      "polite": "Could we pause on this row for a moment? I want to make sure the tax treatment is crystal clear.",
+      "zh": "精准放慢节奏核对关键条款",
+      "tone": "会议控场",
+      "audioKey": "w_3074"
+    },
+    {
+      "id": "se_027",
+      "cat": "会议控场与澄清",
+      "direct": "I have a different view.",
+      "polite": "If I may offer a slightly different perspective, single-sourcing here might expose us to renewal risk.",
+      "zh": "用 might 缓冲不同意见，同时给出硬风险",
+      "tone": "会议控场",
+      "audioKey": "w_3075"
+    },
+    {
+      "id": "se_028",
+      "cat": "会议控场与澄清",
+      "direct": "Let's check the priority.",
+      "polite": "How would you rank these three deliverables if we had to phase them across Q1 and Q2?",
+      "zh": "引导业务方排出真实优先级",
+      "tone": "会议控场",
+      "audioKey": "w_3076"
+    },
+    {
+      "id": "se_029",
+      "cat": "会议控场与澄清",
+      "direct": "Confirm by email.",
+      "polite": "I'll send over a brief recap right after this call — please flag if I missed any nuance.",
+      "zh": "会后书面确认防扯皮",
+      "tone": "会议控场",
+      "audioKey": "w_3077"
+    },
+    {
+      "id": "se_030",
+      "cat": "会议控场与澄清",
+      "direct": "Speak louder.",
+      "polite": "Apologies, the audio is a bit faint — could you speak slightly closer to the mic?",
+      "zh": "礼貌提醒对方调大音量",
+      "tone": "会议控场",
+      "audioKey": "w_3078"
+    },
+    {
+      "id": "se_031",
+      "cat": "会议控场与澄清",
+      "direct": "Don't interrupt me.",
+      "polite": "If you'll let me finish this thought, I'd be happy to address your point right after.",
+      "zh": "温和而坚定地拿回发言权",
+      "tone": "会议控场",
+      "audioKey": "w_3079"
+    },
+    {
+      "id": "se_032",
+      "cat": "会议控场与澄清",
+      "direct": "We need more data.",
+      "polite": "Before we lock in a vendor, it might help to gather one more round of market benchmarks.",
+      "zh": "委婉要求补充市场对标数据",
+      "tone": "会议控场",
+      "audioKey": "w_3080"
+    },
+    {
+      "id": "se_033",
+      "cat": "会议控场与澄清",
+      "direct": "Who is attending?",
+      "polite": "Just checking if we're waiting on anyone else, or should we go ahead and get started?",
+      "zh": "开会前两分钟确认是否等人",
+      "tone": "会议控场",
+      "audioKey": "w_3081"
+    },
+    {
+      "id": "se_034",
+      "cat": "会议控场与澄清",
+      "direct": "That's unclear.",
+      "polite": "Could we put a bit more definition around what 'enterprise support' actually includes?",
+      "zh": "把模糊承诺拉回可验收定义",
+      "tone": "会议控场",
+      "audioKey": "w_3082"
+    },
+    {
+      "id": "se_035",
+      "cat": "会议控场与澄清",
+      "direct": "Let's align on scope.",
+      "polite": "Just so we're comparing apples to apples, could we confirm the exact scope in this round?",
+      "zh": "招标拉齐口径（apples to apples）",
+      "tone": "会议控场",
+      "audioKey": "w_3083"
+    },
+    {
+      "id": "se_036",
+      "cat": "会议控场与澄清",
+      "direct": "Did everyone read it?",
+      "polite": "Assuming everyone's had a quick look at the pre-read, I'll jump straight to the open decisions.",
+      "zh": "跳过念 PPT 直接进决策",
+      "tone": "会议控场",
+      "audioKey": "w_3084"
+    },
+    {
+      "id": "se_037",
+      "cat": "会议控场与澄清",
+      "direct": "Let's vote.",
+      "polite": "Do we have consensus on Option B, or does anyone want to voice a reservation?",
+      "zh": "确认共识并给异议留口子",
+      "tone": "会议控场",
+      "audioKey": "w_3085"
+    },
+    {
+      "id": "se_038",
+      "cat": "会议控场与澄清",
+      "direct": "Hold on.",
+      "polite": "Bear with me for just a second while I pull up the updated comparison sheet.",
+      "zh": "切换屏幕或找文件时的自然衔接",
+      "tone": "会议控场",
+      "audioKey": "w_3086"
+    },
+    {
+      "id": "se_039",
+      "cat": "会议控场与澄清",
+      "direct": "That's a risk.",
+      "polite": "One watch-out I'd flag here is that the transition window looks quite tight.",
+      "zh": "用 watch-out / flag 委婉提示风险",
+      "tone": "会议控场",
+      "audioKey": "w_3087"
+    },
+    {
+      "id": "se_040",
+      "cat": "会议控场与澄清",
+      "direct": "Let's check the next step.",
+      "polite": "So just to confirm the handoff, Procurement will issue the redline by Friday and Legal will review Monday.",
+      "zh": "明确跨部门交接节点",
+      "tone": "会议控场",
+      "audioKey": "w_3088"
+    },
+    {
+      "id": "se_041",
+      "cat": "委婉拒绝与异议",
+      "direct": "No, we can't do that.",
+      "polite": "I appreciate where you're coming from, though we wouldn't be able to accommodate that under our current policy.",
+      "zh": "先肯定再拒绝，搬出公司政策缓冲",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3089"
+    },
+    {
+      "id": "se_042",
+      "cat": "委婉拒绝与异议",
+      "direct": "That's too expensive.",
+      "polite": "To be completely transparent, the current pricing sits well above our approved budget envelope.",
+      "zh": "用预算上限替代“太贵了”",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3090"
+    },
+    {
+      "id": "se_043",
+      "cat": "委婉拒绝与异议",
+      "direct": "I disagree.",
+      "polite": "I see the merit in that approach, though I'm slightly concerned about the long-term lock-in risk.",
+      "zh": "先认同优点再抛出核心顾虑",
+      "tone": "正式 / 向上汇报",
+      "audioKey": "w_3091"
+    },
+    {
+      "id": "se_044",
+      "cat": "委婉拒绝与异议",
+      "direct": "We won't sign this clause.",
+      "polite": "Our Legal team would likely push back on unlimited liability — could we look at a standard mutual cap instead?",
+      "zh": "借法务立场委婉拒绝霸王条款并给替代方案",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3092"
+    },
+    {
+      "id": "se_045",
+      "cat": "委婉拒绝与异议",
+      "direct": "That's impossible.",
+      "polite": "That might be tricky given our compliance constraints, but here's an alternative that could work.",
+      "zh": "用 tricky + 替代方案化解僵局",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3093"
+    },
+    {
+      "id": "se_046",
+      "cat": "委婉拒绝与异议",
+      "direct": "Your proposal is weak.",
+      "polite": "While the technical section is solid, we'd need to see stronger commercial competitiveness to move forward.",
+      "zh": "先扬后抑，直指商务报价缺乏竞争力",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3094"
+    },
+    {
+      "id": "se_047",
+      "cat": "委婉拒绝与异议",
+      "direct": "We can't pay upfront.",
+      "polite": "Full upfront payment isn't something Finance can approve — would milestone-based billing work for you?",
+      "zh": "拒绝全额预付并提出里程碑付款",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3095"
+    },
+    {
+      "id": "se_048",
+      "cat": "委婉拒绝与异议",
+      "direct": "Don't auto-renew.",
+      "polite": "We generally prefer to avoid automatic renewals so we can conduct a proper performance review each year.",
+      "zh": "礼貌要求删掉自动续约条款",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3096"
+    },
+    {
+      "id": "se_049",
+      "cat": "委婉拒绝与异议",
+      "direct": "This timeline is unrealistic.",
+      "polite": "I'm a bit hesitant to commit to that date without confirming IT's integration bandwidth first.",
+      "zh": "用 hesitant 委婉表达工期不可控",
+      "tone": "正式 / 向上汇报",
+      "audioKey": "w_3097"
+    },
+    {
+      "id": "se_050",
+      "cat": "委婉拒绝与异议",
+      "direct": "We don't need that feature.",
+      "polite": "That module looks impressive, though it may be more than we need for Phase One.",
+      "zh": "礼貌砍掉供应商捆绑销售的冗余模块",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3098"
+    },
+    {
+      "id": "se_051",
+      "cat": "委婉拒绝与异议",
+      "direct": "You didn't win the bid.",
+      "polite": "Thank you for the effort your team put in — we've decided to proceed with another partner whose commercial model fit closer this time.",
+      "zh": "专业得体地发未中标通知，保留未来合作关系",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3099"
+    },
+    {
+      "id": "se_052",
+      "cat": "委婉拒绝与异议",
+      "direct": "You're late again.",
+      "polite": "We've noticed a couple of recent slips on delivery, and I'd like to discuss how we can get things back on track.",
+      "zh": "不带情绪地指出连续延误并要求改进",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3100"
+    },
+    {
+      "id": "se_053",
+      "cat": "委婉拒绝与异议",
+      "direct": "This quality is bad.",
+      "polite": "The latest deliverable fell slightly short of the agreed SLA benchmark — could we review the root cause together?",
+      "zh": "以 SLA 为准绳温和施压整改",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3101"
+    },
+    {
+      "id": "se_054",
+      "cat": "委婉拒绝与异议",
+      "direct": "We can't give you exclusivity.",
+      "polite": "Exclusivity would be difficult to justify internally, though we're happy to designate you as a preferred supplier.",
+      "zh": "拒绝独家供应但给优选供应商地位",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3102"
+    },
+    {
+      "id": "se_055",
+      "cat": "委婉拒绝与异议",
+      "direct": "I don't trust this estimate.",
+      "polite": "I'd feel more comfortable if we could validate these man-day estimates against a detailed work breakdown.",
+      "zh": "委婉质疑人天虚报，要求给 WBS 明细",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3103"
+    },
+    {
+      "id": "se_056",
+      "cat": "委婉拒绝与异议",
+      "direct": "Stop pushing us.",
+      "polite": "We want to make sure we do thorough due diligence rather than rushing into a multi-year commitment.",
+      "zh": "稳住供应商月底逼单节奏",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3104"
+    },
+    {
+      "id": "se_057",
+      "cat": "委婉拒绝与异议",
+      "direct": "We can't bypass tender.",
+      "polite": "At this spend threshold, our governance rules require a competitive RFP — even for incumbent vendors.",
+      "zh": "向内部业务方拒绝直接委托（合规兜底）",
+      "tone": "正式 / 向上汇报",
+      "audioKey": "w_3105"
+    },
+    {
+      "id": "se_058",
+      "cat": "委婉拒绝与异议",
+      "direct": "That's not our problem.",
+      "polite": "Under the current SOW, that migration effort would sit on the vendor's side rather than our internal team.",
+      "zh": "以 SOW 边界优雅划清责任",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3106"
+    },
+    {
+      "id": "se_059",
+      "cat": "委婉拒绝与异议",
+      "direct": "We won't accept a price hike.",
+      "polite": "An eight percent uplift would be hard to get past our CFO — could we cap any annual indexation at CPI or three percent?",
+      "zh": "借 CFO 压力压低年度涨价幅度",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3107"
+    },
+    {
+      "id": "se_060",
+      "cat": "委婉拒绝与异议",
+      "direct": "This isn't urgent.",
+      "polite": "Given our current Q4 pipeline, we may need to sequence this behind the core cloud renewal.",
+      "zh": "礼貌调整内部需求排期",
+      "tone": "正式 / 向上汇报",
+      "audioKey": "w_3108"
+    },
+    {
+      "id": "se_061",
+      "cat": "委婉拒绝与异议",
+      "direct": "You missed the scope.",
+      "polite": "It looks like localized Thai support wasn't reflected in the quote — could we make sure that's folded in?",
+      "zh": "委婉指出报价漏项",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3109"
+    },
+    {
+      "id": "se_062",
+      "cat": "委婉拒绝与异议",
+      "direct": "No exceptions.",
+      "polite": "Granting an exception here would set a precedent that's hard for Audit to sign off on.",
+      "zh": "用审计先例礼貌封死例外申请",
+      "tone": "正式 / 向上汇报",
+      "audioKey": "w_3110"
+    },
+    {
+      "id": "se_063",
+      "cat": "委婉拒绝与异议",
+      "direct": "Don't contact our executives directly.",
+      "polite": "To keep the RFP process fair and auditable, we kindly ask that all commercial queries route through Procurement.",
+      "zh": "防止供应商绕过采购找高管（单渠道沟通纪律）",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3111"
+    },
+    {
+      "id": "se_064",
+      "cat": "委婉拒绝与异议",
+      "direct": "That discount is too small.",
+      "polite": "We appreciate the gesture, though a three percent reduction still leaves a meaningful gap against our target.",
+      "zh": "肯定对方诚意但坚定表示降幅不够",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3112"
+    },
+    {
+      "id": "se_065",
+      "cat": "委婉拒绝与异议",
+      "direct": "I can't answer right now.",
+      "polite": "Let me take that away and check with Tax and Legal so I can give you a definitive answer tomorrow.",
+      "zh": "不贸然表态，留出内部核对空间",
+      "tone": "正式 / 向上汇报",
+      "audioKey": "w_3113"
+    },
+    {
+      "id": "se_066",
+      "cat": "委婉拒绝与异议",
+      "direct": "We might switch vendors.",
+      "polite": "We value our partnership, though we do have a duty to benchmark the market periodically to ensure competitiveness.",
+      "zh": "暗示引入竞争但不撕破脸",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3114"
+    },
+    {
+      "id": "se_067",
+      "cat": "委婉拒绝与异议",
+      "direct": "This contract is one-sided.",
+      "polite": "A few of the indemnity provisions read somewhat one-sided — would you be open to making them mutual?",
+      "zh": "用 somewhat 软化批评，要求对等条款",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3115"
+    },
+    {
+      "id": "se_068",
+      "cat": "委婉拒绝与异议",
+      "direct": "You charged us wrong.",
+      "polite": "We spotted a discrepancy between the invoice and the agreed rate card — could your billing team take a look?",
+      "zh": "用 discrepancy 替代“算错账”",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3116"
+    },
+    {
+      "id": "se_069",
+      "cat": "委婉拒绝与异议",
+      "direct": "Don't change the team.",
+      "polite": "Continuity of the delivery lead is quite important to us — could we add a key-personnel clause?",
+      "zh": "防止中标后供应商偷偷换人",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3117"
+    },
+    {
+      "id": "se_070",
+      "cat": "委婉拒绝与异议",
+      "direct": "We need a shorter lock-in.",
+      "polite": "A three-year lock-in feels a bit heavy upfront — could we start with a one-year term plus two optional renewals?",
+      "zh": "用 1+1+1 替代三年死约",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3118"
+    },
+    {
+      "id": "se_071",
+      "cat": "委婉拒绝与异议",
+      "direct": "That's not fair.",
+      "polite": "To keep the risk allocation balanced, service credits really should apply whenever uptime drops below ninety-nine point nine percent.",
+      "zh": "用 risk allocation balanced 替代情绪化的“不公平”",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3119"
+    },
+    {
+      "id": "se_072",
+      "cat": "委婉拒绝与异议",
+      "direct": "You can't subcontract this.",
+      "polite": "Given our data security requirements, we'd need prior written consent before any work is subcontracted.",
+      "zh": "委婉封堵私自转包",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3120"
+    },
+    {
+      "id": "se_073",
+      "cat": "委婉拒绝与异议",
+      "direct": "We can't share competitor prices.",
+      "polite": "While I can't disclose other bidders' figures, I can share that you're currently off the pace by roughly double digits.",
+      "zh": "严守招标保密纪律同时给出降价信号",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3121"
+    },
+    {
+      "id": "se_074",
+      "cat": "委婉拒绝与异议",
+      "direct": "This demo wasn't enough.",
+      "polite": "The walkthrough was helpful, though we'd ideally like a short proof-of-concept with our own sample data.",
+      "zh": "礼貌要求做 POC 验证而非只看 PPT",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3122"
+    },
+    {
+      "id": "se_075",
+      "cat": "委婉拒绝与异议",
+      "direct": "We're not ready to expand.",
+      "polite": "Let's prove out ROI on the pilot markets first before we discuss a regional rollout.",
+      "zh": "拒绝过早签大盘扩容",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3123"
+    },
+    {
+      "id": "se_076",
+      "cat": "委婉拒绝与异议",
+      "direct": "Don't add hidden fees.",
+      "polite": "Just to avoid surprises down the road, could you confirm this quote is fully all-inclusive?",
+      "zh": "提前封堵隐性增项费用",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3124"
+    },
+    {
+      "id": "se_077",
+      "cat": "委婉拒绝与异议",
+      "direct": "I have concerns about your stability.",
+      "polite": "As part of our standard risk review, could you share your latest audited financials and business continuity plan?",
+      "zh": "把“怕你倒闭”包装成标准风控尽调",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3125"
+    },
+    {
+      "id": "se_078",
+      "cat": "委婉拒绝与异议",
+      "direct": "We can't absorb FX risk.",
+      "polite": "Settling in USD exposes our local entity to currency swings — would local-currency invoicing be feasible?",
+      "zh": "委婉要求本币结算规避汇率风险",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3126"
+    },
+    {
+      "id": "se_079",
+      "cat": "委婉拒绝与异议",
+      "direct": "That's out of scope.",
+      "polite": "That sounds like a nice-to-have, though it sits outside the core business requirements we signed off on.",
+      "zh": "挡住内部或外部的镀金需求蔓延",
+      "tone": "正式 / 向上汇报",
+      "audioKey": "w_3127"
+    },
+    {
+      "id": "se_080",
+      "cat": "委婉拒绝与异议",
+      "direct": "We need to pause this project.",
+      "polite": "Due to shifting budget priorities this quarter, we'll need to put this initiative on hold for now.",
+      "zh": "体面通知项目暂缓",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3128"
+    },
+    {
+      "id": "se_081",
+      "cat": "谈判施压与条件交换",
+      "direct": "Give us a better price.",
+      "polite": "Would there be any room to sharpen your pencil on the licensing tier if we commit to a two-year term?",
+      "zh": "地道商务谈判词 sharpen your pencil（再挤挤水分）",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3129"
+    },
+    {
+      "id": "se_082",
+      "cat": "谈判施压与条件交换",
+      "direct": "Cut 15% or we leave.",
+      "polite": "If we can bridge the gap by around fifteen percent, I'm confident I can champion your proposal to the committee.",
+      "zh": "胡萝卜+大棒：把压价包装成“帮你在评委会赢单”",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3130"
+    },
+    {
+      "id": "se_083",
+      "cat": "谈判施压与条件交换",
+      "direct": "What can you give us in return?",
+      "polite": "If we're able to flex on payment terms from Net 60 to Net 45, what could you offer on unit pricing?",
+      "zh": "经典条件交换句式（flex on X, what could you offer on Y）",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3131"
+    },
+    {
+      "id": "se_084",
+      "cat": "谈判施压与条件交换",
+      "direct": "Send your final offer.",
+      "polite": "We're entering the final round — could you submit your Best and Final Offer by Wednesday noon?",
+      "zh": "正式发起 BAFO 最终报价",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3132"
+    },
+    {
+      "id": "se_085",
+      "cat": "谈判施压与条件交换",
+      "direct": "We have other options.",
+      "polite": "We have two strong finalists on the table, so commercial flexibility will likely be the deciding factor.",
+      "zh": "优雅亮出 BATNA（替代方案）施压",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3133"
+    },
+    {
+      "id": "se_086",
+      "cat": "谈判施压与条件交换",
+      "direct": "Match this price.",
+      "polite": "We'd genuinely prefer to stay with you, provided we can bring your rate in line with current market benchmarks.",
+      "zh": "给老供应商续约面子，同时用市场价压单",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3134"
+    },
+    {
+      "id": "se_087",
+      "cat": "谈判施压与条件交换",
+      "direct": "Include training for free.",
+      "polite": "Could we look at folding onboarding and admin training into the base package at no additional charge?",
+      "zh": "把免费增值服务打包进基础报价",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3135"
+    },
+    {
+      "id": "se_088",
+      "cat": "谈判施压与条件交换",
+      "direct": "Cap the renewal increase.",
+      "polite": "I'd love to get this across the line this week, provided we cap future renewal uplifts at three percent.",
+      "zh": "用“本周就能签单”换取续约涨幅封顶",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3136"
+    },
+    {
+      "id": "se_089",
+      "cat": "谈判施压与条件交换",
+      "direct": "We want volume rebates.",
+      "polite": "As our spend scales across Thailand and Japan, would you be open to structuring tiered volume rebates?",
+      "zh": "用跨国放量预期换取阶梯返点",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3137"
+    },
+    {
+      "id": "se_090",
+      "cat": "谈判施压与条件交换",
+      "direct": "Lower the minimum commitment.",
+      "polite": "Could we soften the minimum seat commitment in Year One while preserving the same unit discount?",
+      "zh": "压低首年保底量但锁住单价折扣",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3138"
+    },
+    {
+      "id": "se_091",
+      "cat": "谈判施压与条件交换",
+      "direct": "Split the difference.",
+      "polite": "We're quite close now — would meeting somewhere in the middle around twelve percent work for both sides?",
+      "zh": "收尾阶段经典折中成交话术",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3139"
+    },
+    {
+      "id": "se_092",
+      "cat": "谈判施压与条件交换",
+      "direct": "Show me the cost breakdown.",
+      "polite": "Could we move to an open-book breakdown on implementation man-days so we can validate the effort together?",
+      "zh": "委婉要求 Open-Book 透明核价",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3140"
+    },
+    {
+      "id": "se_093",
+      "cat": "谈判施压与条件交换",
+      "direct": "Remove the termination fee.",
+      "polite": "If we agree to a sixty-day notice period, could we waive the early termination penalty?",
+      "zh": "用通知期换取免除提前解约违约金",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3141"
+    },
+    {
+      "id": "se_094",
+      "cat": "谈判施压与条件交换",
+      "direct": "We need stronger SLAs.",
+      "polite": "To justify the premium over the runner-up, we'd need a firmer commitment on response times and service credits.",
+      "zh": "用“凭什么比第二名贵”倒逼更强 SLA",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3142"
+    },
+    {
+      "id": "se_095",
+      "cat": "谈判施压与条件交换",
+      "direct": "Sign before quarter end.",
+      "polite": "I know quarter-end is approaching on your side — if we can close the remaining gap today, we can get the PO out by Friday.",
+      "zh": "精准利用销售季末冲业绩心理（quarter-end leverage）",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3143"
+    },
+    {
+      "id": "se_096",
+      "cat": "谈判施压与条件交换",
+      "direct": "Give us a free pilot.",
+      "polite": "Would you consider waiving the first month's fee as a structured pilot before the full subscription kicks in?",
+      "zh": "争取首月免费试运行",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3144"
+    },
+    {
+      "id": "se_097",
+      "cat": "谈判施压与条件交换",
+      "direct": "Unbundle the quote.",
+      "polite": "Could you unbundle software licenses from professional services so we can evaluate each line independently?",
+      "zh": "拆包报价（unbundle）防暗箱溢价",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3145"
+    },
+    {
+      "id": "se_098",
+      "cat": "谈判施压与条件交换",
+      "direct": "Keep the same rate for expansion.",
+      "polite": "Could we lock in price protection so any additional seats added mid-term enjoy the same discounted rate?",
+      "zh": "锁定扩容价格保护（price protection）",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3146"
+    },
+    {
+      "id": "se_099",
+      "cat": "谈判施压与条件交换",
+      "direct": "We need a warranty extension.",
+      "polite": "Would extending the defect warranty from six to twelve months be something you could accommodate?",
+      "zh": "委婉拉长质保期",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3147"
+    },
+    {
+      "id": "se_100",
+      "cat": "谈判施压与条件交换",
+      "direct": "Share the implementation risk.",
+      "polite": "Would you be open to tying twenty percent of the implementation fee to successful UAT sign-off?",
+      "zh": "将实施费与 UAT 验收绑定共担风险",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3148"
+    },
+    {
+      "id": "se_101",
+      "cat": "谈判施压与条件交换",
+      "direct": "Help me sell this internally.",
+      "polite": "Help me help you here — if you can get the TCO under two hundred thousand, CFO sign-off becomes much smoother.",
+      "zh": "谈判金句 Help me help you（把对方拉进同一阵营）",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3149"
+    },
+    {
+      "id": "se_102",
+      "cat": "谈判施压与条件交换",
+      "direct": "Don't charge for unused seats.",
+      "polite": "Could we build in a true-down mechanism at the annual anniversary so we're not paying for shelfware?",
+      "zh": "争取年度减量权（true-down），避免闲置许可浪费",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3150"
+    },
+    {
+      "id": "se_103",
+      "cat": "谈判施压与条件交换",
+      "direct": "Give us priority support.",
+      "polite": "If we consolidate our regional entities under one master agreement, could we be upgraded to dedicated account support?",
+      "zh": "用集团合并采购筹码换专属服务等级",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3151"
+    },
+    {
+      "id": "se_104",
+      "cat": "谈判施压与条件交换",
+      "direct": "We want a Most Favored Customer clause.",
+      "polite": "Could you confirm these rates represent your best commercial tier for a comparable enterprise volume?",
+      "zh": "软性探底最惠客户待遇",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3152"
+    },
+    {
+      "id": "se_105",
+      "cat": "谈判施压与条件交换",
+      "direct": "Extend the quote validity.",
+      "polite": "Since our internal board review falls next month, could you extend quote validity for an extra thirty days?",
+      "zh": "延长报价有效期防止临时涨价",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3153"
+    },
+    {
+      "id": "se_106",
+      "cat": "谈判施压与条件交换",
+      "direct": "Absorb the travel expenses.",
+      "polite": "Could we cap travel and expenses or roll them into a fixed all-in implementation fee?",
+      "zh": "把差旅实报实销转为一口价封顶",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3154"
+    },
+    {
+      "id": "se_107",
+      "cat": "谈判施压与条件交换",
+      "direct": "Pay only for results.",
+      "polite": "For the collection agency scope, would a pure success-fee model tied to recovery rate work on your side?",
+      "zh": "按回收率纯分成付费（贴合海外汽车金融催收场景）",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3155"
+    },
+    {
+      "id": "se_108",
+      "cat": "谈判施压与条件交换",
+      "direct": "Freeze the rate card.",
+      "polite": "If we award you a two-year framework agreement, could we freeze the day-rate card for the full term?",
+      "zh": "用两年框架协议换取费率表冻结",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3156"
+    },
+    {
+      "id": "se_109",
+      "cat": "谈判施压与条件交换",
+      "direct": "Give us exit assistance.",
+      "polite": "Could we include reasonable transition assistance at standard rates should we ever part ways at term end?",
+      "zh": "提前锁死退出协助条款防供应商锁定",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3157"
+    },
+    {
+      "id": "se_110",
+      "cat": "谈判施压与条件交换",
+      "direct": "We need faster turnaround.",
+      "polite": "If we streamline our PO approval internally, could your team commit to a forty-eight-hour onboarding SLA?",
+      "zh": "用己方提速换取对方交付提速",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3158"
+    },
+    {
+      "id": "se_111",
+      "cat": "谈判施压与条件交换",
+      "direct": "Drop the setup fee.",
+      "polite": "Waiving the one-time setup fee would really help us clear the first-year OPEX hurdle.",
+      "zh": "以首年 OPEX 预算门槛为由砍掉一次性开户费",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3159"
+    },
+    {
+      "id": "se_112",
+      "cat": "谈判施压与条件交换",
+      "direct": "Let's test a dual-source split.",
+      "polite": "How would your pricing look if we awarded seventy percent of the volume as primary and kept thirty percent secondary?",
+      "zh": "70/30 双源分配试探底价",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3160"
+    },
+    {
+      "id": "se_113",
+      "cat": "谈判施压与条件交换",
+      "direct": "Make the liability cap realistic.",
+      "polite": "A cap equal to twelve months of fees feels much more aligned with market practice than three months.",
+      "zh": "用市场惯例把责任上限从 3 个月拉到 12 个月",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3161"
+    },
+    {
+      "id": "se_114",
+      "cat": "谈判施压与条件交换",
+      "direct": "Confirm the savings baseline.",
+      "polite": "Just so we can document realized savings accurately with Finance, could you show list price versus net negotiated price?",
+      "zh": "让供应商配合出面价/净价对比方便财务确权",
+      "tone": "正式 / 向上汇报",
+      "audioKey": "w_3162"
+    },
+    {
+      "id": "se_115",
+      "cat": "谈判施压与条件交换",
+      "direct": "Close the deal.",
+      "polite": "If we're aligned on those three tweaks, I'm ready to route the agreement for signature this afternoon.",
+      "zh": "干脆利落地推动签约落袋",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3163"
+    },
+    {
+      "id": "se_116",
+      "cat": "邮件推进与商务寒暄",
+      "direct": "Reply to my email.",
+      "polite": "Just floating this back to the top of your inbox — would appreciate your thoughts when you have a moment.",
+      "zh": "高情商邮件催回复（绝不说 Please reply ASAP）",
+      "tone": "正式 / 向上汇报",
+      "audioKey": "w_3164"
+    },
+    {
+      "id": "se_117",
+      "cat": "邮件推进与商务寒暄",
+      "direct": "Send me the file.",
+      "polite": "I was wondering if you've had a chance to pull together the updated rate card?",
+      "zh": "用 I was wondering 极其自然地催文件",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3165"
+    },
+    {
+      "id": "se_118",
+      "cat": "邮件推进与商务寒暄",
+      "direct": "Did you review the contract?",
+      "polite": "Just a gentle nudge on the redlined MSA — let me know if any clauses need a quick call to resolve.",
+      "zh": "温和催促法务/供应商审合同（gentle nudge）",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3166"
+    },
+    {
+      "id": "se_119",
+      "cat": "邮件推进与商务寒暄",
+      "direct": "Thanks for replying fast.",
+      "polite": "Thanks so much for turning this around so quickly — really appreciate the responsiveness.",
+      "zh": "地道夸赞对方响应快（turn around quickly）",
+      "tone": "商务社交",
+      "audioKey": "w_3167"
+    },
+    {
+      "id": "se_120",
+      "cat": "邮件推进与商务寒暄",
+      "direct": "How are you?",
+      "polite": "Hope your week's been treating you well — how are things shaping up in London?",
+      "zh": "比 How are you 更自然的高管开场寒暄",
+      "tone": "商务社交",
+      "audioKey": "w_3168"
+    },
+    {
+      "id": "se_121",
+      "cat": "邮件推进与商务寒暄",
+      "direct": "Sorry for the late reply.",
+      "polite": "Thank you for your patience — it's been a busy week closing out Q3 reviews.",
+      "zh": "用感谢对方耐心替代反复道歉",
+      "tone": "商务社交",
+      "audioKey": "w_3169"
+    },
+    {
+      "id": "se_122",
+      "cat": "邮件推进与商务寒暄",
+      "direct": "Let's have a meeting.",
+      "polite": "Would you have twenty minutes sometime Thursday afternoon to walk through the shortlist?",
+      "zh": "精准邀约短会并给具体时段",
+      "tone": "正式 / 向上汇报",
+      "audioKey": "w_3170"
+    },
+    {
+      "id": "se_123",
+      "cat": "邮件推进与商务寒暄",
+      "direct": "I attached the file.",
+      "polite": "Please find attached the commercial comparison matrix along with our recommended award summary.",
+      "zh": "正式汇报邮件附件标准写法",
+      "tone": "正式 / 向上汇报",
+      "audioKey": "w_3171"
+    },
+    {
+      "id": "se_124",
+      "cat": "邮件推进与商务寒暄",
+      "direct": "Please approve this.",
+      "polite": "Could I kindly ask for your sign-off by Friday noon so we can lock in the quarter-end discount?",
+      "zh": "请领导审批时附上明确截止时间与业务收益",
+      "tone": "正式 / 向上汇报",
+      "audioKey": "w_3172"
+    },
+    {
+      "id": "se_125",
+      "cat": "邮件推进与商务寒暄",
+      "direct": "Here is the update.",
+      "polite": "Sharing a quick status snapshot below — overall we're on track, with one minor item flagged for your visibility.",
+      "zh": "向上汇报极佳的“结论前置”邮件开头",
+      "tone": "正式 / 向上汇报",
+      "audioKey": "w_3173"
+    },
+    {
+      "id": "se_126",
+      "cat": "邮件推进与商务寒暄",
+      "direct": "Let me introduce Priya.",
+      "polite": "I'm looping in Priya from IT Architecture, who will lead the technical evaluation from here.",
+      "zh": "邮件拉人进抄送（loop in）标准句式",
+      "tone": "正式 / 向上汇报",
+      "audioKey": "w_3174"
+    },
+    {
+      "id": "se_127",
+      "cat": "邮件推进与商务寒暄",
+      "direct": "Nice to meet you.",
+      "polite": "Lovely to finally put a face to the name — I've heard great things about your work on the APAC rollout.",
+      "zh": "初次视频或线下见面极好用的破冰句",
+      "tone": "商务社交",
+      "audioKey": "w_3175"
+    },
+    {
+      "id": "se_128",
+      "cat": "邮件推进与商务寒暄",
+      "direct": "How was your weekend?",
+      "polite": "Hope you had a chance to recharge over the weekend — did you get up to anything fun?",
+      "zh": "周一例会前 30 秒自然破冰",
+      "tone": "商务社交",
+      "audioKey": "w_3176"
+    },
+    {
+      "id": "se_129",
+      "cat": "邮件推进与商务寒暄",
+      "direct": "Safe travels.",
+      "polite": "Wishing you a smooth flight back to Tokyo — let's catch up once you've settled back in.",
+      "zh": "跨国团队出差道别",
+      "tone": "商务社交",
+      "audioKey": "w_3177"
+    },
+    {
+      "id": "se_130",
+      "cat": "邮件推进与商务寒暄",
+      "direct": "Thanks for staying late.",
+      "polite": "Really appreciate you dialing in late from your side — I'll make sure we keep this crisp.",
+      "zh": "体恤跨时区同事熬夜开会",
+      "tone": "商务社交",
+      "audioKey": "w_3178"
+    },
+    {
+      "id": "se_131",
+      "cat": "邮件推进与商务寒暄",
+      "direct": "I'm out of office.",
+      "polite": "Just a heads-up that I'll be out on leave next Monday and Tuesday, with limited access to email.",
+      "zh": "提前报备休假（heads-up）",
+      "tone": "正式 / 向上汇报",
+      "audioKey": "w_3179"
+    },
+    {
+      "id": "se_132",
+      "cat": "邮件推进与商务寒暄",
+      "direct": "Correct me if I'm wrong.",
+      "polite": "Please keep me honest here, but my understanding is that VAT is recoverable under the local entity.",
+      "zh": "外企高频谦逊核实句（keep me honest）",
+      "tone": "正式 / 向上汇报",
+      "audioKey": "w_3180"
+    },
+    {
+      "id": "se_133",
+      "cat": "邮件推进与商务寒暄",
+      "direct": "Let's keep in touch.",
+      "polite": "Really enjoyed our conversation today — let's stay closely connected as the Bangkok launch ramps up.",
+      "zh": "商务会谈后温暖收尾",
+      "tone": "商务社交",
+      "audioKey": "w_3181"
+    },
+    {
+      "id": "se_134",
+      "cat": "邮件推进与商务寒暄",
+      "direct": "Can we reschedule?",
+      "polite": "Something urgent just came up with Finance — would you mind if we pushed our sync by thirty minutes?",
+      "zh": "礼貌改期会议",
+      "tone": "正式 / 向上汇报",
+      "audioKey": "w_3182"
+    },
+    {
+      "id": "se_135",
+      "cat": "邮件推进与商务寒暄",
+      "direct": "No action needed from you.",
+      "polite": "Sharing purely for your awareness — no action required on your side at this stage.",
+      "zh": "抄送高管时明确“仅知悉，无需操作”（FYI 进阶版）",
+      "tone": "正式 / 向上汇报",
+      "audioKey": "w_3183"
+    },
+    {
+      "id": "se_136",
+      "cat": "邮件推进与商务寒暄",
+      "direct": "Please check the redlines.",
+      "polite": "We've captured our comments in track changes — happy to jump on a quick call if anything looks unclear.",
+      "zh": "发送合同修订稿标准配文",
+      "tone": "委婉 / 供应商沟通",
+      "audioKey": "w_3184"
+    },
+    {
+      "id": "se_137",
+      "cat": "邮件推进与商务寒暄",
+      "direct": "Sorry I missed your call.",
+      "polite": "Apologies I missed your ring earlier — I was tied up in a vendor negotiation. Free anytime after three.",
+      "zh": "回电/回消息标准话术",
+      "tone": "商务社交",
+      "audioKey": "w_3185"
+    },
+    {
+      "id": "se_138",
+      "cat": "邮件推进与商务寒暄",
+      "direct": "Good job.",
+      "polite": "Huge thanks to you and the team for pulling the benchmark together under such a tight turnaround.",
+      "zh": "具体夸奖跨部门同事，建立盟友关系",
+      "tone": "商务社交",
+      "audioKey": "w_3186"
+    },
+    {
+      "id": "se_139",
+      "cat": "邮件推进与商务寒暄",
+      "direct": "I have a quick question.",
+      "polite": "Quick sanity check when you have a minute — does this spend sit under IT OPEX or Regional Admin?",
+      "zh": "轻量级快速核实（sanity check）",
+      "tone": "正式 / 向上汇报",
+      "audioKey": "w_3187"
+    },
+    {
+      "id": "se_140",
+      "cat": "邮件推进与商务寒暄",
+      "direct": "Let's grab coffee.",
+      "polite": "Next time you're in Shanghai, coffee's on me — would love to catch up properly in person.",
+      "zh": "跨国同事来访邀约",
+      "tone": "商务社交",
+      "audioKey": "w_3188"
+    },
+    {
+      "id": "se_141",
+      "cat": "邮件推进与商务寒暄",
+      "direct": "I'm taking over this project.",
+      "polite": "Writing to introduce myself as the new indirect procurement lead taking over this category from this month.",
+      "zh": "新接手品类或供应商时的开场邮件",
+      "tone": "正式 / 向上汇报",
+      "audioKey": "w_3189"
+    },
+    {
+      "id": "se_142",
+      "cat": "邮件推进与商务寒暄",
+      "direct": "Please escalate this.",
+      "polite": "Given the looming go-live date, I'd really appreciate your help expediting this through Legal review.",
+      "zh": "请人加急推进（expedite）而不显催促",
+      "tone": "正式 / 向上汇报",
+      "audioKey": "w_3190"
+    },
+    {
+      "id": "se_143",
+      "cat": "邮件推进与商务寒暄",
+      "direct": "Here's my feedback.",
+      "polite": "Overall this looks very solid — I've left a few minor suggestions inline for your consideration.",
+      "zh": "温和给反馈（for your consideration）",
+      "tone": "正式 / 向上汇报",
+      "audioKey": "w_3191"
+    },
+    {
+      "id": "se_144",
+      "cat": "邮件推进与商务寒暄",
+      "direct": "Thanks for the introduction.",
+      "polite": "Thanks for connecting us, Sarah — moving you to BCC to spare your inbox.",
+      "zh": "收到引荐后把领导移到密送（外企邮件礼仪满分细节）",
+      "tone": "正式 / 向上汇报",
+      "audioKey": "w_3192"
+    },
+    {
+      "id": "se_145",
+      "cat": "邮件推进与商务寒暄",
+      "direct": "Let's celebrate.",
+      "polite": "Great milestone getting the cloud contract signed ahead of schedule — well done everyone!",
+      "zh": "项目封板庆祝邮件",
+      "tone": "商务社交",
+      "audioKey": "w_3193"
+    },
+    {
+      "id": "se_146",
+      "cat": "邮件推进与商务寒暄",
+      "direct": "I'll check and reply.",
+      "polite": "Got it, thanks for flagging — I'll look into this with the vendor and circle back by end of day.",
+      "zh": "收到问题先确认响应时限（circle back by EOD）",
+      "tone": "正式 / 向上汇报",
+      "audioKey": "w_3194"
+    },
+    {
+      "id": "se_147",
+      "cat": "邮件推进与商务寒暄",
+      "direct": "Happy holidays.",
+      "polite": "Wishing you and your family a restful holiday break — looking forward to working together in the new year.",
+      "zh": "跨国节假日得体祝福",
+      "tone": "商务社交",
+      "audioKey": "w_3195"
+    },
+    {
+      "id": "se_148",
+      "cat": "邮件推进与商务寒暄",
+      "direct": "By the way.",
+      "polite": "On a separate note, how is the new office setup in Bangkok coming along?",
+      "zh": "自然切换话题聊近况",
+      "tone": "商务社交",
+      "audioKey": "w_3196"
+    },
+    {
+      "id": "se_149",
+      "cat": "邮件推进与商务寒暄",
+      "direct": "Let's wrap up.",
+      "polite": "Thanks again for your partnership on this — please let me know if anything else is needed from Procurement.",
+      "zh": "专业大方的邮件收尾句",
+      "tone": "正式 / 向上汇报",
+      "audioKey": "w_3197"
+    },
+    {
+      "id": "se_150",
+      "cat": "邮件推进与商务寒暄",
+      "direct": "I appreciate your help.",
+      "polite": "Thanks in advance for your support — this really helps keep our Q1 budget on track.",
+      "zh": "结尾致谢并点明价值",
+      "tone": "正式 / 向上汇报",
+      "audioKey": "w_3198"
+    }
+  ],
+  "ops_terms": [
+    {
+      "id": "op_001",
+      "cat": "需求与品类战略",
+      "en": "category management",
+      "ipa": "/ˈkætəɡəri ˈmænɪdʒmənt/",
+      "zh": "品类管理（将相似支出归类并制定中长期采购策略）",
+      "exampleEn": "We rolled out formal category management across IT, marketing, and corporate travel.",
+      "exampleZh": "我们在 IT、市场和差旅板块全面推行了正式的品类管理。",
+      "audioKey": "w_3199"
+    },
+    {
+      "id": "op_002",
+      "cat": "需求与品类战略",
+      "en": "spend analysis",
+      "ipa": "/spend əˈnæləsɪs/",
+      "zh": "支出分析（按品类、供应商、实体拆解历史采购花销）",
+      "exampleEn": "Our annual spend analysis revealed forty percent of software licenses were underutilized.",
+      "exampleZh": "年度支出分析显示，40% 的软件许可处于未充分利用状态。",
+      "audioKey": "w_3200"
+    },
+    {
+      "id": "op_003",
+      "cat": "需求与品类战略",
+      "en": "tail spend",
+      "ipa": "/teɪl spend/",
+      "zh": "长尾支出（占金额 20% 却占供应商数量 80% 的零散采购）",
+      "exampleEn": "Consolidating tail spend through a punch-out catalog cut our PO processing cost in half.",
+      "exampleZh": "通过目录采购整合长尾支出，我们的订单处理成本直接砍半。",
+      "audioKey": "w_3201"
+    },
+    {
+      "id": "op_004",
+      "cat": "需求与品类战略",
+      "en": "maverick spend",
+      "ipa": "/ˈmævərɪk spend/",
+      "zh": "违规/无序采购（业务部门绕过采购流程与签约供应商私自下单）",
+      "exampleEn": "Maverick spend dropped below five percent once Finance enforced a strict no-PO-no-pay rule.",
+      "exampleZh": "财务严格执行无订单不付款后，违规绕采比例降到了 5% 以下。",
+      "audioKey": "w_3202"
+    },
+    {
+      "id": "op_005",
+      "cat": "需求与品类战略",
+      "en": "make or buy",
+      "ipa": "/meɪk ɔːr baɪ/",
+      "zh": "自建或外购决策（评估内部自研与外部采购的综合成本与风险）",
+      "exampleEn": "Before issuing the RFP, IT and Procurement ran a make-or-buy analysis on the data pipeline.",
+      "exampleZh": "在发 RFP 之前，IT 和采购团队先对数据管道做了自建外购评估。",
+      "audioKey": "w_3203"
+    },
+    {
+      "id": "op_006",
+      "cat": "需求与品类战略",
+      "en": "budget owner",
+      "ipa": "/ˈbʌdʒɪt ˈoʊnər/",
+      "zh": "预算责任人（对某项支出拥有预算审批权的业务负责人）",
+      "exampleEn": "Every requisition above ten thousand dollars requires sign-off from the designated budget owner.",
+      "exampleZh": "每一笔超过一万美元的请购单都必须经指定预算责任人签批。",
+      "audioKey": "w_3204"
+    },
+    {
+      "id": "op_007",
+      "cat": "需求与品类战略",
+      "en": "total landed cost",
+      "ipa": "/ˈtoʊtl ˈlændɪd kɒst/",
+      "zh": "总落地成本（含货价、运费、关税、汇率、部署与隐性税费）",
+      "exampleEn": "The offshore quote looked cheaper upfront, but its total landed cost was actually twelve percent higher.",
+      "exampleZh": "海外报价看着便宜，但算上总落地成本其实高了 12%。",
+      "audioKey": "w_3205"
+    },
+    {
+      "id": "op_008",
+      "cat": "需求与品类战略",
+      "en": "should-cost model",
+      "ipa": "/ʃʊd kɒst ˈmɒdl/",
+      "zh": "应有成本模型（自下而上拆解供应商人工、算力与合理毛利）",
+      "exampleEn": "Our should-cost model showed the agency's blended day rate carried a forty-five percent margin.",
+      "exampleZh": "我们的应有成本模型测算出这家代理商的综合人天费率含 45% 毛利。",
+      "audioKey": "w_3206"
+    },
+    {
+      "id": "op_009",
+      "cat": "需求与品类战略",
+      "en": "demand management",
+      "ipa": "/dɪˈmɑːnd ˈmænɪdʒmənt/",
+      "zh": "需求管理（通过规格标准化与用量管控从源头降本）",
+      "exampleEn": "Demand management saved more than price negotiation by trimming redundant enterprise SaaS tiers.",
+      "exampleZh": "通过削减冗余企业级 SaaS 套餐，需求管理带来的降本超过了单纯砍价。",
+      "audioKey": "w_3207"
+    },
+    {
+      "id": "op_010",
+      "cat": "需求与品类战略",
+      "en": "cost avoidance",
+      "ipa": "/kɒst əˈvɔɪdəns/",
+      "zh": "成本规避（拦住涨价或取消非必要支出，未直接减少既有基线）",
+      "exampleEn": "Negotiating the renewal uplift down from twelve percent to three percent counts as cost avoidance.",
+      "exampleZh": "把续约涨幅从 12% 谈到 3%，在财务口径上计为成本规避。",
+      "audioKey": "w_3208"
+    },
+    {
+      "id": "op_011",
+      "cat": "需求与品类战略",
+      "en": "hard savings",
+      "ipa": "/hɑːrd ˈseɪvɪŋz/",
+      "zh": "硬降本（可直接体现在损益表 P&L 上的真实预算缩减）",
+      "exampleEn": "The CFO tracks hard savings separately from cost avoidance in our quarterly KPI review.",
+      "exampleZh": "CFO 在季度 KPI 复盘中会将硬降本与成本规避分开核算。",
+      "audioKey": "w_3209"
+    },
+    {
+      "id": "op_012",
+      "cat": "需求与品类战略",
+      "en": "spend under management",
+      "ipa": "/spend ˈʌndər ˈmænɪdʒmənt/",
+      "zh": "受控支出占比（纳入采购专业管理体系的总花销比例）",
+      "exampleEn": "We aim to lift indirect spend under management from sixty-two percent to eighty-five percent this year.",
+      "exampleZh": "我们今年的目标是将间接采购受控支出占比从 62% 提升到 85%。",
+      "audioKey": "w_3210"
+    },
+    {
+      "id": "op_013",
+      "cat": "需求与品类战略",
+      "en": "category strategy",
+      "ipa": "/ˈkætəɡəri ˈstrætədʒi/",
+      "zh": "品类策略（围绕某品类 1–3 年的寻源、整合与降本路线图）",
+      "exampleEn": "Our cloud category strategy balances multi-cloud leverage with committed-use discounts.",
+      "exampleZh": "我们的云品类策略在多云制衡与预留实例折扣之间取得了平衡。",
+      "audioKey": "w_3211"
+    },
+    {
+      "id": "op_014",
+      "cat": "需求与品类战略",
+      "en": "Kraljic matrix",
+      "ipa": "/ˈkrɑːljɪk ˈmeɪtrɪks/",
+      "zh": "卡拉杰克矩阵（按供应风险与采购影响将品类分为四象限）",
+      "exampleEn": "Using the Kraljic matrix, core cloud GPU sits in Strategic while office supplies sit in Routine.",
+      "exampleZh": "按卡拉杰克矩阵，核心云算力属于战略品类，而办公用品属于日常品类。",
+      "audioKey": "w_3212"
+    },
+    {
+      "id": "op_015",
+      "cat": "需求与品类战略",
+      "en": "vendor consolidation",
+      "ipa": "/ˈvendər kənˌsɒlɪˈdeɪʃn/",
+      "zh": "供应商整合（缩减重复供应商数量以换取规模折扣与管理效率）",
+      "exampleEn": "Vendor consolidation reduced our regional staffing agencies from fourteen down to three core partners.",
+      "exampleZh": "供应商整合把我们的区域外包人力机构从 14 家精简到了 3 家核心伙伴。",
+      "audioKey": "w_3213"
+    },
+    {
+      "id": "op_016",
+      "cat": "寻源与招标",
+      "en": "evaluation criteria",
+      "ipa": "/ɪˌvæljuˈeɪʃn kraɪˈtɪəriə/",
+      "zh": "评标标准（发标前锁定的技术、商务、合规评分项）",
+      "exampleEn": "We locked the evaluation criteria with IT and Legal before releasing the RFP to the market.",
+      "exampleZh": "我们在向市场发 RFP 之前，先与 IT 和法务锁定了评标标准。",
+      "audioKey": "w_3214"
+    },
+    {
+      "id": "op_017",
+      "cat": "寻源与招标",
+      "en": "weighted scoring",
+      "ipa": "/ˈweɪtɪd ˈskɔːrɪŋ/",
+      "zh": "加权评分模型（按技术/商务权重计算客观综合得分）",
+      "exampleEn": "Under our weighted scoring model, commercial TCO carries forty percent and security carries thirty percent.",
+      "exampleZh": "在加权评分模型下，商务总成本占 40%，信息安全占 30%。",
+      "audioKey": "w_3215"
+    },
+    {
+      "id": "op_018",
+      "cat": "寻源与招标",
+      "en": "preferred supplier",
+      "ipa": "/prɪˈfɜːrd səˈplaɪər/",
+      "zh": "优选供应商（经评估并签有框架协议的优先合作方）",
+      "exampleEn": "Business teams can issue call-off orders directly to any preferred supplier on the portal.",
+      "exampleZh": "业务部门可以在系统里直接向任意优选供应商下框架订单。",
+      "audioKey": "w_3216"
+    },
+    {
+      "id": "op_019",
+      "cat": "寻源与招标",
+      "en": "approved vendor list",
+      "ipa": "/əˈpruːvd ˈvendər lɪst/",
+      "zh": "合格供应商名录（AVL，通过资审与合规准入的供应商池）",
+      "exampleEn": "No PO can be raised until the agency passes due diligence and joins the approved vendor list.",
+      "exampleZh": "在该机构通过尽调并进入合格供应商名录前，不得开具采购订单。",
+      "audioKey": "w_3217"
+    },
+    {
+      "id": "op_020",
+      "cat": "寻源与招标",
+      "en": "best and final offer",
+      "ipa": "/best ænd ˈfaɪnl ˈɒfər/",
+      "zh": "最终报价（BAFO，定标前最后一次压价轮次）",
+      "exampleEn": "Both shortlisted vendors submitted their best and final offer before the Friday cutoff.",
+      "exampleZh": "两家入围供应商均在周五截止时间前提交了最终报价。",
+      "audioKey": "w_3218"
+    },
+    {
+      "id": "op_021",
+      "cat": "寻源与招标",
+      "en": "single-source justification",
+      "ipa": "/ˈsɪŋɡl sɔːrs ˌdʒʌstɪfɪˈkeɪʃn/",
+      "zh": "单一来源说明（申请免招标直接委托时提交的合规审批文件）",
+      "exampleEn": "Any direct award above fifty thousand dollars requires a written single-source justification approved by the CFO.",
+      "exampleZh": "任何超过五万美元的直接委托都需提交 CFO 审批的书面单一来源说明。",
+      "audioKey": "w_3219"
+    },
+    {
+      "id": "op_022",
+      "cat": "寻源与招标",
+      "en": "reverse auction",
+      "ipa": "/rɪˈvɜːrs ˈɔːkʃn/",
+      "zh": "反向竞价（供应商在透明规则下多轮向下竞标报低价）",
+      "exampleEn": "Running an online reverse auction on standardized laptops drove an extra nine percent savings.",
+      "exampleZh": "对标准化笔记本电脑开展线上反向竞价，额外压出了 9% 的降本。",
+      "audioKey": "w_3220"
+    },
+    {
+      "id": "op_023",
+      "cat": "寻源与招标",
+      "en": "bid leveling",
+      "ipa": "/bɪd ˈlevəlɪŋ/",
+      "zh": "报价拉齐（剔除漏项与口径差异，让各家报价完全可比）",
+      "exampleEn": "After bid leveling, Vendor B's seemingly low quote turned out to be the most expensive.",
+      "exampleZh": "做完报价拉齐后，B 供应商看似最低的报价实际上最贵。",
+      "audioKey": "w_3221"
+    },
+    {
+      "id": "op_024",
+      "cat": "寻源与招标",
+      "en": "commercial normalization",
+      "ipa": "/kəˈmɜːrʃl ˌnɔːrməlaɪˈzeɪʃn/",
+      "zh": "商务拉齐（统一币种、税率、账期与质保期以便横向比价）",
+      "exampleEn": "Commercial normalization ensures we compare quotes on an apples-to-apples net-of-VAT basis.",
+      "exampleZh": "商务拉齐确保我们在不含增值税的同一口径下横向比价。",
+      "audioKey": "w_3222"
+    },
+    {
+      "id": "op_025",
+      "cat": "寻源与招标",
+      "en": "request for information",
+      "ipa": "/rɪˈkwest fɔːr ˌɪnfərˈmeɪʃn/",
+      "zh": "信息征询书（RFI，正式招标前摸底市场能力与方案）",
+      "exampleEn": "We issued a quick request for information to map out qualified local collection agencies in Thailand.",
+      "exampleZh": "我们先发了一份信息征询书，用来摸底泰国本地合规催收机构的能力。",
+      "audioKey": "w_3223"
+    },
+    {
+      "id": "op_026",
+      "cat": "寻源与招标",
+      "en": "shortlist",
+      "ipa": "/ˈʃɔːrtlɪst/",
+      "zh": "入围短名单（初筛后进入深度演示与谈判的 2–3 家候选方）",
+      "exampleEn": "From nine initial responses, we narrowed the shortlist down to three finalists for live demos.",
+      "exampleZh": "从最初的 9 份应标中，我们筛选出 3 家入围短名单进入现场演示。",
+      "audioKey": "w_3224"
+    },
+    {
+      "id": "op_027",
+      "cat": "寻源与招标",
+      "en": "anchor price",
+      "ipa": "/ˈæŋkər praɪs/",
+      "zh": "锚定价（谈判中先发制人定下心理基准线的目标价格）",
+      "exampleEn": "Opening with a data-backed anchor price kept the entire negotiation inside our target corridor.",
+      "exampleZh": "用有数据支撑的锚定价开场，把整场谈判稳稳控在了我们的目标区间内。",
+      "audioKey": "w_3225"
+    },
+    {
+      "id": "op_028",
+      "cat": "寻源与招标",
+      "en": "walk-away point",
+      "ipa": "/wɔːk əˈweɪ pɔɪnt/",
+      "zh": "谈判底线/离场点（超过该条件即果断放弃转向备选方案）",
+      "exampleEn": "We agreed internally on a strict walk-away point before entering the final pricing session.",
+      "exampleZh": "在进入最终报价谈判前，我们内部先锁定了严格的离场底线。",
+      "audioKey": "w_3226"
+    },
+    {
+      "id": "op_029",
+      "cat": "供应商运营与 P2P",
+      "en": "procure-to-pay",
+      "ipa": "/prəˈkjʊər tuː peɪ/",
+      "zh": "从采购到付款全流程（P2P，涵盖请购、下单、收货到对账付款）",
+      "exampleEn": "Automating our procure-to-pay workflow cut invoice cycle time from twenty-one days to six.",
+      "exampleZh": "自动化 P2P 流程把发票处理周期从 21 天压缩到了 6 天。",
+      "audioKey": "w_3227"
+    },
+    {
+      "id": "op_030",
+      "cat": "供应商运营与 P2P",
+      "en": "blanket purchase order",
+      "ipa": "/ˈblæŋkɪt ˈpɜːrtʃəs ˈɔːrdər/",
+      "zh": "一揽子/框架采购订单（设定年度总额与单价，按需分批核销）",
+      "exampleEn": "We issued an annual blanket purchase order for recurring cloud usage to eliminate monthly PO paperwork.",
+      "exampleZh": "我们为按月发生的云服务开具了年度框架订单，省去了每月重复下单。",
+      "audioKey": "w_3228"
+    },
+    {
+      "id": "op_031",
+      "cat": "供应商运营与 P2P",
+      "en": "catalog buying",
+      "ipa": "/ˈkætəlɒɡ ˈbaɪɪŋ/",
+      "zh": "目录化采购（员工在预谈好价格的内部商城自助下单）",
+      "exampleEn": "Shifting IT accessories to catalog buying gave employees faster delivery and locked in negotiated rates.",
+      "exampleZh": "把 IT 配件迁入目录采购后，员工拿货更快且价格全程受控。",
+      "audioKey": "w_3229"
+    },
+    {
+      "id": "op_032",
+      "cat": "供应商运营与 P2P",
+      "en": "three-way match",
+      "ipa": "/θriː weɪ mætʃ/",
+      "zh": "三单匹配（采购订单 PO、收货单 GR 与发票三方核对一致才付款）",
+      "exampleEn": "AP blocks payment automatically whenever an invoice fails the three-way match check.",
+      "exampleZh": "只要发票未通过三单匹配校验，应付账款系统就会自动拦截付款。",
+      "audioKey": "w_3230"
+    },
+    {
+      "id": "op_033",
+      "cat": "供应商运营与 P2P",
+      "en": "goods receipt",
+      "ipa": "/ɡʊdz rɪˈsiːt/",
+      "zh": "收货/服务验收单（GR，业务方确认交付完成的系统凭证）",
+      "exampleEn": "Please remind the project manager to post the goods receipt so we don't miss the Net 45 due date.",
+      "exampleZh": "请提醒项目经理及时提交验收单，以免耽误 45 天账期付款。",
+      "audioKey": "w_3231"
+    },
+    {
+      "id": "op_034",
+      "cat": "供应商运营与 P2P",
+      "en": "supplier performance review",
+      "ipa": "/səˈplaɪər pərˈfɔːrməns rɪˈvjuː/",
+      "zh": "供应商绩效评估（按交付、质量、响应与成本定期打分）",
+      "exampleEn": "Every Tier-1 vendor undergoes a formal supplier performance review tied to renewal eligibility.",
+      "exampleZh": "所有一级供应商都必须接受正式绩效评估，结果直接挂钩续约资格。",
+      "audioKey": "w_3232"
+    },
+    {
+      "id": "op_035",
+      "cat": "供应商运营与 P2P",
+      "en": "quarterly business review",
+      "ipa": "/ˈkwɔːrtərli ˈbɪznəs rɪˈvjuː/",
+      "zh": "季度业务复盘会（QBR，与核心供应商对齐 KPI 与路线图）",
+      "exampleEn": "We use the quarterly business review to track SLA breaches and review upcoming volume forecasts.",
+      "exampleZh": "我们通过季度业务复盘会追踪 SLA 违约情况并同步下一季度用量预测。",
+      "audioKey": "w_3233"
+    },
+    {
+      "id": "op_036",
+      "cat": "供应商运营与 P2P",
+      "en": "corrective action plan",
+      "ipa": "/kəˈrektɪv ˈækʃn plæn/",
+      "zh": "整改行动计划（CAP，供应商出现严重交付/质量事故后的限期整改）",
+      "exampleEn": "After two consecutive outages, we placed the vendor on a thirty-day corrective action plan.",
+      "exampleZh": "连续两次宕机事故后，我们要求该供应商执行为期 30 天的整改行动计划。",
+      "audioKey": "w_3234"
+    },
+    {
+      "id": "op_037",
+      "cat": "供应商运营与 P2P",
+      "en": "business continuity plan",
+      "ipa": "/ˈbɪznəs ˌkɒntɪˈnjuːəti plæn/",
+      "zh": "业务连续性计划（BCP，突发中断时的灾备与应急交付预案）",
+      "exampleEn": "Before awarding the call-center contract, we audited the vendor's business continuity plan.",
+      "exampleZh": "在授予客服外包合同前，我们先审计了供应商的业务连续性计划。",
+      "audioKey": "w_3235"
+    },
+    {
+      "id": "op_038",
+      "cat": "供应商运营与 P2P",
+      "en": "vendor onboarding",
+      "ipa": "/ˈvendər ˈɒnbɔːrdɪŋ/",
+      "zh": "供应商准入建档（收集资质、银行账户、税务与反腐声明）",
+      "exampleEn": "Streamlining vendor onboarding cut setup time in the ERP from three weeks to five business days.",
+      "exampleZh": "优化供应商准入流程后，ERP 建档时间从三周缩短到了 5 个工作日。",
+      "audioKey": "w_3236"
+    },
+    {
+      "id": "op_039",
+      "cat": "供应商运营与 P2P",
+      "en": "vendor offboarding",
+      "ipa": "/ˈvendər ˈɒfbɔːrdɪŋ/",
+      "zh": "供应商退出下线（权限回收、数据销毁与尾款结清）",
+      "exampleEn": "Our vendor offboarding checklist mandates written confirmation of customer data deletion.",
+      "exampleZh": "我们的供应商退出清单强制要求对方出具客户数据销毁的书面确认。",
+      "audioKey": "w_3237"
+    },
+    {
+      "id": "op_040",
+      "cat": "供应商运营与 P2P",
+      "en": "service credit",
+      "ipa": "/ˈsɜːrvɪs ˈkredɪt/",
+      "zh": "服务抵扣金（供应商未达 SLA 时按比例抵扣下期服务费）",
+      "exampleEn": "If monthly uptime dips below ninety-nine point nine percent, a ten percent service credit applies automatically.",
+      "exampleZh": "如果月度可用率低于 99.9%，将自动触发 10% 的服务抵扣金。",
+      "audioKey": "w_3238"
+    },
+    {
+      "id": "op_041",
+      "cat": "供应商运营与 P2P",
+      "en": "root cause analysis",
+      "ipa": "/ruːt kɔːz əˈnæləsɪs/",
+      "zh": "根因分析报告（RCA，故障或延误后提交的底层排查与预防措施）",
+      "exampleEn": "We expect a formal root cause analysis within forty-eight hours of any severity-one incident.",
+      "exampleZh": "任何一级故障发生后 48 小时内，供应商必须提交正式根因分析报告。",
+      "audioKey": "w_3239"
+    },
+    {
+      "id": "op_042",
+      "cat": "供应商运营与 P2P",
+      "en": "accounts payable",
+      "ipa": "/əˈkaʊnts ˈpeɪəbl/",
+      "zh": "应付账款部门（AP，负责审核供应商发票并执行对外付款）",
+      "exampleEn": "Make sure the PO number is printed clearly on the invoice, or accounts payable will reject it.",
+      "exampleZh": "务必把 PO 编号清晰印在发票上，否则应付账款团队会直接退票。",
+      "audioKey": "w_3240"
+    },
+    {
+      "id": "op_043",
+      "cat": "合同红线与跨境风控",
+      "en": "redline",
+      "ipa": "/ˈredlaɪn/",
+      "zh": "合同修订/标红批注（法务与采购在草稿上逐条博弈修改）",
+      "exampleEn": "We sent our contract redline back to the vendor with revised indemnity and termination terms.",
+      "exampleZh": "我们把修改了赔偿与解约条款的合同标红稿发回给了供应商。",
+      "audioKey": "w_3241"
+    },
+    {
+      "id": "op_044",
+      "cat": "合同红线与跨境风控",
+      "en": "limitation of liability",
+      "ipa": "/ˌlɪmɪˈteɪʃn əv ˌlaɪəˈbɪləti/",
+      "zh": "责任上限条款（约定违约赔偿的最高封顶金额）",
+      "exampleEn": "We negotiated the limitation of liability up from three months to twelve months of annual fees.",
+      "exampleZh": "我们把责任上限从三个月服务费谈高到了十二个月年度费用。",
+      "audioKey": "w_3242"
+    },
+    {
+      "id": "op_045",
+      "cat": "合同红线与跨境风控",
+      "en": "liquidated damages",
+      "ipa": "/ˈlɪkwɪdeɪtɪd ˈdæmɪdʒɪz/",
+      "zh": "预定违约金（按延误天数或违约指标预先约定的固定赔付）",
+      "exampleEn": "The implementation contract includes liquidated damages of zero point five percent per week of delay.",
+      "exampleZh": "实施合同约定了每延误一周按 0.5% 计提的预定违约金。",
+      "audioKey": "w_3243"
+    },
+    {
+      "id": "op_046",
+      "cat": "合同红线与跨境风控",
+      "en": "notice period",
+      "ipa": "/ˈnoʊtɪs ˈpɪəriəd/",
+      "zh": "提前通知期（解约或不续约前必须书面通知对方的提前天数）",
+      "exampleEn": "Watch the sixty-day notice period so we don't accidentally roll into another full year.",
+      "exampleZh": "盯紧 60 天提前通知期，避免不小心自动滚入下一年合约。",
+      "audioKey": "w_3244"
+    },
+    {
+      "id": "op_047",
+      "cat": "合同红线与跨境风控",
+      "en": "auto-renewal clause",
+      "ipa": "/ˈɔːtoʊ rɪˈnjuːəl klɔːz/",
+      "zh": "自动续约条款（未在截止日前书面反对即自动延续合同）",
+      "exampleEn": "Our policy is to strike out any auto-renewal clause and replace it with mutual written consent.",
+      "exampleZh": "我们的原则是划掉所有自动续约条款，改为双方书面确认后续签。",
+      "audioKey": "w_3245"
+    },
+    {
+      "id": "op_048",
+      "cat": "合同红线与跨境风控",
+      "en": "termination for convenience",
+      "ipa": "/ˌtɜːrmɪˈneɪʃn fɔːr kənˈviːniəns/",
+      "zh": "无过错便利解约权（买方提前通知即可无理由终止合同）",
+      "exampleEn": "We secured termination for convenience with thirty days' notice and a pro-rata refund of prepaid fees.",
+      "exampleZh": "我们拿下了提前 30 天通知的便利解约权，且预付款按剩余天数退还。",
+      "audioKey": "w_3246"
+    },
+    {
+      "id": "op_049",
+      "cat": "合同红线与跨境风控",
+      "en": "force majeure",
+      "ipa": "/fɔːrs mæˈʒɜːr/",
+      "zh": "不可抗力条款（自然灾害、战争等无法控制事件的免责界定）",
+      "exampleEn": "Legal tightened the force majeure clause so routine sub-vendor delays cannot be excused.",
+      "exampleZh": "法务收紧了不可抗力条款，防止对方把常规二级分包商延误当免责借口。",
+      "audioKey": "w_3247"
+    },
+    {
+      "id": "op_050",
+      "cat": "合同红线与跨境风控",
+      "en": "data processing addendum",
+      "ipa": "/ˈdeɪtə ˈprɒsesɪŋ əˈdendəm/",
+      "zh": "数据处理协议（DPA，约束跨境数据合规与 GDPR/隐私保护）",
+      "exampleEn": "Any SaaS vendor handling customer data must execute our standard data processing addendum.",
+      "exampleZh": "凡处理客户数据的 SaaS 供应商，均须签署我们的标准数据处理协议。",
+      "audioKey": "w_3248"
+    },
+    {
+      "id": "op_051",
+      "cat": "合同红线与跨境风控",
+      "en": "intellectual property ownership",
+      "ipa": "/ˌɪntəˈlektʃuəl ˈprɒpərti ˈoʊnərʃɪp/",
+      "zh": "知识产权归属（明确定制开发成果的版权与专利归买方所有）",
+      "exampleEn": "For custom AI workflows, intellectual property ownership of all deliverables must rest with our company.",
+      "exampleZh": "定制开发的 AI 工作流，全部交付成果的知识产权必须归我司所有。",
+      "audioKey": "w_3249"
+    },
+    {
+      "id": "op_052",
+      "cat": "合同红线与跨境风控",
+      "en": "consequential damages",
+      "ipa": "/ˌkɒnsɪˈkwenʃl ˈdæmɪdʒɪz/",
+      "zh": "间接/后果性损失（如利润损失、商誉受损，通常需明确豁免边界）",
+      "exampleEn": "Both parties waived consequential damages, except in cases of data breach or confidentiality violations.",
+      "exampleZh": "双方互免间接损失赔偿，但数据泄露与违反保密义务的情形除外。",
+      "audioKey": "w_3250"
+    },
+    {
+      "id": "op_053",
+      "cat": "合同红线与跨境风控",
+      "en": "audit rights",
+      "ipa": "/ˈɔːdɪt raɪts/",
+      "zh": "审计权（买方核查供应商计费准确性与合规执行情况的权利）",
+      "exampleEn": "We preserved annual audit rights to verify pass-through cloud costs and subcontractor compliance.",
+      "exampleZh": "我们保留了年度审计权，用于核查云转售成本及分包商合规情况。",
+      "audioKey": "w_3251"
+    },
+    {
+      "id": "op_054",
+      "cat": "合同红线与跨境风控",
+      "en": "incoterms",
+      "ipa": "/ˈɪnkoʊtɜːrmz/",
+      "zh": "国际贸易术语（如 DDP/FOB/CIF，界定跨境硬件运费与清关风险）",
+      "exampleEn": "For cross-border hardware shipped to Bangkok, we always specify DDP incoterms so the vendor handles customs.",
+      "exampleZh": "发往曼谷的跨境硬件，我们一律要求 DDP 术语，由供应商负责清关完税。",
+      "audioKey": "w_3252"
+    },
+    {
+      "id": "op_055",
+      "cat": "合同红线与跨境风控",
+      "en": "key personnel clause",
+      "ipa": "/kiː ˌpɜːrsəˈnel klɔːz/",
+      "zh": "关键人员锁定条款（禁止供应商未经同意擅自替换核心实施顾问）",
+      "exampleEn": "Adding a key personnel clause ensures the senior architect who pitched us actually delivers the project.",
+      "exampleZh": "加上关键人员锁定条款，能确保讲标时的资深架构师真正进场交付。",
+      "audioKey": "w_3253"
+    }
+  ]
+}
