@@ -34,8 +34,10 @@ self.addEventListener("fetch", e => {
       .catch(() => caches.match(req, { ignoreSearch: true }).then(r => r || caches.match("./m/index.html"))));
     return;
   }
-  e.respondWith(caches.match(req, { ignoreSearch: true }).then(hit => hit || fetch(req).then(r => {
+  // Exact match first, so a new ?v=hash after a release is fetched fresh instead of served from the old copy.
+  // Only when offline does it fall back to any cached copy of the same file.
+  e.respondWith(caches.match(req).then(hit => hit || fetch(req).then(r => {
     if (r.ok) { const copy = r.clone(); caches.open(CACHE).then(c => c.put(req, copy)); }
     return r;
-  })));
+  }).catch(() => caches.match(req, { ignoreSearch: true }))));
 });
