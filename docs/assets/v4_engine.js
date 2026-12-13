@@ -170,23 +170,85 @@ window.v3RenderAudioStatus = function() {
   }
 };
 
-/* Override speakWord to play Real Gemini Human MP3 first! */
+/* v4.3.1 Full 692-Line Sentence Index for Mindmap / Review CheatBox / Anywhere */
+let V4_SENTENCE_INDEX = null;
+function v4NormSentence(s) {
+  return String(s || "")
+    .toLowerCase()
+    .replace(/[\u2018\u2019]/g, "'")
+    .replace(/[\u2013\u2014]/g, " ")
+    .replace(/[^a-z0-9'\s]/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+function v4EnsureSentenceIndex() {
+  if (V4_SENTENCE_INDEX) return V4_SENTENCE_INDEX;
+  V4_SENTENCE_INDEX = new Map();
+  if (typeof BUILTIN_SCRIPTS !== "undefined") {
+    for (const [epId, ep] of Object.entries(BUILTIN_SCRIPTS)) {
+      const dlg = ep && ep.dialogue ? ep.dialogue : [];
+      for (let i = 0; i < dlg.length; i++) {
+        const line = dlg[i];
+        const k = v4NormSentence(line.en);
+        if (k && !V4_SENTENCE_INDEX.has(k)) {
+          V4_SENTENCE_INDEX.set(k, { epId, line });
+        }
+      }
+    }
+  }
+  return V4_SENTENCE_INDEX;
+}
+function v4FindDialogueClip(text) {
+  const idx = v4EnsureSentenceIndex();
+  const k = v4NormSentence(text);
+  if (!k) return null;
+  if (idx.has(k)) return idx.get(k);
+  if (k.length >= 24) {
+    for (const [sk, val] of idx.entries()) {
+      if (sk.includes(k) || k.includes(sk)) return val;
+    }
+  }
+  return null;
+}
+
+window.v4PlayPlaceAudio = function(idx) {
+  if (typeof v3Place === "undefined" || !v3Place.items || !v3Place.items[idx]) return;
+  const it = v3Place.items[idx];
+  if (!it.audio) return;
+  const prevEp = state.epId;
+  state.epId = it.ep;
+  v3SpeakLine(it.audio, false, null);
+  state.epId = prevEp;
+};
+
+/* Override speakWord to play Real Gemini Human MP3 first (692 dialogue lines + 3,048 words/chunks)! */
 window.speakWord = function(word) {
   pausePlayback();
-  const nk = v4NormWordKey(word);
-  const wId = V4_WORD_INDEX[nk];
-  let url = wId ? v3Audio.urls[wId] : null;
-  if (!url && wId) {
-    const base = localStorage.getItem(K_AUDIO_BASE);
-    if (base) {
-      url = `${base.replace(/\/$/, "")}/words/${wId}.mp3`;
-    } else {
-      const onlineRoot = v4OnlineAudioRoot();
-      if (onlineRoot) url = `${onlineRoot}/words/${wId}.mp3`;
+  let url = null;
+  // 1. Check 692 full dialogue sentences first (Mindmap, Review CheatBox, etc.)
+  const hit = v4FindDialogueClip(word);
+  if (hit && typeof v3ClipUrl === "function") {
+    url = v3ClipUrl(hit.epId, hit.line, false);
+  }
+  // 2. Check 3,048 deduplicated words & collocations
+  if (!url) {
+    const nk = v4NormWordKey(word);
+    const nkStrip = v4NormSentence(word);
+    const wId = V4_WORD_INDEX[nk] || V4_WORD_INDEX[nkStrip];
+    url = wId ? v3Audio.urls[wId] : null;
+    if (!url && wId) {
+      const base = localStorage.getItem(K_AUDIO_BASE);
+      if (base) {
+        url = `${base.replace(/\/+$/, "")}/words/${wId}.mp3`;
+      } else {
+        const onlineRoot = v4OnlineAudioRoot();
+        if (onlineRoot) url = `${onlineRoot}/words/${wId}.mp3`;
+      }
     }
   }
   if (url) {
     try {
+      if ("speechSynthesis" in window) window.speechSynthesis.cancel();
       v4WordAudioEl.pause();
       v4WordAudioEl.src = url;
       v4WordAudioEl.playbackRate = 1.0;
@@ -328,9 +390,23 @@ window.v3RpSpeak = async function(text) {
     if (btn) btn.textContent = open ? "收起剧场" : "展开剧场";
   }
 
+  const PARENT_TAB = {
+    script: "live",
+    review: "live",
+    mindmap: "srs",
+    cast: "episodes",
+    shadowing: "speaking"
+  };
+
   function syncHeader(tab) {
     const h1 = document.getElementById("deskPageTitle");
     if (h1 && TAB_TITLES[tab]) h1.textContent = TAB_TITLES[tab];
+    document.querySelectorAll(".desk-sidebar .tab-btn").forEach(b => b.classList.remove("parent-active"));
+    const pTab = PARENT_TAB[tab];
+    if (pTab) {
+      const pb = document.querySelector(`.desk-sidebar .tab-btn[data-tab="${pTab}"]`);
+      if (pb) pb.classList.add("parent-active");
+    }
     const epPill = document.getElementById("deskEpPill");
     if (epPill && typeof state !== "undefined" && state.epId) epPill.textContent = "当前 " + state.epId;
     if (!document.body.classList.contains("ios")) {

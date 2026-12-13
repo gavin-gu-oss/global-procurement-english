@@ -524,7 +524,7 @@ function renderMindMapView() {
   document.getElementById("mmContainer").innerHTML = `
     <div class="mm-root-banner">
       <div style="font-size:16px;font-weight:800;color:var(--gold);">${active.name}</div>
-      <div class="txt-muted" style="margin-top:4px;">${active.subtitle}（点击金色术语或右侧「朗读」直接发音，点「跳至 EP」直达对应实战剧情）</div>
+      <div class="txt-muted" style="margin-top:4px;">${active.subtitle}（点击蓝色术语或右侧「朗读」直接听真人发音，点「跳至 EP」直达对应实战剧情）</div>
     </div>
     <div class="mm-tree">${branchesHtml}</div>
   `;
@@ -1825,7 +1825,7 @@ function v3RenderPlacement() {
   const it = v3Place.items[v3Place.idx];
   host.innerHTML = `<div class="v3-card"><div class="srs-card-meta"><span>${it.type}</span><span>${v3Place.idx + 1} / ${v3Place.items.length}</span></div>
     <div class="v3-q">${V3.esc(it.q)}</div>
-    ${it.audio ? `<div class="v3-row"><button class="btn primary" onclick="v3SpeakLine(v3Place.items[${v3Place.idx}].audio,false,null)">播放（可重复听）</button></div>` : ""}
+    ${it.audio ? `<div class="v3-row"><button class="btn primary" onclick="v4PlayPlaceAudio(${v3Place.idx})">播放（可重复听）</button></div>` : ""}
     <div class="dict-options">${it.opts.map((o, i) => `<button class="dict-opt" onclick="v3PlaceAnswer(${i})">${String.fromCharCode(65 + i)}. ${V3.esc(o)}</button>`).join("")}</div></div>`;
   if (it.audio) setTimeout(() => { if (!v3Place.running || v3Place.items[v3Place.idx] !== it) return; const ep = state.epId; state.epId = it.ep; v3SpeakLine(it.audio, false, null); state.epId = ep; }, 300);
 }

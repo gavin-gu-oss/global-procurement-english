@@ -514,7 +514,7 @@ body[data-theater="closed"] .player-card {
   transition: border-color 0.2s;
 }
 .player-card.v4-playing {
-  border-color: var(--emerald);
+  border-color: var(--border);
 }
 .panel-card {
   padding: 22px 24px;
@@ -526,8 +526,8 @@ body[data-theater="closed"] .player-card {
 .stage-viewport {
   position: relative;
   width: 100%;
-  aspect-ratio: 4 / 3;
-  max-height: 290px;
+  height: 256px;
+  flex-shrink: 0;
   border-radius: var(--r-card);
   overflow: hidden;
   background: var(--surface-sub);
@@ -619,6 +619,7 @@ body.theme-dark .ep-tag, body.theme-dark .speaker-pill {
   border-left: 3.5px solid var(--charcoal);
   border-radius: var(--r-card);
   padding: 13px 15px;
+  min-height: 112px;
 }
 .subs-dock-head {
   display: flex;
@@ -1648,4 +1649,96 @@ body.theme-dark .ep-tag, body.theme-dark .speaker-pill {
   .layout { grid-template-columns: 1fr; }
   .player-card { position: static; }
   .mobile-only-logo, .mobile-only-badge { display: inline-flex; }
+}
+
+/* ==========================================================================
+   v4.3.1 Refinements: Blind-Mode Visibility, Inline Sub-View Pills & Parent Active
+   ========================================================================== */
+.sub-hidden {
+  visibility: hidden;
+  user-select: none;
+}
+
+.sb-primary-group > .tab-btn.parent-active {
+  background: var(--charcoal);
+  color: var(--bg);
+  font-weight: 600;
+}
+.sb-primary-group > .tab-btn.parent-active .sb-ico { opacity: 1; }
+.sb-primary-group > .tab-btn.parent-active .tab-badge {
+  background: rgba(255, 255, 255, 0.18);
+  color: var(--bg);
+  border-color: transparent;
+}
+.sb-sub-group > .tab-btn.parent-active {
+  background: var(--surface-hover);
+  color: var(--ink-strong);
+  font-weight: 600;
+}
+
+/* Footer tab-btn ("入学测试") */
+.sb-footer .tab-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 7px 10px;
+  border-radius: var(--r-ctrl);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+.sb-footer .tab-btn:hover { background: var(--surface-hover); border-color: #D1D5DB; }
+.sb-footer .tab-btn.active {
+  background: var(--charcoal);
+  color: var(--bg);
+  border-color: var(--charcoal);
+  font-weight: 600;
+}
+
+/* Inline Sub-view Bar & Theater Inline Tab Buttons */
+.subview-bar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  padding-bottom: 14px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--divider);
+}
+.workspace .tab-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: var(--r-ctrl);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  line-height: 1.3;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+.workspace .tab-btn:hover { background: var(--surface-hover); border-color: #D1D5DB; }
+.workspace .tab-btn.active {
+  background: var(--charcoal);
+  color: var(--bg);
+  border-color: var(--charcoal);
+  font-weight: 600;
+}
+.workspace .tab-btn.active .tab-badge {
+  background: rgba(255, 255, 255, 0.2);
+  color: var(--bg);
+  border-color: transparent;
+}
+body.ios .subview-bar,
+body.ios .theater-inline-bar .tab-btn {
+  display: none !important;
 }

@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-<title>Global Procurement English · v4.3.0 全球采购英语工作台</title>
-<link rel="stylesheet" href="assets/app.css?v=3b0f92d4e3" />
+<title>Global Procurement English · v4.3.1 全球采购英语工作台</title>
+<link rel="stylesheet" href="assets/app.css?v=b3c2f4866e" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="theme-color" content="#FFFFFF" />
@@ -14,7 +14,7 @@
 </head>
 <body>
   <div class="app-shell">
-    <!-- DESKTOP LEFT SIDEBAR (248px Swiss Editorial Navigation) -->
+    <!-- DESKTOP LEFT SIDEBAR (Streamlined 7-Item Swiss Editorial Navigation) -->
     <aside class="desk-sidebar" aria-label="主导航">
       <div class="sb-top">
         <div class="sb-brand">
@@ -25,9 +25,9 @@
             </svg>
           </span>
           <span class="sb-brand-name">采购英语台</span>
-          <span class="sb-ver">v4.3.0</span>
+          <span class="sb-ver">v4.3.1</span>
         </div>
-        <button id="btnTogglePlayer" class="sb-icon-btn" type="button" title="展开或收起右侧剧场播放器" aria-label="切换剧场播放器">
+        <button id="btnTogglePlayer" class="sb-icon-btn" type="button" title="展开或收起剧场播放器" aria-label="切换剧场播放器">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
             <rect x="3" y="4" width="18" height="16" rx="2.5"/>
             <path d="M9 4v16"/>
@@ -37,7 +37,7 @@
 
       <div class="sb-hero">
         <div class="sb-desk-title">全球采购英语</div>
-        <p class="sb-desk-desc">40 集跨国间接采购实战剧集，涵盖视听精学、FSRS 词卡、跟读评测与商务邮件。</p>
+        <p class="sb-desk-desc">40 集跨国间接采购实战剧集，含真人语音、FSRS 词卡、跟读与商务邮件。</p>
       </div>
 
       <nav class="tabs-bar sb-nav">
@@ -48,12 +48,12 @@
           </button>
           <button class="tab-btn" data-tab="live">
             <svg class="sb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M10 9.5v5l4.5-2.5z"/></svg>
-            <span class="sb-lbl">剧场词汇精讲</span>
+            <span class="sb-lbl">剧场精学</span>
             <span id="liveCountBadge" class="tab-badge">0</span>
           </button>
           <button class="tab-btn" data-tab="srs">
             <svg class="sb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="13" height="15" rx="2"/><path d="M8 3h10a2 2 0 0 1 2 2v12"/><path d="M7.5 13l2 2 4-4"/></svg>
-            <span class="sb-lbl">词卡复习</span>
+            <span class="sb-lbl">词卡与导图</span>
             <span id="srsDueBadge" class="tab-badge">0</span>
           </button>
           <button class="tab-btn" data-tab="episodes">
@@ -65,24 +65,10 @@
         <div class="sb-divider"></div>
 
         <div class="sb-sub-group">
-          <div class="sb-group-label">剧情精学</div>
-          <button class="tab-btn" data-tab="script">全集台词导航</button>
-          <button class="tab-btn" data-tab="review">完播复盘与测试<span id="quizScoreBadge" class="tab-badge">5题</span></button>
-          <button class="tab-btn" data-tab="mindmap">场景语块导图</button>
-        </div>
-
-        <div class="sb-sub-group">
-          <div class="sb-group-label">听说与写作</div>
+          <div class="sb-group-label">实战训练</div>
           <button class="tab-btn" data-tab="dictation">盲听与整句听打</button>
-          <button class="tab-btn" data-tab="speaking">跟读与角色扮演</button>
+          <button class="tab-btn" data-tab="speaking">跟读与口语扮演</button>
           <button class="tab-btn" data-tab="email">商务邮件写作</button>
-          <button class="tab-btn" data-tab="shadowing">真实素材跟读</button>
-        </div>
-
-        <div class="sb-sub-group">
-          <div class="sb-group-label">评估与阵容</div>
-          <button class="tab-btn" data-tab="placement">入学水平测试</button>
-          <button class="tab-btn" data-tab="cast">6 位锁定主角</button>
         </div>
       </nav>
 
@@ -92,9 +78,10 @@
       <button id="btnOpenSyncModal" class="btn sb-foot-btn">设置 · 音频 · 备份</button>
         </div>
         <div class="sb-footer-row sb-footer-split">
-          <button id="btnJumpReview" class="btn sb-foot-btn">完播小测试</button>
+          <button class="tab-btn" data-tab="placement">入学测试</button>
           <button class="btn sb-foot-btn" id="btnThemeToggle" title="切换暗夜/浅色主题">暗夜</button>
         </div>
+        <button id="btnJumpReview" style="display:none" aria-hidden="true">完播复盘</button>
       </div>
     </aside>
 
@@ -109,7 +96,7 @@
             </svg>
           </span>
           <h1 id="deskPageTitle">今日与进度</h1>
-          <span class="brand-badge mobile-only-badge">v4.3.0</span>
+          <span class="brand-badge mobile-only-badge">v4.3.1</span>
         </div>
         <div class="top-actions status-pills-row">
           <span class="status-pill"><i class="status-dot"></i><span id="deskAudioStatusPill">真人语音就绪</span></span>
@@ -123,7 +110,7 @@
       </header>
 
       <main class="layout">
-        <!-- THEATER PLAYER CARD -->
+        <!-- THEATER PLAYER CARD (Fixed-height viewport & rock-solid border) -->
         <section class="player-card">
           <div id="stageViewport" class="stage-viewport" title="点击画面随时暂停或继续（也可按空格键）">
             <video id="realVideo" class="stage-video" playsinline></video>
@@ -139,7 +126,7 @@
             <div id="roleplayBanner" class="roleplay-banner">轮到你开口反击！请大声说出 Alex 的台词...</div>
           </div>
 
-          <!-- Editorial Subtitle Dock (Moved outside stage-viewport: ZERO overlap) -->
+          <!-- Editorial Subtitle Dock (Outside portrait, fixed min-height) -->
           <div class="stage-subs stage-subs-dock">
             <div class="subs-dock-head">
               <span class="subs-dock-badge">当前台词</span>
@@ -183,26 +170,52 @@
           <!-- Tab: Today Dashboard -->
           <div id="tab-today" class="tab-panel"><div id="v3TodayStage"></div></div>
 
-          <!-- Tab: Live Appeared Words Panel -->
+          <!-- Tab: Live Appeared Words Panel (with inline 全集台词导航 & 完播复盘 right in the filter bar) -->
           <div id="tab-live" class="tab-panel active">
             <div class="panel-card">
               <div class="feed-header">
                 <div>
                   <div class="feed-title">随剧集同步解锁 · 已出现词汇精讲与延伸</div>
-                  <div class="feed-sub">播放到哪一句，自动弹出该句的核心词义、商务用法与延伸搭配（点词汇可暂停听发音）</div>
+                  <div class="feed-sub">播放到哪一句，自动弹出该句的核心词义、商务用法与延伸搭配（点词汇可暂停听真人发音）</div>
                 </div>
-                <div class="btn-group-inline">
+                <div class="btn-group-inline theater-inline-bar">
                   <button id="btnFilterAll" class="btn active">全部已出现</button>
                   <button id="btnFilterDomain" class="btn">仅岗位核心词</button>
+                  <button class="tab-btn" data-tab="script">全集台词导航</button>
+                  <button class="tab-btn" data-tab="review">完播复盘<span id="quizScoreBadge" class="tab-badge">5题</span></button>
                 </div>
               </div>
               <div id="liveWordList" class="live-word-list"></div>
             </div>
           </div>
 
-          <!-- Tab: Post-Video Full Vocab Summary + Extensions + Interactive Quiz -->
+          <!-- Tab: Full Script (Unified Theater Sub-view) -->
+          <div id="tab-script" class="tab-panel">
+            <div class="panel-card">
+              <div class="subview-bar">
+                <button class="btn" type="button" onclick="switchTab('live')">已出现词汇精讲</button>
+                <button class="btn active" type="button" onclick="switchTab('script')">全集台词导航</button>
+                <button class="btn" type="button" onclick="switchTab('review')">完播复盘与测试</button>
+              </div>
+              <div class="panel-header-row">
+                <h2 id="epTitle" class="panel-title">EP01｜履新海外总部：跨时区 Kickoff 与首单招标风波</h2>
+                <div class="btn-group-inline">
+                  <button id="btnToggleOrig" class="btn">对照 v2 原句</button>
+                  <button id="btnMarkDone" class="btn emerald">打卡：本集已掌握</button>
+                </div>
+              </div>
+              <div id="lineList" class="line-list"></div>
+            </div>
+          </div>
+
+          <!-- Tab: Post-Video Full Vocab Summary + Extensions + Interactive Quiz (Unified Theater Sub-view) -->
           <div id="tab-review" class="tab-panel">
             <div class="panel-card">
+              <div class="subview-bar">
+                <button class="btn" type="button" onclick="switchTab('live')">已出现词汇精讲</button>
+                <button class="btn" type="button" onclick="switchTab('script')">全集台词导航</button>
+                <button class="btn active" type="button" onclick="switchTab('review')">完播复盘与测试</button>
+              </div>
               <div class="complete-banner">
                 <div>
                   <div class="banner-title" id="completeHeading">完播复盘 · 全集词汇精讲延伸与实战小测试</div>
@@ -225,31 +238,37 @@
             </div>
           </div>
 
-          <!-- Tab: Full Script -->
-          <div id="tab-script" class="tab-panel">
-            <div class="panel-card">
-              <div class="panel-header-row">
-                <h2 id="epTitle" class="panel-title">EP01｜履新海外总部：跨时区 Kickoff 与首单招标风波</h2>
-                <div class="btn-group-inline">
-                  <button id="btnToggleOrig" class="btn">对照 v2 原句</button>
-                  <button id="btnMarkDone" class="btn emerald">打卡：本集已掌握</button>
-                </div>
-              </div>
-              <div id="lineList" class="line-list"></div>
-            </div>
-          </div>
-
-          <!-- Tab: All 40 Episodes -->
+          <!-- Tab: All 40 Episodes (+ inline Cast switch) -->
           <div id="tab-episodes" class="tab-panel">
             <div class="panel-card">
+              <div class="subview-bar">
+                <button class="btn active" type="button" onclick="switchTab('episodes')">40 集剧集目录</button>
+                <button class="tab-btn" data-tab="cast">6 位锁定主角</button>
+              </div>
               <div class="filter-bar" id="seasonFilter"></div>
               <div id="epGrid" class="ep-grid"></div>
             </div>
           </div>
 
-          <!-- Tab: SRS FSRS Flashcards + Anki Export -->
+          <!-- Tab: 6 Master Characters (Sub-view of Episodes) -->
+          <div id="tab-cast" class="tab-panel">
+            <div class="panel-card">
+              <div class="subview-bar">
+                <button class="btn" type="button" onclick="switchTab('episodes')">40 集剧集目录</button>
+                <button class="btn active" type="button" onclick="switchTab('cast')">6 位锁定主角</button>
+              </div>
+              <h3 class="section-heading">6 位黄金职场阵容（3 内部 + 3 供应商 · 已锁定多角度角色卡）</h3>
+              <div id="castGrid" class="cast-grid"></div>
+            </div>
+          </div>
+
+          <!-- Tab: SRS FSRS Flashcards (+ inline Mindmap switch) -->
           <div id="tab-srs" class="tab-panel">
             <div class="panel-card">
+              <div class="subview-bar">
+                <button class="btn active" type="button" onclick="switchTab('srs')">FSRS 词卡复习</button>
+                <button class="tab-btn" data-tab="mindmap">场景语块导图</button>
+              </div>
               <div class="srs-toolbar">
                 <div class="btn-group-inline" id="srsScopeGroup">
                   <button class="btn active" data-srs-scope="ep">本集词卡</button>
@@ -276,6 +295,21 @@
             </div>
           </div>
 
+          <!-- Tab: 4 Business-Workflow Interactive Phrase Mind Maps (Sub-view of SRS) -->
+          <div id="tab-mindmap" class="tab-panel">
+            <div class="panel-card">
+              <div class="subview-bar">
+                <button class="btn" type="button" onclick="switchTab('srs')">FSRS 词卡复习</button>
+                <button class="btn active" type="button" onclick="switchTab('mindmap')">场景语块导图</button>
+              </div>
+              <div class="mm-toolbar">
+                <div class="btn-group-inline" id="mmMapSelector"></div>
+                <button id="btnMmToggleAll" class="btn">全部折叠 / 展开</button>
+              </div>
+              <div id="mmContainer"></div>
+            </div>
+          </div>
+
           <!-- Tab: Blind Listening & Connected-Speech Cloze Trainer -->
           <div id="tab-dictation" class="tab-panel">
             <div class="panel-card">
@@ -294,20 +328,13 @@
             </div>
           </div>
 
-          <!-- Tab: 4 Business-Workflow Interactive Phrase Mind Maps -->
-          <div id="tab-mindmap" class="tab-panel">
-            <div class="panel-card">
-              <div class="mm-toolbar">
-                <div class="btn-group-inline" id="mmMapSelector"></div>
-                <button id="btnMmToggleAll" class="btn">全部折叠 / 展开</button>
-              </div>
-              <div id="mmContainer"></div>
-            </div>
-          </div>
-
-          <!-- Tab: Speaking Recognition Diff Scoring + BYOK AI Roleplay -->
+          <!-- Tab: Speaking Recognition Diff Scoring + BYOK AI Roleplay (+ inline Shadowing switch) -->
           <div id="tab-speaking" class="tab-panel">
             <div class="panel-card">
+              <div class="subview-bar">
+                <button class="btn active" type="button" onclick="switchTab('speaking')">剧集跟读与扮演</button>
+                <button class="tab-btn" data-tab="shadowing">真实素材跟读</button>
+              </div>
               <div class="dict-toolbar">
                 <div>
                   <div class="feed-title" id="spkHeaderTitle">开口跟读实时识别与逐词 Diff 打分</div>
@@ -342,18 +369,13 @@
             </div>
           </div>
 
-          <!-- Tab: Business Email Writing -->
-          <div id="tab-email" class="tab-panel">
-            <div class="panel-card">
-              <div class="feed-title">商务邮件写作 · 6 个采购高频场景</div>
-              <div class="feed-sub">先写，再点「离线检查」看要素是否齐全、有没有套路写法；想要语法和语气批改，用自己的 Gemini Key 点「AI 批改」。草稿自动保存在本机。</div>
-              <div id="v3EmailStage"></div>
-            </div>
-          </div>
-
-          <!-- Tab: Real Material Shadowing -->
+          <!-- Tab: Real Material Shadowing (Sub-view of Speaking) -->
           <div id="tab-shadowing" class="tab-panel">
             <div class="panel-card">
+              <div class="subview-bar">
+                <button class="btn" type="button" onclick="switchTab('speaking')">剧集跟读与扮演</button>
+                <button class="btn active" type="button" onclick="switchTab('shadowing')">真实素材跟读</button>
+              </div>
               <div class="feed-title">真实素材跟读（本地视频/音频 + 英文字幕）</div>
               <div class="v3-row">
                 <label class="btn primary" style="cursor:pointer;">选视频或音频<input id="v3ShMediaInput" type="file" accept="video/*,audio/*" style="display:none" /></label>
@@ -367,17 +389,18 @@
             </div>
           </div>
 
+          <!-- Tab: Business Email Writing -->
+          <div id="tab-email" class="tab-panel">
+            <div class="panel-card">
+              <div class="feed-title">商务邮件写作 · 6 个采购高频场景</div>
+              <div class="feed-sub">先写，再点「离线检查」看要素是否齐全、有没有套路写法；想要语法和语气批改，用自己的 Gemini Key 点「AI 批改」。草稿自动保存在本机。</div>
+              <div id="v3EmailStage"></div>
+            </div>
+          </div>
+
           <!-- Tab: Placement Test -->
           <div id="tab-placement" class="tab-panel">
             <div class="panel-card"><div id="v3PlaceStage"></div></div>
-          </div>
-
-          <!-- Tab: 6 Master Characters -->
-          <div id="tab-cast" class="tab-panel">
-            <div class="panel-card">
-              <h3 class="section-heading">6 位黄金职场阵容（3 内部 + 3 供应商 · 已锁定多角度角色卡）</h3>
-              <div id="castGrid" class="cast-grid"></div>
-            </div>
           </div>
         </section>
       </main>
@@ -391,7 +414,7 @@
   <div id="syncModal" class="modal-backdrop" onclick="if(event.target===this) closeSyncModal()">
     <div class="modal-panel">
       <div class="modal-header">
-        <h3 class="modal-title">设置 · 真人音频 · 进度备份 · AI (v4.3.0)</h3>
+        <h3 class="modal-title">设置 · 真人音频 · 进度备份 · AI (v4.3.1)</h3>
         <button class="btn" onclick="closeSyncModal()">关闭</button>
       </div>
 
@@ -443,8 +466,8 @@
 <script src="assets/ts-fsrs.umd.js?v=7b043274af"></script>
 <script src="assets/dict_email.js?v=a172a99b25"></script>
 <script src="assets/data.js?v=15b8ad06ef"></script>
-<script src="assets/app.js?v=aa8f7600fd"></script>
-<script src="assets/v4_engine.js?v=c9c09ed935"></script>
+<script src="assets/app.js?v=836339a514"></script>
+<script src="assets/v4_engine.js?v=9c5cab1127"></script>
 <script>
 if ('serviceWorker' in navigator && location.protocol === 'https:') {
   navigator.serviceWorker.register('sw.js', { scope: './' }).catch(function () {});
