@@ -1,0 +1,903 @@
+{
+  "episode_id": "EP10",
+  "title_en": "Q1 QBR: Building a Resilient Multi-Cloud Roadmap",
+  "title_zh": "季度复盘与目标对齐：制定高可用云路线图",
+  "summary_zh": "第一季度业务复盘（QBR）上，Alex 与 IT 架构师 Priya、亚太云交付总监 Kenji 回顾成果后，定下从单一云到混合云、再到多云的路线，以避免厂商锁定。Alex 追问韧性：Priya 要求 SLA 保证 99.9% 在线率并约定服务抵扣，Kenji 介绍双活冗余、自动切换、每小时备份和季度灾备演练。Alex 坚持不因此涨价、守住 TCO，会议以条款收尾、准备签约结束。",
+  "title_en_v2": "Q1 QBR Roadmap: Resilient Multi-Cloud Future",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Welcome to our Q1 QBR. Thanks for flying in, both of you.",
+      "zh": "欢迎参加第一季度业务复盘（QBR）。感谢二位专程飞过来。",
+      "en_orig": "Welcome to our Q1 QBR round. I am happy you both could travel here.",
+      "zh_orig": "欢迎来到第一季度业务复盘（QBR）。很高兴二位都能飞过来参会。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "thanks for flying in"
+      ],
+      "explained_words": [
+        "thanks for flying in"
+      ]
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Priya",
+      "en": "It's a good picture, Alex. Customers are noticing the better service quality.",
+      "zh": "成绩不错，Alex。客户都感受到服务质量提升了。",
+      "en_orig": "Nice picture in front of us, Alex. Every customer sees better quality today.",
+      "zh_orig": "眼前的成绩单很漂亮，Alex。现在每位客户都能感受到服务质量提升了。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Kenji",
+      "en": "The relationship's in a good place, and delivery across our sites is finally running smoothly.",
+      "zh": "双方合作关系很好，各站点的交付也终于顺畅了。",
+      "en_orig": "Our vendor relationship grew strong, and we finally enjoy smooth site delivery.",
+      "zh_orig": "我们双方的合作关系越来越稳固，现在终于实现了丝滑的跨站点交付。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "in a good place",
+        "running smoothly"
+      ],
+      "explained_words": [
+        "in a good place",
+        "running smoothly"
+      ]
+    },
+    {
+      "line_id": 4,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Still, we need a clearer economic model behind next quarter's budget forecast.",
+      "zh": "不过，下季度的预算预测背后还需要一个更清晰的测算模型。",
+      "en_orig": "Still, we need a clear economic model behind our next-quarter budgeting forecast.",
+      "zh_orig": "不过，下一季度的预算预测背后，我们还需要更清晰的经济测算模型。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Priya",
+      "en": "Let me walk you through the tech approach. We're moving from a single cloud to hybrid cloud.",
+      "zh": "我来讲一下技术路线。我们要从单一云转向混合云。",
+      "en_orig": "Let me explain our tech approach: we move from single cloud to hybrid-cloud.",
+      "zh_orig": "我来解释一下技术路线：我们要从单云架构升级到混合云（Hybrid-Cloud）。",
+      "domain_words_in_line": [
+        "hybrid-cloud"
+      ],
+      "chunks_in_line": [
+        "walk you through"
+      ],
+      "explained_words": [
+        "hybrid-cloud",
+        "walk you through"
+      ]
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Priya",
+      "en": "Then we go multi-cloud, with workloads split across two providers, so we're not locked in to one.",
+      "zh": "然后再做多云：工作负载分布在两家云厂商，避免被单一厂商锁定。",
+      "en_orig": "Then we add a multi-cloud layer across SaaS, PaaS, and IaaS.",
+      "zh_orig": "然后再跨 SaaS、PaaS 和 IaaS 叠加上多云架构（Multi-Cloud）。",
+      "domain_words_in_line": [
+        "multi-cloud"
+      ],
+      "chunks_in_line": [
+        "locked in to"
+      ],
+      "explained_words": [
+        "multi-cloud",
+        "locked in to"
+      ],
+      "note_zh": "原句把“多云”说成“跨 SaaS、PaaS、IaaS 叠加一层”，概念错误：multi-cloud 指同时使用多家云服务商，SaaS/PaaS/IaaS 是服务模式。已改正。"
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Kenji",
+      "en": "And with regional nodes across APAC, latency drops and each site gets more bandwidth.",
+      "zh": "再加上亚太各地的区域节点，延迟会下降，每个站点的带宽也更充裕。",
+      "en_orig": "That cuts network latency and boosts bandwidth across every APAC land site.",
+      "zh_orig": "这能大幅降低网络延迟，并提升亚太所有陆地节点的带宽表现。",
+      "domain_words_in_line": [
+        "latency",
+        "bandwidth"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "latency",
+        "bandwidth"
+      ],
+      "note_zh": "原句“多云本身就能提升带宽”不严谨，改为靠亚太区域节点降低延迟、增加带宽。"
+    },
+    {
+      "line_id": 8,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "What about resilience? One provider outage could take everything down.",
+      "zh": "那韧性怎么保障？一家云厂商宕机，可能整个系统都瘫了。",
+      "en_orig": "What about risk governance? One outage outside our door can cause system death.",
+      "zh_orig": "那风险治理怎么兜底？门外一次突发断网都可能让整个系统瘫痪。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "what about ...?",
+        "take ... down"
+      ],
+      "explained_words": [
+        "what about ...?",
+        "take ... down"
+      ]
+    },
+    {
+      "line_id": 9,
+      "scene_id": 3,
+      "speaker": "Priya",
+      "en": "Every SLA has to guarantee 99.9% uptime, with service credits if availability drops below that.",
+      "zh": "每份 SLA 都必须保证 99.9% 的在线率，可用性低于这个水平就要给服务抵扣。",
+      "en_orig": "We demand ninety-nine-point-nine uptime and full availability in every SLA contract.",
+      "zh_orig": "我们在每份 SLA 合同里都硬性要求 99.9% 的在线率和全面高可用。",
+      "domain_words_in_line": [
+        "uptime",
+        "availability"
+      ],
+      "chunks_in_line": [
+        "service credits"
+      ],
+      "explained_words": [
+        "uptime",
+        "availability",
+        "service credits"
+      ],
+      "note_zh": "原句把 uptime 和 availability 并列为两项要求，实为同一指标；改为 99.9% 承诺加未达标时的服务抵扣（service credits），这是 SLA 的通行写法。"
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Kenji",
+      "en": "We've built in active-active redundancy, automatic failover, and hourly backups, so worst case you lose an hour of data.",
+      "zh": "我们做了双活冗余、自动故障切换和每小时备份，最坏情况也只丢一小时的数据。",
+      "en_orig": "We built active redundancy, automatic failover, and hourly cloud backup for you.",
+      "zh_orig": "我们为贵司搭建了主动冗余、自动故障转移以及按小时执行的云端备份。",
+      "domain_words_in_line": [
+        "redundancy",
+        "failover",
+        "backup"
+      ],
+      "chunks_in_line": [
+        "build in",
+        "worst case"
+      ],
+      "explained_words": [
+        "redundancy",
+        "failover",
+        "backup",
+        "build in",
+        "worst case"
+      ],
+      "note_zh": "补充“每小时备份”对应的含义：恢复点目标（RPO）约 1 小时。"
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Kenji",
+      "en": "And we run disaster recovery tests every quarter, so you don't have to take our word for it.",
+      "zh": "我们每季度做一次灾难恢复演练，你们不必只听我们口头保证。",
+      "en_orig": "Our disaster-recovery drills run quarterly, so you never doubt our claim.",
+      "zh_orig": "我们的灾难恢复演练每季度实操一次，绝不让你们对承诺有任何怀疑。",
+      "domain_words_in_line": [
+        "disaster-recovery"
+      ],
+      "chunks_in_line": [
+        "take our word for it"
+      ],
+      "explained_words": [
+        "disaster-recovery",
+        "take our word for it"
+      ]
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Good. Just don't let that push the price up. We need to protect our TCO.",
+      "zh": "很好。但别因此抬高价格，我们得守住 TCO。",
+      "en_orig": "Good. Do not raise the charge amount; protect our TCO and budget margin.",
+      "zh_orig": "很好。不要抬高收费金额，保住我们的 TCO 和预算利润率。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "push the price up"
+      ],
+      "explained_words": [
+        "push the price up"
+      ]
+    },
+    {
+      "line_id": 13,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Sarah wants accurate forecasts and steady savings across the whole organization.",
+      "zh": "Sarah 希望全公司预测准确、降本稳定。",
+      "en_orig": "Sarah wants clean forecasting and steady savings across our whole organization.",
+      "zh_orig": "Sarah 希望全公司都能做到精准预测和持续稳健降本。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 14,
+      "scene_id": 4,
+      "speaker": "Priya",
+      "en": "Then let's move early. Waiting costs more.",
+      "zh": "那就早点动手。拖得越久越贵。",
+      "en_orig": "My old teacher always said: act early when you spot an opportunity.",
+      "zh_orig": "我以前的老师常说：看到好机会就得尽早出手。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "move early"
+      ],
+      "explained_words": [
+        "move early"
+      ],
+      "note_zh": "原句“我以前的老师常说……”是为凑词的插话，改为直接表达“尽早行动”的观点。"
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Kenji",
+      "en": "Honestly, the numbers speak for themselves. This improves almost every metric we track.",
+      "zh": "说实话，数据本身就说明问题。这几乎提升了我们跟踪的每个指标。",
+      "en_orig": "Even a smart young boy can see this project improves a wide range of metrics.",
+      "zh_orig": "明眼人一眼就能看出，这个项目能把一整排核心指标全拉上去。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "speak for themselves"
+      ],
+      "explained_words": [
+        "speak for themselves"
+      ],
+      "note_zh": "原句“连聪明的小男孩都看得出”为凑词硬塞，删去。"
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "As for next steps, we'll tidy up a couple of terms and then sign.",
+      "zh": "至于下一步，我们把几处条款收尾，然后签约。",
+      "en_orig": "In regard to next steps, let us refine a couple of terms and sign.",
+      "zh_orig": "关于下一步，咱们把最后几个条款微调完就正式签约。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "as for next steps",
+        "tidy up"
+      ],
+      "explained_words": [
+        "as for next steps",
+        "tidy up"
+      ]
+    },
+    {
+      "line_id": 17,
+      "scene_id": 4,
+      "speaker": "Priya",
+      "en": "Agreed. The roadmap's ready for phase two.",
+      "zh": "同意。路线图已经为第二阶段准备好了。",
+      "en_orig": "Agreed. Every part of our procurement roadmap is ready for Season Two.",
+      "zh_orig": "同意。我们全球采购路线图的每一块拼图都已就绪，迎接下一阶段！",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "thanks for flying in",
+      "surface": "Thanks for flying in",
+      "line_id": 1,
+      "zh": "感谢专程飞过来",
+      "function": "开场寒暄",
+      "register": "neutral",
+      "explain": "线下会议开场感谢外地参会者，比 \"thank you for travelling here\" 自然。",
+      "alt": "Thanks for making the trip."
+    },
+    {
+      "chunk": "in a good place",
+      "surface": "in a good place",
+      "line_id": 3,
+      "zh": "状态很好",
+      "function": "汇报总结",
+      "register": "neutral",
+      "explain": "形容关系、项目、进度处于健康状态，常用于复盘。",
+      "alt": "on track"
+    },
+    {
+      "chunk": "running smoothly",
+      "surface": "running smoothly",
+      "line_id": 3,
+      "zh": "运行顺畅",
+      "function": "汇报总结",
+      "register": "neutral",
+      "explain": "描述流程、交付、系统运转无问题。",
+      "alt": "going well"
+    },
+    {
+      "chunk": "walk you through",
+      "surface": "Let me walk you through",
+      "line_id": 5,
+      "zh": "给你一步步讲解",
+      "function": "控场推进",
+      "register": "neutral",
+      "explain": "介绍方案、流程或数据前的开场，表示会逐步讲清楚。",
+      "alt": "take you through"
+    },
+    {
+      "chunk": "locked in to",
+      "surface": "locked in to one",
+      "line_id": 6,
+      "zh": "被（某供应商）锁定",
+      "function": "风险提示",
+      "register": "neutral",
+      "explain": "vendor lock-in 指迁移成本高、难以更换供应商；多云策略的主要动因之一。",
+      "alt": "dependent on one vendor"
+    },
+    {
+      "chunk": "what about ...?",
+      "surface": "What about resilience?",
+      "line_id": 8,
+      "zh": "那……怎么办？",
+      "function": "提问摸底",
+      "register": "neutral",
+      "explain": "把讨论引到对方没提到的风险点，简短直接。",
+      "alt": "How do we handle ...?"
+    },
+    {
+      "chunk": "take ... down",
+      "surface": "take everything down",
+      "line_id": 8,
+      "zh": "让……瘫痪",
+      "function": "风险提示",
+      "register": "casual",
+      "explain": "IT 语境中指系统宕机：an outage took the site down。",
+      "alt": "bring ... down"
+    },
+    {
+      "chunk": "service credits",
+      "surface": "service credits",
+      "line_id": 9,
+      "zh": "服务抵扣（SLA 未达标的补偿）",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "SLA 未达标时供应商按比例抵扣服务费，是 SLA 的核心救济；注意通常有上限。",
+      "alt": "SLA credits"
+    },
+    {
+      "chunk": "build in",
+      "surface": "We've built in",
+      "line_id": 10,
+      "zh": "内置 / 在设计中纳入",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "说明某能力是设计时就包含的：build in redundancy / controls。",
+      "alt": "design in"
+    },
+    {
+      "chunk": "worst case",
+      "surface": "worst case",
+      "line_id": 10,
+      "zh": "最坏情况下",
+      "function": "风险提示",
+      "register": "neutral",
+      "explain": "讨论风险时给出最坏结果的边界；也说 in the worst case。",
+      "alt": "at worst"
+    },
+    {
+      "chunk": "take our word for it",
+      "surface": "take our word for it",
+      "line_id": 11,
+      "zh": "只听我们口头说",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "供应商用来表示有证据支撑，不靠口头承诺；买方也可反问 \"Why should we take your word for it?\"。",
+      "alt": "rely on our promise"
+    },
+    {
+      "chunk": "push the price up",
+      "surface": "push the price up",
+      "line_id": 12,
+      "zh": "抬高价格",
+      "function": "施压谈判",
+      "register": "neutral",
+      "explain": "谈判中防止对方借新增功能涨价。",
+      "alt": "drive up the cost"
+    },
+    {
+      "chunk": "move early",
+      "surface": "let's move early",
+      "line_id": 14,
+      "zh": "尽早行动",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "建议抓住时机，不要拖延。",
+      "alt": "act early"
+    },
+    {
+      "chunk": "speak for themselves",
+      "surface": "the numbers speak for themselves",
+      "line_id": 15,
+      "zh": "（数据）不言自明",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "用数据说话的常用表达，语气自信。",
+      "alt": "the results are clear"
+    },
+    {
+      "chunk": "as for next steps",
+      "surface": "As for next steps",
+      "line_id": 16,
+      "zh": "至于下一步",
+      "function": "控场推进",
+      "register": "neutral",
+      "explain": "会议收尾转入行动项时的过渡语；比 \"In regard to next steps\" 更口语。",
+      "alt": "In terms of next steps,"
+    },
+    {
+      "chunk": "tidy up",
+      "surface": "tidy up a couple of terms",
+      "line_id": 16,
+      "zh": "收尾整理 / 理顺",
+      "function": "跟进收尾",
+      "register": "casual",
+      "explain": "对条款、文件做最后的小修改；比 refine 更口语。",
+      "alt": "finalize"
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "so we're not locked in to one",
+      "zh": "避免被单一厂商锁定",
+      "scenario": "解释多云策略的商业理由"
+    },
+    {
+      "en": "Every SLA has to guarantee 99.9% uptime, with service credits if availability drops below that.",
+      "zh": "每份 SLA 都必须保证 99.9% 在线率，不达标就给服务抵扣。",
+      "scenario": "在合同谈判中锁定 SLA 和补偿机制"
+    },
+    {
+      "en": "Just don't let that push the price up.",
+      "zh": "但别因此抬高价格。",
+      "scenario": "供应商展示新增能力时守住价格"
+    },
+    {
+      "en": "As for next steps, we'll tidy up a couple of terms and then sign.",
+      "zh": "至于下一步，我们把几处条款收尾，然后签约。",
+      "scenario": "复盘会收尾时明确行动项"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "multi-cloud（多云）最准确的含义是？",
+      "options": [
+        "A. 同时使用 SaaS、PaaS 和 IaaS",
+        "B. 只用一家云厂商的多个区域",
+        "C. 本地机房加一家公有云",
+        "D. 同时使用两家或以上云服务商，避免单一厂商锁定"
+      ],
+      "answer": 3,
+      "explain": "多云指使用多家云服务商；C 是混合云（hybrid cloud）；A 是服务模式的组合，不是多云。本集已改正原句的错误用法。"
+    },
+    {
+      "q": "SLA 中约定 99.9% uptime，若供应商没达到，通常的合同救济是？",
+      "options": [
+        "A. 买方自动获得公司股权",
+        "B. 供应商按约定给予服务抵扣（service credits）",
+        "C. 合同自动续约",
+        "D. 买方必须加付费用"
+      ],
+      "answer": 1,
+      "explain": "service credits 是 SLA 未达标时按比例抵扣服务费的机制；99.9% 约等于每年 8.8 小时停机。"
+    },
+    {
+      "q": "想在汇报开头说“我来给大家讲一下技术路线”，最地道的说法是？",
+      "options": [
+        "A. Let me walk you through the tech approach.",
+        "B. Let us explain you the tech way.",
+        "C. I will teach you our technology.",
+        "D. Listen to my tech road."
+      ],
+      "answer": 0,
+      "explain": "walk you through 表示一步步讲解，自然专业；B 语法错且带 Let us，C 语气居高临下，D 是直译。"
+    },
+    {
+      "q": "复盘会收尾时，想说“至于下一步，我们把几个条款收尾就签”，最自然的是？",
+      "options": [
+        "A. In regard to next steps, let us refine a couple of terms.",
+        "B. Next step is terms refine and sign.",
+        "C. As for next steps, we'll tidy up a couple of terms and then sign.",
+        "D. About the next, we make the terms good."
+      ],
+      "answer": 2,
+      "explain": "As for next steps 自然过渡，tidy up 口语地道；A 是原剧本的书面翻译腔，B、D 不成句。"
+    },
+    {
+      "q": "本集里 Kenji 说每小时做一次备份，这意味着什么？",
+      "options": [
+        "A. 系统每小时重启一次",
+        "B. 最坏情况下最多丢失约一小时数据（RPO 约 1 小时）",
+        "C. 每小时收一次费",
+        "D. 恢复系统需要一小时（RTO）"
+      ],
+      "answer": 1,
+      "explain": "备份频率决定 RPO（可容忍的数据丢失量）；恢复所需时间是 RTO，与备份频率不是一回事。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "hybrid-cloud": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "混合云（本地私有云+公有云结合）",
+      "is_domain": true,
+      "explain": "本集《季度复盘与目标对齐：打造高可用云路线图》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "move from single cloud to hybrid-cloud"
+      ]
+    },
+    "multi-cloud": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "多云架构（跨多家云厂商防锁定）",
+      "is_domain": true,
+      "explain": "本集《季度复盘与目标对齐：打造高可用云路线图》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "add a multi-cloud layer"
+      ]
+    },
+    "latency": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "网络延迟",
+      "is_domain": true,
+      "explain": "本集《季度复盘与目标对齐：打造高可用云路线图》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "cuts network latency across APAC"
+      ]
+    },
+    "bandwidth": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "网络带宽",
+      "is_domain": true,
+      "explain": "本集《季度复盘与目标对齐：打造高可用云路线图》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "boosts bandwidth across every site"
+      ]
+    },
+    "uptime": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "系统在线率 / 正常运行时间",
+      "is_domain": true,
+      "explain": "本集《季度复盘与目标对齐：打造高可用云路线图》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "demand ninety-nine-point-nine uptime"
+      ]
+    },
+    "availability": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "系统可用性 / 高可用",
+      "is_domain": true,
+      "explain": "本集《季度复盘与目标对齐：打造高可用云路线图》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "full availability in every SLA"
+      ]
+    },
+    "redundancy": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "冗余设计（防单点故障）",
+      "is_domain": true,
+      "explain": "本集《季度复盘与目标对齐：打造高可用云路线图》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "built active redundancy"
+      ]
+    },
+    "failover": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "故障自动切换 / 容错接管",
+      "is_domain": true,
+      "explain": "本集《季度复盘与目标对齐：打造高可用云路线图》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "automatic failover and backup"
+      ]
+    },
+    "backup": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "数据备份",
+      "is_domain": true,
+      "explain": "本集《季度复盘与目标对齐：打造高可用云路线图》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "hourly cloud backup for you"
+      ]
+    },
+    "disaster-recovery": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "灾难恢复（DR 容灾演练）",
+      "is_domain": true,
+      "explain": "本集《季度复盘与目标对齐：打造高可用云路线图》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Our disaster-recovery drills run quarterly."
+      ]
+    },
+    "thanks for flying in": {
+      "ipa": "",
+      "pos": "地道搭配 · 开场寒暄",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "感谢专程飞过来",
+      "explain": "线下会议开场感谢外地参会者，比 \"thank you for travelling here\" 自然。（语体：中性）",
+      "extensions": [
+        "Thanks for making the trip."
+      ],
+      "function": "开场寒暄",
+      "register": "neutral",
+      "surface": "Thanks for flying in",
+      "line_id": 1
+    },
+    "in a good place": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "状态很好",
+      "explain": "形容关系、项目、进度处于健康状态，常用于复盘。（语体：中性）",
+      "extensions": [
+        "on track"
+      ],
+      "function": "汇报总结",
+      "register": "neutral",
+      "surface": "in a good place",
+      "line_id": 3
+    },
+    "running smoothly": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "运行顺畅",
+      "explain": "描述流程、交付、系统运转无问题。（语体：中性）",
+      "extensions": [
+        "going well"
+      ],
+      "function": "汇报总结",
+      "register": "neutral",
+      "surface": "running smoothly",
+      "line_id": 3
+    },
+    "walk you through": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "给你一步步讲解",
+      "explain": "介绍方案、流程或数据前的开场，表示会逐步讲清楚。（语体：中性）",
+      "extensions": [
+        "take you through"
+      ],
+      "function": "控场推进",
+      "register": "neutral",
+      "surface": "Let me walk you through",
+      "line_id": 5
+    },
+    "locked in to": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "被（某供应商）锁定",
+      "explain": "vendor lock-in 指迁移成本高、难以更换供应商；多云策略的主要动因之一。（语体：中性）",
+      "extensions": [
+        "dependent on one vendor"
+      ],
+      "function": "风险提示",
+      "register": "neutral",
+      "surface": "locked in to one",
+      "line_id": 6
+    },
+    "what about ...?": {
+      "ipa": "",
+      "pos": "地道搭配 · 提问摸底",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "那……怎么办？",
+      "explain": "把讨论引到对方没提到的风险点，简短直接。（语体：中性）",
+      "extensions": [
+        "How do we handle ...?"
+      ],
+      "function": "提问摸底",
+      "register": "neutral",
+      "surface": "What about resilience?",
+      "line_id": 8
+    },
+    "take ... down": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "让……瘫痪",
+      "explain": "IT 语境中指系统宕机：an outage took the site down。（语体：随意）",
+      "extensions": [
+        "bring ... down"
+      ],
+      "function": "风险提示",
+      "register": "casual",
+      "surface": "take everything down",
+      "line_id": 8
+    },
+    "service credits": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "服务抵扣（SLA 未达标的补偿）",
+      "explain": "SLA 未达标时供应商按比例抵扣服务费，是 SLA 的核心救济；注意通常有上限。（语体：中性）",
+      "extensions": [
+        "SLA credits"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "service credits",
+      "line_id": 9
+    },
+    "build in": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "内置 / 在设计中纳入",
+      "explain": "说明某能力是设计时就包含的：build in redundancy / controls。（语体：中性）",
+      "extensions": [
+        "design in"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "We've built in",
+      "line_id": 10
+    },
+    "worst case": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "最坏情况下",
+      "explain": "讨论风险时给出最坏结果的边界；也说 in the worst case。（语体：中性）",
+      "extensions": [
+        "at worst"
+      ],
+      "function": "风险提示",
+      "register": "neutral",
+      "surface": "worst case",
+      "line_id": 10
+    },
+    "take our word for it": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "只听我们口头说",
+      "explain": "供应商用来表示有证据支撑，不靠口头承诺；买方也可反问 \"Why should we take your word for it?\"。（语体：中性）",
+      "extensions": [
+        "rely on our promise"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "take our word for it",
+      "line_id": 11
+    },
+    "push the price up": {
+      "ipa": "",
+      "pos": "地道搭配 · 施压谈判",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "抬高价格",
+      "explain": "谈判中防止对方借新增功能涨价。（语体：中性）",
+      "extensions": [
+        "drive up the cost"
+      ],
+      "function": "施压谈判",
+      "register": "neutral",
+      "surface": "push the price up",
+      "line_id": 12
+    },
+    "move early": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "尽早行动",
+      "explain": "建议抓住时机，不要拖延。（语体：中性）",
+      "extensions": [
+        "act early"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "let's move early",
+      "line_id": 14
+    },
+    "speak for themselves": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "（数据）不言自明",
+      "explain": "用数据说话的常用表达，语气自信。（语体：中性）",
+      "extensions": [
+        "the results are clear"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "the numbers speak for themselves",
+      "line_id": 15
+    },
+    "as for next steps": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "至于下一步",
+      "explain": "会议收尾转入行动项时的过渡语；比 \"In regard to next steps\" 更口语。（语体：中性）",
+      "extensions": [
+        "In terms of next steps,"
+      ],
+      "function": "控场推进",
+      "register": "neutral",
+      "surface": "As for next steps",
+      "line_id": 16
+    },
+    "tidy up": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "收尾整理 / 理顺",
+      "explain": "对条款、文件做最后的小修改；比 refine 更口语。（语体：随意）",
+      "extensions": [
+        "finalize"
+      ],
+      "function": "跟进收尾",
+      "register": "casual",
+      "surface": "tidy up a couple of terms",
+      "line_id": 16
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "hybrid-cloud",
+      "multi-cloud",
+      "latency",
+      "bandwidth",
+      "uptime",
+      "availability",
+      "redundancy",
+      "failover",
+      "backup",
+      "disaster-recovery"
+    ],
+    "chunk_count": 16,
+    "general_words": []
+  }
+}

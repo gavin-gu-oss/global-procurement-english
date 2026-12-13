@@ -1,0 +1,961 @@
+{
+  "episode_id": "EP17",
+  "title_en": "Negotiation Table, Part 2: Trading Terms for Rebates",
+  "title_zh": "谈判桌实战（下）：用非价格条件换取返利与保障",
+  "summary_zh": "第二轮谈判中，Kenji 守住单价底线不再降价，Alex 改用非价格条件（十二个月滚动预测、提高对方产能利用率）换来新加坡仓的安全库存缓冲、固件不加价、缺陷快速整改和 8% 年度返利，并保留违约救济条款，赢得 Sarah 认可。",
+  "title_en_v2": "Negotiation Table Part 2: Trading Terms for Rebates",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Kenji",
+      "en": "Sorry, Alex, I can't go a cent lower. We're already at our floor margin.",
+      "zh": "抱歉，Alex，一分钱都降不了了，我们已经到毛利底线了。",
+      "en_orig": "Alex, sorry, I may not cut one more cent below our floor margin.",
+      "zh_orig": "Alex，抱歉，我们在底线毛利基础上实在没法再多降一分钱了。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "I can't go a cent lower"
+      ],
+      "explained_words": [
+        "I can't go a cent lower"
+      ]
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Understood. Let's come at this from a different angle.",
+      "zh": "理解。那我们换个角度来谈。",
+      "en_orig": "I hear you, Kenji. Let us introduce a smarter method for this discussion.",
+      "zh_orig": "我理解，Kenji。那我们换一种更聪明的谈判思路来推进这次沟通。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "come at this from a different angle"
+      ],
+      "explained_words": [
+        "come at this from a different angle"
+      ]
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Instead of haggling over unit price, let's talk about logistics resilience.",
+      "zh": "与其在单价上讨价还价，不如聊聊物流韧性。",
+      "en_orig": "Instead of arguing on unit price, let us talk about logistics resilience.",
+      "zh_orig": "与其在单价上死磕，不如聊聊怎么把物流韧性做强。",
+      "domain_words_in_line": [
+        "logistics",
+        "resilience"
+      ],
+      "chunks_in_line": [
+        "haggle over"
+      ],
+      "explained_words": [
+        "logistics",
+        "resilience",
+        "haggle over"
+      ]
+    },
+    {
+      "line_id": 4,
+      "scene_id": 1,
+      "speaker": "Kenji",
+      "en": "Go on. Anyone in hardware knows a supply disruption hurts both sides.",
+      "zh": "你说。做硬件的都知道，供应中断对双方都是伤害。",
+      "en_orig": "Go on. Anyone in hardware knows supply disruption hurts both sides badly.",
+      "zh_orig": "请讲。做硬件的都知道，供应链中断对买卖双方伤害都极大。",
+      "domain_words_in_line": [
+        "disruption"
+      ],
+      "chunks_in_line": [
+        "go on"
+      ],
+      "explained_words": [
+        "disruption",
+        "go on"
+      ]
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Our data shows stockout risk spikes around every regional holiday peak.",
+      "zh": "我们的数据显示，每逢各地区节假日高峰，缺货风险都会陡增。",
+      "en_orig": "Our analysis shows peak season stockout risks during every regional holiday.",
+      "zh_orig": "我们的数据分析显示，每逢区域旺季假期都存在断货风险。",
+      "domain_words_in_line": [
+        "stockout"
+      ],
+      "chunks_in_line": [
+        "our data shows"
+      ],
+      "explained_words": [
+        "stockout",
+        "our data shows"
+      ]
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Could your Singapore warehouse hold a twenty-day buffer of safety stock for us?",
+      "zh": "你们新加坡仓库能不能为我们备二十天的安全库存缓冲？",
+      "en_orig": "Can your Singapore warehouse hold a twenty-day buffer of safety inventory?",
+      "zh_orig": "你们新加坡仓库能不能为我们备出二十天的安全库存缓冲？",
+      "domain_words_in_line": [
+        "warehouse",
+        "buffer"
+      ],
+      "chunks_in_line": [
+        "hold a buffer"
+      ],
+      "explained_words": [
+        "warehouse",
+        "buffer",
+        "hold a buffer"
+      ]
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Kenji",
+      "en": "Holding extra inventory ties up working capital, though. That's a real cost for us.",
+      "zh": "可多备库存会占用营运资金，这对我们是实打实的成本。",
+      "en_orig": "Holding extra stuff ties up cash flow, despite our wide club of partners.",
+      "zh_orig": "尽管我们合作伙伴网络很广，多备库存还是会占用不少现金流。",
+      "domain_words_in_line": [
+        "inventory"
+      ],
+      "chunks_in_line": [
+        "tie up working capital"
+      ],
+      "explained_words": [
+        "inventory",
+        "tie up working capital"
+      ],
+      "note_zh": "原句 wide club of partners 与语境无关，删去，聚焦库存占用资金这一核心顾虑。"
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "True. In return, we'll share twelve-month rolling forecasts to boost your capacity utilization.",
+      "zh": "没错。作为交换，我们会提供十二个月滚动预测，帮你们提高产能利用率。",
+      "en_orig": "True. In return, we share twelve-month forecasts to boost your machine utilization.",
+      "zh_orig": "没错。作为交换，我们提供十二个月滚动预测，帮你提高设备稼动率。",
+      "domain_words_in_line": [
+        "utilization"
+      ],
+      "chunks_in_line": [
+        "in return"
+      ],
+      "explained_words": [
+        "utilization",
+        "in return"
+      ]
+    },
+    {
+      "line_id": 9,
+      "scene_id": 2,
+      "speaker": "Kenji",
+      "en": "Higher throughput and almost no idle downtime? Now we're talking.",
+      "zh": "产出更高、几乎没有闲置停机？这就有得谈了。",
+      "en_orig": "Higher factory throughput and nearly zero idle downtime? That is a real gain.",
+      "zh_orig": "提升工厂产出吞吐量、把空转停机降到几乎为零？这确实是实打实的收益。",
+      "domain_words_in_line": [
+        "throughput",
+        "downtime"
+      ],
+      "chunks_in_line": [
+        "now we're talking"
+      ],
+      "explained_words": [
+        "throughput",
+        "downtime",
+        "now we're talking"
+      ]
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Then let's tie part of that efficiency gain to a tiered rebate and better payment terms.",
+      "zh": "那我们就把这部分效率收益的一部分，和阶梯返利以及更好的付款条件挂钩。",
+      "en_orig": "Then let us link that efficiency to a discount statement and payment terms.",
+      "zh_orig": "那我们就把这部分效率红利，跟阶梯折扣和付款条款挂起钩来。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "tie ... to"
+      ],
+      "explained_words": [
+        "tie ... to"
+      ],
+      "note_zh": "原句 discount statement 不是采购术语，按剧情改为 tiered rebate（阶梯返利）。"
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Kenji",
+      "en": "You drive a hard bargain, Alex.",
+      "zh": "Alex，你可真会谈。",
+      "en_orig": "You negotiate like a chess doctor! Even a military election moves slower.",
+      "zh_orig": "你谈判简直像精准操盘的专家，推进节奏比谁都果断利落！",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "drive a hard bargain"
+      ],
+      "explained_words": [
+        "drive a hard bargain"
+      ],
+      "note_zh": "原句 chess doctor / military election 比喻不知所云，改为地道习语。"
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Ha, maybe. But only win-win deals stick.",
+      "zh": "哈，也许吧。但只有双赢的交易才长久。",
+      "en_orig": "Haha, we learned that back in college. People achieve more when both win.",
+      "zh_orig": "哈哈，大学那会儿就学过，只有双赢才能把盘子做大。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "win-win deal"
+      ],
+      "explained_words": [
+        "win-win deal"
+      ]
+    },
+    {
+      "line_id": 13,
+      "scene_id": 3,
+      "speaker": "Kenji",
+      "en": "Deal. No royalty markups on the firmware, fast defect remediation, and an eight-percent annual rebate.",
+      "zh": "成交。固件授权不额外加价、缺陷快速整改，外加百分之八的年度返利。",
+      "en_orig": "Deal. Zero royalty markups, fast defect remediation, and an eight-percent annual rebate.",
+      "zh_orig": "成交。零版权加价、快速缺陷整改，外加百分之八的年度返利。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": [],
+      "note_zh": "原句 Zero royalty markups 在硬件交易里指向不明，明确为固件授权费不另行加价。"
+    },
+    {
+      "line_id": 14,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Great. Let's spell out every item in the pricing schedule so the board can see the value.",
+      "zh": "好。把每一项都在价格附表里写清楚，让董事会看到实打实的价值。",
+      "en_orig": "Mark every item clearly in the schedule so our board can prove value.",
+      "zh_orig": "把每一项条款都在附表里标清楚，好让评审会看到实打实的价值。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "spell out"
+      ],
+      "explained_words": [
+        "spell out"
+      ]
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Sarah",
+      "en": "Alex, I've gone through the logistics and inventory savings pack. The EBITDA impact looks great.",
+      "zh": "Alex，我看完了物流和库存降本材料，对 EBITDA 的贡献很漂亮。",
+      "en_orig": "Alex, I reviewed the hotel and logistics savings pack. Great EBITDA impact today.",
+      "zh_orig": "Alex，我看了你发来的差旅与物流降本方案，今天对 EBITDA 贡献非常漂亮。",
+      "domain_words_in_line": [
+        "logistics",
+        "inventory"
+      ],
+      "chunks_in_line": [
+        "go through"
+      ],
+      "explained_words": [
+        "logistics",
+        "inventory",
+        "go through"
+      ],
+      "note_zh": "原句提到 hotel（酒店）节支，与本次硬件谈判无关，改为物流与库存。"
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Thanks, Sarah. Contracts with this kind of resilience hold up when the market turns, and Kenji now has every reason to keep it that way.",
+      "zh": "谢谢 Sarah。有这种韧性的合同在市场变脸时才扛得住，而且 Kenji 现在有充分理由把它维持下去。",
+      "en_orig": "Thanks, Sarah. Like a strong tree, resilient contracts survive any market challenge.",
+      "zh_orig": "谢谢 Sarah。就像根基扎实的大树，有韧性的合同才能扛住市场风浪。",
+      "domain_words_in_line": [
+        "resilience"
+      ],
+      "chunks_in_line": [
+        "hold up"
+      ],
+      "explained_words": [
+        "resilience",
+        "hold up"
+      ],
+      "note_zh": "删去 like a strong tree 比喻。"
+    },
+    {
+      "line_id": 17,
+      "scene_id": 4,
+      "speaker": "Sarah",
+      "en": "Every regional team will feel the difference.",
+      "zh": "各地区团队都会感受到变化。",
+      "en_orig": "Every nation team from church-quiet branches to movie-busy hubs will thank you.",
+      "zh_orig": "从安静的小分支到忙得像片场一样的核心枢纽，各地区团队都会感谢你。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "feel the difference"
+      ],
+      "explained_words": [
+        "feel the difference"
+      ],
+      "note_zh": "原句 church-quiet / movie-busy 比喻生硬，简化为直接表达。"
+    },
+    {
+      "line_id": 18,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "And we kept a solid remedies clause, just in case deliveries ever slip.",
+      "zh": "而且我们保留了扎实的违约救济条款，万一交付延误也有保障。",
+      "en_orig": "And we kept a solid remedy clause just in case delays ever happen.",
+      "zh_orig": "而且我们还保留了扎实的违约救济条款，以防万一出现延误。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "just in case"
+      ],
+      "explained_words": [
+        "just in case"
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "I can't go a cent lower",
+      "surface": "I can't go a cent lower",
+      "line_id": 1,
+      "zh": "一分钱都不能再降了",
+      "function": "异议拒绝",
+      "register": "casual",
+      "explain": "供应商守价格底线的常见说法，买方听到后通常转向非价格条件。",
+      "alt": "this is as low as we can go"
+    },
+    {
+      "chunk": "come at this from a different angle",
+      "surface": "come at this from a different angle",
+      "line_id": 2,
+      "zh": "换个角度来谈",
+      "function": "控场推进",
+      "register": "neutral",
+      "explain": "谈判僵持时转换话题方向，比 introduce a smarter method 自然。",
+      "alt": "look at this another way"
+    },
+    {
+      "chunk": "haggle over",
+      "surface": "haggling over",
+      "line_id": 3,
+      "zh": "在……上讨价还价",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "略带贬义，指为小数字来回拉扯；instead of haggling over price 是跳出价格战的开场。",
+      "alt": "argue over"
+    },
+    {
+      "chunk": "go on",
+      "surface": "Go on",
+      "line_id": 4,
+      "zh": "请继续说",
+      "function": "控场推进",
+      "register": "casual",
+      "explain": "鼓励对方展开，表示愿意听。两个词就够，不要说 please continue your speech。",
+      "alt": "I'm listening"
+    },
+    {
+      "chunk": "our data shows",
+      "surface": "Our data shows",
+      "line_id": 5,
+      "zh": "我们的数据显示",
+      "function": "汇报总结",
+      "register": "neutral",
+      "explain": "用数据支撑论点的开头，比 our analysis shows 更口语。",
+      "alt": "the numbers tell us"
+    },
+    {
+      "chunk": "hold a buffer",
+      "surface": "hold a twenty-day buffer",
+      "line_id": 6,
+      "zh": "备一定天数的缓冲库存",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "hold a X-day buffer of safety stock，库存管理常用表达，天数放在 buffer 前作定语。",
+      "alt": "keep X days of cover"
+    },
+    {
+      "chunk": "tie up working capital",
+      "surface": "ties up working capital",
+      "line_id": 7,
+      "zh": "占用营运资金",
+      "function": "风险提示",
+      "register": "neutral",
+      "explain": "库存、应收款等占用现金时用。tie up 表示把钱'锁'住不能用。",
+      "alt": "lock up cash"
+    },
+    {
+      "chunk": "in return",
+      "surface": "In return",
+      "line_id": 8,
+      "zh": "作为交换",
+      "function": "条件交换",
+      "register": "neutral",
+      "explain": "提出交换条件的标准开头：In return, we'll... 先给对方好处再要东西。",
+      "alt": "in exchange"
+    },
+    {
+      "chunk": "now we're talking",
+      "surface": "Now we're talking",
+      "line_id": 9,
+      "zh": "这才像话/这就有得谈了",
+      "function": "同意让步",
+      "register": "casual",
+      "explain": "对方提出有吸引力的条件时的积极反应，语气轻松。",
+      "alt": "that's more like it"
+    },
+    {
+      "chunk": "tie ... to",
+      "surface": "tie part of that efficiency gain to",
+      "line_id": 10,
+      "zh": "把……与……挂钩",
+      "function": "条件交换",
+      "register": "neutral",
+      "explain": "tie the rebate to volume / tie payment to milestones，表示条件联动。",
+      "alt": "link ... to"
+    },
+    {
+      "chunk": "drive a hard bargain",
+      "surface": "drive a hard bargain",
+      "line_id": 11,
+      "zh": "很会砍价/谈判强硬",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "对谈判对手半开玩笑的称赞，也暗示自己让了步。",
+      "alt": "you're a tough negotiator"
+    },
+    {
+      "chunk": "win-win deal",
+      "surface": "win-win deals",
+      "line_id": 12,
+      "zh": "双赢的交易",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "可作形容词 win-win deal/outcome，也可单独说 it's a win-win。",
+      "alt": "mutually beneficial deal"
+    },
+    {
+      "chunk": "spell out",
+      "surface": "spell out",
+      "line_id": 14,
+      "zh": "（书面）写清楚、说明白",
+      "function": "跟进收尾",
+      "register": "neutral",
+      "explain": "spell out the terms in the contract，强调明确无歧义，常用于落地条款。",
+      "alt": "set out clearly"
+    },
+    {
+      "chunk": "go through",
+      "surface": "gone through",
+      "line_id": 15,
+      "zh": "仔细看过、过了一遍",
+      "function": "汇报总结",
+      "register": "neutral",
+      "explain": "I've gone through the deck 表示已认真审阅，比 reviewed 更口语。",
+      "alt": "look over"
+    },
+    {
+      "chunk": "hold up",
+      "surface": "hold up",
+      "line_id": 16,
+      "zh": "经得住考验",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "hold up under pressure / when the market turns，指在不利情况下依然有效。",
+      "alt": "stand up"
+    },
+    {
+      "chunk": "feel the difference",
+      "surface": "feel the difference",
+      "line_id": 17,
+      "zh": "感受到变化/好处",
+      "function": "汇报总结",
+      "register": "casual",
+      "explain": "强调改进的实际效果能被一线感知。",
+      "alt": "notice the impact"
+    },
+    {
+      "chunk": "just in case",
+      "surface": "just in case",
+      "line_id": 18,
+      "zh": "以防万一",
+      "function": "风险提示",
+      "register": "neutral",
+      "explain": "解释保留某项条款或预案的原因，后可接从句：just in case deliveries slip。",
+      "alt": "as a safeguard"
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "Instead of haggling over unit price, let's talk about logistics resilience.",
+      "zh": "与其在单价上讨价还价，不如聊聊物流韧性。",
+      "scenario": "供应商死守价格时，把谈判转向非价格条件"
+    },
+    {
+      "en": "Could your Singapore warehouse hold a twenty-day buffer of safety stock for us?",
+      "zh": "你们新加坡仓库能为我们备二十天的安全库存缓冲吗？",
+      "scenario": "向供应商要求安全库存"
+    },
+    {
+      "en": "In return, we'll share twelve-month rolling forecasts",
+      "zh": "作为交换，我们提供十二个月滚动预测",
+      "scenario": "用非价格条件换取对方让步"
+    },
+    {
+      "en": "Let's spell out every item in the pricing schedule",
+      "zh": "把每一项都在价格附表里写清楚",
+      "scenario": "谈妥后要求书面落实条款"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "要求供应商在仓库里 \"hold a twenty-day buffer of safety stock\"，主要是为了防范什么？",
+      "options": [
+        "A. 汇率波动",
+        "B. 产品专利纠纷",
+        "C. 需求高峰或供应中断导致的缺货（stockout）",
+        "D. 付款逾期"
+      ],
+      "answer": 2,
+      "explain": "安全库存缓冲用于吸收需求波动和供应中断，防止断货。代价是占用营运资金。"
+    },
+    {
+      "q": "Alex 提供十二个月滚动预测，对 Kenji 的直接好处是什么？",
+      "options": [
+        "A. 提高产能利用率和产出，减少闲置停机",
+        "B. 减少专利风险",
+        "C. 提高单价",
+        "D. 免除缺陷整改责任"
+      ],
+      "answer": 0,
+      "explain": "需求可预测，工厂就能平稳排产，utilization 和 throughput 提升，idle downtime 减少。"
+    },
+    {
+      "q": "对方让步后你想半开玩笑地夸他会谈判，最地道的是？",
+      "options": [
+        "A. You negotiate like a chess doctor.",
+        "B. You are a very very good negotiator.",
+        "C. Your negotiation behavior surprises me.",
+        "D. You drive a hard bargain."
+      ],
+      "answer": 3,
+      "explain": "drive a hard bargain 是固定习语。A 是生造比喻，B 有 very very 堆砌，C 不自然。"
+    },
+    {
+      "q": "想提出交换条件：我们给你预测，你给我们库存缓冲。开头最合适的是？",
+      "options": [
+        "A. Despite that,",
+        "B. In return,",
+        "C. Even so,",
+        "D. By the way,"
+      ],
+      "answer": 1,
+      "explain": "In return 用于引出交换条件，是条件交换的标准开头。"
+    },
+    {
+      "q": "本集中 Kenji 最终同意了哪组条件？",
+      "options": [
+        "A. 单价再降 5%",
+        "B. 取消安全库存",
+        "C. 固件不加价、缺陷快速整改、8% 年度返利",
+        "D. 由买方承担运费"
+      ],
+      "answer": 2,
+      "explain": "Kenji 守住单价，但以非价格条件换来了返利和服务承诺，Alex 也保留了违约救济条款。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "logistics": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "物流与供应链运作",
+      "is_domain": true,
+      "explain": "本集《谈判桌实战（下）：用非价格条件换取阶梯返利与折扣》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "We improved cross-border logistics resilience."
+      ]
+    },
+    "warehouse": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "仓库 / 区域中心仓",
+      "is_domain": true,
+      "explain": "本集《谈判桌实战（下）：用非价格条件换取阶梯返利与折扣》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Their Singapore warehouse holds safety stock."
+      ]
+    },
+    "inventory": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "库存",
+      "is_domain": true,
+      "explain": "本集《谈判桌实战（下）：用非价格条件换取阶梯返利与折扣》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Vendor-managed inventory reduces our working capital."
+      ]
+    },
+    "stockout": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "断货 / 缺货",
+      "is_domain": true,
+      "explain": "本集《谈判桌实战（下）：用非价格条件换取阶梯返利与折扣》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Safety buffers prevent peak-season stockouts."
+      ]
+    },
+    "buffer": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "缓冲库存 / 安全余量",
+      "is_domain": true,
+      "explain": "本集《谈判桌实战（下）：用非价格条件换取阶梯返利与折扣》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "We secured a twenty-day inventory buffer."
+      ]
+    },
+    "utilization": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "产能/设备利用率（稼动率）",
+      "is_domain": true,
+      "explain": "本集《谈判桌实战（下）：用非价格条件换取阶梯返利与折扣》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Stable forecasts lift factory machine utilization."
+      ]
+    },
+    "throughput": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "吞吐量 / 单位时间产出",
+      "is_domain": true,
+      "explain": "本集《谈判桌实战（下）：用非价格条件换取阶梯返利与折扣》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Higher throughput lowers per-unit overhead."
+      ]
+    },
+    "downtime": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "停机时间 / 系统宕机",
+      "is_domain": true,
+      "explain": "本集《谈判桌实战（下）：用非价格条件换取阶梯返利与折扣》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Unplanned downtime triggers SLA service credits."
+      ]
+    },
+    "disruption": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "供应链中断 / 突发扰动",
+      "is_domain": true,
+      "explain": "本集《谈判桌实战（下）：用非价格条件换取阶梯返利与折扣》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Buffer stock absorbs port disruption shocks."
+      ]
+    },
+    "resilience": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "供应链韧性 / 抗风险能力",
+      "is_domain": true,
+      "explain": "本集《谈判桌实战（下）：用非价格条件换取阶梯返利与折扣》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Procurement balances cost savings with resilience."
+      ]
+    },
+    "I can't go a cent lower": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "一分钱都不能再降了",
+      "explain": "供应商守价格底线的常见说法，买方听到后通常转向非价格条件。（语体：随意）",
+      "extensions": [
+        "this is as low as we can go"
+      ],
+      "function": "异议拒绝",
+      "register": "casual",
+      "surface": "I can't go a cent lower",
+      "line_id": 1
+    },
+    "come at this from a different angle": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "换个角度来谈",
+      "explain": "谈判僵持时转换话题方向，比 introduce a smarter method 自然。（语体：中性）",
+      "extensions": [
+        "look at this another way"
+      ],
+      "function": "控场推进",
+      "register": "neutral",
+      "surface": "come at this from a different angle",
+      "line_id": 2
+    },
+    "haggle over": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "在……上讨价还价",
+      "explain": "略带贬义，指为小数字来回拉扯；instead of haggling over price 是跳出价格战的开场。（语体：随意）",
+      "extensions": [
+        "argue over"
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "haggling over",
+      "line_id": 3
+    },
+    "go on": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "请继续说",
+      "explain": "鼓励对方展开，表示愿意听。两个词就够，不要说 please continue your speech。（语体：随意）",
+      "extensions": [
+        "I'm listening"
+      ],
+      "function": "控场推进",
+      "register": "casual",
+      "surface": "Go on",
+      "line_id": 4
+    },
+    "our data shows": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "我们的数据显示",
+      "explain": "用数据支撑论点的开头，比 our analysis shows 更口语。（语体：中性）",
+      "extensions": [
+        "the numbers tell us"
+      ],
+      "function": "汇报总结",
+      "register": "neutral",
+      "surface": "Our data shows",
+      "line_id": 5
+    },
+    "hold a buffer": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "备一定天数的缓冲库存",
+      "explain": "hold a X-day buffer of safety stock，库存管理常用表达，天数放在 buffer 前作定语。（语体：中性）",
+      "extensions": [
+        "keep X days of cover"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "hold a twenty-day buffer",
+      "line_id": 6
+    },
+    "tie up working capital": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "占用营运资金",
+      "explain": "库存、应收款等占用现金时用。tie up 表示把钱'锁'住不能用。（语体：中性）",
+      "extensions": [
+        "lock up cash"
+      ],
+      "function": "风险提示",
+      "register": "neutral",
+      "surface": "ties up working capital",
+      "line_id": 7
+    },
+    "in return": {
+      "ipa": "",
+      "pos": "地道搭配 · 条件交换",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "作为交换",
+      "explain": "提出交换条件的标准开头：In return, we'll... 先给对方好处再要东西。（语体：中性）",
+      "extensions": [
+        "in exchange"
+      ],
+      "function": "条件交换",
+      "register": "neutral",
+      "surface": "In return",
+      "line_id": 8
+    },
+    "now we're talking": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "这才像话/这就有得谈了",
+      "explain": "对方提出有吸引力的条件时的积极反应，语气轻松。（语体：随意）",
+      "extensions": [
+        "that's more like it"
+      ],
+      "function": "同意让步",
+      "register": "casual",
+      "surface": "Now we're talking",
+      "line_id": 9
+    },
+    "tie ... to": {
+      "ipa": "",
+      "pos": "地道搭配 · 条件交换",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "把……与……挂钩",
+      "explain": "tie the rebate to volume / tie payment to milestones，表示条件联动。（语体：中性）",
+      "extensions": [
+        "link ... to"
+      ],
+      "function": "条件交换",
+      "register": "neutral",
+      "surface": "tie part of that efficiency gain to",
+      "line_id": 10
+    },
+    "drive a hard bargain": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "很会砍价/谈判强硬",
+      "explain": "对谈判对手半开玩笑的称赞，也暗示自己让了步。（语体：随意）",
+      "extensions": [
+        "you're a tough negotiator"
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "drive a hard bargain",
+      "line_id": 11
+    },
+    "win-win deal": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "双赢的交易",
+      "explain": "可作形容词 win-win deal/outcome，也可单独说 it's a win-win。（语体：中性）",
+      "extensions": [
+        "mutually beneficial deal"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "win-win deals",
+      "line_id": 12
+    },
+    "spell out": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "（书面）写清楚、说明白",
+      "explain": "spell out the terms in the contract，强调明确无歧义，常用于落地条款。（语体：中性）",
+      "extensions": [
+        "set out clearly"
+      ],
+      "function": "跟进收尾",
+      "register": "neutral",
+      "surface": "spell out",
+      "line_id": 14
+    },
+    "go through": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "仔细看过、过了一遍",
+      "explain": "I've gone through the deck 表示已认真审阅，比 reviewed 更口语。（语体：中性）",
+      "extensions": [
+        "look over"
+      ],
+      "function": "汇报总结",
+      "register": "neutral",
+      "surface": "gone through",
+      "line_id": 15
+    },
+    "hold up": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "经得住考验",
+      "explain": "hold up under pressure / when the market turns，指在不利情况下依然有效。（语体：中性）",
+      "extensions": [
+        "stand up"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "hold up",
+      "line_id": 16
+    },
+    "feel the difference": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "感受到变化/好处",
+      "explain": "强调改进的实际效果能被一线感知。（语体：随意）",
+      "extensions": [
+        "notice the impact"
+      ],
+      "function": "汇报总结",
+      "register": "casual",
+      "surface": "feel the difference",
+      "line_id": 17
+    },
+    "just in case": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "以防万一",
+      "explain": "解释保留某项条款或预案的原因，后可接从句：just in case deliveries slip。（语体：中性）",
+      "extensions": [
+        "as a safeguard"
+      ],
+      "function": "风险提示",
+      "register": "neutral",
+      "surface": "just in case",
+      "line_id": 18
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "logistics",
+      "warehouse",
+      "inventory",
+      "stockout",
+      "buffer",
+      "utilization",
+      "throughput",
+      "downtime",
+      "disruption",
+      "resilience"
+    ],
+    "chunk_count": 17,
+    "general_words": []
+  }
+}

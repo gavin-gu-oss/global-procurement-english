@@ -1,0 +1,124 @@
+{
+  "project_name": "global-procurement-english-2000",
+  "version": "1.2.0",
+  "video": {
+    "aspect_ratio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "flow_clips_per_episode": 1,
+    "flow_clip_seconds": 8,
+    "flow_silent_mode": true,
+    "loudness_lufs": -16,
+    "flow_model_tier": "Veo 3.1 Lite (10 credits/clip)",
+    "static_keyframes_per_episode": 6
+  },
+  "learning": {
+    "learner_level": "A2_B1_WORKPLACE",
+    "max_words_per_sentence": 15,
+    "target_episode_words": "220-260",
+    "target_duration_seconds": "95-110",
+    "spaced_repetition_lookback": [
+      1,
+      3
+    ],
+    "spaced_repetition_word_count": 6,
+    "shadowing_rate": "-20%",
+    "shadowing_pause_ms": 1500,
+    "roleplay_mute_speaker": "Alex"
+  },
+  "subtitle_style_9_16": {
+    "font_en": "Arial",
+    "font_zh": "PingFang SC",
+    "size_en": 54,
+    "size_zh": 38,
+    "color_en_ass": "&H00FFFFFF",
+    "color_domain_highlight_ass": "&H000B9EF5",
+    "color_zh_ass": "&H00D4D4D8",
+    "margin_bottom_en": 430,
+    "margin_bottom_zh": 340,
+    "margin_lr": 70
+  },
+  "characters": {
+    "Alex": {
+      "camp": "internal",
+      "role": "Global Procurement Manager (Protagonist)",
+      "accent": "Standard US English",
+      "edge_tts_voice": "en-US-AndrewMultilingualNeural",
+      "character_sheet": "assets/characters/01-alex-角色卡.jpg",
+      "visual_prompt": "East Asian male global procurement manager in his early 30s, calm analytical expression, wearing dark charcoal blazer over crisp white crewneck shirt, thin-rimmed glasses, modern light-3D Pixar-inspired corporate animation style, vertical 9:16 framing"
+    },
+    "Sarah": {
+      "camp": "internal",
+      "role": "Overseas CFO / Finance Director",
+      "accent": "British English",
+      "edge_tts_voice": "en-GB-SoniaNeural",
+      "character_sheet": "assets/characters/02-sarah-角色卡.jpg",
+      "visual_prompt": "Sharp European female CFO in her early 40s, composed decisive expression, navy tailored suit jacket, shoulder-length hair, small pearl earrings, holding financial tablet, modern light-3D Pixar-inspired corporate animation style, vertical 9:16 framing"
+    },
+    "Marcus": {
+      "camp": "vendor",
+      "role": "Western Enterprise SaaS Vendor Sales Director",
+      "accent": "International Australian/US Business English",
+      "edge_tts_voice": "en-AU-WilliamNeural",
+      "character_sheet": "assets/characters/03-marcus-角色卡.jpg",
+      "visual_prompt": "Charismatic Western male enterprise sales director in his late 30s, persuasive expressive hand gestures, light blue dress shirt with patterned tie, modern glass conference room, modern light-3D Pixar-inspired corporate animation style, vertical 9:16 framing"
+    },
+    "Priya": {
+      "camp": "internal",
+      "role": "IT Architect & Security Compliance Lead",
+      "accent": "International Singapore/Indian Tech English",
+      "edge_tts_voice": "en-SG-LunaNeural",
+      "character_sheet": "assets/characters/04-priya-角色卡.jpg",
+      "visual_prompt": "South Asian female IT solutions architect in her early 30s, focused detail-oriented expression, smart-casual olive knit sweater over collar shirt, laptop with cloud architecture diagram, modern light-3D Pixar-inspired corporate animation style, vertical 9:16 framing"
+    },
+    "Kenji": {
+      "camp": "vendor",
+      "role": "APAC IT Hardware & Cloud Delivery Director",
+      "accent": "Calm APAC International Business English",
+      "edge_tts_voice": "en-SG-WayneNeural",
+      "character_sheet": "assets/characters/05-kenji-角色卡.jpg",
+      "visual_prompt": "Japanese male APAC IT hardware and cloud delivery director in his late 30s, composed polite expression, tailored slate-gray jacket over dark mock-neck knit, frameless rectangular glasses, sleek titanium smartwatch, modern light-3D Pixar-inspired corporate animation style, vertical 9:16 framing"
+    },
+    "Elena": {
+      "camp": "vendor",
+      "role": "European Outsourcing & RFP Challenger Vendor Director",
+      "accent": "European/Irish International Business English",
+      "edge_tts_voice": "en-IE-EmilyNeural",
+      "character_sheet": "assets/characters/06-elena-角色卡.jpg",
+      "visual_prompt": "Sharp European female BPO and RFP challenger vendor director in her mid 30s, confident competitive expression, tailored burgundy blazer over ivory silk blouse, sleek low ponytail, silver geometric earrings, modern light-3D Pixar-inspired corporate animation style, vertical 9:16 framing"
+    }
+  },
+  "scenes": {
+    "S01": {
+      "name": "跨国总部玻璃谈判会议室",
+      "file": "assets/scenes/S01-glass-boardroom.jpg",
+      "usage": "Core vendor negotiations, RFP reviews, executive QBRs"
+    },
+    "S02": {
+      "name": "CFO独立行政办公室",
+      "file": "assets/scenes/S02-cfo-office.jpg",
+      "usage": "Budget approvals, TCO/FX tax reviews, savings sign-off with Sarah"
+    },
+    "S03": {
+      "name": "全球采购开放办公工位",
+      "file": "assets/scenes/S03-procurement-desk.jpg",
+      "usage": "Daily sourcing syncs, Zoom calls, spend analysis and email prep"
+    },
+    "S04": {
+      "name": "云端架构与IT数据中心",
+      "file": "assets/scenes/S04-it-datacenter.jpg",
+      "usage": "Cloud FinOps, SaaS security audits, SLA and SOC2 reviews with Priya"
+    },
+    "S05": {
+      "name": "亚太供应链硬件展厅",
+      "file": "assets/scenes/S05-supply-chain-hub.jpg",
+      "usage": "Hardware lead-time checks, delivery escalations, APAC logistics with Kenji"
+    },
+    "S06": {
+      "name": "跨国商务酒廊洽谈区",
+      "file": "assets/scenes/S06-executive-lounge.jpg",
+      "usage": "Pre-RFP informal alignment, challenger vendor coffee briefings with Elena or Marcus"
+    }
+  }
+}

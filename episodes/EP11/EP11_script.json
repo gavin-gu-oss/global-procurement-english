@@ -1,0 +1,948 @@
+{
+  "episode_id": "EP11",
+  "title_en": "Mapping the Market: Bringing in a Challenger",
+  "title_zh": "供应市场调研：绘制区域供应商地图，引入挑战者",
+  "summary_zh": "Alex 按区域和品类梳理间接采购供应地图，向 CFO Sarah 汇报在位供应商的集中度风险和自建/外包方案，随后约见欧洲挑战者供应商 Elena，先立尽调规矩，再发 RFI 资料包。",
+  "title_en_v2": "Mapping the Market: Enter the Challenger",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Sarah",
+      "en": "Alex, what's the market data telling us about indirect spend for this budget cycle?",
+      "zh": "Alex，这轮预算，市场数据在间接采购支出上给了我们什么信号？",
+      "en_orig": "Alex, what does our indirect procurement market data show for this budget?",
+      "zh_orig": "Alex，针对今年预算，我们的间接采购市场调研数据有什么发现？",
+      "domain_words_in_line": [
+        "indirect"
+      ],
+      "chunks_in_line": [
+        "what's the data telling us"
+      ],
+      "explained_words": [
+        "indirect",
+        "what's the data telling us"
+      ]
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "I've mapped the supplier base region by region, category by category.",
+      "zh": "我按区域、按品类把供应商版图梳理了一遍。",
+      "en_orig": "I built a clear vendor list across every national trade field.",
+      "zh_orig": "我按各地区业务领域梳理了一份清晰的供应商地图清单。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "region by region"
+      ],
+      "explained_words": [
+        "region by region"
+      ]
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "The headline is concentration: our incumbent holds about eighty percent of this outsourcing spend.",
+      "zh": "核心问题是集中度太高：现有供应商拿走了这块外包支出大约八成。",
+      "en_orig": "Our incumbent usually controls eighty percent of this outsourcing space.",
+      "zh_orig": "现有在位供应商通常垄断了这块外包领域八成的份额。",
+      "domain_words_in_line": [
+        "incumbent",
+        "outsourcing"
+      ],
+      "chunks_in_line": [
+        "the headline is"
+      ],
+      "explained_words": [
+        "incumbent",
+        "outsourcing",
+        "the headline is"
+      ]
+    },
+    {
+      "line_id": 4,
+      "scene_id": 1,
+      "speaker": "Sarah",
+      "en": "That's serious concentration risk, both for OpEx and for data security.",
+      "zh": "这集中度风险可不小，运营支出和数据安全两头都受影响。",
+      "en_orig": "That news raises much risk for our OpEx fund and security.",
+      "zh_orig": "这消息让我们的运营资金（OpEx）和数据安全面临很大风险。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "concentration risk"
+      ],
+      "explained_words": [
+        "concentration risk"
+      ]
+    },
+    {
+      "line_id": 5,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "And it gets worse. They've been passing core work to an offshore subcontractor we never approved.",
+      "zh": "还有更糟的。他们一直把核心工作转给一家我们从没批准过的离岸分包商。",
+      "en_orig": "Indeed, he even passes core work to an unapproved offshore subcontractor.",
+      "zh_orig": "没错，他们甚至把核心工作转包给未经批准的离岸分包商。",
+      "domain_words_in_line": [
+        "subcontractor",
+        "offshore"
+      ],
+      "chunks_in_line": [
+        "it gets worse"
+      ],
+      "explained_words": [
+        "subcontractor",
+        "offshore",
+        "it gets worse"
+      ],
+      "note_zh": "原句用 he 指代供应商公司，英文里公司应该用 they/it，已改为 They。"
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Sarah",
+      "en": "So should we look at insourcing instead of outsourcing the whole function?",
+      "zh": "那我们要不要考虑自建，而不是把整个职能都外包出去？",
+      "en_orig": "Should we focus on insourcing instead of outsourcing the whole stage?",
+      "zh_orig": "我们要不要考虑转回自建，而不是把整个环节全部外包？",
+      "domain_words_in_line": [
+        "outsourcing",
+        "insourcing"
+      ],
+      "chunks_in_line": [
+        "look at X instead of Y"
+      ],
+      "explained_words": [
+        "outsourcing",
+        "insourcing",
+        "look at X instead of Y"
+      ]
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Insourcing means heavy CapEx, new headcount, and months of training before anyone's up to speed.",
+      "zh": "自建意味着大笔资本支出、新增编制，还要培训好几个月人才能上手。",
+      "en_orig": "Insourcing itself requires heavy CapEx, headcount, staff education, and months to teach.",
+      "zh_orig": "全盘自建本身需要高额资本支出（CapEx）、新增编制，还要花数月培训团队。",
+      "domain_words_in_line": [
+        "insourcing"
+      ],
+      "chunks_in_line": [
+        "up to speed"
+      ],
+      "explained_words": [
+        "insourcing",
+        "up to speed"
+      ]
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "So my recommendation is to outsource the non-core work to an onshore challenger.",
+      "zh": "所以我的建议是：把非核心工作外包给一家在岸的挑战者供应商。",
+      "en_orig": "Therefore, I wish to outsource non-core tasks to an onshore challenger.",
+      "zh_orig": "因此，我希望把非核心业务外包给一家本土在岸的挑战者供应商。",
+      "domain_words_in_line": [
+        "challenger",
+        "outsource",
+        "onshore"
+      ],
+      "chunks_in_line": [
+        "my recommendation is to"
+      ],
+      "explained_words": [
+        "challenger",
+        "outsource",
+        "onshore",
+        "my recommendation is to"
+      ]
+    },
+    {
+      "line_id": 9,
+      "scene_id": 2,
+      "speaker": "Sarah",
+      "en": "Fair point. Will the sourcing committee back that approach?",
+      "zh": "有道理。寻源委员会会支持这个方案吗？",
+      "en_orig": "Good point. Will the board vote in accord with this road?",
+      "zh_orig": "有道理。评审会会一致投票赞成这条路径吗？",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "Fair point."
+      ],
+      "explained_words": [
+        "Fair point."
+      ],
+      "note_zh": "原句说 board vote（董事会投票），寻源方案一般由采购/寻源委员会审批，不上董事会表决，已改为 sourcing committee。"
+    },
+    {
+      "line_id": 10,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "I think so. We'll show the TCO benefit, protect the savings, and get any concerns on the table early.",
+      "zh": "应该会。我们会把 TCO 收益讲清楚、守住降本，并尽早把各方顾虑摆到桌面上。",
+      "en_orig": "Certainly. We will measure TCO benefit, protect savings, and clear the air.",
+      "zh_orig": "当然。我们会先核算全生命周期成本（TCO）收益、锁住降本，再把顾虑沟通清楚。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "get something on the table"
+      ],
+      "explained_words": [
+        "get something on the table"
+      ],
+      "note_zh": "原句 clear the air 指化解误会或紧张关系，用在这里不贴切，改为 get concerns on the table。"
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Elena",
+      "en": "Thanks for making time, Alex. I know the bar is high in your industry.",
+      "zh": "Alex，谢谢你抽时间。我知道你们这个行业门槛很高。",
+      "en_orig": "Thanks for meeting me, Alex. I realize your industry demands high standards.",
+      "zh_orig": "谢谢约见，Alex。我深知你们这个行业对交付标准要求极高。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "thanks for making time",
+        "the bar is high"
+      ],
+      "explained_words": [
+        "thanks for making time",
+        "the bar is high"
+      ]
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Just so you know, any challenger has to clear our due diligence before we sign anything.",
+      "zh": "先跟你说清楚：任何挑战者供应商在签约前都得通过我们的尽职调查。",
+      "en_orig": "Elena, we run strict due-diligence before any challenger can serve us.",
+      "zh_orig": "Elena，任何挑战者供应商为我们服务前，都要通过严格的尽职调查。",
+      "domain_words_in_line": [
+        "due-diligence",
+        "challenger"
+      ],
+      "chunks_in_line": [
+        "just so you know",
+        "clear due diligence"
+      ],
+      "explained_words": [
+        "due-diligence",
+        "challenger",
+        "just so you know",
+        "clear due diligence"
+      ]
+    },
+    {
+      "line_id": 13,
+      "scene_id": 3,
+      "speaker": "Elena",
+      "en": "Fair enough. Our onshore team already runs hybrid-cloud support with fast response times.",
+      "zh": "合理。我们的在岸团队已经在做混合云运维支持，响应很快。",
+      "en_orig": "Fair enough. Our onshore team handles hybrid-cloud support with low latency.",
+      "zh_orig": "合情合理。我们的在岸团队能提供低延迟的混合云运维支持。",
+      "domain_words_in_line": [
+        "onshore"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "onshore"
+      ],
+      "note_zh": "原句 low latency（低延迟）是网络/系统性能指标，不用来形容运维支持服务，改为 fast response times（响应快）。"
+    },
+    {
+      "line_id": 14,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Nice pitch. Hidden fees are a deal-breaker.",
+      "zh": "方案不错。但隐藏费用是一票否决项。",
+      "en_orig": "Your pitch sounds sharp, yet hidden fees could kill the deal.",
+      "zh_orig": "你的方案听起来很利落，但隐藏费用可能会直接毁掉合作。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "deal-breaker"
+      ],
+      "explained_words": [
+        "deal-breaker"
+      ]
+    },
+    {
+      "line_id": 15,
+      "scene_id": 3,
+      "speaker": "Elena",
+      "en": "No games. Every invoice gets fully itemized.",
+      "zh": "不玩花样。每张发票都会逐项列明。",
+      "en_orig": "We never play kid games. Every invoice stays transparent and clean.",
+      "zh_orig": "我们绝不玩小把戏，每一张发票都保持公开透明。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Long lock-ins erode our leverage. You're likely our lead challenger here.",
+      "zh": "长期锁定会削弱我们的议价筹码。你们很可能是这块的头号挑战者。",
+      "en_orig": "Long contracts wear out leverage. You are likely our top challenger.",
+      "zh_orig": "长约容易耗尽议价筹码。你很可能是我们头号挑战者人选。",
+      "domain_words_in_line": [
+        "challenger"
+      ],
+      "chunks_in_line": [
+        "erode leverage"
+      ],
+      "explained_words": [
+        "challenger",
+        "erode leverage"
+      ]
+    },
+    {
+      "line_id": 17,
+      "scene_id": 4,
+      "speaker": "Elena",
+      "en": "Great. Send over the RFI pack, and we'll take it from there.",
+      "zh": "太好了。把 RFI 资料包发过来，后面我们来跟进。",
+      "en_orig": "Great. Send the survey pack, and we will handle the rest.",
+      "zh_orig": "太好了。把调研资料包发来，剩下的交给我们。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "take it from there"
+      ],
+      "explained_words": [
+        "take it from there"
+      ],
+      "note_zh": "原句 survey pack 不是采购惯用说法；市场调研阶段发给供应商的是 RFI（信息征询书）资料包。"
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "what's the data telling us",
+      "surface": "what's the market data telling us",
+      "line_id": 1,
+      "zh": "数据说明了什么",
+      "function": "提问摸底",
+      "register": "neutral",
+      "explain": "向下属或分析师要结论时的常用问法，比 what does the data show 更口语。",
+      "alt": "What are the numbers showing?"
+    },
+    {
+      "chunk": "region by region",
+      "surface": "region by region",
+      "line_id": 2,
+      "zh": "逐个区域地",
+      "function": "汇报总结",
+      "register": "neutral",
+      "explain": "汇报时说明梳理方式，常和 category by category 连用。注意中间用 by，不用 to。",
+      "alt": "country by country"
+    },
+    {
+      "chunk": "the headline is",
+      "surface": "The headline is",
+      "line_id": 3,
+      "zh": "核心结论是",
+      "function": "汇报总结",
+      "register": "neutral",
+      "explain": "汇报开场先抛结论，等于 the key takeaway is。适合对高管说话。",
+      "alt": "The bottom line is"
+    },
+    {
+      "chunk": "concentration risk",
+      "surface": "concentration risk",
+      "line_id": 4,
+      "zh": "集中度风险（过度依赖单一供应商）",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "采购和风控的标准说法，指支出过度集中在一家供应商。不要说 single risk。",
+      "alt": "single-source risk"
+    },
+    {
+      "chunk": "it gets worse",
+      "surface": "And it gets worse.",
+      "line_id": 5,
+      "zh": "还有更糟的",
+      "function": "风险提示",
+      "register": "casual",
+      "explain": "在坏消息后再追加一条更严重的情况，口语常用。",
+      "alt": "Even worse,"
+    },
+    {
+      "chunk": "look at X instead of Y",
+      "surface": "look at insourcing instead of",
+      "line_id": 6,
+      "zh": "考虑用X代替Y",
+      "function": "提问摸底",
+      "register": "neutral",
+      "explain": "提出备选方案的自然问法，look at 在会议里就是认真评估的意思。",
+      "alt": "consider X rather than Y"
+    },
+    {
+      "chunk": "up to speed",
+      "surface": "up to speed",
+      "line_id": 7,
+      "zh": "熟悉上手，跟上进度",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "be/get up to speed 指新人或团队熟悉业务。也可 bring someone up to speed（给人同步情况）。",
+      "alt": "fully trained"
+    },
+    {
+      "chunk": "my recommendation is to",
+      "surface": "my recommendation is to",
+      "line_id": 8,
+      "zh": "我的建议是",
+      "function": "表达观点",
+      "register": "formal",
+      "explain": "向 CFO 或领导给正式建议，比 I think we should 更有分量。",
+      "alt": "I'd recommend we"
+    },
+    {
+      "chunk": "Fair point.",
+      "surface": "Fair point.",
+      "line_id": 9,
+      "zh": "有道理",
+      "function": "同意让步",
+      "register": "neutral",
+      "explain": "认可对方的观点，但不一定完全同意，会议里非常常用。",
+      "alt": "Good point."
+    },
+    {
+      "chunk": "get something on the table",
+      "surface": "get any concerns on the table",
+      "line_id": 10,
+      "zh": "把（顾虑/问题）摆到桌面上",
+      "function": "控场推进",
+      "register": "neutral",
+      "explain": "主动把问题公开讨论。注意 on the table 是公开讨论，off the table 是不再考虑。",
+      "alt": "raise concerns up front"
+    },
+    {
+      "chunk": "thanks for making time",
+      "surface": "Thanks for making time",
+      "line_id": 11,
+      "zh": "谢谢抽时间",
+      "function": "开场寒暄",
+      "register": "neutral",
+      "explain": "会面开场寒暄，比 thanks for meeting me 更自然。",
+      "alt": "Thanks for fitting me in"
+    },
+    {
+      "chunk": "the bar is high",
+      "surface": "the bar is high",
+      "line_id": 11,
+      "zh": "门槛/标准很高",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "bar 指标准线，也可说 raise the bar（提高标准）。",
+      "alt": "standards are tough"
+    },
+    {
+      "chunk": "just so you know",
+      "surface": "Just so you know",
+      "line_id": 12,
+      "zh": "先跟你说一声",
+      "function": "风险提示",
+      "register": "casual",
+      "explain": "提前打招呼、亮规则，语气不生硬。用于提醒对方后果或规则。",
+      "alt": "For the record,"
+    },
+    {
+      "chunk": "clear due diligence",
+      "surface": "clear our due diligence",
+      "line_id": 12,
+      "zh": "通过尽职调查",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "clear 表示通过审查/关卡，也可 clear compliance、clear customs。不要说 pass through due diligence。",
+      "alt": "pass our due diligence"
+    },
+    {
+      "chunk": "deal-breaker",
+      "surface": "Hidden fees are a deal-breaker",
+      "line_id": 14,
+      "zh": "一票否决项、谈崩的点",
+      "function": "异议拒绝",
+      "register": "casual",
+      "explain": "表示某条件一旦出现就不合作，语气明确但不失礼。",
+      "alt": "a non-starter"
+    },
+    {
+      "chunk": "erode leverage",
+      "surface": "erode our leverage",
+      "line_id": 16,
+      "zh": "削弱议价筹码",
+      "function": "施压谈判",
+      "register": "neutral",
+      "explain": "erode 表示慢慢侵蚀，常搭配 leverage、margin、trust。",
+      "alt": "weaken our negotiating position"
+    },
+    {
+      "chunk": "take it from there",
+      "surface": "we'll take it from there",
+      "line_id": 17,
+      "zh": "接下来交给我们",
+      "function": "跟进收尾",
+      "register": "casual",
+      "explain": "会议结尾表示后续由自己跟进，简洁自然。",
+      "alt": "we'll handle the rest"
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "our incumbent holds about eighty percent of this outsourcing spend",
+      "zh": "现有供应商拿走了这块外包支出大约八成",
+      "scenario": "向高管汇报单一供应商依赖风险"
+    },
+    {
+      "en": "Just so you know, any challenger has to clear our due diligence before we sign anything.",
+      "zh": "先说清楚：任何挑战者签约前都得过我们的尽调。",
+      "scenario": "给新供应商亮准入规则"
+    },
+    {
+      "en": "Insourcing means heavy CapEx, new headcount, and months of training",
+      "zh": "自建意味着大笔资本支出、新增编制和数月培训",
+      "scenario": "自建还是外包（Make vs Buy）的分析"
+    },
+    {
+      "en": "Long lock-ins erode our leverage.",
+      "zh": "长期锁定会削弱我们的议价筹码。",
+      "scenario": "提醒团队别签过长的约、保持竞争"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "采购语境里 incumbent 指的是什么？",
+      "options": [
+        "A. 新进入市场的挑战者供应商",
+        "B. 已经在合作、拿着现有份额的供应商",
+        "C. 未经批准的分包商",
+        "D. 采购评审委员会"
+      ],
+      "answer": 1,
+      "explain": "incumbent 是在位/现有供应商。本集里它拿着约八成外包支出，造成集中度风险。"
+    },
+    {
+      "q": "onshore 和 offshore 的区别是什么？",
+      "options": [
+        "A. onshore 指本地/同区域交付，offshore 指在海外低成本地区交付",
+        "B. onshore 指线上交付，offshore 指线下交付",
+        "C. 两者都指离岸外包",
+        "D. onshore 指自建，offshore 指外包"
+      ],
+      "answer": 0,
+      "explain": "onshore 在岸，团队与客户同区域；offshore 离岸，通常在海外低成本地区。Alex 想把非核心工作外包给在岸挑战者。"
+    },
+    {
+      "q": "想告诉供应商“隐藏费用我们绝对不接受”，哪句最地道？",
+      "options": [
+        "A. Hidden fees could kill the deal.",
+        "B. Hidden fees are very very bad for us.",
+        "C. We hate hidden fees every hour.",
+        "D. Hidden fees are a deal-breaker."
+      ],
+      "answer": 3,
+      "explain": "deal-breaker 是商务里表示“一票否决”的固定说法。A 能懂但不常用；B、C 是硬凑的翻译腔。"
+    },
+    {
+      "q": "见供应商开场，最自然的寒暄是？",
+      "options": [
+        "A. I hope this finds you well.",
+        "B. Thanks for making time.",
+        "C. Let us begin the meeting now.",
+        "D. I am very honored to meet you."
+      ],
+      "answer": 1,
+      "explain": "Thanks for making time 简短自然。A 是邮件套话，C 的 Let us 很生硬，D 过于客套。"
+    },
+    {
+      "q": "Alex 为什么不建议全盘自建（insourcing）？",
+      "options": [
+        "A. 因为挑战者供应商更便宜",
+        "B. 因为董事会已经否决",
+        "C. 因为自建要大笔资本支出、新增编制，还要几个月培训",
+        "D. 因为在位供应商不同意"
+      ],
+      "answer": 2,
+      "explain": "Alex 原话：Insourcing means heavy CapEx, new headcount, and months of training。所以建议把非核心工作外包给在岸挑战者。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "due-diligence": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "尽职调查（背景与合规核查）",
+      "is_domain": true,
+      "explain": "本集《供应市场调研：绘制区域供应商地图与引入挑战者》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "We run strict due-diligence on every new vendor."
+      ]
+    },
+    "incumbent": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "在位供应商（现有合作方）",
+      "is_domain": true,
+      "explain": "本集《供应市场调研：绘制区域供应商地图与引入挑战者》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Our incumbent controls eighty percent of the spend."
+      ]
+    },
+    "challenger": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "挑战者供应商（引入竞争的新备选）",
+      "is_domain": true,
+      "explain": "本集《供应市场调研：绘制区域供应商地图与引入挑战者》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "We invited an onshore challenger to break the monopoly."
+      ]
+    },
+    "subcontractor": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "分包商 / 转包方",
+      "is_domain": true,
+      "explain": "本集《供应市场调研：绘制区域供应商地图与引入挑战者》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "No work may go to an unapproved subcontractor."
+      ]
+    },
+    "outsourcing": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "外包（业务模式）",
+      "is_domain": true,
+      "explain": "本集《供应市场调研：绘制区域供应商地图与引入挑战者》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Outsourcing non-core operations cuts fixed overhead."
+      ]
+    },
+    "outsource": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "外包（动词）",
+      "is_domain": true,
+      "explain": "本集《供应市场调研：绘制区域供应商地图与引入挑战者》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "We plan to outsource regional IT support."
+      ]
+    },
+    "insourcing": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "自建 / 内部化运营",
+      "is_domain": true,
+      "explain": "本集《供应市场调研：绘制区域供应商地图与引入挑战者》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Insourcing requires heavy CapEx and hiring."
+      ]
+    },
+    "offshore": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "离岸（海外低成本地区交付）",
+      "is_domain": true,
+      "explain": "本集《供应市场调研：绘制区域供应商地图与引入挑战者》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "They shifted tasks to an offshore delivery center."
+      ]
+    },
+    "onshore": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "在岸（本地/同区域交付）",
+      "is_domain": true,
+      "explain": "本集《供应市场调研：绘制区域供应商地图与引入挑战者》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Our onshore team ensures faster compliance response."
+      ]
+    },
+    "indirect": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "间接采购（非生产性采购）",
+      "is_domain": true,
+      "explain": "本集《供应市场调研：绘制区域供应商地图与引入挑战者》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Our indirect market data shows strong vendor options."
+      ]
+    },
+    "what's the data telling us": {
+      "ipa": "",
+      "pos": "地道搭配 · 提问摸底",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "数据说明了什么",
+      "explain": "向下属或分析师要结论时的常用问法，比 what does the data show 更口语。（语体：中性）",
+      "extensions": [
+        "What are the numbers showing?"
+      ],
+      "function": "提问摸底",
+      "register": "neutral",
+      "surface": "what's the market data telling us",
+      "line_id": 1
+    },
+    "region by region": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "逐个区域地",
+      "explain": "汇报时说明梳理方式，常和 category by category 连用。注意中间用 by，不用 to。（语体：中性）",
+      "extensions": [
+        "country by country"
+      ],
+      "function": "汇报总结",
+      "register": "neutral",
+      "surface": "region by region",
+      "line_id": 2
+    },
+    "the headline is": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "核心结论是",
+      "explain": "汇报开场先抛结论，等于 the key takeaway is。适合对高管说话。（语体：中性）",
+      "extensions": [
+        "The bottom line is"
+      ],
+      "function": "汇报总结",
+      "register": "neutral",
+      "surface": "The headline is",
+      "line_id": 3
+    },
+    "concentration risk": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "集中度风险（过度依赖单一供应商）",
+      "explain": "采购和风控的标准说法，指支出过度集中在一家供应商。不要说 single risk。（语体：中性）",
+      "extensions": [
+        "single-source risk"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "concentration risk",
+      "line_id": 4
+    },
+    "it gets worse": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "还有更糟的",
+      "explain": "在坏消息后再追加一条更严重的情况，口语常用。（语体：随意）",
+      "extensions": [
+        "Even worse,"
+      ],
+      "function": "风险提示",
+      "register": "casual",
+      "surface": "And it gets worse.",
+      "line_id": 5
+    },
+    "look at X instead of Y": {
+      "ipa": "",
+      "pos": "地道搭配 · 提问摸底",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "考虑用X代替Y",
+      "explain": "提出备选方案的自然问法，look at 在会议里就是认真评估的意思。（语体：中性）",
+      "extensions": [
+        "consider X rather than Y"
+      ],
+      "function": "提问摸底",
+      "register": "neutral",
+      "surface": "look at insourcing instead of",
+      "line_id": 6
+    },
+    "up to speed": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "熟悉上手，跟上进度",
+      "explain": "be/get up to speed 指新人或团队熟悉业务。也可 bring someone up to speed（给人同步情况）。（语体：中性）",
+      "extensions": [
+        "fully trained"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "up to speed",
+      "line_id": 7
+    },
+    "my recommendation is to": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "我的建议是",
+      "explain": "向 CFO 或领导给正式建议，比 I think we should 更有分量。（语体：正式）",
+      "extensions": [
+        "I'd recommend we"
+      ],
+      "function": "表达观点",
+      "register": "formal",
+      "surface": "my recommendation is to",
+      "line_id": 8
+    },
+    "Fair point.": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "有道理",
+      "explain": "认可对方的观点，但不一定完全同意，会议里非常常用。（语体：中性）",
+      "extensions": [
+        "Good point."
+      ],
+      "function": "同意让步",
+      "register": "neutral",
+      "surface": "Fair point.",
+      "line_id": 9
+    },
+    "get something on the table": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "把（顾虑/问题）摆到桌面上",
+      "explain": "主动把问题公开讨论。注意 on the table 是公开讨论，off the table 是不再考虑。（语体：中性）",
+      "extensions": [
+        "raise concerns up front"
+      ],
+      "function": "控场推进",
+      "register": "neutral",
+      "surface": "get any concerns on the table",
+      "line_id": 10
+    },
+    "thanks for making time": {
+      "ipa": "",
+      "pos": "地道搭配 · 开场寒暄",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "谢谢抽时间",
+      "explain": "会面开场寒暄，比 thanks for meeting me 更自然。（语体：中性）",
+      "extensions": [
+        "Thanks for fitting me in"
+      ],
+      "function": "开场寒暄",
+      "register": "neutral",
+      "surface": "Thanks for making time",
+      "line_id": 11
+    },
+    "the bar is high": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "门槛/标准很高",
+      "explain": "bar 指标准线，也可说 raise the bar（提高标准）。（语体：随意）",
+      "extensions": [
+        "standards are tough"
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "the bar is high",
+      "line_id": 11
+    },
+    "just so you know": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "先跟你说一声",
+      "explain": "提前打招呼、亮规则，语气不生硬。用于提醒对方后果或规则。（语体：随意）",
+      "extensions": [
+        "For the record,"
+      ],
+      "function": "风险提示",
+      "register": "casual",
+      "surface": "Just so you know",
+      "line_id": 12
+    },
+    "clear due diligence": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "通过尽职调查",
+      "explain": "clear 表示通过审查/关卡，也可 clear compliance、clear customs。不要说 pass through due diligence。（语体：中性）",
+      "extensions": [
+        "pass our due diligence"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "clear our due diligence",
+      "line_id": 12
+    },
+    "deal-breaker": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "一票否决项、谈崩的点",
+      "explain": "表示某条件一旦出现就不合作，语气明确但不失礼。（语体：随意）",
+      "extensions": [
+        "a non-starter"
+      ],
+      "function": "异议拒绝",
+      "register": "casual",
+      "surface": "Hidden fees are a deal-breaker",
+      "line_id": 14
+    },
+    "erode leverage": {
+      "ipa": "",
+      "pos": "地道搭配 · 施压谈判",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "削弱议价筹码",
+      "explain": "erode 表示慢慢侵蚀，常搭配 leverage、margin、trust。（语体：中性）",
+      "extensions": [
+        "weaken our negotiating position"
+      ],
+      "function": "施压谈判",
+      "register": "neutral",
+      "surface": "erode our leverage",
+      "line_id": 16
+    },
+    "take it from there": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "接下来交给我们",
+      "explain": "会议结尾表示后续由自己跟进，简洁自然。（语体：随意）",
+      "extensions": [
+        "we'll handle the rest"
+      ],
+      "function": "跟进收尾",
+      "register": "casual",
+      "surface": "we'll take it from there",
+      "line_id": 17
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "due-diligence",
+      "incumbent",
+      "challenger",
+      "subcontractor",
+      "outsourcing",
+      "outsource",
+      "insourcing",
+      "offshore",
+      "onshore",
+      "indirect"
+    ],
+    "chunk_count": 17,
+    "general_words": []
+  }
+}

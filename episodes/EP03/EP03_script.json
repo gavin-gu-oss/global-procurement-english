@@ -1,0 +1,955 @@
+{
+  "episode_id": "EP03",
+  "title_en": "Cold Email to First Call: Locking Down the NDA and SLA",
+  "title_zh": "从破冰邮件到首轮通话：敲定 NDA 与 SLA",
+  "summary_zh": "Alex 通过一封清晰的破冰邮件约到欧洲供应商 Elena；首轮通话中，他与 Priya 先要求签 NDA，再把 KPI、SLA、里程碑交付物写进合同，并坚持数据泄露不受责任上限限制、由供应商全额赔偿。",
+  "title_en_v2": "Cold Email Icebreaker: Locking the NDA & SLA",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Thanks for joining today, Elena. Did my email with the RFI come through?",
+      "zh": "谢谢你今天参会，Elena。我那封附了 RFI 的邮件你收到了吗？",
+      "en_orig": "Thank you for joining today, Elena. Did you get my RFI email?",
+      "zh_orig": "感谢你今天参会，Elena。我发的 RFI 破冰邮件你收到了吗？",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "come through"
+      ],
+      "explained_words": [
+        "come through"
+      ]
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Elena",
+      "en": "Yes — and it was refreshingly clear.",
+      "zh": "收到了——而且写得难得地清楚。",
+      "en_orig": "Yes, Alex. Your clear email form gave our team a great reason to talk.",
+      "zh_orig": "收到了，Alex。你邮件条理非常清晰，让我们团队很有意愿来谈。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Great. Priya runs our tech program, and she knows our security requirements inside out.",
+      "zh": "太好了。Priya 负责我们的技术项目，对我们的安全要求了如指掌。",
+      "en_orig": "Great. Priya leads our tech program, and she understands every security level.",
+      "zh_orig": "太好了。Priya 负责我们的技术项目，对每一层安全要求都了如指掌。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "know ... inside out"
+      ],
+      "explained_words": [
+        "know ... inside out"
+      ]
+    },
+    {
+      "line_id": 4,
+      "scene_id": 1,
+      "speaker": "Priya",
+      "en": "Before we share any data, we'll need your company to sign our NDA.",
+      "zh": "在我们共享任何数据之前，需要贵司先签我们的 NDA。",
+      "en_orig": "Before we share any data, every member must sign our NDA.",
+      "zh_orig": "在我们共享任何数据之前，每位参与成员都必须先签保密协议（NDA）。",
+      "domain_words_in_line": [
+        "NDA"
+      ],
+      "chunks_in_line": [
+        "sign an NDA"
+      ],
+      "explained_words": [
+        "NDA",
+        "sign an NDA"
+      ],
+      "note_zh": "原句要求“每位成员都签 NDA”；NDA 通常由双方公司签署，个人层面另用保密承诺，故改为公司签署。"
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Elena",
+      "en": "Of course. Client confidentiality is non-negotiable for us.",
+      "zh": "当然。客户信息保密对我们来说没得商量。",
+      "en_orig": "Of course. We treat client confidentiality with extreme care every hour.",
+      "zh_orig": "当然。我们每时每刻都把客户机密性放在最高优先级。",
+      "domain_words_in_line": [
+        "confidentiality"
+      ],
+      "chunks_in_line": [
+        "non-negotiable"
+      ],
+      "explained_words": [
+        "confidentiality",
+        "non-negotiable"
+      ],
+      "note_zh": "删去翻译腔 with extreme care every hour。"
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Once that's done, let's review your quotation against our benchmark.",
+      "zh": "签完之后，我们拿你们的报价单对照我们的基准逐项看。",
+      "en_orig": "Once that is done, let us review your quotation against our benchmark.",
+      "zh_orig": "签完之后，我们就拿你的报价单和我们的市场基准逐项核对。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "review ... against our benchmark"
+      ],
+      "explained_words": [
+        "review ... against our benchmark"
+      ]
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Elena",
+      "en": "Our offer brings TCO down significantly, and we've got ten years of experience behind us.",
+      "zh": "我们的方案能显著降低总拥有成本（TCO），而且我们有十年的经验积累。",
+      "en_orig": "Our offer cuts TCO and costs far less, with ten years of experience.",
+      "zh_orig": "我们的方案能压低总拥有成本（TCO）且报价低得多，还带十年经验。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "bring TCO down"
+      ],
+      "explained_words": [
+        "bring TCO down"
+      ]
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Priya",
+      "en": "A low price doesn't help much if we have major outages on day one.",
+      "zh": "如果上线第一天就出大故障，价格再低也没多大用。",
+      "en_orig": "A low cost is not enough if bad outages happen on day one.",
+      "zh_orig": "如果上线第一天就出严重故障，光价格低可远远不够。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 9,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Exactly. We need clear KPI targets and a tight SLA, in writing.",
+      "zh": "没错。我们需要明确的 KPI 指标和严格的 SLA，而且要白纸黑字写下来。",
+      "en_orig": "Right. We need clear KPI targets and a strict SLA in writing.",
+      "zh_orig": "没错。我们需要把明确的 KPI 指标和严格的 SLA 写进合同。",
+      "domain_words_in_line": [
+        "SLA",
+        "KPI"
+      ],
+      "chunks_in_line": [
+        "in writing"
+      ],
+      "explained_words": [
+        "SLA",
+        "KPI",
+        "in writing"
+      ]
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Elena",
+      "en": "For example, every milestone would come with a signed-off deliverable, on time.",
+      "zh": "比如说，每个里程碑都会按时交付一份经过签收确认的交付物。",
+      "en_orig": "For example, each milestone will have a signed deliverable on time.",
+      "zh_orig": "举个例子，每个里程碑都会按时输出经过签收的交付物。",
+      "domain_words_in_line": [
+        "milestone",
+        "deliverable"
+      ],
+      "chunks_in_line": [
+        "signed-off deliverable"
+      ],
+      "explained_words": [
+        "milestone",
+        "deliverable",
+        "signed-off deliverable"
+      ]
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Priya",
+      "en": "And what if a junior engineer makes a mistake and leaks our data?",
+      "zh": "那万一有个初级工程师操作失误，把我们的数据泄露了呢？",
+      "en_orig": "What if a young engineer makes a mistake and leaks our data?",
+      "zh_orig": "万一有年轻工程师操作失误导致数据泄露怎么办？",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Our legal team won't sign off unless data breaches are carved out of the liability cap.",
+      "zh": "除非把数据泄露排除在责任上限之外，否则我们法务不会放行。",
+      "en_orig": "Our head of legal will not buy this contract until we cap liability risk.",
+      "zh_orig": "在把赔偿责任风险封顶之前，我们法务负责人不会放行这份合同。",
+      "domain_words_in_line": [
+        "liability"
+      ],
+      "chunks_in_line": [
+        "sign off",
+        "carve out of the liability cap"
+      ],
+      "explained_words": [
+        "liability",
+        "sign off",
+        "carve out of the liability cap"
+      ],
+      "note_zh": "原句“在给责任风险封顶之前法务不放行”立场颠倒：责任上限保护的是供应商；买方的通行诉求是把数据泄露从责任上限中剔除（carve-out），改为此意。"
+    },
+    {
+      "line_id": 13,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "We'll also need a full indemnity for data breaches, with the indemnification process spelled out.",
+      "zh": "我们还要求针对数据泄露的全额赔偿保障，并把赔偿的处理流程写清楚。",
+      "en_orig": "We also require full indemnity and clear indemnification for data breaches.",
+      "zh_orig": "同时我们要求针对数据泄露提供完整免责保障和明确的赔偿条款。",
+      "domain_words_in_line": [
+        "indemnity",
+        "indemnification"
+      ],
+      "chunks_in_line": [
+        "spell out"
+      ],
+      "explained_words": [
+        "indemnity",
+        "indemnification",
+        "spell out"
+      ]
+    },
+    {
+      "line_id": 14,
+      "scene_id": 3,
+      "speaker": "Elena",
+      "en": "Let's be realistic. A penalty that strict leaves almost no room for error.",
+      "zh": "现实一点吧。这么严的违约罚则，几乎不给任何出错的余地。",
+      "en_orig": "Let us face the numbers. A strict penalty leaves little room for error.",
+      "zh_orig": "咱们实话实说，这么严苛的违约罚则几乎没留容错空间。",
+      "domain_words_in_line": [
+        "penalty"
+      ],
+      "chunks_in_line": [
+        "Let's be realistic",
+        "leave no room for error"
+      ],
+      "explained_words": [
+        "penalty",
+        "Let's be realistic",
+        "leave no room for error"
+      ]
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Priya",
+      "en": "I've learned from past audits — never sign without a clear penalty regime, or at least service credits.",
+      "zh": "过去的审计让我学到一点——没有明确的罚则，至少没有服务抵扣，就别签。",
+      "en_orig": "I learn fast from past audits. Never walk away without clear penalties.",
+      "zh_orig": "我从过去的审计里学乖了，绝不能在没敲定违约金前就草率离场。",
+      "domain_words_in_line": [
+        "penalty"
+      ],
+      "chunks_in_line": [
+        "service credits"
+      ],
+      "explained_words": [
+        "penalty",
+        "service credits"
+      ],
+      "note_zh": "原句 never walk away 意为“别离开谈判”，与语义不符，改为 never sign。另补充 service credits：英美法下纯惩罚性违约金可能无法执行，SLA 通常以服务抵扣落地。"
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Think of it like car insurance. Nobody plans to crash, but you still want to be covered.",
+      "zh": "就把它当成车险吧。没人打算出事故，但你还是希望有保障。",
+      "en_orig": "Think of it like car insurance. No person wants a crash, yet we spend wisely.",
+      "zh_orig": "就像买车险一样，没人想出事故，但我们必须把风控预算花在刀刃上。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "Think of it like"
+      ],
+      "explained_words": [
+        "Think of it like"
+      ]
+    },
+    {
+      "line_id": 17,
+      "scene_id": 4,
+      "speaker": "Elena",
+      "en": "Fair point. You clearly take delivery seriously.",
+      "zh": "有道理。看得出你们很重视交付。",
+      "en_orig": "Fair idea. Even a new student can see you protect your result well.",
+      "zh_orig": "说得有道理。连刚入行的新人都能看出你们非常看重交付结果。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "Fair point"
+      ],
+      "explained_words": [
+        "Fair point"
+      ],
+      "note_zh": "删去为凑词加入的 new student。"
+    },
+    {
+      "line_id": 18,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Ideally we get the NDA signed today, lock in the savings, and save ourselves a lot of time.",
+      "zh": "最理想的是今天就把 NDA 签了，把降本锁住，也给大家省下不少时间。",
+      "en_orig": "I hope we close this NDA today, lock budget savings, and save a lot of time.",
+      "zh_orig": "希望咱们今天把 NDA 签完，锁住预算降本空间，也省下大量时间。",
+      "domain_words_in_line": [
+        "NDA"
+      ],
+      "chunks_in_line": [
+        "lock in"
+      ],
+      "explained_words": [
+        "NDA",
+        "lock in"
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "come through",
+      "surface": "come through",
+      "line_id": 1,
+      "zh": "（邮件/文件）送达、收到",
+      "function": "提问摸底",
+      "register": "neutral",
+      "explain": "确认对方是否收到邮件时用，比 Did you receive 更口语。",
+      "alt": "Did you get my email?"
+    },
+    {
+      "chunk": "know ... inside out",
+      "surface": "knows our security requirements inside out",
+      "line_id": 3,
+      "zh": "对……了如指掌",
+      "function": "开场寒暄",
+      "register": "casual",
+      "explain": "介绍同事专长时常用。",
+      "alt": "is an expert on"
+    },
+    {
+      "chunk": "sign an NDA",
+      "surface": "sign our NDA",
+      "line_id": 4,
+      "zh": "签署保密协议",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "NDA 通常是公司对公司签署；mutual NDA 指双向保密。",
+      "alt": "put an NDA in place"
+    },
+    {
+      "chunk": "non-negotiable",
+      "surface": "non-negotiable",
+      "line_id": 5,
+      "zh": "没得商量的、底线",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "表明某条件是底线；也可用于拒绝对方：That's non-negotiable.",
+      "alt": "a must-have"
+    },
+    {
+      "chunk": "review ... against our benchmark",
+      "surface": "review your quotation against our benchmark",
+      "line_id": 6,
+      "zh": "对照基准审核……",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "against 表示“对照、比照”，benchmark/budget/spec 都可用。",
+      "alt": "compare ... with our benchmark"
+    },
+    {
+      "chunk": "bring TCO down",
+      "surface": "brings TCO down",
+      "line_id": 7,
+      "zh": "降低总拥有成本",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "TCO 包含采购价、实施、运维、退出成本，不只是报价。",
+      "alt": "reduce total cost of ownership"
+    },
+    {
+      "chunk": "in writing",
+      "surface": "in writing",
+      "line_id": 9,
+      "zh": "书面写明",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "强调承诺要写进合同或邮件；不要说 in written。",
+      "alt": "documented in the contract"
+    },
+    {
+      "chunk": "signed-off deliverable",
+      "surface": "signed-off deliverable",
+      "line_id": 10,
+      "zh": "经签收确认的交付物",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "sign off 是验收确认；里程碑付款常与 signed-off deliverables 挂钩。",
+      "alt": "accepted deliverable"
+    },
+    {
+      "chunk": "sign off",
+      "surface": "sign off",
+      "line_id": 12,
+      "zh": "签字放行、批准",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "法务/财务/业务批准时用；名词 sign-off。",
+      "alt": "approve"
+    },
+    {
+      "chunk": "carve out of the liability cap",
+      "surface": "carved out of the liability cap",
+      "line_id": 12,
+      "zh": "排除在责任上限之外",
+      "function": "施压谈判",
+      "register": "formal",
+      "explain": "买方常要求把数据泄露、保密违约、知识产权侵权等从责任上限中剔除。",
+      "alt": "exclude from the cap"
+    },
+    {
+      "chunk": "spell out",
+      "surface": "spelled out",
+      "line_id": 13,
+      "zh": "写清楚、讲明白",
+      "function": "澄清确认",
+      "register": "neutral",
+      "explain": "要求条款或流程明确无歧义时用。",
+      "alt": "set out clearly"
+    },
+    {
+      "chunk": "Let's be realistic",
+      "surface": "Let's be realistic",
+      "line_id": 14,
+      "zh": "现实一点吧",
+      "function": "异议拒绝",
+      "register": "neutral",
+      "explain": "委婉反对对方要求过高时的开头语。",
+      "alt": "Let's be practical here."
+    },
+    {
+      "chunk": "leave no room for error",
+      "surface": "leaves almost no room for error",
+      "line_id": 14,
+      "zh": "不留任何出错余地",
+      "function": "风险提示",
+      "register": "neutral",
+      "explain": "描述条件过于苛刻或计划过紧。",
+      "alt": "there's zero margin for error"
+    },
+    {
+      "chunk": "service credits",
+      "surface": "service credits",
+      "line_id": 15,
+      "zh": "服务抵扣（SLA 未达标时的费用扣减）",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "SLA 未达标的常见救济方式，比 penalty 更易执行。",
+      "alt": "fee reductions"
+    },
+    {
+      "chunk": "Think of it like",
+      "surface": "Think of it like",
+      "line_id": 16,
+      "zh": "就把它当成……",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "用类比解释抽象条款，帮对方理解。",
+      "alt": "It's a bit like"
+    },
+    {
+      "chunk": "Fair point",
+      "surface": "Fair point",
+      "line_id": 17,
+      "zh": "有道理",
+      "function": "同意让步",
+      "register": "casual",
+      "explain": "承认对方观点有理，常接 but 转折。",
+      "alt": "Good point."
+    },
+    {
+      "chunk": "lock in",
+      "surface": "lock in the savings",
+      "line_id": 18,
+      "zh": "锁定（价格/降本/条件）",
+      "function": "跟进收尾",
+      "register": "neutral",
+      "explain": "lock in a price / rate / savings，防止后续变动。",
+      "alt": "secure the savings"
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "We need clear KPI targets and a tight SLA, in writing.",
+      "zh": "我们需要明确的 KPI 和严格的 SLA，并书面写明。",
+      "scenario": "供应商首轮对接时明确服务标准"
+    },
+    {
+      "en": "Our legal team won't sign off unless data breaches are carved out of the liability cap.",
+      "zh": "除非数据泄露被排除在责任上限之外，否则法务不会放行。",
+      "scenario": "合同谈判中守住数据泄露责任"
+    },
+    {
+      "en": "Client confidentiality is non-negotiable for us.",
+      "zh": "客户信息保密对我们来说没得商量。",
+      "scenario": "表明保密底线"
+    },
+    {
+      "en": "Think of it like car insurance.",
+      "zh": "就把它当成车险吧。",
+      "scenario": "用类比解释赔偿和罚则的必要性"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "合同里的 liability cap（责任上限）通常对哪一方更有利？",
+      "options": [
+        "A. 买方",
+        "B. 供应商",
+        "C. 审计师",
+        "D. 对双方完全没有影响"
+      ],
+      "answer": 1,
+      "explain": "责任上限限制了供应商需要赔偿的最高金额，因此对供应商有利；买方常要求把数据泄露等高风险事项从上限中剔除（carve-out）。"
+    },
+    {
+      "q": "SLA 未达标时，国际合同中最常见、也最容易执行的救济方式是？",
+      "options": [
+        "A. 刑事追责",
+        "B. 直接终止所有合作",
+        "C. 服务抵扣（service credits）",
+        "D. 要求供应商公开道歉"
+      ],
+      "answer": 2,
+      "explain": "service credits 按未达标程度扣减服务费；纯惩罚性违约金在部分法域可能无法执行。"
+    },
+    {
+      "q": "想确认对方是否收到了你的邮件，最地道的说法是？",
+      "options": [
+        "A. Did my email come through?",
+        "B. Did my email arrive your hand?",
+        "C. Have you accepted my email letter?",
+        "D. Is my email reaching to you?"
+      ],
+      "answer": 0,
+      "explain": "Did my email come through? 是确认邮件送达的常用口语。"
+    },
+    {
+      "q": "想说“这些承诺必须书面写下来”，哪个最自然？",
+      "options": [
+        "A. We need it in written.",
+        "B. We need it in writing.",
+        "C. We need it by writing.",
+        "D. We need it written in."
+      ],
+      "answer": 1,
+      "explain": "固定搭配 in writing；in written 是常见错误。"
+    },
+    {
+      "q": "Priya 担心的核心风险是什么？",
+      "options": [
+        "A. 汇率波动",
+        "B. 初级工程师失误导致数据泄露",
+        "C. 供应商报价过低",
+        "D. 里程碑太多"
+      ],
+      "answer": 1,
+      "explain": "Priya 问的是 what if a junior engineer makes a mistake and leaks our data，Alex 因此提出数据泄露排除在责任上限之外并要求全额赔偿。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "milestone": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "项目里程碑（关键节点）",
+      "is_domain": true,
+      "explain": "本集《英文邮件破冰：高效触达与保密协议攻防》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "each milestone will have a signed deliverable"
+      ]
+    },
+    "deliverable": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "交付物 / 验收成果",
+      "is_domain": true,
+      "explain": "本集《英文邮件破冰：高效触达与保密协议攻防》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "a signed deliverable on time"
+      ]
+    },
+    "SLA": {
+      "ipa": "/ˌes el ˈeɪ/",
+      "pos": "n.",
+      "zh": "服务等级协议 (Service Level Agreement)",
+      "is_domain": true,
+      "explain": "IT、云服务与外包合同的生命线，必须把响应时间、可用率（如 99.9%）与违约扣款挂钩。",
+      "extensions": [
+        "SLA penalty / service credit (SLA 违约抵扣)",
+        "SLA breach (SLA 违约)",
+        "99.9% uptime SLA (99.9% 可用性承诺)"
+      ]
+    },
+    "KPI": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "关键绩效指标（Key Performance Indicator）",
+      "is_domain": true,
+      "explain": "本集《英文邮件破冰：高效触达与保密协议攻防》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "need clear KPI targets"
+      ]
+    },
+    "penalty": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "违约金 / 罚则",
+      "is_domain": true,
+      "explain": "本集《英文邮件破冰：高效触达与保密协议攻防》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "A strict penalty leaves little room for error."
+      ]
+    },
+    "indemnity": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "免责赔偿 / 保障条款",
+      "is_domain": true,
+      "explain": "本集《英文邮件破冰：高效触达与保密协议攻防》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "require full indemnity for data breaches"
+      ]
+    },
+    "indemnification": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "损害赔偿机制（法务条款名）",
+      "is_domain": true,
+      "explain": "本集《英文邮件破冰：高效触达与保密协议攻防》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "clear indemnification for data breaches"
+      ]
+    },
+    "liability": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "法律责任 / 赔偿上限",
+      "is_domain": true,
+      "explain": "本集《英文邮件破冰：高效触达与保密协议攻防》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "until we cap liability"
+      ]
+    },
+    "confidentiality": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "保密义务 / 机密性",
+      "is_domain": true,
+      "explain": "本集《英文邮件破冰：高效触达与保密协议攻防》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "treat client confidentiality with extreme care"
+      ]
+    },
+    "NDA": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "保密协议（Non-Disclosure Agreement）",
+      "is_domain": true,
+      "explain": "本集《英文邮件破冰：高效触达与保密协议攻防》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "every member must sign our NDA"
+      ]
+    },
+    "come through": {
+      "ipa": "",
+      "pos": "地道搭配 · 提问摸底",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "（邮件/文件）送达、收到",
+      "explain": "确认对方是否收到邮件时用，比 Did you receive 更口语。（语体：中性）",
+      "extensions": [
+        "Did you get my email?"
+      ],
+      "function": "提问摸底",
+      "register": "neutral",
+      "surface": "come through",
+      "line_id": 1
+    },
+    "know ... inside out": {
+      "ipa": "",
+      "pos": "地道搭配 · 开场寒暄",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "对……了如指掌",
+      "explain": "介绍同事专长时常用。（语体：随意）",
+      "extensions": [
+        "is an expert on"
+      ],
+      "function": "开场寒暄",
+      "register": "casual",
+      "surface": "knows our security requirements inside out",
+      "line_id": 3
+    },
+    "sign an NDA": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "签署保密协议",
+      "explain": "NDA 通常是公司对公司签署；mutual NDA 指双向保密。（语体：中性）",
+      "extensions": [
+        "put an NDA in place"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "sign our NDA",
+      "line_id": 4
+    },
+    "non-negotiable": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "没得商量的、底线",
+      "explain": "表明某条件是底线；也可用于拒绝对方：That's non-negotiable.（语体：中性）",
+      "extensions": [
+        "a must-have"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "non-negotiable",
+      "line_id": 5
+    },
+    "review ... against our benchmark": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "对照基准审核……",
+      "explain": "against 表示“对照、比照”，benchmark/budget/spec 都可用。（语体：中性）",
+      "extensions": [
+        "compare ... with our benchmark"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "review your quotation against our benchmark",
+      "line_id": 6
+    },
+    "bring TCO down": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "降低总拥有成本",
+      "explain": "TCO 包含采购价、实施、运维、退出成本，不只是报价。（语体：中性）",
+      "extensions": [
+        "reduce total cost of ownership"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "brings TCO down",
+      "line_id": 7
+    },
+    "in writing": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "书面写明",
+      "explain": "强调承诺要写进合同或邮件；不要说 in written。（语体：中性）",
+      "extensions": [
+        "documented in the contract"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "in writing",
+      "line_id": 9
+    },
+    "signed-off deliverable": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "经签收确认的交付物",
+      "explain": "sign off 是验收确认；里程碑付款常与 signed-off deliverables 挂钩。（语体：中性）",
+      "extensions": [
+        "accepted deliverable"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "signed-off deliverable",
+      "line_id": 10
+    },
+    "sign off": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "签字放行、批准",
+      "explain": "法务/财务/业务批准时用；名词 sign-off。（语体：中性）",
+      "extensions": [
+        "approve"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "sign off",
+      "line_id": 12
+    },
+    "carve out of the liability cap": {
+      "ipa": "",
+      "pos": "地道搭配 · 施压谈判",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "排除在责任上限之外",
+      "explain": "买方常要求把数据泄露、保密违约、知识产权侵权等从责任上限中剔除。（语体：正式）",
+      "extensions": [
+        "exclude from the cap"
+      ],
+      "function": "施压谈判",
+      "register": "formal",
+      "surface": "carved out of the liability cap",
+      "line_id": 12
+    },
+    "spell out": {
+      "ipa": "",
+      "pos": "地道搭配 · 澄清确认",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "写清楚、讲明白",
+      "explain": "要求条款或流程明确无歧义时用。（语体：中性）",
+      "extensions": [
+        "set out clearly"
+      ],
+      "function": "澄清确认",
+      "register": "neutral",
+      "surface": "spelled out",
+      "line_id": 13
+    },
+    "Let's be realistic": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "现实一点吧",
+      "explain": "委婉反对对方要求过高时的开头语。（语体：中性）",
+      "extensions": [
+        "Let's be practical here."
+      ],
+      "function": "异议拒绝",
+      "register": "neutral",
+      "surface": "Let's be realistic",
+      "line_id": 14
+    },
+    "leave no room for error": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "不留任何出错余地",
+      "explain": "描述条件过于苛刻或计划过紧。（语体：中性）",
+      "extensions": [
+        "there's zero margin for error"
+      ],
+      "function": "风险提示",
+      "register": "neutral",
+      "surface": "leaves almost no room for error",
+      "line_id": 14
+    },
+    "service credits": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "服务抵扣（SLA 未达标时的费用扣减）",
+      "explain": "SLA 未达标的常见救济方式，比 penalty 更易执行。（语体：中性）",
+      "extensions": [
+        "fee reductions"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "service credits",
+      "line_id": 15
+    },
+    "Think of it like": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "就把它当成……",
+      "explain": "用类比解释抽象条款，帮对方理解。（语体：随意）",
+      "extensions": [
+        "It's a bit like"
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "Think of it like",
+      "line_id": 16
+    },
+    "Fair point": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "有道理",
+      "explain": "承认对方观点有理，常接 but 转折。（语体：随意）",
+      "extensions": [
+        "Good point."
+      ],
+      "function": "同意让步",
+      "register": "casual",
+      "surface": "Fair point",
+      "line_id": 17
+    },
+    "lock in": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "锁定（价格/降本/条件）",
+      "explain": "lock in a price / rate / savings，防止后续变动。（语体：中性）",
+      "extensions": [
+        "secure the savings"
+      ],
+      "function": "跟进收尾",
+      "register": "neutral",
+      "surface": "lock in the savings",
+      "line_id": 18
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "milestone",
+      "deliverable",
+      "SLA",
+      "KPI",
+      "penalty",
+      "indemnity",
+      "indemnification",
+      "liability",
+      "confidentiality",
+      "NDA"
+    ],
+    "chunk_count": 17,
+    "general_words": []
+  }
+}

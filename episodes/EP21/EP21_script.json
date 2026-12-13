@@ -1,0 +1,937 @@
+{
+  "episode_id": "EP21",
+  "title_en": "Hard Savings vs. Cross-Border Tax Leaks",
+  "title_zh": "向 CFO 汇报年度降本：硬降本与跨境税务漏损",
+  "summary_zh": "Alex 向 CFO Sarah 汇报年度降本，发现单价降了但实付账单没降。连线亚太交付总监 Kenji 后，三人逐项拆出关税、预提税 gross-up、可抵扣的进口增值税/GST 和汇率损失，最后决定降本一律按落地成本口径汇报。",
+  "title_en_v2": "Hard Savings vs. Cross-Border Tax Leaks",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Sarah",
+      "en": "Alex, the annual savings deck looked great. But how much of that actually hits the P&L?",
+      "zh": "Alex，年度降本汇报看着很漂亮。可这里面到底有多少真正落到了损益表上？",
+      "en_orig": "Alex, your annual savings speech looked great, so do we protect profit and budget well?",
+      "zh_orig": "Alex，你的年度降本汇报很出彩，那我们真的守住利润和预算了吗？",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "hit the P&L"
+      ],
+      "explained_words": [
+        "hit the P&L"
+      ]
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Less than the headline, honestly. We cut unit prices last quarter, but the final bill barely moved.",
+      "zh": "说实话，没有标题数字那么多。上季度我们把单价压下来了，可最终账单几乎没动。",
+      "en_orig": "Last quarter our central team cut costs, yet the final bill stayed hot.",
+      "zh_orig": "上季度总部团队压低了报价，但最终账单金额依然居高不下。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "less than the headline"
+      ],
+      "explained_words": [
+        "less than the headline"
+      ]
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Sarah",
+      "en": "So something's leaking between the PO price and what we actually pay. Let's find it before I sign off on the number.",
+      "zh": "那就是订单价和实际付款之间有东西在漏。我在这个数字上签字之前，咱们先把它找出来。",
+      "en_orig": "Obviously something is unclear in this variance document. Let us search the tax pattern.",
+      "zh_orig": "显然这份预算偏差文件里有不清楚的地方。我们来排查一下税务规律。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "sign off on"
+      ],
+      "explained_words": [
+        "sign off on"
+      ],
+      "note_zh": "原句“search the tax pattern”不是地道说法，改为“找出 PO 价与实付之间的漏损”。"
+    },
+    {
+      "line_id": 4,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Look at the customs lines on our APAC orders. Tariffs and import VAT are showing up as separate charges.",
+      "zh": "看一下我们亚太订单上的报关明细。关税和进口增值税是作为单独费用列出来的。",
+      "en_orig": "Look at the separate customs tariff and VAT lines across our APAC orders.",
+      "zh_orig": "你看我们亚太订单里单独列出的海关关税和增值税条目。",
+      "domain_words_in_line": [
+        "tariff",
+        "customs",
+        "VAT"
+      ],
+      "chunks_in_line": [
+        "show up as"
+      ],
+      "explained_words": [
+        "tariff",
+        "customs",
+        "VAT",
+        "show up as"
+      ]
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Kenji",
+      "en": "Hi both. Sorry, I've just flown back from our regional hub.",
+      "zh": "两位好。抱歉，我刚从区域枢纽飞回来。",
+      "en_orig": "Hi Alex and Sarah. I just had to fly back from our regional hub.",
+      "zh_orig": "Alex、Sarah 你们好。我刚从区域枢纽飞回来。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Welcome back, Kenji. Your latest hardware invoice added GST, plus a withholding tax gross-up we never agreed to.",
+      "zh": "欢迎回来，Kenji。你们最新的硬件发票加了 GST，还加了一笔我们从没同意过的预提税补足（gross-up）。",
+      "en_orig": "Welcome, Kenji. Your latest hardware invoice added GST and extra withholding tax.",
+      "zh_orig": "欢迎，Kenji。你最新的硬件发票里加了商品服务税和额外的预提税。",
+      "domain_words_in_line": [
+        "withholding",
+        "GST"
+      ],
+      "chunks_in_line": [
+        "never agreed to"
+      ],
+      "explained_words": [
+        "withholding",
+        "GST",
+        "never agreed to"
+      ],
+      "note_zh": "原句说供应商发票“加了额外的预提税”。预提税本应由付款方从应付款中代扣代缴；供应商把它加到发票上，实质是要求买方承担税负（gross-up），必须有合同条款支持，因此改为“我们从没同意过的 gross-up”。"
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Kenji",
+      "en": "Our tax team says the old taxation paperwork missed an exemption we qualify for. Nobody filed the tax residency certificate.",
+      "zh": "我们税务团队说，旧的税务材料漏掉了一项我们本来符合条件的豁免——没人提交税收居民身份证明。",
+      "en_orig": "My local tax officer said our old taxation form missed a basic exemption.",
+      "zh_orig": "我们当地的税务专员说，旧的计税单漏填了一项基础免税申请。",
+      "domain_words_in_line": [
+        "taxation",
+        "exemption"
+      ],
+      "chunks_in_line": [
+        "qualify for"
+      ],
+      "explained_words": [
+        "taxation",
+        "exemption",
+        "qualify for"
+      ],
+      "note_zh": "原句“local tax officer”通常指政府税务官员，供应商内部应是 tax team；并补充了漏掉豁免的常见原因：未提交税收居民身份证明，无法享受税收协定的预提税减免。"
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Sarah",
+      "en": "If nobody fixes that, the leak runs for the entire fiscal year.",
+      "zh": "如果没人去修正，这个漏洞会在整个财年一直漏下去。",
+      "en_orig": "That mistake can damage our balance sheet throughout the whole fiscal year.",
+      "zh_orig": "这种失误会在整个财年里拖累我们的资产负债表。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": [],
+      "note_zh": "原句“拖累资产负债表”不准确：多付的预提税和关税主要影响损益和现金，改为“整个财年持续漏损”。"
+    },
+    {
+      "line_id": 9,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Right. The import VAT and GST are recoverable as input tax if the invoices are compliant. That's a timing issue, not a cost.",
+      "zh": "对。进口增值税和 GST 只要发票合规，就能作为进项税抵扣回来。那只是时间差问题，不是成本。",
+      "en_orig": "Right. On a deductible basis, we can reclaim VAT if the application matches.",
+      "zh_orig": "没错。按可抵扣口径，只要申报表对得上，我们就能退回增值税。",
+      "domain_words_in_line": [
+        "VAT",
+        "GST"
+      ],
+      "chunks_in_line": [
+        "recoverable as input tax",
+        "a timing issue, not a cost"
+      ],
+      "explained_words": [
+        "VAT",
+        "GST",
+        "recoverable as input tax",
+        "a timing issue, not a cost"
+      ],
+      "note_zh": "原句“On a deductible basis, we can reclaim VAT”混淆了概念：VAT/GST 是通过进项税抵扣（input tax credit）收回的，deductible 一般用于所得税税前扣除。改为 recoverable as input tax。"
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Kenji",
+      "en": "There's FX as well. Every currency we invoice in has swung hard this year.",
+      "zh": "还有汇率的问题。我们开票用的每种货币今年都波动得很厉害。",
+      "en_orig": "Also, currency swings hit us hard when we operate across three FX markets.",
+      "zh_orig": "另外，我们在三个外汇市场同时运作，汇率波动也冲击很大。",
+      "domain_words_in_line": [
+        "FX",
+        "currency"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "FX",
+        "currency"
+      ]
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Sarah",
+      "en": "FX losses are tax-deductible. Cold comfort, though.",
+      "zh": "汇兑损失是能税前扣除，可这安慰不了谁。",
+      "en_orig": "I guess we cannot treat FX loss like a fun surprise anyway.",
+      "zh_orig": "我想我们总不能把汇兑损失当成什么意外插曲吧。",
+      "domain_words_in_line": [
+        "deductible",
+        "FX"
+      ],
+      "chunks_in_line": [
+        "cold comfort"
+      ],
+      "explained_words": [
+        "deductible",
+        "FX",
+        "cold comfort"
+      ],
+      "note_zh": "deductible 在这里用于所得税税前扣除，用法准确。"
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Agreed. This is what happens when we don't dual-source. Nobody ever benchmarks the tax setup.",
+      "zh": "同意。这就是不做双源采购的后果——从来没人去对标税务结构。",
+      "en_orig": "Agreed. Bad tax rules spread like a disease if we ignore dual-sourcing.",
+      "zh_orig": "同意。如果我们忽视双源寻源，糟糕的税务条款就会像病灶一样蔓延。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "this is what happens when"
+      ],
+      "explained_words": [
+        "this is what happens when"
+      ]
+    },
+    {
+      "line_id": 13,
+      "scene_id": 3,
+      "speaker": "Kenji",
+      "en": "To be fair, everything went through one sole-source catalogue before. Nobody checked the HS codes.",
+      "zh": "说句公道话，以前所有东西都走同一个单一来源目录，没人核对过 HS 编码。",
+      "en_orig": "We used a sole-source catalogue before, like oil poured on a hot engine.",
+      "zh_orig": "我们以前用单一来源目录采购，简直像往发烫的引擎上浇油。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "to be fair"
+      ],
+      "explained_words": [
+        "to be fair"
+      ],
+      "note_zh": "补充 HS 编码（海关商品编码），它决定适用的关税税率，是关税多缴的常见原因。"
+    },
+    {
+      "line_id": 14,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "That's why I want savings reported on a landed-cost basis, after tariffs, tax and FX.",
+      "zh": "所以我要求降本按落地成本口径来报——扣掉关税、税费和汇率影响之后的数。",
+      "en_orig": "It takes real science and resource planning to reflect true landed savings.",
+      "zh_orig": "想真实反映落地降本，需要扎实的方法论和资源规划。",
+      "domain_words_in_line": [
+        "tariff",
+        "FX"
+      ],
+      "chunks_in_line": [
+        "on a landed-cost basis"
+      ],
+      "explained_words": [
+        "tariff",
+        "FX",
+        "on a landed-cost basis"
+      ]
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Sarah",
+      "en": "Exactly. Hard savings, or it doesn't count.",
+      "zh": "没错。只算硬降本，否则不算数。",
+      "en_orig": "Every male or female buyer should learn this early in their procurement career.",
+      "zh_orig": "每位采购人不论男女，都该在职业生涯早期就吃透这套逻辑。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": [],
+      "note_zh": "原句“每位男性或女性采购”是为凑词硬塞的，改为直接表态。"
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "I'll get our category segmentation guide updated with a tax and customs checklist.",
+      "zh": "我会让人把品类分级指南更新一下，加上税务和报关核查清单。",
+      "en_orig": "I will encourage the author of our segmentation guide to add tax checks.",
+      "zh_orig": "我会鼓励品类分级指南的编写者把税务核查加进去。",
+      "domain_words_in_line": [
+        "customs"
+      ],
+      "chunks_in_line": [
+        "get sth updated"
+      ],
+      "explained_words": [
+        "customs",
+        "get sth updated"
+      ]
+    },
+    {
+      "line_id": 17,
+      "scene_id": 4,
+      "speaker": "Kenji",
+      "en": "That's a relief, honestly. And I won't dress up the numbers. You'll get corrected invoices this week.",
+      "zh": "说实话，这让我松了口气。我也不会粉饰数字。这周就把更正后的发票发给你们。",
+      "en_orig": "No more pulling my hair out! I will not dress up the numbers.",
+      "zh_orig": "再也不用愁得掉头发了！我绝不会去粉饰报表数字。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "dress up the numbers"
+      ],
+      "explained_words": [
+        "dress up the numbers"
+      ]
+    },
+    {
+      "line_id": 18,
+      "scene_id": 4,
+      "speaker": "Sarah",
+      "en": "Good. Let's lock down compliance before vendor costs get out of hand.",
+      "zh": "很好。在供应商成本失控之前，先把合规这一关守牢。",
+      "en_orig": "Good. Even a loyal watch dog guards compliance before vendor costs become wild.",
+      "zh_orig": "很好。就像忠诚的守门犬一样，必须在供应商成本失控前守好合规关。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "lock down",
+        "get out of hand"
+      ],
+      "explained_words": [
+        "lock down",
+        "get out of hand"
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "hit the P&L",
+      "surface": "actually hits the P&L",
+      "line_id": 1,
+      "zh": "真正体现在损益表上",
+      "function": "提问摸底",
+      "register": "neutral",
+      "explain": "财务口径追问“这笔钱是否真实反映到利润里”时用，CFO 很常说。别说成 hit the profit table。",
+      "alt": "shows up in the P&L"
+    },
+    {
+      "chunk": "less than the headline",
+      "surface": "Less than the headline",
+      "line_id": 2,
+      "zh": "比标题数字要少",
+      "function": "汇报总结",
+      "register": "casual",
+      "explain": "坦白实际效果不如对外报的数字，语气诚实不辩解。",
+      "alt": "not as much as the headline number"
+    },
+    {
+      "chunk": "sign off on",
+      "surface": "sign off on the number",
+      "line_id": 3,
+      "zh": "签字批准、正式认可",
+      "function": "控场推进",
+      "register": "neutral",
+      "explain": "表示正式批准某个数字、方案或文件；后面接 on。常见错误：漏掉 on。",
+      "alt": "approve"
+    },
+    {
+      "chunk": "show up as",
+      "surface": "showing up as separate charges",
+      "line_id": 4,
+      "zh": "以……形式出现",
+      "function": "汇报总结",
+      "register": "neutral",
+      "explain": "描述某项费用在发票/报表上的呈现方式，口语、通用。",
+      "alt": "appear as"
+    },
+    {
+      "chunk": "never agreed to",
+      "surface": "we never agreed to",
+      "line_id": 6,
+      "zh": "从未同意过",
+      "function": "异议拒绝",
+      "register": "neutral",
+      "explain": "指出对方加了合同外的费用或条款，语气坚定但不失礼。",
+      "alt": "wasn't in our contract"
+    },
+    {
+      "chunk": "qualify for",
+      "surface": "an exemption we qualify for",
+      "line_id": 7,
+      "zh": "符合……条件",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "用于税收豁免、折扣、补贴等资格，qualify for + 名词。",
+      "alt": "be eligible for"
+    },
+    {
+      "chunk": "recoverable as input tax",
+      "surface": "recoverable as input tax",
+      "line_id": 9,
+      "zh": "可作为进项税抵扣收回",
+      "function": "专业搭配",
+      "register": "formal",
+      "explain": "专指 VAT/GST 进项抵扣；不要说 deductible VAT 或 refund VAT（退税是另一回事）。",
+      "alt": "creditable as input VAT"
+    },
+    {
+      "chunk": "a timing issue, not a cost",
+      "surface": "a timing issue, not a cost",
+      "line_id": 9,
+      "zh": "只是时间差，不是成本",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "向财务说明某笔钱是现金流占用而不是真实损失时用，很专业的区分。",
+      "alt": "a cash-flow issue rather than a real cost"
+    },
+    {
+      "chunk": "cold comfort",
+      "surface": "Cold comfort, though",
+      "line_id": 11,
+      "zh": "聊胜于无、安慰不了人",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "承认有点好处但不足以弥补损失，语气略带无奈。",
+      "alt": "doesn't help much"
+    },
+    {
+      "chunk": "this is what happens when",
+      "surface": "This is what happens when",
+      "line_id": 12,
+      "zh": "这就是……的后果",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "用事实总结教训，引出改进建议；注意语气别太指责。",
+      "alt": "that's the cost of"
+    },
+    {
+      "chunk": "to be fair",
+      "surface": "To be fair",
+      "line_id": 13,
+      "zh": "说句公道话",
+      "function": "同意让步",
+      "register": "casual",
+      "explain": "先部分认错或替自己补充背景，再给出解释。",
+      "alt": "in fairness"
+    },
+    {
+      "chunk": "on a landed-cost basis",
+      "surface": "on a landed-cost basis",
+      "line_id": 14,
+      "zh": "按落地成本口径",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "表示含运费、关税、税费、汇率等全部到岸成本后的口径；on a ... basis 是常用口径表达。",
+      "alt": "on a fully landed basis"
+    },
+    {
+      "chunk": "get sth updated",
+      "surface": "get our category segmentation guide updated",
+      "line_id": 16,
+      "zh": "把某物更新好（安排人去做）",
+      "function": "跟进收尾",
+      "register": "neutral",
+      "explain": "get + 宾语 + 过去分词，表示安排完成某事，不一定亲自做。",
+      "alt": "have ... updated"
+    },
+    {
+      "chunk": "dress up the numbers",
+      "surface": "dress up the numbers",
+      "line_id": 17,
+      "zh": "粉饰数字",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "指美化数据、做假账式的包装；常用于否定句表态。",
+      "alt": "massage the numbers"
+    },
+    {
+      "chunk": "lock down",
+      "surface": "lock down compliance",
+      "line_id": 18,
+      "zh": "牢牢把控、落实到位",
+      "function": "控场推进",
+      "register": "casual",
+      "explain": "表示把某事彻底确定或控制住，如 lock down the scope / the price。",
+      "alt": "nail down"
+    },
+    {
+      "chunk": "get out of hand",
+      "surface": "get out of hand",
+      "line_id": 18,
+      "zh": "失控",
+      "function": "风险提示",
+      "register": "casual",
+      "explain": "提醒成本、范围、局面可能失控，口语常用。",
+      "alt": "spiral out of control"
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "how much of that actually hits the P&L?",
+      "zh": "这里面到底有多少真正落到损益表上？",
+      "scenario": "CFO 追问降本是否为硬降本"
+    },
+    {
+      "en": "a withholding tax gross-up we never agreed to",
+      "zh": "一笔我们从没同意过的预提税补足",
+      "scenario": "指出供应商发票加了合同外的税负"
+    },
+    {
+      "en": "That's a timing issue, not a cost.",
+      "zh": "那只是时间差问题，不是成本。",
+      "scenario": "向财务解释可抵扣增值税不影响利润"
+    },
+    {
+      "en": "I want savings reported on a landed-cost basis",
+      "zh": "我要求降本按落地成本口径来报",
+      "scenario": "统一降本汇报口径"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "供应商在发票上额外加了一笔“withholding tax”，Alex 说这是“a gross-up we never agreed to”。这句话的关键含义是？",
+      "options": [
+        "A. 预提税本应由供应商承担，供应商想转嫁给买方，但合同没约定",
+        "B. 预提税可以作为进项税抵扣，所以无所谓",
+        "C. 预提税是海关在进口环节征收的关税",
+        "D. gross-up 指供应商给了折扣"
+      ],
+      "answer": 0,
+      "explain": "预提税由付款方从付给供应商的款项中代扣，通常是供应商的税负。gross-up 是让买方多付以补足，必须在合同中明确约定。"
+    },
+    {
+      "q": "关于进口增值税和 GST，下面哪种说法最准确？",
+      "options": [
+        "A. 它们可以税前扣除，所以计入降本",
+        "B. 它们是关税的一种，不能收回",
+        "C. 发票合规时可作为进项税抵扣，主要影响现金流时间差",
+        "D. 只要付了就自动退还"
+      ],
+      "answer": 2,
+      "explain": "VAT/GST 通过 input tax credit 抵扣收回，所以 Alex 说它是 a timing issue, not a cost。deductible 多用于所得税税前扣除。"
+    },
+    {
+      "q": "CFO 想追问“这些降本有多少真正体现在利润里”，最地道的说法是？",
+      "options": [
+        "A. How much savings enter the profit table?",
+        "B. How much of that actually hits the P&L?",
+        "C. Is the savings landing to profit?",
+        "D. Do the savings touch our benefit?"
+      ],
+      "answer": 1,
+      "explain": "hit the P&L 是财务口语里的标准表达。"
+    },
+    {
+      "q": "你想说明以后降本都要按含关税、税费、汇率的到岸成本口径汇报，最合适的是？",
+      "options": [
+        "A. I want savings reported by the landed way.",
+        "B. Savings should be landed after.",
+        "C. I want savings reported on a landed-cost basis.",
+        "D. Let us search the landed pattern."
+      ],
+      "answer": 2,
+      "explain": "on a ... basis 表示“按……口径”，on a landed-cost basis 是专业说法。"
+    },
+    {
+      "q": "本集中 Kenji 的发票多缴预提税的根本原因是什么？",
+      "options": [
+        "A. 汇率波动太大",
+        "B. 没人提交税收居民身份证明，漏掉了可享受的豁免",
+        "C. Alex 没有批准 PO",
+        "D. 海关多征了增值税"
+      ],
+      "answer": 1,
+      "explain": "Kenji 说旧材料漏掉了符合条件的豁免，原因是没人提交 tax residency certificate。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "tariff": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "关税",
+      "is_domain": true,
+      "explain": "本集《向 CFO 汇报年度降本：区分硬降本与跨境税务暗礁》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "separate customs tariff lines"
+      ]
+    },
+    "customs": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "海关 / 报关",
+      "is_domain": true,
+      "explain": "本集《向 CFO 汇报年度降本：区分硬降本与跨境税务暗礁》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "customs tariff and VAT lines"
+      ]
+    },
+    "withholding": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "预提税 / 代扣代缴",
+      "is_domain": true,
+      "explain": "本集《向 CFO 汇报年度降本：区分硬降本与跨境税务暗礁》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "added extra withholding tax"
+      ]
+    },
+    "VAT": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "增值税（Value-Added Tax）",
+      "is_domain": true,
+      "explain": "本集《向 CFO 汇报年度降本：区分硬降本与跨境税务暗礁》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "reclaim VAT if the application matches"
+      ]
+    },
+    "GST": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "商品及服务税（Goods and Services Tax）",
+      "is_domain": true,
+      "explain": "本集《向 CFO 汇报年度降本：区分硬降本与跨境税务暗礁》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "hardware invoice added GST"
+      ]
+    },
+    "taxation": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "税务 / 征税制度",
+      "is_domain": true,
+      "explain": "本集《向 CFO 汇报年度降本：区分硬降本与跨境税务暗礁》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "old taxation form missed an exemption"
+      ]
+    },
+    "deductible": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "可抵扣的 / 税前扣除项",
+      "is_domain": true,
+      "explain": "本集《向 CFO 汇报年度降本：区分硬降本与跨境税务暗礁》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "On a deductible basis, we can reclaim VAT."
+      ]
+    },
+    "exemption": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "免税 / 豁免",
+      "is_domain": true,
+      "explain": "本集《向 CFO 汇报年度降本：区分硬降本与跨境税务暗礁》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "missed a basic tax exemption"
+      ]
+    },
+    "FX": {
+      "ipa": "/ˌef ˈeks/",
+      "pos": "n.",
+      "zh": "外汇 / 汇率 (Foreign Exchange)",
+      "is_domain": true,
+      "explain": "跨国多币种（USD/SGD/EUR/JPY/THB）采购结算的核心风险点，合同需锁定结算币种与汇率波动条款。",
+      "extensions": [
+        "FX exposure (汇率敞口)",
+        "FX fluctuation (汇率波动)",
+        "lock in the FX rate (锁定汇率)"
+      ]
+    },
+    "currency": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "货币 / 汇率",
+      "is_domain": true,
+      "explain": "本集《向 CFO 汇报年度降本：区分硬降本与跨境税务暗礁》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "currency swings hit us hard"
+      ]
+    },
+    "hit the P&L": {
+      "ipa": "",
+      "pos": "地道搭配 · 提问摸底",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "真正体现在损益表上",
+      "explain": "财务口径追问“这笔钱是否真实反映到利润里”时用，CFO 很常说。别说成 hit the profit table。（语体：中性）",
+      "extensions": [
+        "shows up in the P&L"
+      ],
+      "function": "提问摸底",
+      "register": "neutral",
+      "surface": "actually hits the P&L",
+      "line_id": 1
+    },
+    "less than the headline": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "比标题数字要少",
+      "explain": "坦白实际效果不如对外报的数字，语气诚实不辩解。（语体：随意）",
+      "extensions": [
+        "not as much as the headline number"
+      ],
+      "function": "汇报总结",
+      "register": "casual",
+      "surface": "Less than the headline",
+      "line_id": 2
+    },
+    "sign off on": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "签字批准、正式认可",
+      "explain": "表示正式批准某个数字、方案或文件；后面接 on。常见错误：漏掉 on。（语体：中性）",
+      "extensions": [
+        "approve"
+      ],
+      "function": "控场推进",
+      "register": "neutral",
+      "surface": "sign off on the number",
+      "line_id": 3
+    },
+    "show up as": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "以……形式出现",
+      "explain": "描述某项费用在发票/报表上的呈现方式，口语、通用。（语体：中性）",
+      "extensions": [
+        "appear as"
+      ],
+      "function": "汇报总结",
+      "register": "neutral",
+      "surface": "showing up as separate charges",
+      "line_id": 4
+    },
+    "never agreed to": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "从未同意过",
+      "explain": "指出对方加了合同外的费用或条款，语气坚定但不失礼。（语体：中性）",
+      "extensions": [
+        "wasn't in our contract"
+      ],
+      "function": "异议拒绝",
+      "register": "neutral",
+      "surface": "we never agreed to",
+      "line_id": 6
+    },
+    "qualify for": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "符合……条件",
+      "explain": "用于税收豁免、折扣、补贴等资格，qualify for + 名词。（语体：中性）",
+      "extensions": [
+        "be eligible for"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "an exemption we qualify for",
+      "line_id": 7
+    },
+    "recoverable as input tax": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "可作为进项税抵扣收回",
+      "explain": "专指 VAT/GST 进项抵扣；不要说 deductible VAT 或 refund VAT（退税是另一回事）。（语体：正式）",
+      "extensions": [
+        "creditable as input VAT"
+      ],
+      "function": "专业搭配",
+      "register": "formal",
+      "surface": "recoverable as input tax",
+      "line_id": 9
+    },
+    "a timing issue, not a cost": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "只是时间差，不是成本",
+      "explain": "向财务说明某笔钱是现金流占用而不是真实损失时用，很专业的区分。（语体：中性）",
+      "extensions": [
+        "a cash-flow issue rather than a real cost"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "a timing issue, not a cost",
+      "line_id": 9
+    },
+    "cold comfort": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "聊胜于无、安慰不了人",
+      "explain": "承认有点好处但不足以弥补损失，语气略带无奈。（语体：随意）",
+      "extensions": [
+        "doesn't help much"
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "Cold comfort, though",
+      "line_id": 11
+    },
+    "this is what happens when": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "这就是……的后果",
+      "explain": "用事实总结教训，引出改进建议；注意语气别太指责。（语体：随意）",
+      "extensions": [
+        "that's the cost of"
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "This is what happens when",
+      "line_id": 12
+    },
+    "to be fair": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "说句公道话",
+      "explain": "先部分认错或替自己补充背景，再给出解释。（语体：随意）",
+      "extensions": [
+        "in fairness"
+      ],
+      "function": "同意让步",
+      "register": "casual",
+      "surface": "To be fair",
+      "line_id": 13
+    },
+    "on a landed-cost basis": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "按落地成本口径",
+      "explain": "表示含运费、关税、税费、汇率等全部到岸成本后的口径；on a ... basis 是常用口径表达。（语体：中性）",
+      "extensions": [
+        "on a fully landed basis"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "on a landed-cost basis",
+      "line_id": 14
+    },
+    "get sth updated": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "把某物更新好（安排人去做）",
+      "explain": "get + 宾语 + 过去分词，表示安排完成某事，不一定亲自做。（语体：中性）",
+      "extensions": [
+        "have ... updated"
+      ],
+      "function": "跟进收尾",
+      "register": "neutral",
+      "surface": "get our category segmentation guide updated",
+      "line_id": 16
+    },
+    "dress up the numbers": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "粉饰数字",
+      "explain": "指美化数据、做假账式的包装；常用于否定句表态。（语体：随意）",
+      "extensions": [
+        "massage the numbers"
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "dress up the numbers",
+      "line_id": 17
+    },
+    "lock down": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "牢牢把控、落实到位",
+      "explain": "表示把某事彻底确定或控制住，如 lock down the scope / the price。（语体：随意）",
+      "extensions": [
+        "nail down"
+      ],
+      "function": "控场推进",
+      "register": "casual",
+      "surface": "lock down compliance",
+      "line_id": 18
+    },
+    "get out of hand": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "失控",
+      "explain": "提醒成本、范围、局面可能失控，口语常用。（语体：随意）",
+      "extensions": [
+        "spiral out of control"
+      ],
+      "function": "风险提示",
+      "register": "casual",
+      "surface": "get out of hand",
+      "line_id": 18
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "tariff",
+      "customs",
+      "withholding",
+      "VAT",
+      "GST",
+      "taxation",
+      "deductible",
+      "exemption",
+      "FX",
+      "currency"
+    ],
+    "chunk_count": 16,
+    "general_words": []
+  }
+}

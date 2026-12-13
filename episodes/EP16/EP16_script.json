@@ -1,0 +1,948 @@
+{
+  "episode_id": "EP16",
+  "title_en": "Negotiation Table, Part 1: Playing the BATNA Card",
+  "title_zh": "谈判桌实战（上）：亮出 BATNA 与制造竞争压力",
+  "summary_zh": "硬件与云交付谈判中，Kenji 以产能积压和运费上涨为由拖延交期，Alex 请来欧洲挑战者 Elena 作为替代方案（BATNA）制造竞争压力，同时锁定知识产权侵权赔偿条款，并明确订单积压不算不可抗力。",
+  "title_en_v2": "Negotiation Table Part 1: Playing the BATNA Card",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Kenji, let's get straight into the contract review. Freight costs jumped again yesterday.",
+      "zh": "Kenji，我们直接进入合同评审吧。昨天运费又涨了一截。",
+      "en_orig": "Kenji, let us start our direct contract review. Yesterday's freight cost jumped.",
+      "zh_orig": "Kenji，我们直接进入合同评审吧，昨天的货运成本突然涨了一截。",
+      "domain_words_in_line": [
+        "freight"
+      ],
+      "chunks_in_line": [
+        "get straight into"
+      ],
+      "explained_words": [
+        "freight",
+        "get straight into"
+      ]
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Kenji",
+      "en": "I hear you. But we've got a serious production backlog on this hardware series across APAC.",
+      "zh": "我明白。但我们亚太区这一系列硬件的生产订单积压非常严重。",
+      "en_orig": "Alex, our APAC production backlog is significant across this hardware series.",
+      "zh_orig": "Alex，我们亚太产线这批硬件系列的订单积压非常严重。",
+      "domain_words_in_line": [
+        "backlog"
+      ],
+      "chunks_in_line": [
+        "I hear you"
+      ],
+      "explained_words": [
+        "backlog",
+        "I hear you"
+      ]
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Kenji",
+      "en": "Our dispatch center is stretched too, so lead times could slip further.",
+      "zh": "我们的发运中心也已经满负荷了，所以交货周期可能还会往后拖。",
+      "en_orig": "Even our dispatch station lacks capacity, so lead-time may slip tomorrow.",
+      "zh_orig": "连我们的发运站运力都紧张，交货周期明天可能还得往后延。",
+      "domain_words_in_line": [
+        "lead-time",
+        "dispatch"
+      ],
+      "chunks_in_line": [
+        "be stretched"
+      ],
+      "explained_words": [
+        "lead-time",
+        "dispatch",
+        "be stretched"
+      ]
+    },
+    {
+      "line_id": 4,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Our IT team can't plan around vague shipment dates and patchy fulfillment.",
+      "zh": "我们 IT 团队没法围着模糊的发货日期和时好时坏的履约来排计划。",
+      "en_orig": "Our IT department cannot depend on vague shipment dates or weak SLA fulfillment.",
+      "zh_orig": "我们的 IT 部门绝不能把项目押在模糊的发运日期和不稳的 SLA 履约上。",
+      "domain_words_in_line": [
+        "fulfillment",
+        "shipment"
+      ],
+      "chunks_in_line": [
+        "plan around"
+      ],
+      "explained_words": [
+        "fulfillment",
+        "shipment",
+        "plan around"
+      ]
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Have a look at the benchmark on screen. We have another strong supplier ready to step in.",
+      "zh": "看一下屏幕上的对标数据。我们另有一家实力很强的供应商随时可以顶上。",
+      "en_orig": "Look at this wall benchmark. We clearly have another strong player ready.",
+      "zh_orig": "看墙上的对标图，我们已经准备好了另一家实力强劲的备选方。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "ready to step in"
+      ],
+      "explained_words": [
+        "ready to step in"
+      ],
+      "note_zh": "原句 wall benchmark（墙上的对标）不自然，改为投屏展示。"
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Elena",
+      "en": "Morning, Kenji. I run Europe, so I know all about tight delivery windows.",
+      "zh": "早，Kenji。我负责欧洲区，交付窗口有多紧我再清楚不过。",
+      "en_orig": "Good morning, Kenji. As European director, I recognize a tight delivery window.",
+      "zh_orig": "早安，Kenji。作为欧洲区总监，我很清楚交付窗口有多紧迫。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "tight delivery window"
+      ],
+      "explained_words": [
+        "tight delivery window"
+      ]
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Elena",
+      "en": "Our fulfillment hub covers the whole region, and we're not carrying any backlog right now.",
+      "zh": "我们的履约中心覆盖整个区域，目前手上没有任何积压订单。",
+      "en_orig": "Our fulfillment hub serves a wide population without any backlog delay.",
+      "zh_orig": "我们的履约中心覆盖面很广，目前没有任何订单积压延误。",
+      "domain_words_in_line": [
+        "backlog",
+        "fulfillment"
+      ],
+      "chunks_in_line": [
+        "carry a backlog"
+      ],
+      "explained_words": [
+        "backlog",
+        "fulfillment",
+        "carry a backlog"
+      ]
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Kenji",
+      "en": "Hold on. You've brought in a competitor?",
+      "zh": "等等，你们把竞争对手也请来了？",
+      "en_orig": "Wait. You invited a rival into this race? That behavior surprises me.",
+      "zh_orig": "等等，你把竞争对手也拉进这场角逐了？这做法真让我意外。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "bring in"
+      ],
+      "explained_words": [
+        "bring in"
+      ]
+    },
+    {
+      "line_id": 9,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Don't take it personally. It's just business.",
+      "zh": "别往心里去，这只是生意。",
+      "en_orig": "Do not take it personally, guy. Our purpose is simple: protect business success.",
+      "zh_orig": "别往心里去，老兄。我们的目标很简单，就是确保业务成功交付。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "don't take it personally"
+      ],
+      "explained_words": [
+        "don't take it personally"
+      ]
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "One more thing. Before we talk price, I want the IP protection nailed down.",
+      "zh": "还有一点。谈价格之前，我要先把知识产权保护条款敲定。",
+      "en_orig": "In addition, we must determine clear IP safety before we enter talks.",
+      "zh_orig": "此外，在正式谈价前，我们必须明确知识产权安全责任。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "nail down"
+      ],
+      "explained_words": [
+        "nail down"
+      ]
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "If anyone brings a patent or trademark infringement claim, you indemnify us in full, including any royalty payments.",
+      "zh": "如果有人提出专利或商标侵权索赔，由你们全额赔偿我们，包括任何特许权使用费。",
+      "en_orig": "If patent or trademark infringement occurs, the vendor pays every royalty claim.",
+      "zh_orig": "一旦发生专利或商标侵权，供应商必须承担全部特许权使用费索赔。",
+      "domain_words_in_line": [
+        "patent",
+        "trademark",
+        "royalty",
+        "infringement"
+      ],
+      "chunks_in_line": [
+        "indemnify ... in full"
+      ],
+      "explained_words": [
+        "patent",
+        "trademark",
+        "royalty",
+        "infringement",
+        "indemnify ... in full"
+      ],
+      "note_zh": "原句 the vendor pays every royalty claim 表述不准确：标准做法是供应商对第三方知识产权侵权索赔承担赔偿（indemnify）责任，royalty 只是可能的赔偿项之一。"
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Kenji",
+      "en": "Fair point. Nobody wants an IP dispute hurting their brand.",
+      "zh": "说得对。谁都不想因为知识产权纠纷伤了品牌。",
+      "en_orig": "Fair comment. No brand wants an IP breach hurting its public image.",
+      "zh_orig": "说得在理。没有任何品牌愿意因为知识产权违约损害公众形象。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "fair point"
+      ],
+      "explained_words": [
+        "fair point"
+      ],
+      "note_zh": "原句 IP breach 用词不当：breach 一般指违约，知识产权方面应说 infringement 或 IP dispute。"
+    },
+    {
+      "line_id": 13,
+      "scene_id": 3,
+      "speaker": "Elena",
+      "en": "And our hardware is certified to strict EU environmental standards. Even pharmaceutical labs run on it.",
+      "zh": "而且我们的硬件通过了严格的欧盟环保认证，连制药实验室都在用。",
+      "en_orig": "Our hardware function passes strict environment rules, even for medical drug labs.",
+      "zh_orig": "我们的硬件性能通过了严苛的环保标准，连医药实验室都能稳定运行。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 14,
+      "scene_id": 3,
+      "speaker": "Kenji",
+      "en": "Our servers have never failed a compliance audit. The track record speaks for itself.",
+      "zh": "我们的服务器从没在合规审计中出过问题，过往记录就是最好的证明。",
+      "en_orig": "Our server size and quality never fail under governing-law integrity audits.",
+      "zh_orig": "我们的服务器规格和品质，在适用法律与合规审计下从未掉过链子。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "speak for itself"
+      ],
+      "explained_words": [
+        "speak for itself"
+      ],
+      "note_zh": "原句 governing-law integrity audits 不成立：governing law 是合同适用法律条款，不是审计类型，改为 compliance audit。"
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Good. Then neither of you is our only option. And a backlog doesn't count as force majeure.",
+      "zh": "很好，那你们两家谁都不是我们的唯一选择。另外，订单积压不算不可抗力。",
+      "en_orig": "Good. Then neither vendor stands alone here. Force-majeure will not hide delays.",
+      "zh_orig": "很好，那现在两家都不是独家。不可抗力也不能拿来掩盖延误。",
+      "domain_words_in_line": [
+        "backlog"
+      ],
+      "chunks_in_line": [
+        "count as force majeure"
+      ],
+      "explained_words": [
+        "backlog",
+        "count as force majeure"
+      ],
+      "note_zh": "原句 Force-majeure will not hide delays 意思模糊，明确为：产能积压属于供应商自身经营风险，不构成不可抗力，不能据此免责。"
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Kenji",
+      "en": "Understood. You've got leverage here. I'll come back with shorter lead times and a cap on freight.",
+      "zh": "明白了，你手里有筹码。我回去争取缩短交货周期，并给运费设上限。",
+      "en_orig": "Understood. You have real leverage. Let me cut lead-time and cap freight.",
+      "zh_orig": "明白了，你手握实打实的筹码。我回去压缩交期并锁定运费上限。",
+      "domain_words_in_line": [
+        "lead-time",
+        "freight"
+      ],
+      "chunks_in_line": [
+        "come back with",
+        "a cap on"
+      ],
+      "explained_words": [
+        "lead-time",
+        "freight",
+        "come back with",
+        "a cap on"
+      ]
+    },
+    {
+      "line_id": 17,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Good call. Sharpen your pencil on TCO and bring it to round two.",
+      "zh": "明智。把 TCO 报价再压一压，第二轮带过来。",
+      "en_orig": "Smart move, Kenji. Bring your sharpest TCO numbers back for round two.",
+      "zh_orig": "明智的决定，Kenji。把你最有诚意的 TCO 报价带回第二轮谈判吧。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "sharpen your pencil"
+      ],
+      "explained_words": [
+        "sharpen your pencil"
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "get straight into",
+      "surface": "get straight into",
+      "line_id": 1,
+      "zh": "直接进入（正题）",
+      "function": "控场推进",
+      "register": "neutral",
+      "explain": "会议开场省掉寒暄直接切入议程时用，语气干脆但不失礼。比 start our direct contract review 自然得多。",
+      "alt": "let's cut to the chase"
+    },
+    {
+      "chunk": "I hear you",
+      "surface": "I hear you",
+      "line_id": 2,
+      "zh": "我明白你的意思（但……）",
+      "function": "同意让步",
+      "register": "casual",
+      "explain": "先承认对方观点再转折，常接 but。表示听到了，不等于同意。",
+      "alt": "I get that"
+    },
+    {
+      "chunk": "be stretched",
+      "surface": "is stretched",
+      "line_id": 3,
+      "zh": "（人手/产能）吃紧、满负荷",
+      "function": "风险提示",
+      "register": "neutral",
+      "explain": "说团队、产能、预算紧张时用：Our team is stretched thin. 不要说 lacks capacity 显得生硬。",
+      "alt": "be at full capacity"
+    },
+    {
+      "chunk": "plan around",
+      "surface": "plan around",
+      "line_id": 4,
+      "zh": "围绕……做计划",
+      "function": "异议拒绝",
+      "register": "neutral",
+      "explain": "can't plan around X 表示 X 不确定、无法作为计划依据，是向供应商施压要确定交期的常用说法。",
+      "alt": "build a schedule on"
+    },
+    {
+      "chunk": "ready to step in",
+      "surface": "ready to step in",
+      "line_id": 5,
+      "zh": "随时可以接手/顶上",
+      "function": "施压谈判",
+      "register": "neutral",
+      "explain": "亮出替代方案（BATNA）的温和说法，不点名威胁但对方听得懂。",
+      "alt": "ready to take over"
+    },
+    {
+      "chunk": "tight delivery window",
+      "surface": "tight delivery windows",
+      "line_id": 6,
+      "zh": "紧张的交付窗口",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "delivery window 指允许交货的时间段，常搭配 tight / narrow / miss the window。",
+      "alt": "a narrow delivery slot"
+    },
+    {
+      "chunk": "carry a backlog",
+      "surface": "carrying any backlog",
+      "line_id": 7,
+      "zh": "有积压订单",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "供应链里说手上压着未交订单用 carry/have a backlog；清理积压用 clear/work through the backlog。",
+      "alt": "have orders stacking up"
+    },
+    {
+      "chunk": "bring in",
+      "surface": "brought in",
+      "line_id": 8,
+      "zh": "请来、引入（第三方）",
+      "function": "提问摸底",
+      "register": "neutral",
+      "explain": "bring in a consultant / a competitor，指把新的一方拉进来参与。",
+      "alt": "involve"
+    },
+    {
+      "chunk": "don't take it personally",
+      "surface": "Don't take it personally",
+      "line_id": 9,
+      "zh": "别往心里去",
+      "function": "同意让步",
+      "register": "casual",
+      "explain": "在施压后缓和关系时用，常跟 It's just business。别用 guy 称呼对方，不礼貌。",
+      "alt": "nothing personal"
+    },
+    {
+      "chunk": "nail down",
+      "surface": "nailed down",
+      "line_id": 10,
+      "zh": "敲定、确定下来",
+      "function": "控场推进",
+      "register": "casual",
+      "explain": "nail down the terms / the date，表示把还不确定的事落实。比 determine clear 自然。",
+      "alt": "lock in"
+    },
+    {
+      "chunk": "indemnify ... in full",
+      "surface": "indemnify us in full",
+      "line_id": 11,
+      "zh": "全额赔偿（我方损失）",
+      "function": "专业搭配",
+      "register": "formal",
+      "explain": "合同里的知识产权赔偿条款：供应商对第三方侵权索赔承担全部赔偿与抗辩费用。注意 indemnify 后接被保护方（us）。",
+      "alt": "hold us harmless"
+    },
+    {
+      "chunk": "fair point",
+      "surface": "Fair point",
+      "line_id": 12,
+      "zh": "说得对",
+      "function": "同意让步",
+      "register": "casual",
+      "explain": "认可对方某个具体观点的短反应，不代表全盘让步。",
+      "alt": "that's fair"
+    },
+    {
+      "chunk": "speak for itself",
+      "surface": "speaks for itself",
+      "line_id": 14,
+      "zh": "不言自明、事实胜于雄辩",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "用记录/数据证明实力：The numbers speak for themselves. 注意主语复数时用 themselves。",
+      "alt": "the results say it all"
+    },
+    {
+      "chunk": "count as force majeure",
+      "surface": "count as force majeure",
+      "line_id": 15,
+      "zh": "算作不可抗力",
+      "function": "专业搭配",
+      "register": "formal",
+      "explain": "提醒供应商：自身产能、积压、涨价等经营风险不属于不可抗力，不能据此免除交付责任。",
+      "alt": "qualify as a force majeure event"
+    },
+    {
+      "chunk": "come back with",
+      "surface": "come back with",
+      "line_id": 16,
+      "zh": "带着（新方案/报价）回来",
+      "function": "跟进收尾",
+      "register": "neutral",
+      "explain": "谈判中承诺下一轮给出新条件：I'll come back with a revised quote.",
+      "alt": "get back to you with"
+    },
+    {
+      "chunk": "a cap on",
+      "surface": "a cap on freight",
+      "line_id": 16,
+      "zh": "给……设上限",
+      "function": "条件交换",
+      "register": "neutral",
+      "explain": "a cap on freight / price increases，指金额封顶；动词形式 cap X at Y。",
+      "alt": "a ceiling on"
+    },
+    {
+      "chunk": "sharpen your pencil",
+      "surface": "Sharpen your pencil",
+      "line_id": 17,
+      "zh": "把价格再压一压（拿出更好报价）",
+      "function": "施压谈判",
+      "register": "casual",
+      "explain": "采购行话，请供应商重新算价、给出更有竞争力的报价，语气轻松但压力明确。",
+      "alt": "give us your best and final number"
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "We have another strong supplier ready to step in.",
+      "zh": "我们另有一家实力很强的供应商随时可以顶上。",
+      "scenario": "谈判桌上温和地亮出 BATNA，不点名威胁"
+    },
+    {
+      "en": "Our IT team can't plan around vague shipment dates",
+      "zh": "我们没法围着模糊的发货日期排计划",
+      "scenario": "要求供应商给出确定交期"
+    },
+    {
+      "en": "you indemnify us in full, including any royalty payments",
+      "zh": "由你们全额赔偿我们，包括任何特许权使用费",
+      "scenario": "锁定知识产权侵权赔偿条款"
+    },
+    {
+      "en": "Sharpen your pencil on TCO and bring it to round two.",
+      "zh": "把 TCO 报价再压一压，第二轮带过来。",
+      "scenario": "收尾时制造竞争压力，要求下一轮更好报价"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "合同中 \"you indemnify us in full against any patent infringement claim\" 的主要作用是？",
+      "options": [
+        "A. 供应商承诺按时交货",
+        "B. 第三方告我方侵犯专利时，由供应商承担赔偿与相关费用",
+        "C. 我方放弃对供应商的专利索赔",
+        "D. 双方平分特许权使用费"
+      ],
+      "answer": 1,
+      "explain": "indemnify 指赔偿、使免受损失。知识产权赔偿条款让供应商承担第三方侵权索赔的后果，royalty 只是可能的赔偿项之一。"
+    },
+    {
+      "q": "供应商说 \"We've got a production backlog, so lead times could slip.\"，下列理解最准确的是？",
+      "options": [
+        "A. 产品质量有问题，需要召回",
+        "B. 运费上涨，需要重新报价",
+        "C. 未交付订单积压，交货周期可能延长",
+        "D. 仓库库存过多，需要降价清货"
+      ],
+      "answer": 2,
+      "explain": "backlog 是积压的未完成订单，lead time 是从下单到交货的周期，slip 指往后拖。"
+    },
+    {
+      "q": "你想温和地告诉供应商：我们有备选方，随时可以替换。最合适的说法是？",
+      "options": [
+        "A. We have another strong supplier ready to step in.",
+        "B. We clearly have another strong player ready.",
+        "C. You will lose if you don't cut price.",
+        "D. Another guy is waiting for us."
+      ],
+      "answer": 0,
+      "explain": "ready to step in 是亮出 BATNA 的地道说法；player 在这里偏口语体育化，C 太直接，D 不专业。"
+    },
+    {
+      "q": "想请供应商回去重新算价、拿出更有竞争力的报价，最地道的是？",
+      "options": [
+        "A. Please make your price more cheap.",
+        "B. Bring your sharpest numbers back.",
+        "C. Lower the price with extreme care.",
+        "D. Sharpen your pencil and come back to us."
+      ],
+      "answer": 3,
+      "explain": "sharpen your pencil 是采购谈判常用行话；A 语法错误，C 是翻译腔。B 能懂但不如 D 地道。"
+    },
+    {
+      "q": "本集中 Alex 为什么说 \"a backlog doesn't count as force majeure\"？",
+      "options": [
+        "A. 提醒 Kenji 产能积压是供应商自身风险，不能用来免责延误",
+        "B. 同意因积压延期交货",
+        "C. 要求 Elena 承担不可抗力风险",
+        "D. 准备终止与 Kenji 的合同"
+      ],
+      "answer": 0,
+      "explain": "不可抗力指双方都无法控制的事件（如自然灾害），订单积压属于供应商经营问题，不能借此免除交付责任。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "patent": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "专利（权）",
+      "is_domain": true,
+      "explain": "本集《谈判桌实战（上）：亮出 BATNA 与制造竞争压力》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Vendor warrants zero third-party patent claims."
+      ]
+    },
+    "trademark": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "商标（权）",
+      "is_domain": true,
+      "explain": "本集《谈判桌实战（上）：亮出 BATNA 与制造竞争压力》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Protect our brand against trademark misuse."
+      ]
+    },
+    "royalty": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "特许权使用费 / 版权费",
+      "is_domain": true,
+      "explain": "本集《谈判桌实战（上）：亮出 BATNA 与制造竞争压力》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "No extra royalty fee applies after purchase."
+      ]
+    },
+    "infringement": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "侵权行为",
+      "is_domain": true,
+      "explain": "本集《谈判桌实战（上）：亮出 BATNA 与制造竞争压力》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Vendor indemnifies buyer for IP infringement."
+      ]
+    },
+    "backlog": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "订单积压 / 待交付积压",
+      "is_domain": true,
+      "explain": "本集《谈判桌实战（上）：亮出 BATNA 与制造竞争压力》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Factory backlog pushed delivery back three weeks."
+      ]
+    },
+    "lead-time": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "交货周期 / 提前期",
+      "is_domain": true,
+      "explain": "本集《谈判桌实战（上）：亮出 BATNA 与制造竞争压力》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "We negotiated lead-time down to fourteen days."
+      ]
+    },
+    "fulfillment": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "履约 / 订单交付执行",
+      "is_domain": true,
+      "explain": "本集《谈判桌实战（上）：亮出 BATNA 与制造竞争压力》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "On-time fulfillment is our top KPI."
+      ]
+    },
+    "dispatch": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "调度发运 / 派送",
+      "is_domain": true,
+      "explain": "本集《谈判桌实战（上）：亮出 BATNA 与制造竞争压力》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Hardware dispatch begins within forty-eight hours."
+      ]
+    },
+    "shipment": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "装运 / 货批次",
+      "is_domain": true,
+      "explain": "本集《谈判桌实战（上）：亮出 BATNA 与制造竞争压力》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Every overseas shipment needs tracking visibility."
+      ]
+    },
+    "freight": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "货运 / 运费",
+      "is_domain": true,
+      "explain": "本集《谈判桌实战（上）：亮出 BATNA 与制造竞争压力》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "We capped air freight surcharges in the contract."
+      ]
+    },
+    "get straight into": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "直接进入（正题）",
+      "explain": "会议开场省掉寒暄直接切入议程时用，语气干脆但不失礼。比 start our direct contract review 自然得多。（语体：中性）",
+      "extensions": [
+        "let's cut to the chase"
+      ],
+      "function": "控场推进",
+      "register": "neutral",
+      "surface": "get straight into",
+      "line_id": 1
+    },
+    "I hear you": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "我明白你的意思（但……）",
+      "explain": "先承认对方观点再转折，常接 but。表示听到了，不等于同意。（语体：随意）",
+      "extensions": [
+        "I get that"
+      ],
+      "function": "同意让步",
+      "register": "casual",
+      "surface": "I hear you",
+      "line_id": 2
+    },
+    "be stretched": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "（人手/产能）吃紧、满负荷",
+      "explain": "说团队、产能、预算紧张时用：Our team is stretched thin. 不要说 lacks capacity 显得生硬。（语体：中性）",
+      "extensions": [
+        "be at full capacity"
+      ],
+      "function": "风险提示",
+      "register": "neutral",
+      "surface": "is stretched",
+      "line_id": 3
+    },
+    "plan around": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "围绕……做计划",
+      "explain": "can't plan around X 表示 X 不确定、无法作为计划依据，是向供应商施压要确定交期的常用说法。（语体：中性）",
+      "extensions": [
+        "build a schedule on"
+      ],
+      "function": "异议拒绝",
+      "register": "neutral",
+      "surface": "plan around",
+      "line_id": 4
+    },
+    "ready to step in": {
+      "ipa": "",
+      "pos": "地道搭配 · 施压谈判",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "随时可以接手/顶上",
+      "explain": "亮出替代方案（BATNA）的温和说法，不点名威胁但对方听得懂。（语体：中性）",
+      "extensions": [
+        "ready to take over"
+      ],
+      "function": "施压谈判",
+      "register": "neutral",
+      "surface": "ready to step in",
+      "line_id": 5
+    },
+    "tight delivery window": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "紧张的交付窗口",
+      "explain": "delivery window 指允许交货的时间段，常搭配 tight / narrow / miss the window。（语体：中性）",
+      "extensions": [
+        "a narrow delivery slot"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "tight delivery windows",
+      "line_id": 6
+    },
+    "carry a backlog": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "有积压订单",
+      "explain": "供应链里说手上压着未交订单用 carry/have a backlog；清理积压用 clear/work through the backlog。（语体：中性）",
+      "extensions": [
+        "have orders stacking up"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "carrying any backlog",
+      "line_id": 7
+    },
+    "bring in": {
+      "ipa": "",
+      "pos": "地道搭配 · 提问摸底",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "请来、引入（第三方）",
+      "explain": "bring in a consultant / a competitor，指把新的一方拉进来参与。（语体：中性）",
+      "extensions": [
+        "involve"
+      ],
+      "function": "提问摸底",
+      "register": "neutral",
+      "surface": "brought in",
+      "line_id": 8
+    },
+    "don't take it personally": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "别往心里去",
+      "explain": "在施压后缓和关系时用，常跟 It's just business。别用 guy 称呼对方，不礼貌。（语体：随意）",
+      "extensions": [
+        "nothing personal"
+      ],
+      "function": "同意让步",
+      "register": "casual",
+      "surface": "Don't take it personally",
+      "line_id": 9
+    },
+    "nail down": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "敲定、确定下来",
+      "explain": "nail down the terms / the date，表示把还不确定的事落实。比 determine clear 自然。（语体：随意）",
+      "extensions": [
+        "lock in"
+      ],
+      "function": "控场推进",
+      "register": "casual",
+      "surface": "nailed down",
+      "line_id": 10
+    },
+    "indemnify ... in full": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "全额赔偿（我方损失）",
+      "explain": "合同里的知识产权赔偿条款：供应商对第三方侵权索赔承担全部赔偿与抗辩费用。注意 indemnify 后接被保护方（us）。（语体：正式）",
+      "extensions": [
+        "hold us harmless"
+      ],
+      "function": "专业搭配",
+      "register": "formal",
+      "surface": "indemnify us in full",
+      "line_id": 11
+    },
+    "fair point": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "说得对",
+      "explain": "认可对方某个具体观点的短反应，不代表全盘让步。（语体：随意）",
+      "extensions": [
+        "that's fair"
+      ],
+      "function": "同意让步",
+      "register": "casual",
+      "surface": "Fair point",
+      "line_id": 12
+    },
+    "speak for itself": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "不言自明、事实胜于雄辩",
+      "explain": "用记录/数据证明实力：The numbers speak for themselves. 注意主语复数时用 themselves。（语体：中性）",
+      "extensions": [
+        "the results say it all"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "speaks for itself",
+      "line_id": 14
+    },
+    "count as force majeure": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "算作不可抗力",
+      "explain": "提醒供应商：自身产能、积压、涨价等经营风险不属于不可抗力，不能据此免除交付责任。（语体：正式）",
+      "extensions": [
+        "qualify as a force majeure event"
+      ],
+      "function": "专业搭配",
+      "register": "formal",
+      "surface": "count as force majeure",
+      "line_id": 15
+    },
+    "come back with": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "带着（新方案/报价）回来",
+      "explain": "谈判中承诺下一轮给出新条件：I'll come back with a revised quote.（语体：中性）",
+      "extensions": [
+        "get back to you with"
+      ],
+      "function": "跟进收尾",
+      "register": "neutral",
+      "surface": "come back with",
+      "line_id": 16
+    },
+    "a cap on": {
+      "ipa": "",
+      "pos": "地道搭配 · 条件交换",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "给……设上限",
+      "explain": "a cap on freight / price increases，指金额封顶；动词形式 cap X at Y。（语体：中性）",
+      "extensions": [
+        "a ceiling on"
+      ],
+      "function": "条件交换",
+      "register": "neutral",
+      "surface": "a cap on freight",
+      "line_id": 16
+    },
+    "sharpen your pencil": {
+      "ipa": "",
+      "pos": "地道搭配 · 施压谈判",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "把价格再压一压（拿出更好报价）",
+      "explain": "采购行话，请供应商重新算价、给出更有竞争力的报价，语气轻松但压力明确。（语体：随意）",
+      "extensions": [
+        "give us your best and final number"
+      ],
+      "function": "施压谈判",
+      "register": "casual",
+      "surface": "Sharpen your pencil",
+      "line_id": 17
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "patent",
+      "trademark",
+      "royalty",
+      "infringement",
+      "backlog",
+      "lead-time",
+      "fulfillment",
+      "dispatch",
+      "shipment",
+      "freight"
+    ],
+    "chunk_count": 17,
+    "general_words": []
+  }
+}

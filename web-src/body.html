@@ -1,0 +1,301 @@
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-badge">V{{VERSION}}</span>
+      <h1>Global Procurement English</h1>
+    </div>
+    <div class="top-actions">
+      <button id="btnOpenSyncModal" class="btn">设置 · 音频 · 备份</button>
+      <button id="btnJumpReview" class="btn emerald">完播总复盘与小测试</button>
+      <div class="progress-pill">
+        <span id="progressText">0/40 集</span>
+        <div class="progress-bar-wrap"><div id="progressBar" class="progress-bar-fill"></div></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="layout">
+    <!-- LEFT: Video / Theater Player with instant Play/Pause -->
+    <section class="player-card">
+      <div id="stageViewport" class="stage-viewport" title="点击画面随时暂停或继续（也可按空格键）">
+        <video id="realVideo" class="stage-video" playsinline></video>
+        <img id="stageImg" class="stage-img" alt="Character portrait" />
+        <div class="stage-gradient"></div>
+        <div id="pauseOverlay" class="pause-overlay show">
+          <div class="pause-circle" id="pauseCircleText">播放</div>
+        </div>
+        <div class="stage-top-meta">
+          <span id="stageEpTag" class="ep-tag">EP01 · 1/15</span>
+          <span id="stageSpeaker" class="speaker-pill">Alex · 标准美音</span>
+        </div>
+        <div id="roleplayBanner" class="roleplay-banner">轮到你开口反击！请大声说出 Alex 的台词...</div>
+        <div class="stage-subs">
+          <div id="stageSubEn" class="sub-en">点击画面或「播放」开始，右侧将同步弹出已出现词汇精讲</div>
+          <div id="stageSubZh" class="sub-zh">播放过程中随时点击画面或按空格键暂停查词</div>
+        </div>
+      </div>
+
+      <div class="scrubber-wrap">
+        <input id="lineScrubber" class="scrubber" type="range" min="0" max="14" value="0" />
+        <span id="scrubLabel" class="scrub-label">01 / 15</span>
+      </div>
+
+      <div class="controls-box">
+        <div class="ctrl-row">
+          <button id="btnPrev" class="btn">上一句</button>
+          <button id="btnPlay" class="btn primary">播放 (空格暂停)</button>
+          <button id="btnNext" class="btn">下一句</button>
+          <button id="btnLoop" class="btn">单句循环</button>
+        </div>
+        <div class="seg-group" id="audioModeGroup">
+          <button class="seg-btn active" data-audio="normal">1.0x 常速</button>
+          <button class="seg-btn" data-audio="shadow">0.8x 跟读</button>
+          <button class="seg-btn" data-audio="roleplay">Alex 消音</button>
+        </div>
+        <div class="seg-group" id="subModeGroup">
+          <button class="seg-btn active" data-sub="bilingual">双语精学</button>
+          <button class="seg-btn" data-sub="en">纯英进阶</button>
+          <button class="seg-btn" data-sub="blind">盲听模式</button>
+        </div>
+        <div class="hint-bar">
+          <span>随时点画面 / 空格暂停</span>
+          <label class="mp4-label">载入本地成片 MP4<input id="mp4Upload" type="file" accept="video/mp4,video/webm" style="display:none" /></label>
+        </div>
+      </div>
+    </section>
+
+    <!-- RIGHT: Live Appeared Vocab Feed + Post-Video Full Review & Quiz -->
+    <section class="workspace">
+      <nav class="tabs-bar">
+        <button class="tab-btn" data-tab="today">今日与进度</button>
+        <button class="tab-btn" data-tab="live">已出现词汇精讲<span id="liveCountBadge" class="tab-badge">0</span></button>
+        <button class="tab-btn" data-tab="review">完播全词延伸与测试<span id="quizScoreBadge" class="tab-badge">5题</span></button>
+        <button class="tab-btn" data-tab="script">全集台词导航</button>
+        <button class="tab-btn" data-tab="episodes">40 集目录</button>
+        <button class="tab-btn" data-tab="srs">词卡复习（FSRS）<span id="srsDueBadge" class="tab-badge">0</span></button>
+        <button class="tab-btn" data-tab="dictation">盲听与整句听打</button>
+        <button class="tab-btn" data-tab="speaking">跟读与角色扮演</button>
+        <button class="tab-btn" data-tab="mindmap">场景语块导图</button>
+        <button class="tab-btn" data-tab="email">邮件写作</button>
+        <button class="tab-btn" data-tab="shadowing">真实素材跟读</button>
+        <button class="tab-btn" data-tab="placement">入学测试</button>
+        <button class="tab-btn" data-tab="cast">6 位锁定主角</button>
+      </nav>
+
+      <!-- Tab 1: Live Appeared Words Panel -->
+      <div id="tab-live" class="tab-panel active">
+        <div class="feed-header">
+          <div>
+            <div class="feed-title">随视频同步解锁 · 已出现词汇讲解与延伸</div>
+            <div class="feed-sub">播放到哪一句，右侧自动弹出该句的核心词义、商务用法与延伸搭配（点词汇可暂停听发音）</div>
+          </div>
+          <div style="display:flex;gap:6px;">
+            <button id="btnFilterAll" class="btn active">全部已出现</button>
+            <button id="btnFilterDomain" class="btn">仅岗位核心词</button>
+          </div>
+        </div>
+        <div id="liveWordList" class="live-word-list"></div>
+      </div>
+
+      <!-- Tab 2: Post-Video Full Vocab Summary + Extensions + Interactive Quiz -->
+      <div id="tab-review" class="tab-panel">
+        <div class="complete-banner">
+          <div>
+            <div style="font-size:16px;font-weight:800;color:var(--emerald);" id="completeHeading">完播复盘 · 全集词汇精讲延伸与实战小测试</div>
+            <div style="font-size:12px;color:#CBD5E1;margin-top:2px;">视频完整播放结束后自动跳转此处：先做 5 题跨国采购语境小测试，再通览本集全部词汇与延伸搭配。</div>
+          </div>
+          <div style="display:flex;gap:8px;align-items:center;">
+            <span id="quizResultText" style="font-size:13px;font-weight:700;color:var(--gold);">当前得分：0 / 5</span>
+            <button id="btnResetQuiz" class="btn">重新测试</button>
+          </div>
+        </div>
+
+        <h3 style="font-size:15px;color:var(--gold);margin-bottom:10px;">一、跨国采购语境实战小测试（点击选项即时判分与解析）</h3>
+        <div id="quizContainer"></div>
+
+        <h3 style="font-size:15px;color:var(--gold);margin:20px 0 10px;">二、本集 4 句速查（最值得背的原句）</h3>
+        <div id="v3CheatBox"></div>
+
+        <h3 style="font-size:15px;color:var(--gold);margin:20px 0 10px;">三、本集全部核心词汇详解与商务延伸（全量展开）</h3>
+        <div id="fullVocabReviewList" class="live-word-list"></div>
+      </div>
+
+      <!-- Tab 3: Full Script -->
+      <div id="tab-script" class="tab-panel">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;flex-wrap:wrap;gap:8px;">
+          <h2 id="epTitle" style="font-size:17px;">EP01｜履新海外总部：跨时区 Kickoff 与首单招标风波</h2>
+          <div style="display:flex;gap:6px;"><button id="btnToggleOrig" class="btn">对照 v2 原句</button><button id="btnMarkDone" class="btn">打卡：本集已掌握</button></div>
+        </div>
+        <div id="lineList" class="line-list"></div>
+      </div>
+
+      <!-- Tab 4: All 40 Episodes -->
+      <div id="tab-episodes" class="tab-panel">
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px;" id="seasonFilter"></div>
+        <div id="epGrid" class="ep-grid"></div>
+      </div>
+
+            <!-- Tab 6: SRS Ebbinghaus Flashcards + Anki Export -->
+      <div id="tab-srs" class="tab-panel">
+        <div class="srs-toolbar">
+          <div style="display:flex;gap:6px;flex-wrap:wrap;" id="srsScopeGroup">
+            <button class="btn active" data-srs-scope="ep">本集词卡</button>
+            <button class="btn" data-srs-scope="anchors">CFO/采购高频锚点 (34)</button>
+            <button class="btn" data-srs-scope="all">全剧 400 岗位词</button>
+            <button class="btn" data-srs-scope="chunks">地道搭配 582</button>
+            <button class="btn" data-srs-scope="mistakes">错题与待复习</button>
+          </div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            <button id="btnExportAnkiEp" class="btn emerald">导出本集 Anki CSV</button>
+            <button id="btnExportAnkiAll" class="btn">导出全40集 Anki CSV</button>
+          </div>
+        </div>
+        <div class="srs-stats" id="srsStatsBar"></div>
+        <div class="srs-card-stage">
+          <div id="srsCardBox" class="srs-card" title="点击翻转词卡查看英文与职场精讲"></div>
+        </div>
+        <div id="srsRateBar" class="srs-rate-bar" style="display:none;grid-template-columns:repeat(4,1fr);">
+          <button class="srs-rate-btn forgot" onclick="rateFsrsCard(1)">忘了 (Again)<span class="srs-rate-sub">重训 · 难度↑</span></button>
+          <button class="srs-rate-btn hard" onclick="rateFsrsCard(2)">模糊 (Hard)<span class="srs-rate-sub">短间隔 · S×1.2</span></button>
+          <button class="srs-rate-btn easy" onclick="rateFsrsCard(3)">记得 (Good)<span class="srs-rate-sub">标准 FSRS 间隔</span></button>
+          <button class="srs-rate-btn easy" style="border-color:rgba(56,189,248,0.6);color:#7DD3FC;" onclick="rateFsrsCard(4)">秒懂 (Easy)<span class="srs-rate-sub">长间隔 · 难度↓</span></button>
+        </div>
+      </div>
+
+      <!-- Tab 7: Blind Listening & Connected-Speech Cloze Trainer -->
+      <div id="tab-dictation" class="tab-panel">
+        <div class="dict-toolbar">
+          <div>
+            <div style="font-size:15px;font-weight:800;color:var(--gold);" id="dictHeaderTitle">盲听连读挖空训练 · 当前集数</div>
+            <div style="font-size:12px;color:#94A3B8;margin-top:2px;">先听原声不看字幕，专治长难句连读听不清；支持通勤单手点选或键盘拼写。</div>
+          </div>
+          <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
+            <span id="dictScorePill" class="srs-stat-pill">正确：<b>0 / 0</b></span>
+            <button id="btnDictModeToggle" class="btn">切换为拼写模式</button>
+            <button id="btnDictReset" class="btn">重置本集训练</button>
+          </div>
+        </div>
+        <div id="dictStage" class="dict-card"></div>
+      </div>
+
+      <!-- Tab 8: 4 Business-Workflow Interactive Phrase Mind Maps -->
+      <div id="tab-mindmap" class="tab-panel">
+        <div class="mm-toolbar">
+          <div style="display:flex;gap:6px;flex-wrap:wrap;" id="mmMapSelector"></div>
+          <button id="btnMmToggleAll" class="btn">全部折叠 / 展开</button>
+        </div>
+        <div id="mmContainer"></div>
+      </div>
+
+            <!-- Tab 9: Speaking Recognition Diff Scoring + BYOK AI Pressure Q&A -->
+      <div id="tab-speaking" class="tab-panel">
+        <div class="dict-toolbar">
+          <div>
+            <div style="font-size:15px;font-weight:800;color:var(--gold);" id="spkHeaderTitle">开口跟读实时识别与逐词 Diff 打分</div>
+            <div style="font-size:12px;color:#94A3B8;margin-top:2px;">点击「开始开口跟读」大声读出原句，系统自动识别并标红漏读/误读词，同时支持录音自听对比。</div>
+          </div>
+          <span id="spkAvgPill" class="spk-score-pill">本轮均分：--%</span>
+        </div>
+        <div id="spkStage" class="spk-card"></div>
+
+        <div class="ai-byok-box">
+          <div style="font-size:14px;font-weight:800;color:var(--gold);">AI 语音角色扮演（可选，用你自己的 Gemini Key）</div>
+          <div style="font-size:12px;color:#94A3B8;margin:2px 0 8px;">选一个角色，按本集剧情跟你开会。你可以打字，也可以点「说话输入」用英文回答；对方会用语音回你。结束后点「复盘」拿中文点评。没有 Key 时，上面的「只练 Alex」剧本模式完全离线可用。</div>
+          <div class="v3-row">
+            <select id="v3RpPersona" class="dict-input" style="max-width:220px;padding:6px 10px;font-size:12px;">
+              <option value="Sarah">Sarah · CFO</option><option value="Marcus">Marcus · SaaS 销售总监</option><option value="Priya">Priya · IT 架构/合规</option><option value="Kenji">Kenji · 亚太交付总监</option><option value="Elena">Elena · 外包挑战者</option>
+            </select>
+            <button id="btnStartAiDrill" class="btn emerald">开始角色扮演</button>
+            <button class="btn" onclick="v3RpDebrief()">结束并复盘</button>
+          </div>
+          <div id="aiChatLog" class="ai-chat-log"><div class="ai-msg bot">在「设置 · 音频 · 备份」里填好 Gemini Key 后，点「开始角色扮演」。</div></div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+            <button id="v3RpMicBtn" class="btn" onclick="v3RpMic()">说话输入</button>
+            <label class="v3-check"><input type="checkbox" id="v3RpAutoSend" checked> 说完自动发送</label>
+            <input id="aiUserReply" class="dict-input" type="text" placeholder="用英文回应…" onkeydown="if(event.key==='Enter') sendByokReply()" />
+            <button id="btnSendAiReply" class="btn primary" onclick="sendByokReply()">发送</button>
+          </div>
+        </div>
+      </div>
+
+
+      <div id="tab-today" class="tab-panel"><div id="v3TodayStage"></div></div>
+      <div id="tab-email" class="tab-panel">
+        <div class="feed-title">商务邮件写作 · 6 个采购高频场景</div>
+        <div class="feed-sub">先写，再点「离线检查」看要素是否齐全、有没有套路写法；想要语法和语气批改，用你自己的 Gemini Key 点「AI 批改」。草稿自动保存在本机。</div>
+        <div id="v3EmailStage"></div>
+      </div>
+      <div id="tab-shadowing" class="tab-panel">
+        <div class="feed-title">真实素材跟读（你自己的视频/音频 + 英文字幕）</div>
+        <div class="v3-row">
+          <label class="btn primary" style="cursor:pointer;">选视频或音频<input id="v3ShMediaInput" type="file" accept="video/*,audio/*" style="display:none" /></label>
+          <label class="btn" style="cursor:pointer;">选字幕 .srt / .vtt<input id="v3ShSubInput" type="file" accept=".srt,.vtt,text/vtt" style="display:none" /></label>
+          <label class="v3-check"><input type="checkbox" onchange="v3Sh.loop=this.checked"> 单句循环</label>
+          <label class="v3-check"><input type="checkbox" onchange="v3Sh.rate=this.checked?0.8:1;v3ShMedia().playbackRate=v3Sh.rate"> 0.8x</label>
+        </div>
+        <div id="v3ShInfo" class="feed-sub"></div>
+        <video id="v3ShMedia" class="v3-media" controls playsinline></video>
+        <div id="v3ShList" class="line-list" style="margin-top:10px;"></div>
+      </div>
+      <div id="tab-placement" class="tab-panel"><div id="v3PlaceStage"></div></div>
+      <!-- Tab 5: 6 Master Characters -->
+      <div id="tab-cast" class="tab-panel">
+        <h3 style="font-size:15px;color:var(--gold);margin-bottom:12px;">6 位黄金职场阵容（3 内部 + 3 供应商 · 已锁定 3:4 多角度角色卡）</h3>
+        <div id="castGrid" class="cast-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="v3DictPop"></div><div id="v3Toast"></div>
+  <div id="syncModal" class="modal-backdrop" onclick="if(event.target===this) closeSyncModal()">
+    <div class="modal-panel">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <h3 style="font-size:16px;color:var(--gold);">备份同步 · 词包 · 音频 · AI 设置 (v{{VERSION}})</h3>
+        <button class="btn" onclick="closeSyncModal()">关闭</button>
+      </div>
+      <div class="modal-row">
+        <div style="font-size:13px;font-weight:700;color:#F8FAFC;">1. 手机与电脑 3 秒进度同步（零后端 JSON 备份）</div>
+        <div style="font-size:12px;color:#94A3B8;margin:4px 0 10px;">包含全部 40 集打卡进度、SRS 艾宾浩斯复习排期、错题池与开口打分记录。</div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="btn emerald" onclick="exportProgressJson()">一键导出进度备份 JSON</button>
+          <label class="btn primary" style="cursor:pointer;">导入备份恢复进度<input id="importProgressInput" type="file" accept=".json" style="display:none" /></label>
+        </div>
+      </div>
+      <div class="modal-row">
+        <div style="font-size:13px;font-weight:700;color:#F8FAFC;">2. 开源行业词包插件化加载（pack.json）</div>
+        <div style="font-size:12px;color:#94A3B8;margin:4px 0 10px;">支持导入任意符合 <code>PACK_SPEC.md</code> 规范的自定义剧集 JSON（如销售、产品经理、跨境电商、金融词包），零代码复用整套学习引擎。</div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+          <label class="btn" style="cursor:pointer;">加载外部行业词包 (.json)<input id="importPackInput" type="file" accept=".json" style="display:none" /></label>
+          <span id="packStatusText" style="font-size:12px;color:#6EE7B7;">当前内置：全球间接采购 40 集（400 个岗位词 + 582 个地道搭配，共 653 处原句讲解）</span>
+        </div>
+      </div>
+      <div class="modal-row">
+        <div style="font-size:13px;font-weight:700;color:#F8FAFC;">3. 神经语音音频（可选，本地生成后载入）</div>
+        <div style="font-size:12px;color:#94A3B8;margin:4px 0 10px;">在电脑上运行 <code>scripts/04_build_line_audio.py</code>（默认用开源 Kokoro，也可选 edge-tts 保留澳/新/爱口音）生成每句一个 mp3，命名 EP01_L001.mp3。把整个文件夹选进来即可，浏览器会缓存，下次打开不用重选。没有音频的句子仍用浏览器朗读。</div>
+        <div class="v3-row">
+          <label class="btn emerald" style="cursor:pointer;">选音频文件夹<input id="v3AudioDir" type="file" webkitdirectory multiple style="display:none" /></label>
+          <label class="btn" style="cursor:pointer;">选多个音频文件<input id="v3AudioFiles" type="file" accept="audio/*" multiple style="display:none" /></label>
+          <button class="btn" onclick="v3ClearAudio()">清除已缓存音频</button>
+        </div>
+        <div id="v3AudioStatus" style="font-size:12px;color:#6EE7B7;"></div>
+      </div>
+      <div class="modal-row">
+        <div style="font-size:13px;font-weight:700;color:#F8FAFC;">4. AI 与评测设置（都是可选，Key 只存在这台设备的浏览器里）</div>
+        <div style="font-size:12px;color:#94A3B8;margin:4px 0 10px;">Gemini 用于角色扮演、邮件批改；Azure 语音用于发音评测（准确度、流利度、完整度、韵律）。两者都需要你自己注册并可能产生费用，这个 App 不代你注册或付费。</div>
+        <div class="v3-set">
+          <span>Gemini API Key</span><input id="byokKeyInput" class="dict-input" type="password" placeholder="粘贴你自己的 Gemini API Key" />
+          <span>Gemini 模型名</span><input id="v3GemModel" class="dict-input" type="text" placeholder="gemini-2.5-flash" />
+          <span>Azure 语音 Key</span><input id="v3AzKey" class="dict-input" type="password" placeholder="Azure Speech 资源的 Key" />
+          <span>Azure 区域</span><input id="v3AzRegion" class="dict-input" type="text" placeholder="例如 eastasia / southeastasia" />
+          <span>音频地址（可选）</span><input id="v3AudioBase" class="dict-input" type="text" placeholder="例如 http://localhost:8000/audio（按 /EP01/EP01_L001.mp3 取）" />
+        </div>
+        <div class="v3-row"><button id="btnSaveByok" class="btn primary">保存设置</button></div>
+      </div>
+    </div>
+  </div>
+
+
+{{SCRIPTS}}
+
+</body>
+</html>

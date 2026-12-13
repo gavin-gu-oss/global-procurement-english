@@ -1,0 +1,895 @@
+{
+  "episode_id": "EP37",
+  "title_en": "Telemetry Leak: Root Cause and Remediation",
+  "title_zh": "信息安全与数据合规：遥测外泄的根因追责与整改",
+  "summary_zh": "SaaS 供应商 Marcus 的 SDK 模块把实时遥测数据传到区域外，隐藏插件还绕过了告警规则。Alex 与 Priya 以合规风险为由，要求正式的根因分析、审计构建流水线与仓库权限，最终让 Marcus 免除审计费、修订 SLA 并书面确认整改。",
+  "title_en_v2": "Cross-Border Compliance & Outage Forensics",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Priya",
+      "en": "Alex, I need to flag a security incident from this week. It's a compliance problem too.",
+      "zh": "Alex，这周有个安全事件我得跟你报一下，而且也涉及合规问题。",
+      "en_orig": "Alex, we have a tough technical incident and compliance risk this week.",
+      "zh_orig": "Alex，这周我们遇到了一个非常棘手的技术事件和合规风险。",
+      "domain_words_in_line": [
+        "incident"
+      ],
+      "chunks_in_line": [
+        "I need to flag"
+      ],
+      "explained_words": [
+        "incident",
+        "I need to flag"
+      ]
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "What happened? A vendor outage?",
+      "zh": "怎么回事？供应商宕机了？",
+      "en_orig": "Give me the full description, Priya. Did a vendor outage hit us?",
+      "zh_orig": "给我详细说说，Priya。是供应商宕机波及到我们了吗？",
+      "domain_words_in_line": [
+        "outage"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "outage"
+      ]
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Priya",
+      "en": "Worse. A module in Marcus's new SDK has been sending live telemetry out of region.",
+      "zh": "比那还糟。Marcus 家新 SDK 里的一个模块一直在把实时遥测数据传到区域外。",
+      "en_orig": "Worse. Marcus's new SDK module sent live telemetry across our border.",
+      "zh_orig": "更糟。Marcus 家新推的 SDK 模块把实时遥测数据传出了国境。",
+      "domain_words_in_line": [
+        "module",
+        "SDK",
+        "telemetry"
+      ],
+      "chunks_in_line": [
+        "out of region"
+      ],
+      "explained_words": [
+        "module",
+        "SDK",
+        "telemetry",
+        "out of region"
+      ]
+    },
+    {
+      "line_id": 4,
+      "scene_id": 1,
+      "speaker": "Priya",
+      "en": "And a plugin buried in their code repository bypassed our alerting rules.",
+      "zh": "而且他们代码仓库里藏着一个插件，绕过了我们的告警规则。",
+      "en_orig": "A hidden plugin in their code repository bypassed our alerting rules.",
+      "zh_orig": "他们代码仓库里一个隐藏插件绕过了我们的告警规则。",
+      "domain_words_in_line": [
+        "plugin",
+        "repository",
+        "alerting"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "plugin",
+        "repository",
+        "alerting"
+      ]
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Marcus, come on in. Legal's already going through the regulations.",
+      "zh": "Marcus，进来吧。法务已经在逐条过相关法规了。",
+      "en_orig": "Marcus, come into the hall. Our corporate lawyer is already reading regulation.",
+      "zh_orig": "Marcus，进会议厅谈吧。我们的企业法务已经在翻合规条例了。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "go through"
+      ],
+      "explained_words": [
+        "go through"
+      ]
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Marcus",
+      "en": "Relax, Alex. Honestly, I think this is being blown out of proportion.",
+      "zh": "放松点，Alex。说实话，我觉得这事被说得太严重了。",
+      "en_orig": "Relax, Alex! Grab a cup of water. I feel fairly calm about this.",
+      "zh_orig": "放轻松，Alex！喝口水吧。我觉得这事完全用不着紧张。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "blow ... out of proportion"
+      ],
+      "explained_words": [
+        "blow ... out of proportion"
+      ]
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Marcus",
+      "en": "That component only collects basic monitoring data. It doesn't touch any SRM records.",
+      "zh": "那个组件只采集基础的监控数据，不碰任何 SRM 记录。",
+      "en_orig": "That component only collects basic monitoring logs, not private SRM data.",
+      "zh_orig": "那个组件只收集基础监控日志，并不碰私密的 SRM 数据。",
+      "domain_words_in_line": [
+        "monitoring"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "monitoring"
+      ]
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Priya",
+      "en": "That's not what we're seeing. It looks like it picked up CRM and ITSM token logs without consent.",
+      "zh": "我们看到的可不是这样。看起来它在未经授权的情况下抓取了 CRM 和 ITSM 的令牌日志。",
+      "en_orig": "Wrong. I suspect it touched CRM and ITSM token logs without consent.",
+      "zh_orig": "不对。我怀疑它未经授权就触碰了 CRM 和 ITSM 的令牌日志。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "That's not what we're seeing.",
+        "without consent"
+      ],
+      "explained_words": [
+        "That's not what we're seeing.",
+        "without consent"
+      ]
+    },
+    {
+      "line_id": 9,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "A sales pitch won't get you out of a proper root-cause analysis.",
+      "zh": "靠推销话术躲不过一次正式的根因分析。",
+      "en_orig": "You cannot escape a proper root-cause assessment with slick ad talk.",
+      "zh_orig": "你别想拿花哨的广告话术躲过正式的根因分析评估。",
+      "domain_words_in_line": [
+        "root-cause"
+      ],
+      "chunks_in_line": [
+        "root-cause analysis"
+      ],
+      "explained_words": [
+        "root-cause",
+        "root-cause analysis"
+      ]
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "And to be clear, if personal data's involved, regulators can fine up to four percent of global turnover.",
+      "zh": "我说清楚：如果涉及个人数据，监管罚款最高可达全球营业额的百分之四。",
+      "en_orig": "Let me remind your representative: data breaches carry prison-level fines.",
+      "zh_orig": "我提醒一下贵司代表：数据违规可是要吃天价罚单甚至担刑责的。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "to be clear",
+        "global turnover"
+      ],
+      "explained_words": [
+        "to be clear",
+        "global turnover"
+      ],
+      "note_zh": "原句说数据违规会“吃牢饭级别的罚款”（prison-level fines）不准确：GDPR 的处罚是行政罚款，最高为全球年营业额的 4% 或 2000 万欧元（取高者），故改为具体的罚款上限。"
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Marcus",
+      "en": "Point taken. We can switch off that feed today.",
+      "zh": "明白了。我们今天就能把那条数据回传关掉。",
+      "en_orig": "Ouch, do not tear my skin off. We can switch off that feed today.",
+      "zh_orig": "哎呀，别把我批得体无完肤了。我们今天就能把那个数据回传关掉。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "point taken"
+      ],
+      "explained_words": [
+        "point taken"
+      ]
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Priya",
+      "en": "That's not enough. We need to audit your build pipeline and who has access to the repository.",
+      "zh": "这还不够。我们要审计你们的构建流水线，以及谁有代码仓库的访问权限。",
+      "en_orig": "Not enough. Our governance troop ought to audit your studio build capacity.",
+      "zh_orig": "还不够。我们的治理与安全团队必须审计你们研发工作室的构建隔离能力。",
+      "domain_words_in_line": [
+        "repository"
+      ],
+      "chunks_in_line": [
+        "build pipeline"
+      ],
+      "explained_words": [
+        "repository",
+        "build pipeline"
+      ],
+      "note_zh": "原句 audit your studio build capacity 不是 IT 审计用语；排查隐藏插件应审计构建流水线（build pipeline）和代码仓库访问权限，故改写。"
+    },
+    {
+      "line_id": 13,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Put yourself in my shoes, Marcus. We can't afford a single compliance slip.",
+      "zh": "换位思考一下，Marcus。我们一次合规失误都承受不起。",
+      "en_orig": "Put yourself in my shoe, Marcus. We cannot afford one compliance slip.",
+      "zh_orig": "换位思考一下，Marcus。我们绝对承受不起任何一次合规闪失。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "put yourself in my shoes"
+      ],
+      "explained_words": [
+        "put yourself in my shoes"
+      ]
+    },
+    {
+      "line_id": 14,
+      "scene_id": 4,
+      "speaker": "Marcus",
+      "en": "I hear you. We take this seriously.",
+      "zh": "我明白。我们会认真对待。",
+      "en_orig": "I hear you. Do not treat me like a careless tourist knocking on wood.",
+      "zh_orig": "我听进去了。别把我当成只靠碰运气的粗心游客。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "I hear you."
+      ],
+      "explained_words": [
+        "I hear you."
+      ]
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Marcus",
+      "en": "We'll waive the audit fee, cooperate fully with the review, and amend the SLA to cover this.",
+      "zh": "我们免收审计费，全力配合核查，并修订 SLA 把这类情况写进去。",
+      "en_orig": "We will waive your audit fee, participate in checks, and update our SLA contract with stakeholders.",
+      "zh_orig": "我们免除贵司的审计费用，全程配合核查，并与所有干系人同步更新 SLA 合同。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "waive the fee"
+      ],
+      "explained_words": [
+        "waive the fee"
+      ],
+      "note_zh": "原句“与干系人一起更新 SLA 合同”表述含糊；整改承诺应通过修订 SLA（及配套的数据处理条款）落到合同里，故改为 amend the SLA。"
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Good. Get sign-off from your regional leadership and put it in writing before we close this out.",
+      "zh": "很好。拿到你们区域管理层的签字，书面确认之后，我们再把这件事了结。",
+      "en_orig": "Good. Acquire regional sign-off and lock this arrangement before we shake hands.",
+      "zh_orig": "很好。拿到你们区域总部的签字，把这项整改协议锁死，咱们再握手。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "put it in writing",
+        "close out"
+      ],
+      "explained_words": [
+        "put it in writing",
+        "close out"
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "I need to flag",
+      "surface": "I need to flag",
+      "line_id": 1,
+      "zh": "我得提一下/报告一个问题",
+      "function": "风险提示",
+      "register": "neutral",
+      "explain": "向上级或同事主动提示风险时的开场；flag 比 tell you 更专业，暗示“这事需要注意”。",
+      "alt": "I want to raise"
+    },
+    {
+      "chunk": "out of region",
+      "surface": "out of region",
+      "line_id": 3,
+      "zh": "（数据）传到规定区域之外",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "数据驻留/跨境合规语境常用：data leaving the region / sent out of region。",
+      "alt": "outside the approved region"
+    },
+    {
+      "chunk": "go through",
+      "surface": "going through",
+      "line_id": 5,
+      "zh": "逐条查看、审阅",
+      "function": "汇报总结",
+      "register": "neutral",
+      "explain": "表示仔细过一遍文件、条款：go through the contract / the regulations。",
+      "alt": "review"
+    },
+    {
+      "chunk": "blow ... out of proportion",
+      "surface": "blown out of proportion",
+      "line_id": 6,
+      "zh": "把事情说得过于严重",
+      "function": "异议拒绝",
+      "register": "casual",
+      "explain": "供应商常用来淡化问题；用于自己时要小心，容易显得不重视。",
+      "alt": "overreacting"
+    },
+    {
+      "chunk": "That's not what we're seeing.",
+      "surface": "That's not what we're seeing.",
+      "line_id": 8,
+      "zh": "我们看到的情况不是这样",
+      "function": "异议拒绝",
+      "register": "neutral",
+      "explain": "用事实反驳对方说法，语气克制但坚定，比 You're wrong 更专业。",
+      "alt": "The data says otherwise."
+    },
+    {
+      "chunk": "without consent",
+      "surface": "without consent",
+      "line_id": 8,
+      "zh": "未经同意/授权",
+      "function": "专业搭配",
+      "register": "formal",
+      "explain": "数据合规高频词：collect / process data without consent。",
+      "alt": "without authorization"
+    },
+    {
+      "chunk": "root-cause analysis",
+      "surface": "root-cause analysis",
+      "line_id": 9,
+      "zh": "根因分析（RCA）",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "事故复盘标准用语，可缩写 RCA；常说 deliver / run a root-cause analysis。",
+      "alt": "RCA"
+    },
+    {
+      "chunk": "to be clear",
+      "surface": "to be clear",
+      "line_id": 10,
+      "zh": "我说清楚一点",
+      "function": "澄清确认",
+      "register": "neutral",
+      "explain": "强调立场或后果、防止误解时放句首；语气比 I want to say 更有分量。",
+      "alt": "Just so we're clear"
+    },
+    {
+      "chunk": "global turnover",
+      "surface": "global turnover",
+      "line_id": 10,
+      "zh": "全球营业额",
+      "function": "专业搭配",
+      "register": "formal",
+      "explain": "GDPR 罚款上限按 global annual turnover 计算；英式用 turnover，美式也可说 revenue。",
+      "alt": "worldwide annual revenue"
+    },
+    {
+      "chunk": "point taken",
+      "surface": "Point taken.",
+      "line_id": 11,
+      "zh": "你说得对，我接受",
+      "function": "同意让步",
+      "register": "neutral",
+      "explain": "承认对方观点但不必全盘认输，常接着给出补救措施。",
+      "alt": "Fair point."
+    },
+    {
+      "chunk": "build pipeline",
+      "surface": "build pipeline",
+      "line_id": 12,
+      "zh": "构建流水线（CI/CD）",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "审查代码从仓库到上线的过程，排查恶意或未授权组件时常用。",
+      "alt": "CI/CD pipeline"
+    },
+    {
+      "chunk": "put yourself in my shoes",
+      "surface": "Put yourself in my shoes",
+      "line_id": 13,
+      "zh": "换位思考一下",
+      "function": "施压谈判",
+      "register": "casual",
+      "explain": "让对方理解你的压力；注意 shoes 用复数，不说 in my shoe。",
+      "alt": "Look at it from my side"
+    },
+    {
+      "chunk": "I hear you.",
+      "surface": "I hear you.",
+      "line_id": 14,
+      "zh": "我理解你的意思",
+      "function": "同意让步",
+      "register": "casual",
+      "explain": "表示听进去了、理解对方关切，但不等于全盘同意。",
+      "alt": "Understood."
+    },
+    {
+      "chunk": "waive the fee",
+      "surface": "waive the audit fee",
+      "line_id": 15,
+      "zh": "免除费用",
+      "function": "条件交换",
+      "register": "neutral",
+      "explain": "谈判让步常用：waive the setup fee / the audit fee；waive 是“放弃收取”。",
+      "alt": "drop the fee"
+    },
+    {
+      "chunk": "put it in writing",
+      "surface": "put it in writing",
+      "line_id": 16,
+      "zh": "书面确认",
+      "function": "跟进收尾",
+      "register": "neutral",
+      "explain": "口头承诺后要求落到邮件或合同；采购谈判里非常常用。",
+      "alt": "confirm it in writing"
+    },
+    {
+      "chunk": "close out",
+      "surface": "close this out",
+      "line_id": 16,
+      "zh": "了结、收尾",
+      "function": "跟进收尾",
+      "register": "neutral",
+      "explain": "表示把一件事彻底办完：close this out / close out the issue。",
+      "alt": "wrap this up"
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "I need to flag a security incident from this week.",
+      "zh": "这周有个安全事件我得报一下。",
+      "scenario": "向上级主动报告风险事件"
+    },
+    {
+      "en": "That's not what we're seeing.",
+      "zh": "我们看到的情况不是这样。",
+      "scenario": "用事实反驳供应商的轻描淡写"
+    },
+    {
+      "en": "A sales pitch won't get you out of a proper root-cause analysis.",
+      "zh": "靠推销话术躲不过正式的根因分析。",
+      "scenario": "要求供应商交付事故 RCA"
+    },
+    {
+      "en": "put it in writing before we close this out",
+      "zh": "书面确认后再把这事了结",
+      "scenario": "锁定整改承诺"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "本集里 Marcus 的 SDK 把 telemetry 传到区域外，telemetry 指的是？",
+      "options": [
+        "A. 软件自动回传的运行与使用数据",
+        "B. 供应商的电话营销",
+        "C. 合同里的远程审计条款",
+        "D. 服务器硬件的远程维修"
+      ],
+      "answer": 0,
+      "explain": "telemetry（遥测数据）是软件自动采集并回传的运行、性能、使用数据；跨境回传会触发数据驻留与合规问题。"
+    },
+    {
+      "q": "关于 GDPR 违规后果，下列说法最准确的是？",
+      "options": [
+        "A. 一律追究刑事责任，判处监禁",
+        "B. 只罚固定金额 1 万欧元",
+        "C. 只要关掉数据回传就不会被罚",
+        "D. 行政罚款最高可达全球年营业额的 4% 或 2000 万欧元（取高者）"
+      ],
+      "answer": 3,
+      "explain": "GDPR 处罚是行政罚款，上限为全球年营业额 4% 或 2000 万欧元取高者；原台词“牢饭级罚款”不准确，已更正。"
+    },
+    {
+      "q": "想要求对方“把承诺落到书面”，最地道的说法是？",
+      "options": [
+        "A. Put it on paper words.",
+        "B. Write it down to me.",
+        "C. Put it in writing.",
+        "D. Make it a writing."
+      ],
+      "answer": 2,
+      "explain": "put it in writing 是商务谈判里要求书面确认的固定说法。"
+    },
+    {
+      "q": "供应商说“我们完全理解你的担心”，以下哪句最自然？",
+      "options": [
+        "A. I am hearing you now.",
+        "B. I hear you.",
+        "C. I listen you.",
+        "D. I heard your voice."
+      ],
+      "answer": 1,
+      "explain": "I hear you. 表示理解对方关切；listen 后面要加 to，而且这里不是“听见声音”的意思。"
+    },
+    {
+      "q": "Alex 同意了结此事的前提是什么？",
+      "options": [
+        "A. Marcus 当场道歉",
+        "B. Priya 撤回审计要求",
+        "C. Marcus 拿到区域管理层签字并书面确认整改承诺",
+        "D. 法务部放弃追责"
+      ],
+      "answer": 2,
+      "explain": "Alex 要求 Marcus 取得区域管理层签字（sign-off）并书面确认（put it in writing）后才收尾。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "module": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "功能模块",
+      "is_domain": true,
+      "explain": "本集《信息安全与数据合规：GDPR、SOC2 与跨境数据驻留谈判》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Disable the unapproved tracking module."
+      ]
+    },
+    "plugin": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "插件",
+      "is_domain": true,
+      "explain": "本集《信息安全与数据合规：GDPR、SOC2 与跨境数据驻留谈判》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "A hidden plugin bypassed our alerting rules."
+      ]
+    },
+    "SDK": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "软件开发工具包",
+      "is_domain": true,
+      "explain": "本集《信息安全与数据合规：GDPR、SOC2 与跨境数据驻留谈判》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Audit every third-party SDK before release."
+      ]
+    },
+    "repository": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "代码仓库",
+      "is_domain": true,
+      "explain": "本集《信息安全与数据合规：GDPR、SOC2 与跨境数据驻留谈判》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Scan their code repository for hidden scripts."
+      ]
+    },
+    "telemetry": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "遥测数据（自动回传运行数据）",
+      "is_domain": true,
+      "explain": "本集《信息安全与数据合规：GDPR、SOC2 与跨境数据驻留谈判》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Block cross-border telemetry immediately."
+      ]
+    },
+    "monitoring": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "实时监控",
+      "is_domain": true,
+      "explain": "本集《信息安全与数据合规：GDPR、SOC2 与跨境数据驻留谈判》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Monitoring logs must stay inside the region."
+      ]
+    },
+    "alerting": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "自动告警机制",
+      "is_domain": true,
+      "explain": "本集《信息安全与数据合规：GDPR、SOC2 与跨境数据驻留谈判》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Tighten our security alerting rules."
+      ]
+    },
+    "incident": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "安全/故障事件",
+      "is_domain": true,
+      "explain": "本集《信息安全与数据合规：GDPR、SOC2 与跨境数据驻留谈判》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Log every compliance incident formally."
+      ]
+    },
+    "outage": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "系统宕机 / 服务中断",
+      "is_domain": true,
+      "explain": "本集《信息安全与数据合规：GDPR、SOC2 与跨境数据驻留谈判》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Did a vendor outage hit our billing?"
+      ]
+    },
+    "root-cause": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "根本原因（分析）",
+      "is_domain": true,
+      "explain": "本集《信息安全与数据合规：GDPR、SOC2 与跨境数据驻留谈判》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Deliver a proper root-cause assessment."
+      ]
+    },
+    "I need to flag": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "我得提一下/报告一个问题",
+      "explain": "向上级或同事主动提示风险时的开场；flag 比 tell you 更专业，暗示“这事需要注意”。（语体：中性）",
+      "extensions": [
+        "I want to raise"
+      ],
+      "function": "风险提示",
+      "register": "neutral",
+      "surface": "I need to flag",
+      "line_id": 1
+    },
+    "out of region": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "（数据）传到规定区域之外",
+      "explain": "数据驻留/跨境合规语境常用：data leaving the region / sent out of region。（语体：中性）",
+      "extensions": [
+        "outside the approved region"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "out of region",
+      "line_id": 3
+    },
+    "go through": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "逐条查看、审阅",
+      "explain": "表示仔细过一遍文件、条款：go through the contract / the regulations。（语体：中性）",
+      "extensions": [
+        "review"
+      ],
+      "function": "汇报总结",
+      "register": "neutral",
+      "surface": "going through",
+      "line_id": 5
+    },
+    "blow ... out of proportion": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "把事情说得过于严重",
+      "explain": "供应商常用来淡化问题；用于自己时要小心，容易显得不重视。（语体：随意）",
+      "extensions": [
+        "overreacting"
+      ],
+      "function": "异议拒绝",
+      "register": "casual",
+      "surface": "blown out of proportion",
+      "line_id": 6
+    },
+    "That's not what we're seeing.": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "我们看到的情况不是这样",
+      "explain": "用事实反驳对方说法，语气克制但坚定，比 You're wrong 更专业。（语体：中性）",
+      "extensions": [
+        "The data says otherwise."
+      ],
+      "function": "异议拒绝",
+      "register": "neutral",
+      "surface": "That's not what we're seeing.",
+      "line_id": 8
+    },
+    "without consent": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "未经同意/授权",
+      "explain": "数据合规高频词：collect / process data without consent。（语体：正式）",
+      "extensions": [
+        "without authorization"
+      ],
+      "function": "专业搭配",
+      "register": "formal",
+      "surface": "without consent",
+      "line_id": 8
+    },
+    "root-cause analysis": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "根因分析（RCA）",
+      "explain": "事故复盘标准用语，可缩写 RCA；常说 deliver / run a root-cause analysis。（语体：中性）",
+      "extensions": [
+        "RCA"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "root-cause analysis",
+      "line_id": 9
+    },
+    "to be clear": {
+      "ipa": "",
+      "pos": "地道搭配 · 澄清确认",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "我说清楚一点",
+      "explain": "强调立场或后果、防止误解时放句首；语气比 I want to say 更有分量。（语体：中性）",
+      "extensions": [
+        "Just so we're clear"
+      ],
+      "function": "澄清确认",
+      "register": "neutral",
+      "surface": "to be clear",
+      "line_id": 10
+    },
+    "global turnover": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "全球营业额",
+      "explain": "GDPR 罚款上限按 global annual turnover 计算；英式用 turnover，美式也可说 revenue。（语体：正式）",
+      "extensions": [
+        "worldwide annual revenue"
+      ],
+      "function": "专业搭配",
+      "register": "formal",
+      "surface": "global turnover",
+      "line_id": 10
+    },
+    "point taken": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "你说得对，我接受",
+      "explain": "承认对方观点但不必全盘认输，常接着给出补救措施。（语体：中性）",
+      "extensions": [
+        "Fair point."
+      ],
+      "function": "同意让步",
+      "register": "neutral",
+      "surface": "Point taken.",
+      "line_id": 11
+    },
+    "build pipeline": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "构建流水线（CI/CD）",
+      "explain": "审查代码从仓库到上线的过程，排查恶意或未授权组件时常用。（语体：中性）",
+      "extensions": [
+        "CI/CD pipeline"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "build pipeline",
+      "line_id": 12
+    },
+    "put yourself in my shoes": {
+      "ipa": "",
+      "pos": "地道搭配 · 施压谈判",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "换位思考一下",
+      "explain": "让对方理解你的压力；注意 shoes 用复数，不说 in my shoe。（语体：随意）",
+      "extensions": [
+        "Look at it from my side"
+      ],
+      "function": "施压谈判",
+      "register": "casual",
+      "surface": "Put yourself in my shoes",
+      "line_id": 13
+    },
+    "I hear you.": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "我理解你的意思",
+      "explain": "表示听进去了、理解对方关切，但不等于全盘同意。（语体：随意）",
+      "extensions": [
+        "Understood."
+      ],
+      "function": "同意让步",
+      "register": "casual",
+      "surface": "I hear you.",
+      "line_id": 14
+    },
+    "waive the fee": {
+      "ipa": "",
+      "pos": "地道搭配 · 条件交换",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "免除费用",
+      "explain": "谈判让步常用：waive the setup fee / the audit fee；waive 是“放弃收取”。（语体：中性）",
+      "extensions": [
+        "drop the fee"
+      ],
+      "function": "条件交换",
+      "register": "neutral",
+      "surface": "waive the audit fee",
+      "line_id": 15
+    },
+    "put it in writing": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "书面确认",
+      "explain": "口头承诺后要求落到邮件或合同；采购谈判里非常常用。（语体：中性）",
+      "extensions": [
+        "confirm it in writing"
+      ],
+      "function": "跟进收尾",
+      "register": "neutral",
+      "surface": "put it in writing",
+      "line_id": 16
+    },
+    "close out": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "了结、收尾",
+      "explain": "表示把一件事彻底办完：close this out / close out the issue。（语体：中性）",
+      "extensions": [
+        "wrap this up"
+      ],
+      "function": "跟进收尾",
+      "register": "neutral",
+      "surface": "close this out",
+      "line_id": 16
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "module",
+      "plugin",
+      "SDK",
+      "repository",
+      "telemetry",
+      "monitoring",
+      "alerting",
+      "incident",
+      "outage",
+      "root-cause"
+    ],
+    "chunk_count": 16,
+    "general_words": []
+  }
+}

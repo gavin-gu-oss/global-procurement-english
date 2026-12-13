@@ -1,0 +1,944 @@
+{
+  "episode_id": "EP06",
+  "title_en": "The Urgent Bypass: Stopping a Rogue PO",
+  "title_zh": "紧急例外单处理：体面拦截绕流程下单",
+  "summary_zh": "SaaS 销售总监 Marcus 借口业务紧急，想让 Alex 午饭前直接开 PO；Alex 发现既无签署的 MSA 也无确认的 SOW，冷静拦下。CFO Sarah 力挺：所有供应商先过资格预审和背调才能入围、授标。Alex 要求补交带里程碑和 SLA 的 SOW，并承诺建立正规加急通道。",
+  "title_en_v2": "The Urgent Bypass: Stopping a Rogue PO",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Marcus",
+      "en": "Alex, got a minute? We need a PO raised before lunch.",
+      "zh": "Alex，有空吗？午饭前得把这张 PO 开出来。",
+      "en_orig": "Alex, sit for a minute! We need a fast PO before lunch food arrives.",
+      "zh_orig": "Alex，快坐一分钟！午饭到之前我们得把这份采购订单（PO）赶紧签了。",
+      "domain_words_in_line": [
+        "PO"
+      ],
+      "chunks_in_line": [
+        "got a minute?",
+        "raise a PO"
+      ],
+      "explained_words": [
+        "PO",
+        "got a minute?",
+        "raise a PO"
+      ]
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Hold on. Has anyone on our side raised a requisition?",
+      "zh": "等一下。我们这边有人提过采购申请吗？",
+      "en_orig": "Hold on, Marcus. When did you submit the requisition to our office?",
+      "zh_orig": "先等一下 Marcus。你的采购申请单是什么时候提交到我们部门的？",
+      "domain_words_in_line": [
+        "requisition"
+      ],
+      "chunks_in_line": [
+        "raise a requisition"
+      ],
+      "explained_words": [
+        "requisition",
+        "raise a requisition"
+      ],
+      "note_zh": "原句让 Alex 问供应商“你什么时候提交的采购申请”，不对：requisition（采购申请）由买方内部业务部门发起，供应商不提交。改为问买方内部是否已提申请。"
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Marcus",
+      "en": "Your local team put one in half an hour ago. They want development to start today.",
+      "zh": "你们本地团队半小时前提了一张。他们希望今天就开始开发。",
+      "en_orig": "Half an hour ago. Your town branch wants our software development today.",
+      "zh_orig": "半小时前。你们本地分公司今天就要启动我们的软件开发。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "put in a request"
+      ],
+      "explained_words": [
+        "put in a request"
+      ],
+      "note_zh": "同上，改为由买方本地团队提交申请，供应商只是转述。"
+    },
+    {
+      "line_id": 4,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Okay, but I don't see a signed MSA or an agreed SOW on file.",
+      "zh": "好，但系统里我没看到签好的 MSA，也没有确认过的 SOW。",
+      "en_orig": "Wait a bit. I see no signed MSA and no clear SOW on record.",
+      "zh_orig": "慢着。我在系统记录里既没看到签好的主服务协议（MSA），也没看到清晰的工作说明书（SOW）。",
+      "domain_words_in_line": [
+        "SOW",
+        "MSA"
+      ],
+      "chunks_in_line": [
+        "on file"
+      ],
+      "explained_words": [
+        "SOW",
+        "MSA",
+        "on file"
+      ]
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Marcus",
+      "en": "So why hit the brakes? Several of your teams have already seen our pricing, and they're fine with it.",
+      "zh": "那干嘛要踩刹车？你们好几个团队都看过我们的报价，都没意见。",
+      "en_orig": "Why force a stop? Several teams already share my top proposal figure.",
+      "zh_orig": "干嘛硬要叫停？好几个团队都已经看过并认可我的顶配报价了。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "hit the brakes"
+      ],
+      "explained_words": [
+        "hit the brakes"
+      ]
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Because when audit comes knocking, I'm the one who has to explain it. So what's the exact scope for each deliverable?",
+      "zh": "因为审计找上门时，得由我来解释。那每项交付物的具体范围是什么？",
+      "en_orig": "I mind the audit risk, Marcus. Where is the exact scope per deliverable?",
+      "zh_orig": "我必须在意审计风险，Marcus。每一项交付物对应的具体工作范围在哪里？",
+      "domain_words_in_line": [
+        "scope"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "scope"
+      ]
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "And we don't skip controls because of an artificial deadline.",
+      "zh": "而且我们不会因为一个人为制造的截止时间就跳过内控。",
+      "en_orig": "Remember, we never break compliance just to escalate a fake bottleneck.",
+      "zh_orig": "记住，我们绝不会为了一个伪造的紧急瓶颈就打破合规底线。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "artificial deadline"
+      ],
+      "explained_words": [
+        "artificial deadline"
+      ]
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Marcus",
+      "en": "Come on. Approve it today, or you lose the discount we've priced in.",
+      "zh": "拜托。今天批了吧，不然报价里给你们的折扣就没了。",
+      "en_orig": "Come on! Either you grant approval, or we lose real budget savings value.",
+      "zh_orig": "拜托！要么你批了这份例外单，要么咱们大家一起损失实打实的预算降本价值。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "price in"
+      ],
+      "explained_words": [
+        "price in"
+      ],
+      "note_zh": "原句“我们大家一起损失预算降本价值”说法含混，改成供应商常用的限时折扣施压话术，意思不变。"
+    },
+    {
+      "line_id": 9,
+      "scene_id": 3,
+      "speaker": "Sarah",
+      "en": "Stop right there, Marcus. Alex is right.",
+      "zh": "Marcus，到此为止。Alex 说得对。",
+      "en_orig": "Stop right there, Marcus. Alex gave the only right answer here.",
+      "zh_orig": "打住，Marcus。Alex 刚才给的是唯一正确的答复。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "stop right there"
+      ],
+      "explained_words": [
+        "stop right there"
+      ]
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Sarah",
+      "en": "Every vendor goes through prequalification and full vetting before we award any business.",
+      "zh": "任何供应商在我们授标之前，都要先过资格预审和完整的背景审查。",
+      "en_orig": "Every vendor must pass prequalification and full vetting before we decide.",
+      "zh_orig": "在我们定标之前，每一家供应商都必须通过资格预审和完整背调。",
+      "domain_words_in_line": [
+        "prequalification",
+        "vetting"
+      ],
+      "chunks_in_line": [
+        "award business"
+      ],
+      "explained_words": [
+        "prequalification",
+        "vetting",
+        "award business"
+      ]
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Exactly. If you haven't passed qualification, you can't even make our shortlist.",
+      "zh": "没错。资质审查没通过，连我们的短名单都进不了。",
+      "en_orig": "Right. Without qualification checks, you cannot even enter our shortlist.",
+      "zh_orig": "没错。没过资质审查，你连我们的入围短名单都进不去。",
+      "domain_words_in_line": [
+        "shortlist",
+        "qualification"
+      ],
+      "chunks_in_line": [
+        "make the shortlist"
+      ],
+      "explained_words": [
+        "shortlist",
+        "qualification",
+        "make the shortlist"
+      ]
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "And shortlisting means we compare at least three qualified bidders side by side.",
+      "zh": "而且入围筛选的意思是，至少拿三家合格投标方放在一起比。",
+      "en_orig": "Our shortlisting process ranks top class suppliers among three clear bidders.",
+      "zh_orig": "我们的短名单筛选流程会从三家透明投标方中评出最顶级的供应商。",
+      "domain_words_in_line": [
+        "shortlist",
+        "shortlisting"
+      ],
+      "chunks_in_line": [
+        "side by side"
+      ],
+      "explained_words": [
+        "shortlist",
+        "shortlisting",
+        "side by side"
+      ],
+      "note_zh": "原句“从三家透明投标方中评出最顶级供应商”含义不清，改为短名单至少三家合格投标方并排比较的通行做法。"
+    },
+    {
+      "line_id": 13,
+      "scene_id": 3,
+      "speaker": "Marcus",
+      "en": "Understood. The paperwork will be complete.",
+      "zh": "明白。文件会一样不缺地补齐。",
+      "en_orig": "I hear you. Your language is clear, and I will not leave out any letter.",
+      "zh_orig": "我听明白了。你们把话说得很透，合同里我一个字都不会漏。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 14,
+      "scene_id": 4,
+      "speaker": "Sarah",
+      "en": "Good. Let's keep the politics out of it and stick to the facts.",
+      "zh": "好。别掺和办公室政治，就事论事。",
+      "en_orig": "Good. Keep a light touch on politics, and stay focused on the subject.",
+      "zh_orig": "很好。少搞办公室政治，把注意力放回项目主题本身。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "keep the politics out of it",
+        "stick to the facts"
+      ],
+      "explained_words": [
+        "keep the politics out of it",
+        "stick to the facts"
+      ]
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Send over a clean SOW with milestones and SLAs, and we'll review it properly.",
+      "zh": "把写清里程碑和 SLA 的 SOW 发过来，我们会认真评审。",
+      "en_orig": "Send your clean SOW with milestone and SLA terms for future review.",
+      "zh_orig": "把带着里程碑和 SLA 条款的干净 SOW 发过来，供我们后续评审。",
+      "domain_words_in_line": [
+        "SOW"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "SOW"
+      ]
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "That said, we'll set up a proper fast-track route, so genuinely urgent requests from the business don't get stuck in the queue.",
+      "zh": "话虽如此，我们会建一条正规的加急通道，业务上真正紧急的需求不会卡在队列里。",
+      "en_orig": "We will develop a fair escalation path, so no valid request remains stuck.",
+      "zh_orig": "我们会建立一条公平的加急通道，绝不让任何合规需求卡住。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "fast-track"
+      ],
+      "explained_words": [
+        "fast-track"
+      ]
+    },
+    {
+      "line_id": 17,
+      "scene_id": 4,
+      "speaker": "Marcus",
+      "en": "Fair enough. I'll get our vetting pack over to you today.",
+      "zh": "行，合理。我今天就把我们的背调资料包发给你。",
+      "en_orig": "Fair enough. I will send the vendor vetting pack for governance review today.",
+      "zh_orig": "合理。我今天就把供应商背调资料包发过来接受合规治理审查。",
+      "domain_words_in_line": [
+        "vetting"
+      ],
+      "chunks_in_line": [
+        "fair enough",
+        "get ... over to you"
+      ],
+      "explained_words": [
+        "vetting",
+        "fair enough",
+        "get ... over to you"
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "got a minute?",
+      "surface": "got a minute?",
+      "line_id": 1,
+      "zh": "有空吗？/ 能占用你一分钟吗？",
+      "function": "开场寒暄",
+      "register": "casual",
+      "explain": "同事或熟人之间打断对方前的开场，语气随意；对高管可说 \"Do you have a minute?\"。",
+      "alt": "Do you have a sec?"
+    },
+    {
+      "chunk": "raise a PO",
+      "surface": "a PO raised",
+      "line_id": 1,
+      "zh": "开采购订单",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "采购系统里“开 PO / 下 PO”常用 raise 或 issue；不要说 open a PO 或 make a PO。",
+      "alt": "issue a PO"
+    },
+    {
+      "chunk": "raise a requisition",
+      "surface": "raised a requisition",
+      "line_id": 2,
+      "zh": "提采购申请（PR）",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "需求部门在系统里发起采购申请用 raise / submit a requisition；申请人是买方内部员工，不是供应商。",
+      "alt": "submit a purchase requisition"
+    },
+    {
+      "chunk": "put in a request",
+      "surface": "put one in",
+      "line_id": 3,
+      "zh": "提交（申请/请求）",
+      "function": "专业搭配",
+      "register": "casual",
+      "explain": "口语里“提了一张单子”常说 put in a request / put one in，比 submit 随意。",
+      "alt": "submit a request"
+    },
+    {
+      "chunk": "on file",
+      "surface": "on file",
+      "line_id": 4,
+      "zh": "在档 / 系统里有记录",
+      "function": "澄清确认",
+      "register": "neutral",
+      "explain": "查合同、资质、签字记录时说 \"I don't see ... on file\"，客观陈述，不带指责。",
+      "alt": "on record"
+    },
+    {
+      "chunk": "hit the brakes",
+      "surface": "hit the brakes",
+      "line_id": 5,
+      "zh": "踩刹车 / 叫停",
+      "function": "施压谈判",
+      "register": "casual",
+      "explain": "对方叫停流程时用来反问施压：\"Why hit the brakes?\"；比 stop 更形象。",
+      "alt": "slow things down"
+    },
+    {
+      "chunk": "artificial deadline",
+      "surface": "an artificial deadline",
+      "line_id": 7,
+      "zh": "人为制造的截止时间",
+      "function": "异议拒绝",
+      "register": "neutral",
+      "explain": "点破对方“今天必须签”的假紧急，语气冷静、不攻击人；比 fake deadline 更职业。",
+      "alt": "a manufactured deadline"
+    },
+    {
+      "chunk": "price in",
+      "surface": "we've priced in",
+      "line_id": 8,
+      "zh": "（把某因素）算进价格里",
+      "function": "施压谈判",
+      "register": "neutral",
+      "explain": "报价已包含某项折扣或成本时说 priced in；也常用于金融市场“已被市场消化”。",
+      "alt": "build into the price"
+    },
+    {
+      "chunk": "stop right there",
+      "surface": "Stop right there",
+      "line_id": 9,
+      "zh": "到此为止 / 先打住",
+      "function": "异议拒绝",
+      "register": "neutral",
+      "explain": "上级或主持人果断打断不当发言，语气强硬但不失礼；后面通常紧跟理由。",
+      "alt": "Let me stop you there."
+    },
+    {
+      "chunk": "award business",
+      "surface": "award any business",
+      "line_id": 10,
+      "zh": "授标 / 把业务给到某供应商",
+      "function": "专业搭配",
+      "register": "formal",
+      "explain": "采购定标说 award the contract / award business to a supplier；不要说 give the order to。",
+      "alt": "award the contract"
+    },
+    {
+      "chunk": "make the shortlist",
+      "surface": "make our shortlist",
+      "line_id": 11,
+      "zh": "进入短名单 / 入围",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "供应商“入围”用 make the shortlist 或 be shortlisted；不要说 enter the shortlist。",
+      "alt": "be shortlisted"
+    },
+    {
+      "chunk": "side by side",
+      "surface": "side by side",
+      "line_id": 12,
+      "zh": "并排对比 / 放在一起比",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "比较多个方案时说 compare A and B side by side，强调同一口径对比。",
+      "alt": "like for like"
+    },
+    {
+      "chunk": "keep the politics out of it",
+      "surface": "keep the politics out of it",
+      "line_id": 14,
+      "zh": "别把（办公室）政治掺进来",
+      "function": "控场推进",
+      "register": "neutral",
+      "explain": "会议跑偏到站队、关系时用来拉回正题，语气平和；常与 stick to the facts 连用。",
+      "alt": "leave the politics aside"
+    },
+    {
+      "chunk": "stick to the facts",
+      "surface": "stick to the facts",
+      "line_id": 14,
+      "zh": "就事论事",
+      "function": "控场推进",
+      "register": "neutral",
+      "explain": "提醒大家只谈事实和数据，不谈情绪或猜测。",
+      "alt": "focus on the facts"
+    },
+    {
+      "chunk": "fast-track",
+      "surface": "fast-track route",
+      "line_id": 16,
+      "zh": "加急通道 / 快速审批",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "可作形容词或动词：a fast-track route / fast-track the approval；用于正规加急机制，不是绕流程。",
+      "alt": "an expedited process"
+    },
+    {
+      "chunk": "fair enough",
+      "surface": "Fair enough",
+      "line_id": 17,
+      "zh": "行，有道理",
+      "function": "同意让步",
+      "register": "casual",
+      "explain": "接受对方理由时的简短让步，语气略带“虽不情愿但认可”。",
+      "alt": "That's reasonable."
+    },
+    {
+      "chunk": "get ... over to you",
+      "surface": "get our vetting pack over to you",
+      "line_id": 17,
+      "zh": "把……发给你",
+      "function": "跟进收尾",
+      "register": "casual",
+      "explain": "承诺发送材料的口语说法，比 send 更自然；常加时间：by end of day。",
+      "alt": "send ... across"
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "I don't see a signed MSA or an agreed SOW on file.",
+      "zh": "系统里我没看到签好的 MSA，也没有确认过的 SOW。",
+      "scenario": "客观指出缺合同文件，礼貌拦下无合同下单"
+    },
+    {
+      "en": "we don't skip controls because of an artificial deadline",
+      "zh": "我们不会因为人为的截止时间就跳过内控",
+      "scenario": "应对“今天必须签”的施压"
+    },
+    {
+      "en": "Every vendor goes through prequalification and full vetting before we award any business.",
+      "zh": "任何供应商授标前都要过资格预审和完整背调。",
+      "scenario": "向业务方或供应商重申准入底线"
+    },
+    {
+      "en": "Send over a clean SOW with milestones and SLAs",
+      "zh": "把写清里程碑和 SLA 的 SOW 发过来",
+      "scenario": "把绕流程的诉求引回标准轨道"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "在采购流程里，requisition（采购申请）通常由谁发起？",
+      "options": [
+        "A. 供应商的销售团队",
+        "B. 买方内部有需求的业务部门",
+        "C. 外部审计师",
+        "D. 银行"
+      ],
+      "answer": 1,
+      "explain": "requisition 是买方内部需求部门在系统中提交的采购申请，经审批后才转为 PO；供应商不提交 requisition。本集已把原句中“问供应商何时提交申请”改正。"
+    },
+    {
+      "q": "MSA 和 SOW 的关系，下列哪项描述最准确？",
+      "options": [
+        "A. MSA 定通用法律与商务条款，SOW 定具体项目的范围、交付物和里程碑",
+        "B. SOW 是框架协议，MSA 是单个订单",
+        "C. 两者是同一份文件的不同叫法",
+        "D. MSA 只用于硬件采购，SOW 只用于软件"
+      ],
+      "answer": 0,
+      "explain": "MSA（主服务协议）规定长期通用条款；每个具体项目在其下签 SOW，写清 scope、deliverables、milestones 和 SLA。"
+    },
+    {
+      "q": "供应商催你今天就批单，你想冷静地指出“这是人为制造的紧迫”，最地道的说法是？",
+      "options": [
+        "A. Your deadline is fake and you are lying.",
+        "B. This deadline is very very urgent.",
+        "C. We don't play your game.",
+        "D. We don't skip controls because of an artificial deadline."
+      ],
+      "answer": 3,
+      "explain": "artificial deadline 点破假紧急，又不攻击对方人品；A 太冲，B 不地道且意思相反，C 情绪化。"
+    },
+    {
+      "q": "想说某供应商“进了短名单 / 入围”，最自然的表达是？",
+      "options": [
+        "A. They entered our shortlist.",
+        "B. They made our shortlist.",
+        "C. They got into the short list paper.",
+        "D. They passed our shorting."
+      ],
+      "answer": 1,
+      "explain": "make the shortlist 或 be shortlisted 是母语者常用说法；enter the shortlist 不自然，C、D 不成立。"
+    },
+    {
+      "q": "本集中 CFO Sarah 介入后，最终的处理结果是？",
+      "options": [
+        "A. 当天紧急放行 PO，事后补合同",
+        "B. 取消该项目",
+        "C. 坚持先过资格预审和背调、补齐 SOW，同时建立正规加急通道",
+        "D. 让 Marcus 直接找 CEO 审批"
+      ],
+      "answer": 2,
+      "explain": "Sarah 支持 Alex：所有供应商都要先过 prequalification 和 vetting；Alex 要求补交带里程碑和 SLA 的 SOW，并承诺建立 fast-track route 处理真正的紧急需求。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "scope": {
+      "ipa": "/skoʊp/",
+      "pos": "n.",
+      "zh": "工作范围 / 项目边界",
+      "is_domain": true,
+      "explain": "外包与 IT 实施防扯皮的核心：必须在 SOW 里写死交付边界，严防供应商借范围蔓延加价。",
+      "extensions": [
+        "scope creep (需求/范围蔓延)",
+        "out of scope (超出约定范围)",
+        "scope of work (工作范围 SOW)"
+      ]
+    },
+    "SOW": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "工作说明书（Statement of Work）",
+      "is_domain": true,
+      "explain": "本集《紧急例外单处理：体面拦截绕流程签单》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "no clear SOW on record"
+      ]
+    },
+    "MSA": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "主服务协议（Master Services Agreement）",
+      "is_domain": true,
+      "explain": "本集《紧急例外单处理：体面拦截绕流程签单》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "no signed MSA on record"
+      ]
+    },
+    "PO": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "采购订单（Purchase Order）",
+      "is_domain": true,
+      "explain": "本集《紧急例外单处理：体面拦截绕流程签单》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "We need a fast PO before lunch."
+      ]
+    },
+    "requisition": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "采购申请单（PR）",
+      "is_domain": true,
+      "explain": "本集《紧急例外单处理：体面拦截绕流程签单》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "submit the requisition to our office"
+      ]
+    },
+    "shortlist": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "入围短名单",
+      "is_domain": true,
+      "explain": "本集《紧急例外单处理：体面拦截绕流程签单》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "cannot even enter our shortlist"
+      ]
+    },
+    "shortlisting": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "短名单筛选过程",
+      "is_domain": true,
+      "explain": "本集《紧急例外单处理：体面拦截绕流程签单》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Our shortlisting process ranks top class suppliers."
+      ]
+    },
+    "qualification": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "资质审查 / 资格认证",
+      "is_domain": true,
+      "explain": "本集《紧急例外单处理：体面拦截绕流程签单》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Without qualification checks"
+      ]
+    },
+    "prequalification": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "资格预审（招标前门槛）",
+      "is_domain": true,
+      "explain": "本集《紧急例外单处理：体面拦截绕流程签单》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "must pass prequalification and full vetting"
+      ]
+    },
+    "vetting": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "供应商背调 / 尽职审查",
+      "is_domain": true,
+      "explain": "本集《紧急例外单处理：体面拦截绕流程签单》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "send the vetting pack by five"
+      ]
+    },
+    "got a minute?": {
+      "ipa": "",
+      "pos": "地道搭配 · 开场寒暄",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "有空吗？/ 能占用你一分钟吗？",
+      "explain": "同事或熟人之间打断对方前的开场，语气随意；对高管可说 \"Do you have a minute?\"。（语体：随意）",
+      "extensions": [
+        "Do you have a sec?"
+      ],
+      "function": "开场寒暄",
+      "register": "casual",
+      "surface": "got a minute?",
+      "line_id": 1
+    },
+    "raise a PO": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "开采购订单",
+      "explain": "采购系统里“开 PO / 下 PO”常用 raise 或 issue；不要说 open a PO 或 make a PO。（语体：中性）",
+      "extensions": [
+        "issue a PO"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "a PO raised",
+      "line_id": 1
+    },
+    "raise a requisition": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "提采购申请（PR）",
+      "explain": "需求部门在系统里发起采购申请用 raise / submit a requisition；申请人是买方内部员工，不是供应商。（语体：中性）",
+      "extensions": [
+        "submit a purchase requisition"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "raised a requisition",
+      "line_id": 2
+    },
+    "put in a request": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "提交（申请/请求）",
+      "explain": "口语里“提了一张单子”常说 put in a request / put one in，比 submit 随意。（语体：随意）",
+      "extensions": [
+        "submit a request"
+      ],
+      "function": "专业搭配",
+      "register": "casual",
+      "surface": "put one in",
+      "line_id": 3
+    },
+    "on file": {
+      "ipa": "",
+      "pos": "地道搭配 · 澄清确认",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "在档 / 系统里有记录",
+      "explain": "查合同、资质、签字记录时说 \"I don't see ... on file\"，客观陈述，不带指责。（语体：中性）",
+      "extensions": [
+        "on record"
+      ],
+      "function": "澄清确认",
+      "register": "neutral",
+      "surface": "on file",
+      "line_id": 4
+    },
+    "hit the brakes": {
+      "ipa": "",
+      "pos": "地道搭配 · 施压谈判",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "踩刹车 / 叫停",
+      "explain": "对方叫停流程时用来反问施压：\"Why hit the brakes?\"；比 stop 更形象。（语体：随意）",
+      "extensions": [
+        "slow things down"
+      ],
+      "function": "施压谈判",
+      "register": "casual",
+      "surface": "hit the brakes",
+      "line_id": 5
+    },
+    "artificial deadline": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "人为制造的截止时间",
+      "explain": "点破对方“今天必须签”的假紧急，语气冷静、不攻击人；比 fake deadline 更职业。（语体：中性）",
+      "extensions": [
+        "a manufactured deadline"
+      ],
+      "function": "异议拒绝",
+      "register": "neutral",
+      "surface": "an artificial deadline",
+      "line_id": 7
+    },
+    "price in": {
+      "ipa": "",
+      "pos": "地道搭配 · 施压谈判",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "（把某因素）算进价格里",
+      "explain": "报价已包含某项折扣或成本时说 priced in；也常用于金融市场“已被市场消化”。（语体：中性）",
+      "extensions": [
+        "build into the price"
+      ],
+      "function": "施压谈判",
+      "register": "neutral",
+      "surface": "we've priced in",
+      "line_id": 8
+    },
+    "stop right there": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "到此为止 / 先打住",
+      "explain": "上级或主持人果断打断不当发言，语气强硬但不失礼；后面通常紧跟理由。（语体：中性）",
+      "extensions": [
+        "Let me stop you there."
+      ],
+      "function": "异议拒绝",
+      "register": "neutral",
+      "surface": "Stop right there",
+      "line_id": 9
+    },
+    "award business": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "授标 / 把业务给到某供应商",
+      "explain": "采购定标说 award the contract / award business to a supplier；不要说 give the order to。（语体：正式）",
+      "extensions": [
+        "award the contract"
+      ],
+      "function": "专业搭配",
+      "register": "formal",
+      "surface": "award any business",
+      "line_id": 10
+    },
+    "make the shortlist": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "进入短名单 / 入围",
+      "explain": "供应商“入围”用 make the shortlist 或 be shortlisted；不要说 enter the shortlist。（语体：中性）",
+      "extensions": [
+        "be shortlisted"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "make our shortlist",
+      "line_id": 11
+    },
+    "side by side": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "并排对比 / 放在一起比",
+      "explain": "比较多个方案时说 compare A and B side by side，强调同一口径对比。（语体：中性）",
+      "extensions": [
+        "like for like"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "side by side",
+      "line_id": 12
+    },
+    "keep the politics out of it": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "别把（办公室）政治掺进来",
+      "explain": "会议跑偏到站队、关系时用来拉回正题，语气平和；常与 stick to the facts 连用。（语体：中性）",
+      "extensions": [
+        "leave the politics aside"
+      ],
+      "function": "控场推进",
+      "register": "neutral",
+      "surface": "keep the politics out of it",
+      "line_id": 14
+    },
+    "stick to the facts": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "就事论事",
+      "explain": "提醒大家只谈事实和数据，不谈情绪或猜测。（语体：中性）",
+      "extensions": [
+        "focus on the facts"
+      ],
+      "function": "控场推进",
+      "register": "neutral",
+      "surface": "stick to the facts",
+      "line_id": 14
+    },
+    "fast-track": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "加急通道 / 快速审批",
+      "explain": "可作形容词或动词：a fast-track route / fast-track the approval；用于正规加急机制，不是绕流程。（语体：中性）",
+      "extensions": [
+        "an expedited process"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "fast-track route",
+      "line_id": 16
+    },
+    "fair enough": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "行，有道理",
+      "explain": "接受对方理由时的简短让步，语气略带“虽不情愿但认可”。（语体：随意）",
+      "extensions": [
+        "That's reasonable."
+      ],
+      "function": "同意让步",
+      "register": "casual",
+      "surface": "Fair enough",
+      "line_id": 17
+    },
+    "get ... over to you": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "把……发给你",
+      "explain": "承诺发送材料的口语说法，比 send 更自然；常加时间：by end of day。（语体：随意）",
+      "extensions": [
+        "send ... across"
+      ],
+      "function": "跟进收尾",
+      "register": "casual",
+      "surface": "get our vetting pack over to you",
+      "line_id": 17
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "scope",
+      "SOW",
+      "MSA",
+      "PO",
+      "requisition",
+      "shortlist",
+      "shortlisting",
+      "qualification",
+      "prequalification",
+      "vetting"
+    ],
+    "chunk_count": 17,
+    "general_words": []
+  }
+}

@@ -1,0 +1,905 @@
+{
+  "episode_id": "EP30",
+  "title_en": "Breach and Claim: Wrong Entity, Late Delivery",
+  "title_zh": "违约处置与索赔谈判：交付延期与跨国开票主体错误",
+  "summary_zh": "Season 3 收官：欧洲供应商 Elena 交付违约，还把发票直接开给了买方另一个子公司，引发关联交易分摊、转让定价和双重征税风险。Alex 与 CFO Sarah 强硬交涉，要求重开发票、承担法定罚款并提交整改方案。",
+  "title_en_v2": "Breach & Claim: Transfer Pricing and Delivery Failure",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Elena, I'll be blunt: missing the delivery SLA has thrown our whole schedule off.",
+      "zh": "Elena，我就直说了：你们没达到交付 SLA，把我们整个排期都打乱了。",
+      "en_orig": "Elena, let us say this clearly now: your vendor SLA delivery failure broke our schedule.",
+      "zh_orig": "Elena，我们现在把话说透：你们作为供应商的 SLA 交付违约已经打乱了整体排期。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "I'll be blunt",
+        "throw a schedule off"
+      ],
+      "explained_words": [
+        "I'll be blunt",
+        "throw a schedule off"
+      ]
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Elena",
+      "en": "Wait, Alex! Heavy rain and port congestion hit our northern island hub.",
+      "zh": "等等，Alex！暴雨加上港口拥堵，冲击了我们北部海岛的中转枢纽。",
+      "en_orig": "Wait, Alex! Heavy rain and port traffic hit our north island transport hub.",
+      "zh_orig": "等等，Alex！暴雨和港口拥堵冲击了我们北部海岛的转运枢纽。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "port congestion"
+      ],
+      "explained_words": [
+        "port congestion"
+      ]
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Sarah",
+      "en": "Spare us the excuses. Look at the statutory consequences for our local subsidiary.",
+      "zh": "借口就免了。看看这给我们当地子公司带来的法定后果。",
+      "en_orig": "Spare us the funny excuses. Look at the statutory consequence for our local subsidiary.",
+      "zh_orig": "省省那些站不住脚的借口吧。看看这给我们当地子公司造成的法定后果。",
+      "domain_words_in_line": [
+        "subsidiary",
+        "statutory"
+      ],
+      "chunks_in_line": [
+        "spare us the excuses"
+      ],
+      "explained_words": [
+        "subsidiary",
+        "statutory",
+        "spare us the excuses"
+      ]
+    },
+    {
+      "line_id": 4,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Your European entity invoiced our neighboring subsidiary directly, so now we have to recharge the cost intercompany, and that's a transfer pricing problem.",
+      "zh": "你们欧洲主体直接给我们邻国的子公司开了票，现在我们只能通过集团内部关联交易把费用转回去，这就成了转让定价问题。",
+      "en_orig": "Because your European entity billed our neighbor unit directly, intercompany transfer-pricing broke.",
+      "zh_orig": "因为你们欧洲主体直接向我们邻国实体开票，导致跨国关联转让定价全面违规。",
+      "domain_words_in_line": [
+        "subsidiary",
+        "entity",
+        "intercompany",
+        "transfer-pricing"
+      ],
+      "chunks_in_line": [
+        "recharge a cost intercompany"
+      ],
+      "explained_words": [
+        "subsidiary",
+        "entity",
+        "intercompany",
+        "transfer-pricing",
+        "recharge a cost intercompany"
+      ],
+      "note_zh": "原句称供应商开错票“导致转让定价破裂”不准确：第三方开错主体本身不涉及转让定价，问题在于费用落在错误主体后需要内部关联交易重新分摊（recharge），由此产生转让定价与税务风险。"
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Sarah",
+      "en": "Now we're looking at double taxation unless the bilateral tax treaty covers the repatriation of those funds.",
+      "zh": "现在除非双边税收协定能覆盖这笔资金的汇回，否则我们就要面临双重征税。",
+      "en_orig": "Now we face double-taxation unless our bilateral tax treaty covers this repatriation.",
+      "zh_orig": "现在除非双边税收协定能覆盖这笔资金汇回，否则我们就要面临双重征税。",
+      "domain_words_in_line": [
+        "repatriation",
+        "double-taxation",
+        "treaty"
+      ],
+      "chunks_in_line": [
+        "be looking at"
+      ],
+      "explained_words": [
+        "repatriation",
+        "double-taxation",
+        "treaty",
+        "be looking at"
+      ]
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Elena",
+      "en": "I won't let this contract fail. I'll check our tax compliance setup right away.",
+      "zh": "我不会让这份合同黄掉。我马上核查我们的税务合规安排。",
+      "en_orig": "I refuse to let our contract fail! Let me confirm the tax compliance map right away.",
+      "zh_orig": "我绝不会让这份合同砸在手里！我马上核实税务合规结构图。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Market volatility and currency fluctuation don't excuse a late shipment or missing equipment.",
+      "zh": "市场波动也好，汇率起伏也好，都不能成为发货延迟和设备缺件的借口。",
+      "en_orig": "Neither market volatility nor currency fluctuation excuses a late flight or missing tool.",
+      "zh_orig": "无论是市场剧烈波动还是汇率起伏，都不能成为航班延误和工具缺货的借口。",
+      "domain_words_in_line": [
+        "fluctuation",
+        "volatility"
+      ],
+      "chunks_in_line": [
+        "X doesn't excuse Y"
+      ],
+      "explained_words": [
+        "fluctuation",
+        "volatility",
+        "X doesn't excuse Y"
+      ],
+      "note_zh": "原句“late flight or missing tool”与硬件交付场景不符，改为发货延迟和设备缺件。"
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Sarah",
+      "en": "Leadership saw the empty racks. Not impressed.",
+      "zh": "高层看到了空空的机架，很不满意。",
+      "en_orig": "Our senior leadership saw the photo of empty racks. Their reaction was ice cold.",
+      "zh_orig": "我们高层已经看到空机架的现场照片了。他们的反应冰冷到了极点。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "not impressed"
+      ],
+      "explained_words": [
+        "not impressed"
+      ]
+    },
+    {
+      "line_id": 9,
+      "scene_id": 3,
+      "speaker": "Elena",
+      "en": "We're under real pressure here, and I'm working through every legal point as fast as I can.",
+      "zh": "我们这边压力确实很大，我正尽快把每个法务问题逐一理清。",
+      "en_orig": "Under this busy circumstance, my brain is racing to solve every legal concept.",
+      "zh_orig": "在这种焦头烂额的局面下，我正开足马力把每个法务概念捋顺解决。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "work through"
+      ],
+      "explained_words": [
+        "work through"
+      ]
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Where there's smoke, there's fire. We need a real fix, not a band-aid.",
+      "zh": "无风不起浪。我们要的是根本整改，而不是贴创可贴。",
+      "en_orig": "Where there is smoke, there is fire. We need a real reform, not a band-aid.",
+      "zh_orig": "无风不起浪。我们需要的是彻底的流程整改，而不是贴创可贴应付。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "where there's smoke, there's fire",
+        "a band-aid"
+      ],
+      "explained_words": [
+        "where there's smoke, there's fire",
+        "a band-aid"
+      ]
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Sarah",
+      "en": "Exactly. And don't expect us to absorb this as a write-off against our reserve just to get you through Q4.",
+      "zh": "没错。也别指望我们为了让你们撑过四季度，把这笔损失当核销计入我们的准备金。",
+      "en_orig": "Exactly. Do not push a mass write-off onto our budget reserve just to survive Q4.",
+      "zh_orig": "没错。别为了撑过四季度，就把大额坏账核销甩进我们的预算准备金里。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "absorb something as a write-off"
+      ],
+      "explained_words": [
+        "absorb something as a write-off"
+      ],
+      "note_zh": "原句是让供应商“别把核销甩进我们的预算准备金”，但供应商无法在买方账上做核销；改为别指望买方放弃索赔、自行核销吸收损失。"
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "We learned this the hard way. This escalation playbook and our leverage come straight from last year's audit.",
+      "zh": "这是我们吃过亏才学会的。这套升级追责的打法和筹码，就是从去年的审计里来的。",
+      "en_orig": "We built this escalation technique and leverage from a hard audit lesson left last year.",
+      "zh_orig": "这套违约升级追责打法和筹码，是我们从去年审计留下的惨痛教训里总结出来的。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "learn something the hard way"
+      ],
+      "explained_words": [
+        "learn something the hard way"
+      ]
+    },
+    {
+      "line_id": 13,
+      "scene_id": 4,
+      "speaker": "Elena",
+      "en": "Fine. Show me the claim breakdown.",
+      "zh": "行吧。把索赔明细给我看看。",
+      "en_orig": "Okay, you win this football match cleanly! Show me your exact claim breakdown.",
+      "zh_orig": "好吧，这场商业攻防赛你们赢得干脆利落！把你们的精确索赔明细给我看吧。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "claim breakdown"
+      ],
+      "explained_words": [
+        "claim breakdown"
+      ],
+      "note_zh": "删去原句“足球比赛”这类硬塞的比喻。"
+    },
+    {
+      "line_id": 14,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "First, reissue the invoices to the correct entity, and cover any statutory penalties our subsidiary faces as a result.",
+      "zh": "第一，向正确的主体重开发票，并承担我们子公司因此产生的所有法定罚款。",
+      "en_orig": "First, re-route invoices through the right entity and pay off the statutory penalty.",
+      "zh_orig": "第一，把发票改道合规实体重开，并把法定违约金足额赔付到位。",
+      "domain_words_in_line": [
+        "subsidiary",
+        "entity",
+        "statutory"
+      ],
+      "chunks_in_line": [
+        "reissue an invoice"
+      ],
+      "explained_words": [
+        "subsidiary",
+        "entity",
+        "statutory",
+        "reissue an invoice"
+      ],
+      "note_zh": "原句说由供应商“支付法定违约金”，表述不清：法定罚款是我方子公司被税务机关处罚的金额，应写成由供应商赔偿/承担，而非直接缴纳。"
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Sarah",
+      "en": "Second, send us a clear remediation plan so we don't run into tax treaty issues again.",
+      "zh": "第二，给我们一份清晰的整改方案，确保不会再碰上税收协定方面的问题。",
+      "en_orig": "Second, contribute a clear improvement plan so zero inflation or treaty risks emerge.",
+      "zh_orig": "第二，提交一份清晰的整改提升方案，确保不再冒出任何通胀或协定风险。",
+      "domain_words_in_line": [
+        "treaty"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "treaty"
+      ],
+      "note_zh": "原句提到“通胀风险”与本集的开票主体和税务问题无关，已删去。"
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Elena",
+      "en": "Agreed. Once we've cleaned this up, both entities will come out stronger.",
+      "zh": "同意。把这些问题理顺之后，双方主体都会更稳健。",
+      "en_orig": "Agreed. With our background cleaned up, both entities will emerge much stronger.",
+      "zh_orig": "同意。把这些底层合规问题彻底理顺后，双方主体都会变得更稳健。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "come out stronger"
+      ],
+      "explained_words": [
+        "come out stronger"
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "I'll be blunt",
+      "surface": "I'll be blunt",
+      "line_id": 1,
+      "zh": "我就直说了",
+      "function": "施压谈判",
+      "register": "neutral",
+      "explain": "准备说重话前的定调；比 let us say this clearly 自然，语气比 to be honest 更硬。",
+      "alt": "I'll be frank"
+    },
+    {
+      "chunk": "throw a schedule off",
+      "surface": "thrown our whole schedule off",
+      "line_id": 1,
+      "zh": "打乱排期",
+      "function": "风险提示",
+      "register": "casual",
+      "explain": "口语里说计划被打乱；也可说 knock the schedule off track。",
+      "alt": "derailed our schedule"
+    },
+    {
+      "chunk": "port congestion",
+      "surface": "port congestion",
+      "line_id": 2,
+      "zh": "港口拥堵",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "物流延误的标准说法，比 port traffic 专业。",
+      "alt": "backlogs at the port"
+    },
+    {
+      "chunk": "spare us the excuses",
+      "surface": "Spare us the excuses",
+      "line_id": 3,
+      "zh": "借口就免了",
+      "function": "异议拒绝",
+      "register": "casual",
+      "explain": "语气很冲，适合对方屡次违约时；对新伙伴慎用。",
+      "alt": "Let's skip the excuses"
+    },
+    {
+      "chunk": "recharge a cost intercompany",
+      "surface": "recharge the cost intercompany",
+      "line_id": 4,
+      "zh": "通过关联交易把费用重新分摊",
+      "function": "专业搭配",
+      "register": "formal",
+      "explain": "跨国集团把费用从一个法人转到另一个法人时用 recharge，会涉及转让定价与预提税。",
+      "alt": "cross-charge the cost"
+    },
+    {
+      "chunk": "be looking at",
+      "surface": "we're looking at",
+      "line_id": 5,
+      "zh": "面临（某种后果）",
+      "function": "风险提示",
+      "register": "casual",
+      "explain": "口语里预告风险或成本，后接名词：we're looking at a six-week delay。",
+      "alt": "we're facing"
+    },
+    {
+      "chunk": "X doesn't excuse Y",
+      "surface": "don't excuse",
+      "line_id": 7,
+      "zh": "X 不能成为 Y 的借口",
+      "function": "异议拒绝",
+      "register": "neutral",
+      "explain": "驳回对方以外部因素为由的推脱，主语是原因，宾语是失误。",
+      "alt": "is no excuse for"
+    },
+    {
+      "chunk": "not impressed",
+      "surface": "Not impressed",
+      "line_id": 8,
+      "zh": "很不满意",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "英语里常用的轻描淡写，实际意思是相当不满。",
+      "alt": "They're unhappy"
+    },
+    {
+      "chunk": "work through",
+      "surface": "working through",
+      "line_id": 9,
+      "zh": "逐项处理、理清",
+      "function": "汇报总结",
+      "register": "neutral",
+      "explain": "表示正在一项项处理问题清单，比 solve every concept 自然。",
+      "alt": "going through"
+    },
+    {
+      "chunk": "where there's smoke, there's fire",
+      "surface": "Where there's smoke, there's fire",
+      "line_id": 10,
+      "zh": "无风不起浪",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "暗示问题背后有更深的原因，用于要求彻查。",
+      "alt": "This points to a bigger problem."
+    },
+    {
+      "chunk": "a band-aid",
+      "surface": "a band-aid",
+      "line_id": 10,
+      "zh": "治标不治本的临时补救",
+      "function": "异议拒绝",
+      "register": "casual",
+      "explain": "常说 not a band-aid / a band-aid fix；英式也说 a sticking plaster。",
+      "alt": "a quick fix"
+    },
+    {
+      "chunk": "absorb something as a write-off",
+      "surface": "absorb this as a write-off",
+      "line_id": 11,
+      "zh": "把损失当核销自行吸收",
+      "function": "异议拒绝",
+      "register": "neutral",
+      "explain": "拒绝替对方承担损失时用；absorb 表示自己消化成本。",
+      "alt": "eat the loss"
+    },
+    {
+      "chunk": "learn something the hard way",
+      "surface": "learned this the hard way",
+      "line_id": 12,
+      "zh": "吃过亏才学会",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "说明自己的强硬做法有前车之鉴，可增强说服力。",
+      "alt": "We've been burned before"
+    },
+    {
+      "chunk": "claim breakdown",
+      "surface": "the claim breakdown",
+      "line_id": 13,
+      "zh": "索赔明细",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "要求对方列明索赔构成；breakdown 指分项明细。",
+      "alt": "itemized claim"
+    },
+    {
+      "chunk": "reissue an invoice",
+      "surface": "reissue the invoices",
+      "line_id": 14,
+      "zh": "重开发票",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "开错票后作废重开；常与 to the correct entity 连用。",
+      "alt": "re-invoice"
+    },
+    {
+      "chunk": "come out stronger",
+      "surface": "come out stronger",
+      "line_id": 16,
+      "zh": "变得更强、更稳健",
+      "function": "跟进收尾",
+      "register": "neutral",
+      "explain": "危机收尾时的积极总结，常说 come out of this stronger。",
+      "alt": "be in a better position"
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "Market volatility and currency fluctuation don't excuse a late shipment or missing equipment.",
+      "zh": "市场波动也好，汇率起伏也好，都不能成为发货延迟和设备缺件的借口。",
+      "scenario": "驳回供应商以外部因素推脱违约"
+    },
+    {
+      "en": "We need a real fix, not a band-aid.",
+      "zh": "我们要的是根本整改，而不是贴创可贴。",
+      "scenario": "要求供应商做根因整改"
+    },
+    {
+      "en": "reissue the invoices to the correct entity",
+      "zh": "向正确的主体重开发票",
+      "scenario": "开票主体错误时的纠正要求"
+    },
+    {
+      "en": "Spare us the excuses.",
+      "zh": "借口就免了。",
+      "scenario": "对方屡次找借口时施压"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "本集中供应商把发票开给了买方的另一个子公司，为什么会引出转让定价问题？",
+      "options": [
+        "A. 因为供应商违反了 SLA",
+        "B. 因为费用落在错误的法人，买方需要通过集团内部关联交易重新分摊，关联交易定价要符合转让定价规则",
+        "C. 因为汇率波动",
+        "D. 因为供应商是欧洲公司，所有欧洲发票都涉及转让定价"
+      ],
+      "answer": 1,
+      "explain": "转让定价管的是集团内关联方之间的交易；费用要从一个子公司 recharge 到另一个子公司时，才产生转让定价和税务风险。"
+    },
+    {
+      "q": "Sarah 提到“unless the bilateral tax treaty covers the repatriation”，税收协定在这里的作用是？",
+      "options": [
+        "A. 规定交付期限",
+        "B. 决定汇率",
+        "C. 规定违约金比例",
+        "D. 在两国之间分配征税权，避免同一笔所得被两国重复征税"
+      ],
+      "answer": 3,
+      "explain": "双边税收协定（tax treaty）用于避免双重征税（double taxation），例如降低资金汇回时的预提税。"
+    },
+    {
+      "q": "你想说“我们要根本整改，不要临时补救”，最地道的是？",
+      "options": [
+        "A. We need a real fix, not a band-aid.",
+        "B. We need a reform, not a small plaster sticker.",
+        "C. Do not give us a hospital fix.",
+        "D. We want very very deep change."
+      ],
+      "answer": 0,
+      "explain": "not a band-aid 是常用说法，表示拒绝治标不治本的补救。"
+    },
+    {
+      "q": "供应商又一次拿天气当借口，你想强硬回绝，最自然的是？",
+      "options": [
+        "A. Spare us the funny excuses please every time.",
+        "B. Your excuse is not excuse.",
+        "C. Spare us the excuses.",
+        "D. Let us not hear excuses."
+      ],
+      "answer": 2,
+      "explain": "Spare us the excuses 简洁有力；D 用了 let us 翻译腔。"
+    },
+    {
+      "q": "本集 Alex 和 Sarah 向 Elena 提出的索赔要求是？",
+      "options": [
+        "A. 只要求道歉",
+        "B. 让买方自行核销损失",
+        "C. 取消双边税收协定",
+        "D. 向正确主体重开发票、承担子公司因此产生的法定罚款，并提交整改方案"
+      ],
+      "answer": 3,
+      "explain": "Alex 提出重开发票并承担法定罚款，Sarah 要求提交整改方案，Elena 同意。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "fluctuation": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "波动 / 起伏",
+      "is_domain": true,
+      "explain": "本集《违约处置与索赔谈判：强硬交涉交付延期与跨国转让定价税险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "currency fluctuation does not excuse delay"
+      ]
+    },
+    "volatility": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "剧烈波动性 / 不稳定性",
+      "is_domain": true,
+      "explain": "本集《违约处置与索赔谈判：强硬交涉交付延期与跨国转让定价税险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Neither market volatility nor FX excuses delay."
+      ]
+    },
+    "repatriation": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "利润汇回 / 跨境资金回流",
+      "is_domain": true,
+      "explain": "本集《违约处置与索赔谈判：强硬交涉交付延期与跨国转让定价税险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "tax treaty covers this repatriation"
+      ]
+    },
+    "subsidiary": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "子公司",
+      "is_domain": true,
+      "explain": "本集《违约处置与索赔谈判：强硬交涉交付延期与跨国转让定价税险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "consequence for our local subsidiary"
+      ]
+    },
+    "entity": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "法人实体 / 签约主体",
+      "is_domain": true,
+      "explain": "本集《违约处置与索赔谈判：强硬交涉交付延期与跨国转让定价税险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "re-route invoices through the right entity"
+      ]
+    },
+    "intercompany": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "集团内部关联的 / 公司间的",
+      "is_domain": true,
+      "explain": "本集《违约处置与索赔谈判：强硬交涉交付延期与跨国转让定价税险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "intercompany transfer-pricing broke"
+      ]
+    },
+    "transfer-pricing": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "转让定价（跨国关联交易定价）",
+      "is_domain": true,
+      "explain": "本集《违约处置与索赔谈判：强硬交涉交付延期与跨国转让定价税险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "intercompany transfer-pricing compliance"
+      ]
+    },
+    "double-taxation": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "双重征税",
+      "is_domain": true,
+      "explain": "本集《违约处置与索赔谈判：强硬交涉交付延期与跨国转让定价税险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Now we face double-taxation."
+      ]
+    },
+    "treaty": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "双边税收协定 / 条约",
+      "is_domain": true,
+      "explain": "本集《违约处置与索赔谈判：强硬交涉交付延期与跨国转让定价税险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "our bilateral tax treaty"
+      ]
+    },
+    "statutory": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "法定的 / 法规强制要求的",
+      "is_domain": true,
+      "explain": "本集《违约处置与索赔谈判：强硬交涉交付延期与跨国转让定价税险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "pay off the statutory penalty"
+      ]
+    },
+    "I'll be blunt": {
+      "ipa": "",
+      "pos": "地道搭配 · 施压谈判",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "我就直说了",
+      "explain": "准备说重话前的定调；比 let us say this clearly 自然，语气比 to be honest 更硬。（语体：中性）",
+      "extensions": [
+        "I'll be frank"
+      ],
+      "function": "施压谈判",
+      "register": "neutral",
+      "surface": "I'll be blunt",
+      "line_id": 1
+    },
+    "throw a schedule off": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "打乱排期",
+      "explain": "口语里说计划被打乱；也可说 knock the schedule off track。（语体：随意）",
+      "extensions": [
+        "derailed our schedule"
+      ],
+      "function": "风险提示",
+      "register": "casual",
+      "surface": "thrown our whole schedule off",
+      "line_id": 1
+    },
+    "port congestion": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "港口拥堵",
+      "explain": "物流延误的标准说法，比 port traffic 专业。（语体：中性）",
+      "extensions": [
+        "backlogs at the port"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "port congestion",
+      "line_id": 2
+    },
+    "spare us the excuses": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "借口就免了",
+      "explain": "语气很冲，适合对方屡次违约时；对新伙伴慎用。（语体：随意）",
+      "extensions": [
+        "Let's skip the excuses"
+      ],
+      "function": "异议拒绝",
+      "register": "casual",
+      "surface": "Spare us the excuses",
+      "line_id": 3
+    },
+    "recharge a cost intercompany": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "通过关联交易把费用重新分摊",
+      "explain": "跨国集团把费用从一个法人转到另一个法人时用 recharge，会涉及转让定价与预提税。（语体：正式）",
+      "extensions": [
+        "cross-charge the cost"
+      ],
+      "function": "专业搭配",
+      "register": "formal",
+      "surface": "recharge the cost intercompany",
+      "line_id": 4
+    },
+    "be looking at": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "面临（某种后果）",
+      "explain": "口语里预告风险或成本，后接名词：we're looking at a six-week delay。（语体：随意）",
+      "extensions": [
+        "we're facing"
+      ],
+      "function": "风险提示",
+      "register": "casual",
+      "surface": "we're looking at",
+      "line_id": 5
+    },
+    "X doesn't excuse Y": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "X 不能成为 Y 的借口",
+      "explain": "驳回对方以外部因素为由的推脱，主语是原因，宾语是失误。（语体：中性）",
+      "extensions": [
+        "is no excuse for"
+      ],
+      "function": "异议拒绝",
+      "register": "neutral",
+      "surface": "don't excuse",
+      "line_id": 7
+    },
+    "not impressed": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "很不满意",
+      "explain": "英语里常用的轻描淡写，实际意思是相当不满。（语体：随意）",
+      "extensions": [
+        "They're unhappy"
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "Not impressed",
+      "line_id": 8
+    },
+    "work through": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "逐项处理、理清",
+      "explain": "表示正在一项项处理问题清单，比 solve every concept 自然。（语体：中性）",
+      "extensions": [
+        "going through"
+      ],
+      "function": "汇报总结",
+      "register": "neutral",
+      "surface": "working through",
+      "line_id": 9
+    },
+    "where there's smoke, there's fire": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "无风不起浪",
+      "explain": "暗示问题背后有更深的原因，用于要求彻查。（语体：随意）",
+      "extensions": [
+        "This points to a bigger problem."
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "Where there's smoke, there's fire",
+      "line_id": 10
+    },
+    "a band-aid": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "治标不治本的临时补救",
+      "explain": "常说 not a band-aid / a band-aid fix；英式也说 a sticking plaster。（语体：随意）",
+      "extensions": [
+        "a quick fix"
+      ],
+      "function": "异议拒绝",
+      "register": "casual",
+      "surface": "a band-aid",
+      "line_id": 10
+    },
+    "absorb something as a write-off": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "把损失当核销自行吸收",
+      "explain": "拒绝替对方承担损失时用；absorb 表示自己消化成本。（语体：中性）",
+      "extensions": [
+        "eat the loss"
+      ],
+      "function": "异议拒绝",
+      "register": "neutral",
+      "surface": "absorb this as a write-off",
+      "line_id": 11
+    },
+    "learn something the hard way": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "吃过亏才学会",
+      "explain": "说明自己的强硬做法有前车之鉴，可增强说服力。（语体：中性）",
+      "extensions": [
+        "We've been burned before"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "learned this the hard way",
+      "line_id": 12
+    },
+    "claim breakdown": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "索赔明细",
+      "explain": "要求对方列明索赔构成；breakdown 指分项明细。（语体：中性）",
+      "extensions": [
+        "itemized claim"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "the claim breakdown",
+      "line_id": 13
+    },
+    "reissue an invoice": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "重开发票",
+      "explain": "开错票后作废重开；常与 to the correct entity 连用。（语体：中性）",
+      "extensions": [
+        "re-invoice"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "reissue the invoices",
+      "line_id": 14
+    },
+    "come out stronger": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "变得更强、更稳健",
+      "explain": "危机收尾时的积极总结，常说 come out of this stronger。（语体：中性）",
+      "extensions": [
+        "be in a better position"
+      ],
+      "function": "跟进收尾",
+      "register": "neutral",
+      "surface": "come out stronger",
+      "line_id": 16
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "fluctuation",
+      "volatility",
+      "repatriation",
+      "subsidiary",
+      "entity",
+      "intercompany",
+      "transfer-pricing",
+      "double-taxation",
+      "treaty",
+      "statutory"
+    ],
+    "chunk_count": 16,
+    "general_words": []
+  }
+}

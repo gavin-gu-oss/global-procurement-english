@@ -1,0 +1,936 @@
+{
+  "episode_id": "EP15",
+  "title_en": "Should-Cost Review: Exposing Hidden Markups",
+  "title_zh": "报价拆解与 Should Cost：揪出隐藏加价",
+  "summary_zh": "Alex 和 Priya 用 Should Cost 与 TCO 模型逐行拆解 Marcus 的报价，揪出虚高三成的人工费和可疑分包；谈判中厘清知识产权归属，并逐条反驳不可抗力、补救期、弃权和转让条款，最后要求砍掉加价才能报批。",
+  "title_en_v2": "Should-Cost Audit: Exposing Hidden Markups",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Priya, can we sit down this evening and go through Marcus's final quote line by line?",
+      "zh": "Priya，今晚能坐下来，把 Marcus 的最终报价逐行过一遍吗？",
+      "en_orig": "Priya, let us meet this evening to review Marcus's final quote structure.",
+      "zh_orig": "Priya，咱们今晚碰一下，拆解一下 Marcus 的最终报价结构。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "go through line by line"
+      ],
+      "explained_words": [
+        "go through line by line"
+      ]
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Priya",
+      "en": "I ran the should-cost and TCO models myself. The margin on his blended labor rate is huge.",
+      "zh": "我自己跑了 Should Cost 和 TCO 模型。他综合人工费率里的利润高得离谱。",
+      "en_orig": "I ran the should-cost and TCO model myself. His average worker margin is huge.",
+      "zh_orig": "我自己跑了 Should Cost 和 TCO 模型，他的平均人工毛利高得离谱。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "run a should-cost model",
+        "blended labor rate"
+      ],
+      "explained_words": [
+        "run a should-cost model",
+        "blended labor rate"
+      ],
+      "note_zh": "原句 average worker margin 不是行业说法；报价拆解里看的是 blended labor rate（综合人工费率）及其中的利润。"
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Exactly. Look at this section. He's dressing up basic setup as custom development.",
+      "zh": "没错。看这一段，他把基础配置包装成了定制开发。",
+      "en_orig": "Exactly. Look at that section. He tries to paint simple setup as custom growth.",
+      "zh_orig": "没错。你看这一栏，他硬把简单配置包装成了定制开发。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "dress up X as Y"
+      ],
+      "explained_words": [
+        "dress up X as Y"
+      ]
+    },
+    {
+      "line_id": 4,
+      "scene_id": 1,
+      "speaker": "Priya",
+      "en": "And I'd like to know why he wants to subcontract our data center maintenance.",
+      "zh": "我还想知道，他为什么要把我们的数据中心运维分包出去。",
+      "en_orig": "And I wonder why he wants to subcontract our cloud plant maintenance.",
+      "zh_orig": "我也不明白，他为什么要把我们的云机房维护悄悄转包出去。",
+      "domain_words_in_line": [
+        "subcontract"
+      ],
+      "chunks_in_line": [
+        "I'd like to know why"
+      ],
+      "explained_words": [
+        "subcontract",
+        "I'd like to know why"
+      ],
+      "note_zh": "原句 cloud plant 不是行业用语，改为 data center（数据中心）。"
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Marcus, we respect your team's expertise, but this pricing is out of line with the market.",
+      "zh": "Marcus，我们尊重你们团队的专业能力，但这个报价明显偏离市场水平。",
+      "en_orig": "Marcus, we respect your skill, yet your pricing does not fit our economy.",
+      "zh_orig": "Marcus，我们尊重你们的专业能力，但这套报价完全不符合当前市场行情。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "out of line with the market"
+      ],
+      "explained_words": [
+        "out of line with the market"
+      ]
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Marcus",
+      "en": "Hold on. Regional inflation and inventory holding costs have hit our margins hard.",
+      "zh": "等等。区域通胀和库存持有成本把我们的利润压得很厉害。",
+      "en_orig": "Hold on. Regional inflation and medium stock costs hit our management hard.",
+      "zh_orig": "等等，区域通胀和中等库存成本给我们的管理造成了很大压力。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": [],
+      "note_zh": "原句 medium stock costs（中等库存成本）说不通，改为 inventory holding costs（库存持有成本）。"
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "We benchmarked across the region. You've padded labor by thirty percent.",
+      "zh": "我们做了区域对标。你们的人工费虚高了三成。",
+      "en_orig": "We checked various benchmarks across the region. You padded out labor by thirty percent.",
+      "zh_orig": "我们核对了区域内多份基准数据，你们的人工费至少虚报了三成。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "pad by"
+      ],
+      "explained_words": [
+        "pad by"
+      ]
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Priya",
+      "en": "And the draft contract has a tricky clause on copyright and ownership.",
+      "zh": "另外，合同草稿里有一条关于版权和所有权的条款很棘手。",
+      "en_orig": "Also, your draft contract hides a tricky clause on copyright and ownership.",
+      "zh_orig": "另外，你们的合同草稿在版权和成果所有权上藏了个棘手条款。",
+      "domain_words_in_line": [
+        "ownership",
+        "copyright"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "ownership",
+        "copyright"
+      ]
+    },
+    {
+      "line_id": 9,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Right. We need full ownership of any custom code we pay for.",
+      "zh": "对。我们付费定制的代码，所有权必须完全归我们。",
+      "en_orig": "Indeed. Any custom code we pay for must establish full client ownership.",
+      "zh_orig": "确实。只要是我们付费定制的代码，所有权必须完全归属我方。",
+      "domain_words_in_line": [
+        "ownership"
+      ],
+      "chunks_in_line": [
+        "full ownership of"
+      ],
+      "explained_words": [
+        "ownership",
+        "full ownership of"
+      ]
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Marcus",
+      "en": "With respect, Alex, our legal team has to protect the IP in our core platform.",
+      "zh": "Alex，恕我直言，我们法务必须保护核心平台的知识产权。",
+      "en_orig": "Whatever you say, Alex, our press team protects our core platform character.",
+      "zh_orig": "不管你怎么说，Alex，我们法务和公关都要保护核心平台的底层产权。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "with respect"
+      ],
+      "explained_words": [
+        "with respect"
+      ],
+      "note_zh": "原句 press team（公关团队）保护 platform character 说不通；保护平台知识产权的是法务团队。"
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Fine, you keep your background IP. But there are still three legal traps in here.",
+      "zh": "行，你们的既有知识产权归你们。但这里面还有三个法律陷阱。",
+      "en_orig": "Fine, keep your base tool. Still, we catch three legal traps here.",
+      "zh_orig": "行，底层工具归你们，但这里还有三个法务陷阱我们一眼就看出来了。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "background IP"
+      ],
+      "explained_words": [
+        "background IP"
+      ]
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "First, your force majeure clause is broad enough to excuse an ordinary SLA default.",
+      "zh": "第一，你们的不可抗力条款写得太宽，连普通的 SLA 违约都能免责。",
+      "en_orig": "First, your force-majeure clause lets you excuse a normal SLA default.",
+      "zh_orig": "第一，你们的不可抗力条款宽泛到连普通 SLA 违约都能免责。",
+      "domain_words_in_line": [
+        "force-majeure",
+        "default"
+      ],
+      "chunks_in_line": [
+        "broad enough to"
+      ],
+      "explained_words": [
+        "force-majeure",
+        "default",
+        "broad enough to"
+      ]
+    },
+    {
+      "line_id": 13,
+      "scene_id": 3,
+      "speaker": "Priya",
+      "en": "Second, a sixty-day cure period for a material breach is far too long.",
+      "zh": "第二，重大违约给六十天补救期，太长了。",
+      "en_orig": "Second, a sixty-day cure-period for a severe breach is way too long.",
+      "zh_orig": "第二，严重违约居然要六十天救济期，这实在太长了。",
+      "domain_words_in_line": [
+        "breach",
+        "cure-period"
+      ],
+      "chunks_in_line": [
+        "material breach"
+      ],
+      "explained_words": [
+        "breach",
+        "cure-period",
+        "material breach"
+      ],
+      "note_zh": "原句 severe breach 改为合同标准用语 material breach（重大违约）。"
+    },
+    {
+      "line_id": 14,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Third, no waiver unless it's in writing, and no assignment without our written consent.",
+      "zh": "第三，弃权必须书面作出；未经我方书面同意，不得转让合同。",
+      "en_orig": "Third, no silent waiver or contract assignment without our written consent.",
+      "zh_orig": "第三，未经我方书面同意，绝不允许默示弃权或擅自转让合同。",
+      "domain_words_in_line": [
+        "waiver",
+        "assignment"
+      ],
+      "chunks_in_line": [
+        "in writing"
+      ],
+      "explained_words": [
+        "waiver",
+        "assignment",
+        "in writing"
+      ],
+      "note_zh": "原句 silent waiver 表述不规范；合同常见写法是“任何弃权须书面作出”（no waiver unless in writing）。"
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Marcus",
+      "en": "Not letting anything slide, are you?",
+      "zh": "一点都不放过啊？",
+      "en_orig": "You really do not sleep in bed until every line is clean, huh?",
+      "zh_orig": "你们这是不把每一行条款抠干净就不罢休啊？",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "let something slide"
+      ],
+      "explained_words": [
+        "let something slide"
+      ]
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "My son keeps asking why I work late. Clean contracts mean fewer fights over defects later.",
+      "zh": "我儿子老问我为什么加班。合同签干净了，后面才少为缺陷扯皮。",
+      "en_orig": "My son asks why I work late. Good contracts mean fewer defect battles later.",
+      "zh_orig": "我儿子也问我为什么加班。把合同签干净，后面才能少扯皮缺陷整改。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 17,
+      "scene_id": 4,
+      "speaker": "Marcus",
+      "en": "Fair enough. We can live with Singapore governing law. What do you need from us to close this?",
+      "zh": "行吧。适用新加坡法律我们可以接受。要成交，你还需要我们做什么？",
+      "en_orig": "Fair attempt, Alex. Under Singapore governing-law, what is necessary to close this?",
+      "zh_orig": "算你狠，Alex。按新加坡适用法律，签单还需要我怎么改？",
+      "domain_words_in_line": [
+        "governing-law"
+      ],
+      "chunks_in_line": [
+        "we can live with"
+      ],
+      "explained_words": [
+        "governing-law",
+        "we can live with"
+      ]
+    },
+    {
+      "line_id": 18,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Cut the markup and hold the volume pricing we get from consolidation. Then I can get it approved.",
+      "zh": "把加价砍掉，守住集采带来的量价。这样我才能报批通过。",
+      "en_orig": "Cut the markup, lock savings by the nature of consolidation, and thus win approval.",
+      "zh_orig": "砍掉加价，按集采整合的本质锁住降本，这样才能赢得审批。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "get it approved"
+      ],
+      "explained_words": [
+        "get it approved"
+      ]
+    },
+    {
+      "line_id": 19,
+      "scene_id": 4,
+      "speaker": "Priya",
+      "en": "That'll help your evaluation score, too.",
+      "zh": "这也会给你们的评分加分。",
+      "en_orig": "That clean remedy structure will also influence our vendor score with stakeholders.",
+      "zh_orig": "这份干净的救济结构也会正向影响各业务相关方给你们的供应商评分。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "go through line by line",
+      "surface": "go through Marcus's final quote line by line",
+      "line_id": 1,
+      "zh": "逐行过一遍",
+      "function": "控场推进",
+      "register": "neutral",
+      "explain": "审报价、审合同时最常用的说法。",
+      "alt": "review it item by item"
+    },
+    {
+      "chunk": "run a should-cost model",
+      "surface": "ran the should-cost and TCO models",
+      "line_id": 2,
+      "zh": "跑 Should Cost 模型",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "按材料、人工、管理费、合理利润拆出“应该花多少钱”，用来压价。",
+      "alt": "build a cost breakdown"
+    },
+    {
+      "chunk": "blended labor rate",
+      "surface": "blended labor rate",
+      "line_id": 2,
+      "zh": "综合人工费率",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "不同级别人员费率按比例加权后的平均费率，外包与咨询报价常用。",
+      "alt": "average labor rate"
+    },
+    {
+      "chunk": "dress up X as Y",
+      "surface": "dressing up basic setup as custom development",
+      "line_id": 3,
+      "zh": "把X包装成Y",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "指对方把普通的东西包装成高价值的东西，带批评语气。",
+      "alt": "pass X off as Y"
+    },
+    {
+      "chunk": "I'd like to know why",
+      "surface": "I'd like to know why",
+      "line_id": 4,
+      "zh": "我想知道为什么",
+      "function": "提问摸底",
+      "register": "neutral",
+      "explain": "比 why does he 更客气，适合追问可疑之处。",
+      "alt": "I'm curious why"
+    },
+    {
+      "chunk": "out of line with the market",
+      "surface": "out of line with the market",
+      "line_id": 5,
+      "zh": "偏离市场水平",
+      "function": "施压谈判",
+      "register": "neutral",
+      "explain": "压价时指出报价不合理，比 too expensive 更专业。",
+      "alt": "well above market"
+    },
+    {
+      "chunk": "pad by",
+      "surface": "padded labor by thirty percent",
+      "line_id": 7,
+      "zh": "虚高、注水（多少）",
+      "function": "施压谈判",
+      "register": "casual",
+      "explain": "pad 指在报价或工时里加水分，pad the bill / pad hours。",
+      "alt": "inflate by"
+    },
+    {
+      "chunk": "full ownership of",
+      "surface": "full ownership of",
+      "line_id": 9,
+      "zh": "对……的完全所有权",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "知识产权谈判常用，后接成果，如 full ownership of the deliverables。",
+      "alt": "own outright"
+    },
+    {
+      "chunk": "with respect",
+      "surface": "With respect",
+      "line_id": 10,
+      "zh": "恕我直言",
+      "function": "异议拒绝",
+      "register": "formal",
+      "explain": "反驳前的礼貌铺垫。注意不是“尊敬地”，实际后面跟的是不同意见。",
+      "alt": "I hear you, but"
+    },
+    {
+      "chunk": "background IP",
+      "surface": "background IP",
+      "line_id": 11,
+      "zh": "既有知识产权",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "签约前各方已有的知识产权；为项目新开发的叫 foreground IP。",
+      "alt": "pre-existing IP"
+    },
+    {
+      "chunk": "broad enough to",
+      "surface": "broad enough to",
+      "line_id": 12,
+      "zh": "宽泛到足以……",
+      "function": "风险提示",
+      "register": "neutral",
+      "explain": "指出条款写得太宽、有漏洞时常用。",
+      "alt": "so wide that it"
+    },
+    {
+      "chunk": "material breach",
+      "surface": "material breach",
+      "line_id": 13,
+      "zh": "重大违约",
+      "function": "专业搭配",
+      "register": "formal",
+      "explain": "合同标准用语，严重到可以触发解约等救济的违约。",
+      "alt": "serious breach"
+    },
+    {
+      "chunk": "in writing",
+      "surface": "in writing",
+      "line_id": 14,
+      "zh": "以书面形式",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "合同和谈判中高频：put it in writing、confirm in writing。",
+      "alt": "on paper"
+    },
+    {
+      "chunk": "let something slide",
+      "surface": "letting anything slide",
+      "line_id": 15,
+      "zh": "放过、睁一只眼闭一只眼",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "常用否定形式，表示不放过任何问题。",
+      "alt": "let it go"
+    },
+    {
+      "chunk": "we can live with",
+      "surface": "We can live with",
+      "line_id": 17,
+      "zh": "我们可以接受",
+      "function": "同意让步",
+      "register": "casual",
+      "explain": "表示勉强接受、做出让步，谈判里很常用。",
+      "alt": "we can accept"
+    },
+    {
+      "chunk": "get it approved",
+      "surface": "get it approved",
+      "line_id": 18,
+      "zh": "报批通过",
+      "function": "跟进收尾",
+      "register": "neutral",
+      "explain": "说明内部审批路径，暗示对方配合才能成交。",
+      "alt": "get sign-off"
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "this pricing is out of line with the market",
+      "zh": "这个报价明显偏离市场水平",
+      "scenario": "压价时指出报价不合理"
+    },
+    {
+      "en": "You've padded labor by thirty percent.",
+      "zh": "你们的人工费虚高了三成。",
+      "scenario": "用对标数据戳穿虚高报价"
+    },
+    {
+      "en": "a sixty-day cure period for a material breach is far too long",
+      "zh": "重大违约给六十天补救期，太长了",
+      "scenario": "审合同时反驳过长的补救期"
+    },
+    {
+      "en": "no waiver unless it's in writing, and no assignment without our written consent",
+      "zh": "弃权须书面作出，未经我方书面同意不得转让",
+      "scenario": "守住合同弃权与转让条款"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "cure period 在合同中的含义是？",
+      "options": [
+        "A. 合同有效期",
+        "B. 质保期",
+        "C. 违约方在被追责前可以补救违约的宽限期",
+        "D. 付款账期"
+      ],
+      "answer": 2,
+      "explain": "本集 Priya 认为重大违约给 60 天补救期太长。"
+    },
+    {
+      "q": "Alex 指出对方的不可抗力条款有什么问题？",
+      "options": [
+        "A. 宽泛到连普通 SLA 违约都能免责",
+        "B. 没有写适用法律",
+        "C. 只适用于新加坡",
+        "D. 不允许分包"
+      ],
+      "answer": 0,
+      "explain": "force majeure 应只覆盖真正不可控的事件，不能被用来为普通 SLA 违约开脱。"
+    },
+    {
+      "q": "谈判中想表示“勉强可以接受”，最地道的是？",
+      "options": [
+        "A. We accept with extreme care.",
+        "B. That is good for our family.",
+        "C. We are very very okay.",
+        "D. We can live with that."
+      ],
+      "answer": 3,
+      "explain": "We can live with... 表示让步式接受。其他选项都是硬凑或翻译腔。"
+    },
+    {
+      "q": "准备反驳对方前加一句礼貌铺垫，最合适的是？",
+      "options": [
+        "A. Listen to me now,",
+        "B. You are wrong,",
+        "C. With respect,",
+        "D. Let us argue,"
+      ],
+      "answer": 2,
+      "explain": "With respect 是“恕我直言”，后面接不同意见。"
+    },
+    {
+      "q": "关于知识产权，双方最后怎么分？",
+      "options": [
+        "A. 所有代码都归供应商",
+        "B. 供应商保留既有知识产权（background IP），买方付费定制的代码归买方",
+        "C. 双方共有所有代码",
+        "D. 知识产权条款删除"
+      ],
+      "answer": 1,
+      "explain": "Alex: Fine, you keep your background IP，同时坚持 full ownership of any custom code we pay for。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "governing-law": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "适用法律 / 准据法",
+      "is_domain": true,
+      "explain": "本集《报价拉齐与 Should Cost 拆解：揪出隐藏加价项》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "The agreement follows Singapore governing-law."
+      ]
+    },
+    "force-majeure": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "不可抗力（条款）",
+      "is_domain": true,
+      "explain": "本集《报价拉齐与 Should Cost 拆解：揪出隐藏加价项》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Force-majeure does not excuse normal vendor delays."
+      ]
+    },
+    "breach": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "违约 / 违反合同",
+      "is_domain": true,
+      "explain": "本集《报价拉齐与 Should Cost 拆解：揪出隐藏加价项》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "A material breach triggers contract termination."
+      ]
+    },
+    "default": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "违约 / 未能履约",
+      "is_domain": true,
+      "explain": "本集《报价拉齐与 Should Cost 拆解：揪出隐藏加价项》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Repeated SLA misses count as vendor default."
+      ]
+    },
+    "cure-period": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "违约救济期 / 整改宽限期",
+      "is_domain": true,
+      "explain": "本集《报价拉齐与 Should Cost 拆解：揪出隐藏加价项》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "We narrowed the cure-period to fifteen days."
+      ]
+    },
+    "waiver": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "弃权 / 豁免条款",
+      "is_domain": true,
+      "explain": "本集《报价拉齐与 Should Cost 拆解：揪出隐藏加价项》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "No silent waiver applies unless signed in writing."
+      ]
+    },
+    "assignment": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "合同权利义务转让",
+      "is_domain": true,
+      "explain": "本集《报价拉齐与 Should Cost 拆解：揪出隐藏加价项》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Contract assignment requires prior buyer approval."
+      ]
+    },
+    "subcontract": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "分包 / 转包（动词）",
+      "is_domain": true,
+      "explain": "本集《报价拉齐与 Should Cost 拆解：揪出隐藏加价项》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Vendors cannot subcontract core work without notice."
+      ]
+    },
+    "ownership": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "所有权 / 知识产权归属",
+      "is_domain": true,
+      "explain": "本集《报价拉齐与 Should Cost 拆解：揪出隐藏加价项》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Client retains full ownership of custom deliverables."
+      ]
+    },
+    "copyright": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "版权 / 著作权",
+      "is_domain": true,
+      "explain": "本集《报价拉齐与 Should Cost 拆解：揪出隐藏加价项》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Check the copyright clause on custom integrations."
+      ]
+    },
+    "go through line by line": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "逐行过一遍",
+      "explain": "审报价、审合同时最常用的说法。（语体：中性）",
+      "extensions": [
+        "review it item by item"
+      ],
+      "function": "控场推进",
+      "register": "neutral",
+      "surface": "go through Marcus's final quote line by line",
+      "line_id": 1
+    },
+    "run a should-cost model": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "跑 Should Cost 模型",
+      "explain": "按材料、人工、管理费、合理利润拆出“应该花多少钱”，用来压价。（语体：中性）",
+      "extensions": [
+        "build a cost breakdown"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "ran the should-cost and TCO models",
+      "line_id": 2
+    },
+    "blended labor rate": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "综合人工费率",
+      "explain": "不同级别人员费率按比例加权后的平均费率，外包与咨询报价常用。（语体：中性）",
+      "extensions": [
+        "average labor rate"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "blended labor rate",
+      "line_id": 2
+    },
+    "dress up X as Y": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "把X包装成Y",
+      "explain": "指对方把普通的东西包装成高价值的东西，带批评语气。（语体：随意）",
+      "extensions": [
+        "pass X off as Y"
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "dressing up basic setup as custom development",
+      "line_id": 3
+    },
+    "I'd like to know why": {
+      "ipa": "",
+      "pos": "地道搭配 · 提问摸底",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "我想知道为什么",
+      "explain": "比 why does he 更客气，适合追问可疑之处。（语体：中性）",
+      "extensions": [
+        "I'm curious why"
+      ],
+      "function": "提问摸底",
+      "register": "neutral",
+      "surface": "I'd like to know why",
+      "line_id": 4
+    },
+    "out of line with the market": {
+      "ipa": "",
+      "pos": "地道搭配 · 施压谈判",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "偏离市场水平",
+      "explain": "压价时指出报价不合理，比 too expensive 更专业。（语体：中性）",
+      "extensions": [
+        "well above market"
+      ],
+      "function": "施压谈判",
+      "register": "neutral",
+      "surface": "out of line with the market",
+      "line_id": 5
+    },
+    "pad by": {
+      "ipa": "",
+      "pos": "地道搭配 · 施压谈判",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "虚高、注水（多少）",
+      "explain": "pad 指在报价或工时里加水分，pad the bill / pad hours。（语体：随意）",
+      "extensions": [
+        "inflate by"
+      ],
+      "function": "施压谈判",
+      "register": "casual",
+      "surface": "padded labor by thirty percent",
+      "line_id": 7
+    },
+    "full ownership of": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "对……的完全所有权",
+      "explain": "知识产权谈判常用，后接成果，如 full ownership of the deliverables。（语体：中性）",
+      "extensions": [
+        "own outright"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "full ownership of",
+      "line_id": 9
+    },
+    "with respect": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "恕我直言",
+      "explain": "反驳前的礼貌铺垫。注意不是“尊敬地”，实际后面跟的是不同意见。（语体：正式）",
+      "extensions": [
+        "I hear you, but"
+      ],
+      "function": "异议拒绝",
+      "register": "formal",
+      "surface": "With respect",
+      "line_id": 10
+    },
+    "background IP": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "既有知识产权",
+      "explain": "签约前各方已有的知识产权；为项目新开发的叫 foreground IP。（语体：中性）",
+      "extensions": [
+        "pre-existing IP"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "background IP",
+      "line_id": 11
+    },
+    "broad enough to": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "宽泛到足以……",
+      "explain": "指出条款写得太宽、有漏洞时常用。（语体：中性）",
+      "extensions": [
+        "so wide that it"
+      ],
+      "function": "风险提示",
+      "register": "neutral",
+      "surface": "broad enough to",
+      "line_id": 12
+    },
+    "material breach": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "重大违约",
+      "explain": "合同标准用语，严重到可以触发解约等救济的违约。（语体：正式）",
+      "extensions": [
+        "serious breach"
+      ],
+      "function": "专业搭配",
+      "register": "formal",
+      "surface": "material breach",
+      "line_id": 13
+    },
+    "in writing": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "以书面形式",
+      "explain": "合同和谈判中高频：put it in writing、confirm in writing。（语体：中性）",
+      "extensions": [
+        "on paper"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "in writing",
+      "line_id": 14
+    },
+    "let something slide": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "放过、睁一只眼闭一只眼",
+      "explain": "常用否定形式，表示不放过任何问题。（语体：随意）",
+      "extensions": [
+        "let it go"
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "letting anything slide",
+      "line_id": 15
+    },
+    "we can live with": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "我们可以接受",
+      "explain": "表示勉强接受、做出让步，谈判里很常用。（语体：随意）",
+      "extensions": [
+        "we can accept"
+      ],
+      "function": "同意让步",
+      "register": "casual",
+      "surface": "We can live with",
+      "line_id": 17
+    },
+    "get it approved": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "报批通过",
+      "explain": "说明内部审批路径，暗示对方配合才能成交。（语体：中性）",
+      "extensions": [
+        "get sign-off"
+      ],
+      "function": "跟进收尾",
+      "register": "neutral",
+      "surface": "get it approved",
+      "line_id": 18
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "governing-law",
+      "force-majeure",
+      "breach",
+      "default",
+      "cure-period",
+      "waiver",
+      "assignment",
+      "subcontract",
+      "ownership",
+      "copyright"
+    ],
+    "chunk_count": 16,
+    "general_words": []
+  }
+}

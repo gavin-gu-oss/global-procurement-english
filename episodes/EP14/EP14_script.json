@@ -1,0 +1,917 @@
+{
+  "episode_id": "EP14",
+  "title_en": "Pre-Bid Q&A: Fair Rules, No Collusion",
+  "title_zh": "标前答疑会：公平披露与防围标串标",
+  "summary_zh": "标前答疑会上，在位供应商 Marcus 想约 Alex 私下喝酒、又想放松验收条款。Alex 公开答疑，讲清检验、验收签字、整改窗口期和新加坡仲裁条款，并警告打探内幕信息会被取消资格；挑战者 Elena 支持透明规则。",
+  "title_en_v2": "Pre-Bid Q&A: Fair Rules, Zero Collusion",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Welcome, everyone, to the pre-bid Q&A for this RFP. Please ask your questions in the open.",
+      "zh": "欢迎各位参加本次 RFP 的标前答疑会。有问题请公开提出。",
+      "en_orig": "Welcome everyone to our official RFP pre-bid Q&A. Please ask open questions.",
+      "zh_orig": "欢迎各位参加正式 RFP 标前答疑会，请公开提出你们的问题。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "in the open"
+      ],
+      "explained_words": [
+        "in the open"
+      ]
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "To protect the integrity of the process, every answer and clarification goes out to all bidders.",
+      "zh": "为了保证流程公正，所有答复和澄清都会同步发给全部投标方。",
+      "en_orig": "To protect procurement integrity, every scope page and notice goes to all bidders.",
+      "zh_orig": "为了守住采购诚信，每一页范围说明和通知都会同步发给所有投标方。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "go out to all bidders"
+      ],
+      "explained_words": [
+        "go out to all bidders"
+      ]
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Marcus",
+      "en": "Alex, could we grab a quick drink after this? Just the two of us.",
+      "zh": "Alex，会后能一起喝一杯吗？就我们俩。",
+      "en_orig": "Alex, can we pause and grab a private drink outside after this?",
+      "zh_orig": "Alex，会后咱们能不能暂停一下，出去私下喝一杯聊聊？",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "grab a quick drink"
+      ],
+      "explained_words": [
+        "grab a quick drink"
+      ]
+    },
+    {
+      "line_id": 4,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Not during a live tender, Marcus. No side conversations.",
+      "zh": "招标进行中不行，Marcus。不能私下沟通。",
+      "en_orig": "Not during a live tender, Marcus. No private side chats are allowed.",
+      "zh_orig": "招标进行期间绝对不行，Marcus，不允许任何私下沟通。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "live tender",
+        "side conversations"
+      ],
+      "explained_words": [
+        "live tender",
+        "side conversations"
+      ]
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Elena",
+      "en": "Good. Fair rules are the best protection against bid rigging.",
+      "zh": "很好。规则公平，才是防止围标串标的最好办法。",
+      "en_orig": "Good. My opinion is that fair rules stop any hidden collusion campaign.",
+      "zh_orig": "很好。我认为透明规则能杜绝任何暗箱串标操作。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "bid rigging"
+      ],
+      "explained_words": [
+        "bid rigging"
+      ],
+      "note_zh": "原句 collusion campaign 不是惯用说法；围标串标在英文里叫 bid rigging 或 collusive bidding。"
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Elena",
+      "en": "I'm with a European challenger. Can we look at Article 4, on inspection?",
+      "zh": "我代表一家欧洲挑战者供应商。能看一下第 4 条关于检验的规定吗？",
+      "en_orig": "I represent a European challenger. Let us check article four on inspection.",
+      "zh_orig": "我代表欧洲挑战者供应商，想确认一下第四条关于验收检查的规定。",
+      "domain_words_in_line": [
+        "inspection"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "inspection"
+      ]
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Sure. Every key SLA requirement has to pass inspection before final acceptance.",
+      "zh": "可以。每项关键 SLA 要求都必须先通过检验，才能进入最终验收。",
+      "en_orig": "Sure. Every key SLA feature must pass strict inspection before final acceptance.",
+      "zh_orig": "没问题。每项核心 SLA 功能都必须通过严格检查才能进入最终验收。",
+      "domain_words_in_line": [
+        "acceptance",
+        "inspection"
+      ],
+      "chunks_in_line": [
+        "pass inspection"
+      ],
+      "explained_words": [
+        "acceptance",
+        "inspection",
+        "pass inspection"
+      ]
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "And under our payment terms, nothing's paid until the business owner gives written sign-off.",
+      "zh": "按我们的付款条款，业务负责人书面签字确认之前，一分钱都不付。",
+      "en_orig": "Under our payment terms, financial release requires written manager sign-off.",
+      "zh_orig": "按我们的付款条款，财务放款必须要有项目经理的书面签字确认。",
+      "domain_words_in_line": [
+        "sign-off"
+      ],
+      "chunks_in_line": [
+        "give written sign-off"
+      ],
+      "explained_words": [
+        "sign-off",
+        "give written sign-off"
+      ],
+      "note_zh": "原句 manager sign-off 指代不清；验收放款通常由业务负责人（business owner）书面签字确认。"
+    },
+    {
+      "line_id": 9,
+      "scene_id": 3,
+      "speaker": "Marcus",
+      "en": "Rejection over one minor defect? That's harsh.",
+      "zh": "一个小缺陷就拒收？太严了吧。",
+      "en_orig": "That feels pretty fast to trigger a rejection over one minor defect.",
+      "zh_orig": "因为一个小缺陷就触发拒收，这未免太严苛了吧。",
+      "domain_words_in_line": [
+        "defect",
+        "rejection"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "defect",
+        "rejection"
+      ]
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Don't worry. Rejection's a last-resort remedy. You get a clear remediation window first.",
+      "zh": "别担心。拒收是最后的补救手段，你们会先有一个明确的整改窗口期。",
+      "en_orig": "Do not worry. We include a clear remediation window as a fair remedy.",
+      "zh_orig": "别担心，我们在条款里留了明确的整改窗口期作为合理补救措施。",
+      "domain_words_in_line": [
+        "remediation",
+        "remedy",
+        "rejection"
+      ],
+      "chunks_in_line": [
+        "last-resort remedy",
+        "remediation window"
+      ],
+      "explained_words": [
+        "remediation",
+        "remedy",
+        "rejection",
+        "last-resort remedy",
+        "remediation window"
+      ],
+      "note_zh": "原句把整改窗口期本身说成 remedy。合同里 remedy 是买方的救济手段，拒收属于最后手段，整改期是先给供应商的机会，已按此理顺。"
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Marcus",
+      "en": "Other international clients are fine with us parking minor bugs until summer.",
+      "zh": "其他海外客户都能接受我们把小 bug 先放到夏天再修。",
+      "en_orig": "Recently, other foreign clients let us park minor bugs until summer.",
+      "zh_orig": "最近其他海外客户都允许我们把小问题先搁置到夏天再修。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "park"
+      ],
+      "explained_words": [
+        "park"
+      ]
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "We had a cyber attack on our mobile network recently, so any security defect has a knock-on effect on everything.",
+      "zh": "我们最近移动网络遭过一次网络攻击，所以任何安全缺陷都会牵一发而动全身。",
+      "en_orig": "A recent cyber attack hit our cell network, so security defects affect everything.",
+      "zh_orig": "近期一次网络攻击波及了我们的移动网络，安全缺陷牵一发而动全身。",
+      "domain_words_in_line": [
+        "defect"
+      ],
+      "chunks_in_line": [
+        "knock-on effect"
+      ],
+      "explained_words": [
+        "defect",
+        "knock-on effect"
+      ]
+    },
+    {
+      "line_id": 13,
+      "scene_id": 3,
+      "speaker": "Elena",
+      "en": "That makes sense. Reliability isn't something you leave to chance.",
+      "zh": "可以理解。可靠性这种事不能靠运气。",
+      "en_orig": "That makes sense. Reliability is an art, not a surprise factor you miss.",
+      "zh_orig": "完全理解。系统可靠性是硬功夫，绝不能靠撞大运去赌。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "leave to chance"
+      ],
+      "explained_words": [
+        "leave to chance"
+      ]
+    },
+    {
+      "line_id": 14,
+      "scene_id": 4,
+      "speaker": "Marcus",
+      "en": "Fine. Different question: cross-border disputes?",
+      "zh": "行。换个问题：跨境争议怎么处理？",
+      "en_orig": "Fine, let us step back. How do we relate an international dispute?",
+      "zh_orig": "行，那退一步说，如果发生跨境争议该怎么处理？",
+      "domain_words_in_line": [
+        "dispute"
+      ],
+      "chunks_in_line": [
+        "different question"
+      ],
+      "explained_words": [
+        "dispute",
+        "different question"
+      ]
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Any dispute goes to binding arbitration seated in Singapore. That's set out in the jurisdiction clause, and it's not negotiable.",
+      "zh": "任何争议都提交新加坡仲裁，仲裁结果有约束力。这写在管辖条款里，没有商量余地。",
+      "en_orig": "Our contract rules contain binding arbitration under Singapore legal jurisdiction.",
+      "zh_orig": "合同条款明确约定适用新加坡司法管辖下的约束性仲裁。",
+      "domain_words_in_line": [
+        "dispute",
+        "arbitration",
+        "jurisdiction"
+      ],
+      "chunks_in_line": [
+        "not negotiable"
+      ],
+      "explained_words": [
+        "dispute",
+        "arbitration",
+        "jurisdiction",
+        "not negotiable"
+      ],
+      "note_zh": "原句 arbitration under Singapore legal jurisdiction 把仲裁和法院司法管辖混在一起；规范说法是约定仲裁地（seated in Singapore），在争议解决/管辖条款中写明。"
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "One more thing. Any bidder caught seeking inside information will be disqualified.",
+      "zh": "还有一点。任何投标方被发现打探内部信息，都会被取消资格。",
+      "en_orig": "Do not forget: any vendor who drops inside info breaks compliance and leaves.",
+      "zh_orig": "别忘了，任何泄露内幕信息的供应商都会触犯合规红线并立刻出局。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 17,
+      "scene_id": 4,
+      "speaker": "Elena",
+      "en": "Clear enough. I think everyone here, the incumbent included, can see you mean business.",
+      "zh": "很清楚。我想在场各位，包括在位供应商，都看得出你们是动真格的。",
+      "en_orig": "Clear enough. Our incumbent knows this due-diligence process means business.",
+      "zh_orig": "非常清楚。看来在位供应商也明白，这次尽调和招标是动真格的。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "mean business"
+      ],
+      "explained_words": [
+        "mean business"
+      ],
+      "note_zh": "原句由挑战者 Elena 说 Our incumbent（我们的在位供应商），不合她的供应商身份，改为 the incumbent included。"
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "in the open",
+      "surface": "in the open",
+      "line_id": 1,
+      "zh": "公开地",
+      "function": "控场推进",
+      "register": "neutral",
+      "explain": "主持会议时要求公开讨论，强调透明。反义 behind closed doors。",
+      "alt": "publicly"
+    },
+    {
+      "chunk": "go out to all bidders",
+      "surface": "goes out to all bidders",
+      "line_id": 2,
+      "zh": "同步发给全部投标方",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "招标答疑的公平披露原则：一方的问题和答复要发给所有投标方。",
+      "alt": "be shared with every bidder"
+    },
+    {
+      "chunk": "grab a quick drink",
+      "surface": "grab a quick drink",
+      "line_id": 3,
+      "zh": "喝一杯",
+      "function": "开场寒暄",
+      "register": "casual",
+      "explain": "非正式邀约。招标期间供应商这样约采购，属于需要拒绝的私下接触。",
+      "alt": "get a coffee"
+    },
+    {
+      "chunk": "live tender",
+      "surface": "a live tender",
+      "line_id": 4,
+      "zh": "正在进行的招标",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "live 指流程正在进行中，也说 live deal、live RFP。",
+      "alt": "an open tender"
+    },
+    {
+      "chunk": "side conversations",
+      "surface": "side conversations",
+      "line_id": 4,
+      "zh": "私下沟通",
+      "function": "异议拒绝",
+      "register": "neutral",
+      "explain": "会议外或绕过正式渠道的交流。No side conversations 是招标纪律的常见说法。",
+      "alt": "off-the-record talks"
+    },
+    {
+      "chunk": "bid rigging",
+      "surface": "bid rigging",
+      "line_id": 5,
+      "zh": "围标串标",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "投标方串通操纵投标结果，属违法行为。",
+      "alt": "collusive bidding"
+    },
+    {
+      "chunk": "pass inspection",
+      "surface": "pass inspection",
+      "line_id": 7,
+      "zh": "通过检验",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "质量或交付检验通过，常和 acceptance 连在一起说。",
+      "alt": "clear inspection"
+    },
+    {
+      "chunk": "give written sign-off",
+      "surface": "gives written sign-off",
+      "line_id": 8,
+      "zh": "书面签字确认",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "验收和付款审批里常用。sign-off 作名词，动词短语是 sign off on something。",
+      "alt": "approve in writing"
+    },
+    {
+      "chunk": "last-resort remedy",
+      "surface": "a last-resort remedy",
+      "line_id": 10,
+      "zh": "最后的补救手段",
+      "function": "专业搭配",
+      "register": "formal",
+      "explain": "合同救济里表示一般不先用的手段，如拒收、解约。",
+      "alt": "a remedy of last resort"
+    },
+    {
+      "chunk": "remediation window",
+      "surface": "remediation window",
+      "line_id": 10,
+      "zh": "整改窗口期",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "发现缺陷后允许供应商整改的期限，也说 cure period。",
+      "alt": "fix-it window"
+    },
+    {
+      "chunk": "park",
+      "surface": "parking minor bugs",
+      "line_id": 11,
+      "zh": "先搁置",
+      "function": "专业搭配",
+      "register": "casual",
+      "explain": "把问题暂时放着以后再处理，IT 和项目会议常用。",
+      "alt": "put on hold"
+    },
+    {
+      "chunk": "knock-on effect",
+      "surface": "a knock-on effect",
+      "line_id": 12,
+      "zh": "连锁影响",
+      "function": "风险提示",
+      "register": "neutral",
+      "explain": "一件事引发一系列后续影响，说明风险传导时用。",
+      "alt": "ripple effect"
+    },
+    {
+      "chunk": "leave to chance",
+      "surface": "leave to chance",
+      "line_id": 13,
+      "zh": "听天由命、靠运气",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "常用否定：isn't something you leave to chance，强调必须有保障。",
+      "alt": "gamble on"
+    },
+    {
+      "chunk": "different question",
+      "surface": "Different question:",
+      "line_id": 14,
+      "zh": "换个问题",
+      "function": "控场推进",
+      "register": "casual",
+      "explain": "转换话题的简短说法，开会时很自然。",
+      "alt": "On another point,"
+    },
+    {
+      "chunk": "not negotiable",
+      "surface": "it's not negotiable",
+      "line_id": 15,
+      "zh": "没有商量余地",
+      "function": "异议拒绝",
+      "register": "neutral",
+      "explain": "明确划红线，语气坚定但不失礼。",
+      "alt": "a non-starter"
+    },
+    {
+      "chunk": "mean business",
+      "surface": "you mean business",
+      "line_id": 17,
+      "zh": "动真格的",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "表示对方态度认真、会严格执行。",
+      "alt": "you're serious"
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "every answer and clarification goes out to all bidders",
+      "zh": "所有答复和澄清都会同步发给全部投标方",
+      "scenario": "主持标前答疑会、宣布公平披露原则"
+    },
+    {
+      "en": "Not during a live tender, Marcus.",
+      "zh": "招标进行中不行，Marcus。",
+      "scenario": "拒绝供应商私下邀约"
+    },
+    {
+      "en": "Rejection's a last-resort remedy.",
+      "zh": "拒收是最后的补救手段。",
+      "scenario": "安抚供应商对验收条款的担心"
+    },
+    {
+      "en": "Any dispute goes to binding arbitration seated in Singapore.",
+      "zh": "任何争议都提交新加坡仲裁，结果有约束力。",
+      "scenario": "说明跨境合同的争议解决方式"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "合同里的 sign-off 最准确的含义是？",
+      "options": [
+        "A. 签约仪式",
+        "B. 下线、退出系统",
+        "C. 书面签字确认/放行",
+        "D. 合同终止"
+      ],
+      "answer": 2,
+      "explain": "本集：业务负责人 written sign-off 之前不付款。"
+    },
+    {
+      "q": "arbitration seated in Singapore 是什么意思？",
+      "options": [
+        "A. 仲裁地在新加坡，按约定规则进行有约束力的仲裁",
+        "B. 合同只适用新加坡税法",
+        "C. 争议必须去新加坡法院起诉",
+        "D. 供应商总部必须在新加坡"
+      ],
+      "answer": 0,
+      "explain": "seat 是仲裁地，决定仲裁程序法和监督法院；它不等于去新加坡法院诉讼。"
+    },
+    {
+      "q": "招标期间供应商约你私下喝一杯，最得体的拒绝是？",
+      "options": [
+        "A. No, I hate drinking with you.",
+        "B. Let us not do that.",
+        "C. Maybe after I win the bid.",
+        "D. Not during a live tender. No side conversations."
+      ],
+      "answer": 3,
+      "explain": "D 直接点明招标纪律，坚定但礼貌。B 的 Let us 很生硬，C 不合身份。"
+    },
+    {
+      "q": "想说“一个安全漏洞会牵一发而动全身”，哪句最地道？",
+      "options": [
+        "A. A security defect has a knock-on effect on everything.",
+        "B. A security defect touches one hair and moves the body.",
+        "C. A security defect is very very big.",
+        "D. A security defect relates everything."
+      ],
+      "answer": 0,
+      "explain": "knock-on effect 表示连锁影响。B 是字面直译，D 搭配错误。"
+    },
+    {
+      "q": "Marcus 担心一个小缺陷就被拒收，Alex 怎么回应？",
+      "options": [
+        "A. 同意小 bug 可以拖到夏天",
+        "B. 拒收是最后手段，供应商会先有整改窗口期",
+        "C. 取消检验环节",
+        "D. 改成先付款后验收"
+      ],
+      "answer": 1,
+      "explain": "Alex: Rejection's a last-resort remedy. You get a clear remediation window first."
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "defect": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "缺陷 / 交付瑕疵",
+      "is_domain": true,
+      "explain": "本集《标前答疑会：公平披露口径与防止围标串标》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Any critical security defect delays payment."
+      ]
+    },
+    "remediation": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "整改 / 修复措施",
+      "is_domain": true,
+      "explain": "本集《标前答疑会：公平披露口径与防止围标串标》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "We grant a ten-day remediation window."
+      ]
+    },
+    "remedy": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "合同补救措施 / 救济方案",
+      "is_domain": true,
+      "explain": "本集《标前答疑会：公平披露口径与防止围标串标》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Free replacement is our primary remedy."
+      ]
+    },
+    "acceptance": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "正式验收",
+      "is_domain": true,
+      "explain": "本集《标前答疑会：公平披露口径与防止围标串标》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Final acceptance follows technical testing."
+      ]
+    },
+    "sign-off": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "书面签字确认 / 放行",
+      "is_domain": true,
+      "explain": "本集《标前答疑会：公平披露口径与防止围标串标》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Payment requires written manager sign-off."
+      ]
+    },
+    "inspection": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "检查 / 检验测试",
+      "is_domain": true,
+      "explain": "本集《标前答疑会：公平披露口径与防止围标串标》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "All modules must pass quality inspection."
+      ]
+    },
+    "rejection": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "拒收 / 验收不通过",
+      "is_domain": true,
+      "explain": "本集《标前答疑会：公平披露口径与防止围标串标》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Unfixed critical bugs trigger formal rejection."
+      ]
+    },
+    "dispute": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "商业争议 / 纠纷",
+      "is_domain": true,
+      "explain": "本集《标前答疑会：公平披露口径与防止围标串标》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "We aim to resolve any billing dispute fast."
+      ]
+    },
+    "arbitration": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "仲裁（跨境商事争议常用）",
+      "is_domain": true,
+      "explain": "本集《标前答疑会：公平披露口径与防止围标串标》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "All claims go to binding arbitration."
+      ]
+    },
+    "jurisdiction": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "司法管辖权",
+      "is_domain": true,
+      "explain": "本集《标前答疑会：公平披露口径与防止围标串标》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "The contract falls under Singapore jurisdiction."
+      ]
+    },
+    "in the open": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "公开地",
+      "explain": "主持会议时要求公开讨论，强调透明。反义 behind closed doors。（语体：中性）",
+      "extensions": [
+        "publicly"
+      ],
+      "function": "控场推进",
+      "register": "neutral",
+      "surface": "in the open",
+      "line_id": 1
+    },
+    "go out to all bidders": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "同步发给全部投标方",
+      "explain": "招标答疑的公平披露原则：一方的问题和答复要发给所有投标方。（语体：中性）",
+      "extensions": [
+        "be shared with every bidder"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "goes out to all bidders",
+      "line_id": 2
+    },
+    "grab a quick drink": {
+      "ipa": "",
+      "pos": "地道搭配 · 开场寒暄",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "喝一杯",
+      "explain": "非正式邀约。招标期间供应商这样约采购，属于需要拒绝的私下接触。（语体：随意）",
+      "extensions": [
+        "get a coffee"
+      ],
+      "function": "开场寒暄",
+      "register": "casual",
+      "surface": "grab a quick drink",
+      "line_id": 3
+    },
+    "live tender": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "正在进行的招标",
+      "explain": "live 指流程正在进行中，也说 live deal、live RFP。（语体：中性）",
+      "extensions": [
+        "an open tender"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "a live tender",
+      "line_id": 4
+    },
+    "side conversations": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "私下沟通",
+      "explain": "会议外或绕过正式渠道的交流。No side conversations 是招标纪律的常见说法。（语体：中性）",
+      "extensions": [
+        "off-the-record talks"
+      ],
+      "function": "异议拒绝",
+      "register": "neutral",
+      "surface": "side conversations",
+      "line_id": 4
+    },
+    "bid rigging": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "围标串标",
+      "explain": "投标方串通操纵投标结果，属违法行为。（语体：中性）",
+      "extensions": [
+        "collusive bidding"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "bid rigging",
+      "line_id": 5
+    },
+    "pass inspection": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "通过检验",
+      "explain": "质量或交付检验通过，常和 acceptance 连在一起说。（语体：中性）",
+      "extensions": [
+        "clear inspection"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "pass inspection",
+      "line_id": 7
+    },
+    "give written sign-off": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "书面签字确认",
+      "explain": "验收和付款审批里常用。sign-off 作名词，动词短语是 sign off on something。（语体：中性）",
+      "extensions": [
+        "approve in writing"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "gives written sign-off",
+      "line_id": 8
+    },
+    "last-resort remedy": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "最后的补救手段",
+      "explain": "合同救济里表示一般不先用的手段，如拒收、解约。（语体：正式）",
+      "extensions": [
+        "a remedy of last resort"
+      ],
+      "function": "专业搭配",
+      "register": "formal",
+      "surface": "a last-resort remedy",
+      "line_id": 10
+    },
+    "remediation window": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "整改窗口期",
+      "explain": "发现缺陷后允许供应商整改的期限，也说 cure period。（语体：中性）",
+      "extensions": [
+        "fix-it window"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "remediation window",
+      "line_id": 10
+    },
+    "park": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "先搁置",
+      "explain": "把问题暂时放着以后再处理，IT 和项目会议常用。（语体：随意）",
+      "extensions": [
+        "put on hold"
+      ],
+      "function": "专业搭配",
+      "register": "casual",
+      "surface": "parking minor bugs",
+      "line_id": 11
+    },
+    "knock-on effect": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "连锁影响",
+      "explain": "一件事引发一系列后续影响，说明风险传导时用。（语体：中性）",
+      "extensions": [
+        "ripple effect"
+      ],
+      "function": "风险提示",
+      "register": "neutral",
+      "surface": "a knock-on effect",
+      "line_id": 12
+    },
+    "leave to chance": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "听天由命、靠运气",
+      "explain": "常用否定：isn't something you leave to chance，强调必须有保障。（语体：中性）",
+      "extensions": [
+        "gamble on"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "leave to chance",
+      "line_id": 13
+    },
+    "different question": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "换个问题",
+      "explain": "转换话题的简短说法，开会时很自然。（语体：随意）",
+      "extensions": [
+        "On another point,"
+      ],
+      "function": "控场推进",
+      "register": "casual",
+      "surface": "Different question:",
+      "line_id": 14
+    },
+    "not negotiable": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "没有商量余地",
+      "explain": "明确划红线，语气坚定但不失礼。（语体：中性）",
+      "extensions": [
+        "a non-starter"
+      ],
+      "function": "异议拒绝",
+      "register": "neutral",
+      "surface": "it's not negotiable",
+      "line_id": 15
+    },
+    "mean business": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "动真格的",
+      "explain": "表示对方态度认真、会严格执行。（语体：随意）",
+      "extensions": [
+        "you're serious"
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "you mean business",
+      "line_id": 17
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "defect",
+      "remediation",
+      "remedy",
+      "acceptance",
+      "sign-off",
+      "inspection",
+      "rejection",
+      "dispute",
+      "arbitration",
+      "jurisdiction"
+    ],
+    "chunk_count": 16,
+    "general_words": []
+  }
+}

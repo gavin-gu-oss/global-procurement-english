@@ -1,0 +1,886 @@
+{
+  "episode_id": "EP34",
+  "title_en": "GPU Cluster Buy: Customs, Spares and Uptime",
+  "title_zh": "IT 硬件与服务器集采：质保期、备件响应与跨境清关",
+  "summary_zh": "为应对 AI 推理成本随 token 用量飙升，Alex 说服 CFO Sarah 自建 GPU 集群；与 Kenji 谈判时，要求运输延误期间云端过渡资源不得限流、配额撑住高峰，并就清关、本地备件和四小时换机 SLA 写入合同，Sarah 表示付款条件明确后即批准。",
+  "title_en_v2": "GPU Cluster Bulk Buy: Customs & Spare Parts",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Sarah",
+      "en": "Alex, why are we sinking this much CapEx into hardware at a single site, all in one go?",
+      "zh": "Alex，为什么要一次性砸这么多资本支出买硬件，还全放在一个站点？",
+      "en_orig": "Alex, why invest such a huge CAPEX sum in hardware at one location?",
+      "zh_orig": "Alex，为什么要在单一机房一次性投这么大一笔资本支出（CAPEX）买硬件？",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Our AI revenue's growing fast, Sarah. We need our own GPU cluster.",
+      "zh": "Sarah，我们的 AI 收入增长很快，得有自己的 GPU 集群。",
+      "en_orig": "Sarah, our AI revenue grows fast, so we need our own GPU cluster.",
+      "zh_orig": "Sarah，我们的 AI 业务营收涨得太快，必须建自己的 GPU 集群。",
+      "domain_words_in_line": [
+        "GPU",
+        "cluster"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "GPU",
+        "cluster"
+      ]
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Cloud inference costs spike every time our daily token volume does.",
+      "zh": "每次日 token 用量一冲高，云端推理成本就跟着飙。",
+      "en_orig": "Cloud inference costs blow up whenever our daily token volume spikes.",
+      "zh_orig": "只要每天的 token 调用量一飙升，云端推理成本就会直接炸掉。",
+      "domain_words_in_line": [
+        "token",
+        "inference"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "token",
+        "inference"
+      ]
+    },
+    {
+      "line_id": 4,
+      "scene_id": 1,
+      "speaker": "Sarah",
+      "en": "I hate bill shock. Finance needs predictable cash flow and a clear TCO.",
+      "zh": "我最怕账单暴雷。财务要的是可预期的现金流和清楚的 TCO。",
+      "en_orig": "I hate billing shock, whereas finance wants healthy cash flow and clear TCO.",
+      "zh_orig": "我最讨厌账单暴雷，财务部要的是健康现金流和清晰的 TCO 账本。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "bill shock",
+        "predictable cash flow"
+      ],
+      "explained_words": [
+        "bill shock",
+        "predictable cash flow"
+      ]
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Kenji",
+      "en": "Good to have you both here. Let's start with your compute and provisioning requirements.",
+      "zh": "很高兴两位过来。我们先从你们的算力和资源开通需求谈起。",
+      "en_orig": "Glad to host you both. Let us monitor your compute provisioning needs.",
+      "zh_orig": "很高兴接待二位。我们来核对一下贵司的计算资源开通需求。",
+      "domain_words_in_line": [
+        "compute",
+        "provisioning"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "compute",
+        "provisioning"
+      ]
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Kenji",
+      "en": "If the servers get held up in shipping, we can provision cloud capacity to bridge the gap.",
+      "zh": "如果服务器在运输途中被耽搁，我们可以先开通云端算力来过渡。",
+      "en_orig": "We can provision cloud backup if local server shipping faces an accident.",
+      "zh_orig": "如果本地服务器发运遇到意外，我们可以立刻开通云端备援。",
+      "domain_words_in_line": [
+        "provision-cloud"
+      ],
+      "chunks_in_line": [
+        "get held up",
+        "bridge the gap"
+      ],
+      "explained_words": [
+        "provision-cloud",
+        "get held up",
+        "bridge the gap"
+      ]
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Good. We'll only move forward if there's no silent throttling on any endpoint.",
+      "zh": "好。只有保证任何接口端点都不会被悄悄限流，我们才往下推进。",
+      "en_orig": "Good. We only proceed if every endpoint avoids silent throttling.",
+      "zh_orig": "很好。只有确保每个接口端点都不会被静默限流，我们才会往下推进。",
+      "domain_words_in_line": [
+        "endpoint",
+        "throttling"
+      ],
+      "chunks_in_line": [
+        "move forward"
+      ],
+      "explained_words": [
+        "endpoint",
+        "throttling",
+        "move forward"
+      ]
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "And our quota has to cover peak runs without dragging down response times.",
+      "zh": "而且我们的配额必须撑得住高峰期任务，不能拖慢响应时间。",
+      "en_orig": "Our active quota must enable peak runs, not murder our response speed.",
+      "zh_orig": "我们的有效配额必须撑住高峰期运行，绝不能把响应速度拖死。",
+      "domain_words_in_line": [
+        "quota"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "quota"
+      ]
+    },
+    {
+      "line_id": 9,
+      "scene_id": 3,
+      "speaker": "Sarah",
+      "en": "Now, customs. Red tape at the port could stall the whole project.",
+      "zh": "现在说清关。港口的繁琐手续可能让整个项目停摆。",
+      "en_orig": "Now talk customs. Red tape at the port can freeze our place.",
+      "zh_orig": "现在谈清关。港口的繁文缛节随时可能把我们的货卡死。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "red tape"
+      ],
+      "explained_words": [
+        "red tape"
+      ]
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Kenji",
+      "en": "Our logistics team handles clearance in-country, rain or shine.",
+      "zh": "我们的物流团队在当地负责清关，风雨无阻。",
+      "en_orig": "Our logistics team works like a soldier under sun or storm.",
+      "zh_orig": "我们的物流团队无论晴雨都像军人一样严守时效。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "rain or shine"
+      ],
+      "explained_words": [
+        "rain or shine"
+      ]
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Kenji",
+      "en": "We're also compliant with local environmental and e-waste rules, and we keep critical spare parts in stock at our local depot.",
+      "zh": "我们也符合当地的环保和电子废弃物法规，关键备件在本地仓库常备库存。",
+      "en_orig": "We also meet environmental rules and keep spare parts ready locally.",
+      "zh_orig": "我们也符合环保合规标准，并在本地常备核心备件。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "keep ... in stock"
+      ],
+      "explained_words": [
+        "keep ... in stock"
+      ]
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "We're not putting all our eggs in one basket. Your lead times have been inconsistent.",
+      "zh": "我们不会把鸡蛋都放在一个篮子里。你们的交货周期一直不太稳定。",
+      "en_orig": "Do not put every egg in one basket. Your delivery times vary.",
+      "zh_orig": "别把鸡蛋全放一个篮子里。你们的交货周期本来就有波动。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "put all your eggs in one basket",
+        "lead time"
+      ],
+      "explained_words": [
+        "put all your eggs in one basket",
+        "lead time"
+      ]
+    },
+    {
+      "line_id": 13,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "If a failed unit blows our RTO, we won't hesitate to switch suppliers.",
+      "zh": "如果一台故障设备拖垮了我们的 RTO，我们会毫不犹豫地换供应商。",
+      "en_orig": "We are not afraid to switch suppliers if a broken unit kills our RTO.",
+      "zh_orig": "如果硬件故障拖垮了我们的 RTO，我们随时敢换供应商。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "won't hesitate to"
+      ],
+      "explained_words": [
+        "won't hesitate to"
+      ]
+    },
+    {
+      "line_id": 14,
+      "scene_id": 4,
+      "speaker": "Kenji",
+      "en": "Let me put your mind at ease. Our SLA covers replacing failed servers within four hours.",
+      "zh": "让我打消你们的顾虑。我们的 SLA 保证故障服务器四小时内更换。",
+      "en_orig": "Let me convince you. Our SLA swaps failed servers within four hours.",
+      "zh_orig": "让我用承诺打动你们。我们的 SLA 保障故障服务器四小时内更换。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "put someone's mind at ease"
+      ],
+      "explained_words": [
+        "put someone's mind at ease"
+      ]
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Sarah",
+      "en": "Good. Then let's get that set in stone in the contract.",
+      "zh": "很好。那就把这条白纸黑字写进合同。",
+      "en_orig": "That sounds impossible to wash away later, so carve it in stone.",
+      "zh_orig": "听起来很硬核，之后可别想赖账，直接写进合同铁律里。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "set in stone"
+      ],
+      "explained_words": [
+        "set in stone"
+      ]
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Agreed. Signed warranty terms, not sales talk.",
+      "zh": "同意。要的是签字的质保条款，不是销售话术。",
+      "en_orig": "Yes. No smooth actor talk, no religious faith, just signed warranty terms.",
+      "zh_orig": "对。不要演员式的漂亮话，也别靠盲目信任，只认签字的质保条款。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "sales talk"
+      ],
+      "explained_words": [
+        "sales talk"
+      ]
+    },
+    {
+      "line_id": 17,
+      "scene_id": 4,
+      "speaker": "Kenji",
+      "en": "Fair enough. Delays kill trust.",
+      "zh": "说得对。延误最伤信任。",
+      "en_orig": "Wait, a bad delay is a cancer to trust. We want the opposite.",
+      "zh_orig": "说得对，严重延期就是信任的毒瘤。我们追求的恰恰相反。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 18,
+      "scene_id": 4,
+      "speaker": "Sarah",
+      "en": "I'm comfortable with this now. Once the payment terms are clear, I'll approve the deal.",
+      "zh": "我现在放心了。付款条件一明确，我就批这单。",
+      "en_orig": "I feel comfortable now. Let us conclude this scalable deal with CFO approval and clear payment terms in concert.",
+      "zh_orig": "我现在放心多了。我们步调一致，敲定付款条件和 CFO 审批，把这份弹性集采大单定下来吧。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "be comfortable with"
+      ],
+      "explained_words": [
+        "be comfortable with"
+      ],
+      "note_zh": "原句让 Sarah 说“经 CFO 审批后成交”，但 Sarah 本人就是 CFO，自己提自己的审批不合逻辑；改为由她直接表态付款条件明确后批准。"
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "bill shock",
+      "surface": "bill shock",
+      "line_id": 4,
+      "zh": "账单暴雷（意外高额账单）",
+      "function": "风险提示",
+      "register": "neutral",
+      "explain": "云服务、通信费用超预期时的常用说法，财务很在意。",
+      "alt": "surprise invoices"
+    },
+    {
+      "chunk": "predictable cash flow",
+      "surface": "predictable cash flow",
+      "line_id": 4,
+      "zh": "可预期的现金流",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "CFO 评估方案时的高频关注点，常与 CapEx/OpEx 取舍一起出现。",
+      "alt": "steady cash flow"
+    },
+    {
+      "chunk": "get held up",
+      "surface": "get held up",
+      "line_id": 6,
+      "zh": "被耽搁、卡住",
+      "function": "风险提示",
+      "register": "casual",
+      "explain": "物流、审批等被延误时用：The shipment got held up at customs。",
+      "alt": "be delayed"
+    },
+    {
+      "chunk": "bridge the gap",
+      "surface": "bridge the gap",
+      "line_id": 6,
+      "zh": "过渡、填补空档",
+      "function": "条件交换",
+      "register": "neutral",
+      "explain": "临时方案填补两阶段之间的空档，供应商提出备援方案时常用。",
+      "alt": "cover the interim"
+    },
+    {
+      "chunk": "move forward",
+      "surface": "move forward",
+      "line_id": 7,
+      "zh": "推进",
+      "function": "条件交换",
+      "register": "neutral",
+      "explain": "We'll only move forward if… 用来设定推进的前提条件，比 continue 更有决策感。",
+      "alt": "proceed"
+    },
+    {
+      "chunk": "red tape",
+      "surface": "Red tape",
+      "line_id": 9,
+      "zh": "繁文缛节、官僚手续",
+      "function": "风险提示",
+      "register": "casual",
+      "explain": "指清关、审批中繁琐的行政程序。不可数，不说 red tapes。",
+      "alt": "bureaucracy"
+    },
+    {
+      "chunk": "rain or shine",
+      "surface": "rain or shine",
+      "line_id": 10,
+      "zh": "风雨无阻、无论如何",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "强调在任何情况下都能交付，供应商自我推销常用。",
+      "alt": "no matter what"
+    },
+    {
+      "chunk": "keep ... in stock",
+      "surface": "keep critical spare parts in stock",
+      "line_id": 11,
+      "zh": "保有库存",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "备件、物料保持现货的标准说法；缺货是 out of stock。",
+      "alt": "hold inventory of"
+    },
+    {
+      "chunk": "put all your eggs in one basket",
+      "surface": "putting all our eggs in one basket",
+      "line_id": 12,
+      "zh": "把鸡蛋放在一个篮子里",
+      "function": "施压谈判",
+      "register": "casual",
+      "explain": "说明不会单一来源依赖，对供应商是温和的施压。常用否定形式。",
+      "alt": "single-source"
+    },
+    {
+      "chunk": "lead time",
+      "surface": "lead times",
+      "line_id": 12,
+      "zh": "交货周期",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "从下单到交付的时间，硬件采购核心指标。讨论多个批次时用复数 lead times。",
+      "alt": "delivery time"
+    },
+    {
+      "chunk": "won't hesitate to",
+      "surface": "won't hesitate to",
+      "line_id": 13,
+      "zh": "会毫不犹豫地",
+      "function": "施压谈判",
+      "register": "neutral",
+      "explain": "表达决心、隐含警告：We won't hesitate to escalate。",
+      "alt": "we're prepared to"
+    },
+    {
+      "chunk": "put someone's mind at ease",
+      "surface": "put your mind at ease",
+      "line_id": 14,
+      "zh": "让某人放心",
+      "function": "同意让步",
+      "register": "neutral",
+      "explain": "回应对方顾虑时的开场说法，后面要跟具体承诺才有说服力。",
+      "alt": "reassure you"
+    },
+    {
+      "chunk": "set in stone",
+      "surface": "set in stone",
+      "line_id": 15,
+      "zh": "定死、不可更改",
+      "function": "跟进收尾",
+      "register": "casual",
+      "explain": "要求承诺写死在合同里：get it set in stone。否定式 nothing's set in stone 表示还能改。",
+      "alt": "locked in"
+    },
+    {
+      "chunk": "sales talk",
+      "surface": "sales talk",
+      "line_id": 16,
+      "zh": "销售话术",
+      "function": "异议拒绝",
+      "register": "casual",
+      "explain": "带贬义，指没有约束力的口头承诺，常与 in writing / signed terms 对比。",
+      "alt": "a sales pitch"
+    },
+    {
+      "chunk": "be comfortable with",
+      "surface": "I'm comfortable with this",
+      "line_id": 18,
+      "zh": "对……放心、可以接受",
+      "function": "同意让步",
+      "register": "neutral",
+      "explain": "决策者表态认可的常用说法，比 I agree 更体现评估后的判断。",
+      "alt": "I'm happy with this"
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "Cloud inference costs spike every time our daily token volume does.",
+      "zh": "每次日 token 用量一冲高，云端推理成本就跟着飙。",
+      "scenario": "向 CFO 解释为何要自建 GPU 集群"
+    },
+    {
+      "en": "We'll only move forward if there's no silent throttling on any endpoint.",
+      "zh": "只有保证任何接口端点都不会被悄悄限流，我们才往下推进。",
+      "scenario": "给备援云资源设定前提条件"
+    },
+    {
+      "en": "We're not putting all our eggs in one basket.",
+      "zh": "我们不会把鸡蛋都放在一个篮子里。",
+      "scenario": "提醒供应商我们有替代方案"
+    },
+    {
+      "en": "let's get that set in stone in the contract",
+      "zh": "把这条白纸黑字写进合同",
+      "scenario": "把口头 SLA 承诺落到合同"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "AI 服务里的 throttling 指什么？",
+      "options": [
+        "A. 免费试用额度",
+        "B. 服务商在请求量超过限额时限制或降低处理速度",
+        "C. 数据加密方式",
+        "D. 服务器的散热设计"
+      ],
+      "answer": 1,
+      "explain": "throttling 即限流；silent throttling 指不报错地悄悄降速，影响响应时间，需在合同里约束。"
+    },
+    {
+      "q": "inference 与 training 的区别是？",
+      "options": [
+        "A. 两者完全相同",
+        "B. inference 指采购 GPU 的过程",
+        "C. inference 是用已训练好的模型处理请求，training 是训练模型本身",
+        "D. inference 只发生在本地服务器"
+      ],
+      "answer": 2,
+      "explain": "推理（inference）按调用量（如 token）产生成本，是 AI 应用的日常运行开销。"
+    },
+    {
+      "q": "想告诉供应商“我们不会只依赖你们一家”，最地道的是？",
+      "options": [
+        "A. We won't put all our eggs in one basket.",
+        "B. We will not believe only you.",
+        "C. Our eggs are in many baskets maybe.",
+        "D. You are not our only one supplier forever."
+      ],
+      "answer": 0,
+      "explain": "put all your eggs in one basket 是表达单一依赖风险的固定说法。"
+    },
+    {
+      "q": "供应商口头承诺 4 小时换机，你想要求写死在合同里，最合适的是？",
+      "options": [
+        "A. Please remember your promise.",
+        "B. Let's get that set in stone in the contract.",
+        "C. I believe your talk.",
+        "D. Make it hard like stone."
+      ],
+      "answer": 1,
+      "explain": "set in stone 表示定死不可改，与 in the contract 连用很自然。"
+    },
+    {
+      "q": "本集中 Kenji 提出的运输延误应对方案是？",
+      "options": [
+        "A. 改用海运降低成本",
+        "B. 推迟项目一个季度",
+        "C. 先开通云端算力过渡",
+        "D. 由客户自行清关"
+      ],
+      "answer": 2,
+      "explain": "Kenji 说服务器运输受阻时可以 provision cloud capacity to bridge the gap。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "endpoint": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "接口端点 / 终端节点",
+      "is_domain": true,
+      "explain": "本集《IT 硬件与服务器集采：质保期、备件响应与跨境清关》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Every endpoint must avoid silent throttling."
+      ]
+    },
+    "token": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "词元（大模型计费基本单位）",
+      "is_domain": true,
+      "explain": "本集《IT 硬件与服务器集采：质保期、备件响应与跨境清关》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Our daily token volume spiked this month."
+      ]
+    },
+    "compute": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "算力 / 计算资源",
+      "is_domain": true,
+      "explain": "本集《IT 硬件与服务器集采：质保期、备件响应与跨境清关》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Monitor your compute provisioning needs."
+      ]
+    },
+    "GPU": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "图形处理器（AI 算力核心芯片）",
+      "is_domain": true,
+      "explain": "本集《IT 硬件与服务器集采：质保期、备件响应与跨境清关》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "We need our own GPU cluster."
+      ]
+    },
+    "cluster": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "服务器集群",
+      "is_domain": true,
+      "explain": "本集《IT 硬件与服务器集采：质保期、备件响应与跨境清关》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Deploy the AI cluster in Singapore."
+      ]
+    },
+    "inference": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "大模型推理",
+      "is_domain": true,
+      "explain": "本集《IT 硬件与服务器集采：质保期、备件响应与跨境清关》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Cloud inference costs blow up at peak."
+      ]
+    },
+    "quota": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "配额、限额",
+      "is_domain": true,
+      "explain": "本集《IT 硬件与服务器集采：质保期、备件响应与跨境清关》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Our active quota must enable peak runs."
+      ]
+    },
+    "throttling": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "限流、降速控制",
+      "is_domain": true,
+      "explain": "本集《IT 硬件与服务器集采：质保期、备件响应与跨境清关》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Avoid silent throttling during peak hours."
+      ]
+    },
+    "provisioning": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "资源配置与开通",
+      "is_domain": true,
+      "explain": "本集《IT 硬件与服务器集采：质保期、备件响应与跨境清关》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Fast compute provisioning cuts downtime."
+      ]
+    },
+    "provision-cloud": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "云端资源开通 / 云备援",
+      "is_domain": true,
+      "explain": "本集《IT 硬件与服务器集采：质保期、备件响应与跨境清关》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "We can provision cloud backup fast."
+      ]
+    },
+    "bill shock": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "账单暴雷（意外高额账单）",
+      "explain": "云服务、通信费用超预期时的常用说法，财务很在意。（语体：中性）",
+      "extensions": [
+        "surprise invoices"
+      ],
+      "function": "风险提示",
+      "register": "neutral",
+      "surface": "bill shock",
+      "line_id": 4
+    },
+    "predictable cash flow": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "可预期的现金流",
+      "explain": "CFO 评估方案时的高频关注点，常与 CapEx/OpEx 取舍一起出现。（语体：中性）",
+      "extensions": [
+        "steady cash flow"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "predictable cash flow",
+      "line_id": 4
+    },
+    "get held up": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "被耽搁、卡住",
+      "explain": "物流、审批等被延误时用：The shipment got held up at customs。（语体：随意）",
+      "extensions": [
+        "be delayed"
+      ],
+      "function": "风险提示",
+      "register": "casual",
+      "surface": "get held up",
+      "line_id": 6
+    },
+    "bridge the gap": {
+      "ipa": "",
+      "pos": "地道搭配 · 条件交换",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "过渡、填补空档",
+      "explain": "临时方案填补两阶段之间的空档，供应商提出备援方案时常用。（语体：中性）",
+      "extensions": [
+        "cover the interim"
+      ],
+      "function": "条件交换",
+      "register": "neutral",
+      "surface": "bridge the gap",
+      "line_id": 6
+    },
+    "move forward": {
+      "ipa": "",
+      "pos": "地道搭配 · 条件交换",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "推进",
+      "explain": "We'll only move forward if… 用来设定推进的前提条件，比 continue 更有决策感。（语体：中性）",
+      "extensions": [
+        "proceed"
+      ],
+      "function": "条件交换",
+      "register": "neutral",
+      "surface": "move forward",
+      "line_id": 7
+    },
+    "red tape": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "繁文缛节、官僚手续",
+      "explain": "指清关、审批中繁琐的行政程序。不可数，不说 red tapes。（语体：随意）",
+      "extensions": [
+        "bureaucracy"
+      ],
+      "function": "风险提示",
+      "register": "casual",
+      "surface": "Red tape",
+      "line_id": 9
+    },
+    "rain or shine": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "风雨无阻、无论如何",
+      "explain": "强调在任何情况下都能交付，供应商自我推销常用。（语体：随意）",
+      "extensions": [
+        "no matter what"
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "rain or shine",
+      "line_id": 10
+    },
+    "keep ... in stock": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "保有库存",
+      "explain": "备件、物料保持现货的标准说法；缺货是 out of stock。（语体：中性）",
+      "extensions": [
+        "hold inventory of"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "keep critical spare parts in stock",
+      "line_id": 11
+    },
+    "put all your eggs in one basket": {
+      "ipa": "",
+      "pos": "地道搭配 · 施压谈判",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "把鸡蛋放在一个篮子里",
+      "explain": "说明不会单一来源依赖，对供应商是温和的施压。常用否定形式。（语体：随意）",
+      "extensions": [
+        "single-source"
+      ],
+      "function": "施压谈判",
+      "register": "casual",
+      "surface": "putting all our eggs in one basket",
+      "line_id": 12
+    },
+    "lead time": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "交货周期",
+      "explain": "从下单到交付的时间，硬件采购核心指标。讨论多个批次时用复数 lead times。（语体：中性）",
+      "extensions": [
+        "delivery time"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "lead times",
+      "line_id": 12
+    },
+    "won't hesitate to": {
+      "ipa": "",
+      "pos": "地道搭配 · 施压谈判",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "会毫不犹豫地",
+      "explain": "表达决心、隐含警告：We won't hesitate to escalate。（语体：中性）",
+      "extensions": [
+        "we're prepared to"
+      ],
+      "function": "施压谈判",
+      "register": "neutral",
+      "surface": "won't hesitate to",
+      "line_id": 13
+    },
+    "put someone's mind at ease": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "让某人放心",
+      "explain": "回应对方顾虑时的开场说法，后面要跟具体承诺才有说服力。（语体：中性）",
+      "extensions": [
+        "reassure you"
+      ],
+      "function": "同意让步",
+      "register": "neutral",
+      "surface": "put your mind at ease",
+      "line_id": 14
+    },
+    "set in stone": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "定死、不可更改",
+      "explain": "要求承诺写死在合同里：get it set in stone。否定式 nothing's set in stone 表示还能改。（语体：随意）",
+      "extensions": [
+        "locked in"
+      ],
+      "function": "跟进收尾",
+      "register": "casual",
+      "surface": "set in stone",
+      "line_id": 15
+    },
+    "sales talk": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "销售话术",
+      "explain": "带贬义，指没有约束力的口头承诺，常与 in writing / signed terms 对比。（语体：随意）",
+      "extensions": [
+        "a sales pitch"
+      ],
+      "function": "异议拒绝",
+      "register": "casual",
+      "surface": "sales talk",
+      "line_id": 16
+    },
+    "be comfortable with": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "对……放心、可以接受",
+      "explain": "决策者表态认可的常用说法，比 I agree 更体现评估后的判断。（语体：中性）",
+      "extensions": [
+        "I'm happy with this"
+      ],
+      "function": "同意让步",
+      "register": "neutral",
+      "surface": "I'm comfortable with this",
+      "line_id": 18
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "endpoint",
+      "token",
+      "compute",
+      "GPU",
+      "cluster",
+      "inference",
+      "quota",
+      "throttling",
+      "provisioning",
+      "provision-cloud"
+    ],
+    "chunk_count": 15,
+    "general_words": []
+  }
+}

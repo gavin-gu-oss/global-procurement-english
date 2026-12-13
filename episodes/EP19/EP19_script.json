@@ -1,0 +1,951 @@
+{
+  "episode_id": "EP19",
+  "title_en": "Debrief with Grace: Keeping the Bench Warm",
+  "title_zh": "落标复盘与关系维护：守住治理底线，留住备选供应商",
+  "summary_zh": "落标复盘会上，Marcus 因失去份额情绪激动，要求豁免价格权重或高管特批例外。Alex 以治理授权和分级授权（DoA）规则拒绝，同时说明落标原因是许可费超预算，并告知其仍在二级供应商名单中。会后 Alex 在机场大巴前与 Elena 寒暄，Elena 承诺从 Q1 起全力做好三成份额。",
+  "title_en_v2": "Debrief with Grace: Keeping the Bench Warm",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Marcus, thanks for coming in for the debrief. Let's walk through your scores.",
+      "zh": "Marcus，谢谢你来参加落标复盘。我们一起过一下你们的评分。",
+      "en_orig": "Marcus, thanks for attending this procurement debrief. Take a look at your score.",
+      "zh_orig": "Marcus，谢谢你来参加采购落标复盘会，我们一起看看你的透明评分。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "walk through"
+      ],
+      "explained_words": [
+        "walk through"
+      ]
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Marcus",
+      "en": "Honestly, Alex, this feels pretty cold after all the years we've supplied you.",
+      "zh": "说实话，Alex，给你们供货这么多年，这结果让人挺寒心的。",
+      "en_orig": "Honestly, Alex, this feels like cold treatment after many years of supply.",
+      "zh_orig": "说实话，Alex，合作这么多年最后落标，这种对待让人挺寒心的。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Marcus",
+      "en": "Can you waive the price weighting just this once, or make an executive exception?",
+      "zh": "能不能就这一次豁免价格权重，或者由高管特批个例外？",
+      "en_orig": "Can you waive the pricing score or grant one executive exception?",
+      "zh_orig": "你能不能把价格分豁免一下，或者给咱们批一个高管特批例外？",
+      "domain_words_in_line": [
+        "waive",
+        "exception"
+      ],
+      "chunks_in_line": [
+        "just this once",
+        "make an exception"
+      ],
+      "explained_words": [
+        "waive",
+        "exception",
+        "just this once",
+        "make an exception"
+      ],
+      "note_zh": "原句 waive the pricing score 不太成立：评分本身无法豁免，能调整的是评分权重或规则，改为 price weighting。"
+    },
+    {
+      "line_id": 4,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "I'm afraid not, Marcus. Under our governance mandate, nobody can override the panel's scores.",
+      "zh": "恐怕不行，Marcus。按我们的治理授权，任何人都不能推翻评标小组的打分。",
+      "en_orig": "No, Marcus. Our governance mandate forbids any manual override of board scores.",
+      "zh_orig": "不行，Marcus。我们的采购治理授权严禁任何人手动推翻评审会打分。",
+      "domain_words_in_line": [
+        "governance",
+        "mandate",
+        "override"
+      ],
+      "chunks_in_line": [
+        "I'm afraid not"
+      ],
+      "explained_words": [
+        "governance",
+        "mandate",
+        "override",
+        "I'm afraid not"
+      ],
+      "note_zh": "原句 board scores 不准确：打分的是评标小组（evaluation panel），不是董事会。"
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Every stakeholder signed off on the dual-sourcing and tiering strategy. We have full alignment.",
+      "zh": "所有相关方都签字认可了双源供应和供应商分级策略，大家意见完全一致。",
+      "en_orig": "Every stakeholder reached full alignment on this dual-sourcing tiering strategy.",
+      "zh_orig": "所有业务相关方都对这套双源分级策略达成了完全一致。",
+      "domain_words_in_line": [
+        "stakeholder",
+        "alignment",
+        "tier",
+        "tiering"
+      ],
+      "chunks_in_line": [
+        "sign off on"
+      ],
+      "explained_words": [
+        "stakeholder",
+        "alignment",
+        "tier",
+        "tiering",
+        "sign off on"
+      ]
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Marcus",
+      "en": "Put yourself in my shoes! My VP's all over me.",
+      "zh": "你站在我的角度想想！我们副总裁天天盯着我。",
+      "en_orig": "Put yourself in my shoes! My regional VP puts huge pressure on me.",
+      "zh_orig": "你换位思考一下！我们区域副总裁现在给我施加了巨大压力。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "put yourself in my shoes",
+        "be all over someone"
+      ],
+      "explained_words": [
+        "put yourself in my shoes",
+        "be all over someone"
+      ]
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "I get it. But our delegation of authority rules keep the audit trail clean.",
+      "zh": "我理解。但我们的分级授权规则就是为了让审计轨迹干干净净。",
+      "en_orig": "I understand the trouble. Still, delegation compliance keeps our audit file clean.",
+      "zh_orig": "我理解你的难处，但分级授权合规规则就是为了保证审计档案干净公平。",
+      "domain_words_in_line": [
+        "delegation"
+      ],
+      "chunks_in_line": [
+        "audit trail"
+      ],
+      "explained_words": [
+        "delegation",
+        "audit trail"
+      ],
+      "note_zh": "原句 delegation compliance 不是通行说法，标准术语是 delegation of authority（DoA，分级授权）。"
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Your technical score beat the benchmark. It was the licence pricing that pushed you over budget.",
+      "zh": "你们的技术分超过了基准，是许可费报价让你们超出了预算。",
+      "en_orig": "Your technical investment beats benchmark, except your royalty raised the budget bar.",
+      "zh_orig": "你们的技术投入超过行业基准，只是版权费把预算门槛拉得太高了。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "push ... over budget"
+      ],
+      "explained_words": [
+        "push ... over budget"
+      ],
+      "note_zh": "原句 royalty（特许权使用费）用于 SaaS 报价不准确，SaaS 供应商收的是订阅/许可费（licence fees）。"
+    },
+    {
+      "line_id": 9,
+      "scene_id": 3,
+      "speaker": "Marcus",
+      "en": "Fair enough. No point losing sleep over it.",
+      "zh": "也是。没必要为这事睡不着觉。",
+      "en_orig": "Fair point. Even my brother says losing sleep over old deals wastes energy.",
+      "zh_orig": "有道理。连我哥都说，为了丢掉的旧单子失眠纯属浪费精力。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "lose sleep over"
+      ],
+      "explained_words": [
+        "lose sleep over"
+      ],
+      "note_zh": "删去'我哥说'这类为凑词加入的内容。"
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Exactly. And you're still on our Tier Two list, so you're in the running for future renewals.",
+      "zh": "没错。你们仍在我们的二级供应商名单里，以后续约还有机会。",
+      "en_orig": "Exactly. You stay on our Tier Two vendor list for future renewal potential.",
+      "zh_orig": "没错。你们依然在我们的二级供应商库里，未来续约季还有很大潜力。",
+      "domain_words_in_line": [
+        "tier"
+      ],
+      "chunks_in_line": [
+        "in the running for"
+      ],
+      "explained_words": [
+        "tier",
+        "in the running for"
+      ]
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Marcus",
+      "en": "I appreciate you being straight with me. Can you give me a heads-up early next time?",
+      "zh": "谢谢你对我坦诚。下次有机会能提前跟我打个招呼吗？",
+      "en_orig": "I appreciate the honest relation. Promise me we stay in touch in advance?",
+      "zh_orig": "感谢这份坦诚的合作关系。答应我，下次有需求提前保持联系？",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "be straight with",
+        "give ... a heads-up"
+      ],
+      "explained_words": [
+        "be straight with",
+        "give ... a heads-up"
+      ]
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "You have my word. We never let any single supplier get too comfortable.",
+      "zh": "一言为定。我们从不让任何一家供应商过得太安逸。",
+      "en_orig": "You have my word. We never let a single-source partner get too comfortable.",
+      "zh_orig": "一言为定。我们绝不会让任何单一供应商躺平松懈。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "you have my word"
+      ],
+      "explained_words": [
+        "you have my word"
+      ]
+    },
+    {
+      "line_id": 13,
+      "scene_id": 4,
+      "speaker": "Elena",
+      "en": "Alex, glad I caught you before my airport shuttle. That debrief looked intense.",
+      "zh": "Alex，还好赶在坐机场大巴前碰到你。刚才那场复盘看着挺激烈的。",
+      "en_orig": "Alex, catching you before my airport bus trip. That conference debrief looked deep.",
+      "zh_orig": "Alex，赶机场巴士前正好碰到你。刚才那场复盘会聊得很深入啊。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "glad I caught you"
+      ],
+      "explained_words": [
+        "glad I caught you"
+      ]
+    },
+    {
+      "line_id": 14,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Good to see you, Elena. We give every bidder a proper debrief, win or lose.",
+      "zh": "见到你真好，Elena。不管中没中标，我们都会给每家投标方认真复盘。",
+      "en_orig": "Good to see you, Elena. We tend to organize clean feedback for every bidder.",
+      "zh_orig": "很高兴见到你，Elena。我们习惯为每位投标方都做好体面透明的复盘。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Elena",
+      "en": "That's real leadership. In this industry, everybody knows everybody.",
+      "zh": "这才是真正的领导力。这个行业里，大家抬头不见低头见。",
+      "en_orig": "Natural leadership! In this global village, strong bridges are worth more than gold.",
+      "zh_orig": "很有格局的领导力！在这个地球村里，口碑和桥梁比黄金还值钱。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "everybody knows everybody"
+      ],
+      "explained_words": [
+        "everybody knows everybody"
+      ],
+      "note_zh": "原句 global village / worth more than gold 偏口号，改为业内常说的表达。"
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "True. And there's plenty more business ahead.",
+      "zh": "确实。而且后面还有很多合作机会。",
+      "en_orig": "True. Beyond today's tier split, there are plenty of big fish ahead.",
+      "zh_orig": "确实。除了今天的份额切分，后面还有更大的合作机会等着大家。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 17,
+      "scene_id": 4,
+      "speaker": "Elena",
+      "en": "Thank you. We'll treat our thirty percent like it's a hundred, starting in Q1.",
+      "zh": "谢谢。从第一季度开始，我们会把这三成份额当成十成来做。",
+      "en_orig": "Let me express our thanks. Our patent team will never let your middle tier suffer.",
+      "zh_orig": "由衷表示感谢。我们的技术团队绝不会让你们的中游业务受半点委屈。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": [],
+      "note_zh": "原句 patent team / middle tier 语义不通；按上集定标结果（Elena 获得 30% 份额）改写为承诺全力履约。"
+    },
+    {
+      "line_id": 18,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "That's the attitude. Safe travels.",
+      "zh": "就是这个态度。一路平安。",
+      "en_orig": "That attitude indicates a bright Q1. Have a safe trip back to Europe.",
+      "zh_orig": "这份态度预示着第一季度会很顺利。祝你回欧洲一路平安。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "that's the attitude"
+      ],
+      "explained_words": [
+        "that's the attitude"
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "walk through",
+      "surface": "walk through",
+      "line_id": 1,
+      "zh": "逐项过一遍",
+      "function": "控场推进",
+      "register": "neutral",
+      "explain": "带对方逐条看材料或评分：Let's walk through the numbers. 也常说 walk me through。",
+      "alt": "go through"
+    },
+    {
+      "chunk": "just this once",
+      "surface": "just this once",
+      "line_id": 3,
+      "zh": "就这一次",
+      "function": "施压谈判",
+      "register": "casual",
+      "explain": "请求破例时的软化说法，买方听到要警惕：一次例外会变成惯例。",
+      "alt": "as a one-off"
+    },
+    {
+      "chunk": "make an exception",
+      "surface": "make an executive exception",
+      "line_id": 3,
+      "zh": "破例",
+      "function": "施压谈判",
+      "register": "neutral",
+      "explain": "make an exception for someone；拒绝时可说 We can't make exceptions on this。",
+      "alt": "bend the rules"
+    },
+    {
+      "chunk": "I'm afraid not",
+      "surface": "I'm afraid not",
+      "line_id": 4,
+      "zh": "恐怕不行",
+      "function": "异议拒绝",
+      "register": "neutral",
+      "explain": "礼貌而坚定的拒绝开头，后面要给出理由（规则、授权、合规）。",
+      "alt": "Unfortunately, no"
+    },
+    {
+      "chunk": "sign off on",
+      "surface": "signed off on",
+      "line_id": 5,
+      "zh": "批准、签字认可",
+      "function": "汇报总结",
+      "register": "neutral",
+      "explain": "sign off on a plan / budget；名词是 sign-off。",
+      "alt": "approve"
+    },
+    {
+      "chunk": "put yourself in my shoes",
+      "surface": "Put yourself in my shoes",
+      "line_id": 6,
+      "zh": "站在我的角度想想",
+      "function": "施压谈判",
+      "register": "casual",
+      "explain": "对方打感情牌时常用。回应时先共情，再回到规则。",
+      "alt": "see it from my side"
+    },
+    {
+      "chunk": "be all over someone",
+      "surface": "all over me",
+      "line_id": 6,
+      "zh": "（上级）紧盯、施压",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "My boss is all over me about this. 非正式，只用于口头。",
+      "alt": "be on my back"
+    },
+    {
+      "chunk": "audit trail",
+      "surface": "audit trail",
+      "line_id": 7,
+      "zh": "审计轨迹",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "指决策和审批全过程的可追溯记录。keep a clean audit trail 是采购合规常用说法。",
+      "alt": "paper trail"
+    },
+    {
+      "chunk": "push ... over budget",
+      "surface": "pushed you over budget",
+      "line_id": 8,
+      "zh": "导致超出预算",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "落标反馈时点明具体原因，比笼统说 price too high 更有建设性。",
+      "alt": "take ... over budget"
+    },
+    {
+      "chunk": "lose sleep over",
+      "surface": "losing sleep over",
+      "line_id": 9,
+      "zh": "为……睡不着、过度担心",
+      "function": "同意让步",
+      "register": "casual",
+      "explain": "常用否定：No point losing sleep over it。",
+      "alt": "worry too much about"
+    },
+    {
+      "chunk": "in the running for",
+      "surface": "in the running for",
+      "line_id": 10,
+      "zh": "仍有机会竞争",
+      "function": "跟进收尾",
+      "register": "neutral",
+      "explain": "告诉落标方还有后续机会：You're still in the running for phase two。",
+      "alt": "still in contention for"
+    },
+    {
+      "chunk": "be straight with",
+      "surface": "being straight with",
+      "line_id": 11,
+      "zh": "对……坦诚",
+      "function": "同意让步",
+      "register": "casual",
+      "explain": "感谢对方直说：I appreciate you being straight with me。",
+      "alt": "be upfront with"
+    },
+    {
+      "chunk": "give ... a heads-up",
+      "surface": "give me a heads-up",
+      "line_id": 11,
+      "zh": "提前打个招呼",
+      "function": "跟进收尾",
+      "register": "casual",
+      "explain": "请对方提前通知：Give me a heads-up before the RFP goes out。",
+      "alt": "let me know in advance"
+    },
+    {
+      "chunk": "you have my word",
+      "surface": "You have my word",
+      "line_id": 12,
+      "zh": "我保证",
+      "function": "同意让步",
+      "register": "neutral",
+      "explain": "郑重承诺，语气比 I promise 更正式可靠。",
+      "alt": "I promise"
+    },
+    {
+      "chunk": "glad I caught you",
+      "surface": "glad I caught you",
+      "line_id": 13,
+      "zh": "还好碰到你",
+      "function": "开场寒暄",
+      "register": "casual",
+      "explain": "临时截住对方说话的开场，常接 Have you got a minute?",
+      "alt": "good timing"
+    },
+    {
+      "chunk": "everybody knows everybody",
+      "surface": "everybody knows everybody",
+      "line_id": 15,
+      "zh": "大家都认识（圈子小）",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "暗示口碑重要、做事要体面，比 global village 自然。",
+      "alt": "it's a small world"
+    },
+    {
+      "chunk": "that's the attitude",
+      "surface": "That's the attitude",
+      "line_id": 18,
+      "zh": "就是这个态度",
+      "function": "跟进收尾",
+      "register": "casual",
+      "explain": "肯定对方积极表态，收尾用。",
+      "alt": "love to hear it"
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "Under our governance mandate, nobody can override the panel's scores.",
+      "zh": "按我们的治理授权，任何人都不能推翻评标小组的打分。",
+      "scenario": "拒绝落标供应商的破例请求"
+    },
+    {
+      "en": "our delegation of authority rules keep the audit trail clean",
+      "zh": "分级授权规则让审计轨迹干干净净",
+      "scenario": "解释为什么不能私下通融"
+    },
+    {
+      "en": "It was the licence pricing that pushed you over budget.",
+      "zh": "是许可费报价让你们超出了预算。",
+      "scenario": "落标复盘时给出具体原因"
+    },
+    {
+      "en": "you're still on our Tier Two list, so you're in the running for future renewals",
+      "zh": "你们仍在二级名单里，以后续约还有机会",
+      "scenario": "安抚落标方、保留备选供应商"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "\"delegation of authority (DoA)\" 在采购治理中指什么？",
+      "options": [
+        "A. 把采购工作外包给第三方",
+        "B. 按金额和事项划分谁有权审批的分级授权制度",
+        "C. 供应商的销售授权书",
+        "D. 董事会成员名单"
+      ],
+      "answer": 1,
+      "explain": "DoA 规定不同金额、不同事项由哪一级审批，是防止私下破例、保证审计轨迹清晰的基础。"
+    },
+    {
+      "q": "供应商要求 \"override the panel's scores\"，意思是？",
+      "options": [
+        "A. 重新提交报价",
+        "B. 补充技术文件",
+        "C. 申请延期开标",
+        "D. 推翻评标小组的打分结果"
+      ],
+      "answer": 3,
+      "explain": "override 指以更高权力推翻既定决定。按治理授权，任何人都不能人为改分。"
+    },
+    {
+      "q": "落标供应商请求破例，你想礼貌但坚定地拒绝，最合适的开头是？",
+      "options": [
+        "A. No way, guy.",
+        "B. Do not take it, Marcus.",
+        "C. I'm afraid not, Marcus.",
+        "D. Maybe later, I think no."
+      ],
+      "answer": 2,
+      "explain": "I'm afraid not 礼貌坚定，后面接规则依据。A 不礼貌，B、D 不通顺。"
+    },
+    {
+      "q": "想请供应商下次有新需求前提前打个招呼，最地道的是？",
+      "options": [
+        "A. Can you give me a heads-up early next time?",
+        "B. Promise me we stay in touch in advance?",
+        "C. Please inform me with advance in time.",
+        "D. Do you contact me before?"
+      ],
+      "answer": 0,
+      "explain": "give someone a heads-up 是提前告知的常用说法。B 是原句的生硬表达，C、D 语法有问题。"
+    },
+    {
+      "q": "本集中 Alex 告诉 Marcus 落标的主要原因是？",
+      "options": [
+        "A. 技术分没达到基准",
+        "B. 许可费报价超出预算",
+        "C. 合规审计不通过",
+        "D. 交付周期太长"
+      ],
+      "answer": 1,
+      "explain": "Alex 说 Marcus 的技术分超过基准，但许可费报价把总价推过了预算。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "governance": {
+      "ipa": "/ˈɡʌvərnəns/",
+      "pos": "n.",
+      "zh": "治理 / 管控机制",
+      "is_domain": true,
+      "explain": "高管与 CFO 极为看重的关键词，指把审批、招投标、绩效与风险纳入可复制的制度框架。",
+      "extensions": [
+        "vendor governance (供应商治理)",
+        "procurement governance (采购内控治理)",
+        "governance framework (治理框架)"
+      ]
+    },
+    "stakeholder": {
+      "ipa": "/ˈsteɪkhoʊldər/",
+      "pos": "n.",
+      "zh": "利益相关方 / 内部业务需求方",
+      "is_domain": true,
+      "explain": "间接采购不是单打独斗，必须提前对齐 CFO、IT、法务与业务部门等关键干系人。",
+      "extensions": [
+        "key stakeholder (核心干系人)",
+        "stakeholder alignment (跨部门对齐)",
+        "manage stakeholders (管理业务方预期)"
+      ]
+    },
+    "alignment": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "目标对齐 / 共识一致",
+      "is_domain": true,
+      "explain": "本集《落标通知与关系维护：体面复盘并保留备选供应商》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "We reached full alignment before award."
+      ]
+    },
+    "mandate": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "正式授权 / 硬性规定",
+      "is_domain": true,
+      "explain": "本集《落标通知与关系维护：体面复盘并保留备选供应商》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Our CFO mandate requires competitive bids."
+      ]
+    },
+    "waive": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "豁免 / 放弃执行（动词）",
+      "is_domain": true,
+      "explain": "本集《落标通知与关系维护：体面复盘并保留备选供应商》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "We cannot waive mandatory security checks."
+      ]
+    },
+    "exception": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "例外特批（需走审批单）",
+      "is_domain": true,
+      "explain": "本集《落标通知与关系维护：体面复盘并保留备选供应商》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Any policy exception requires CFO approval."
+      ]
+    },
+    "override": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "越权推翻 / 手动覆盖",
+      "is_domain": true,
+      "explain": "本集《落标通知与关系维护：体面复盘并保留备选供应商》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "No manager may override board evaluation scores."
+      ]
+    },
+    "delegation": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "分级授权（DoA 审批权限）",
+      "is_domain": true,
+      "explain": "本集《落标通知与关系维护：体面复盘并保留备选供应商》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Delegation rules define who signs each tier."
+      ]
+    },
+    "tier": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "供应商等级 / 梯队",
+      "is_domain": true,
+      "explain": "本集《落标通知与关系维护：体面复盘并保留备选供应商》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "You remain on our approved Tier Two list."
+      ]
+    },
+    "tiering": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "供应商分级管理体系",
+      "is_domain": true,
+      "explain": "本集《落标通知与关系维护：体面复盘并保留备选供应商》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Supplier tiering focuses our QBR energy."
+      ]
+    },
+    "walk through": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "逐项过一遍",
+      "explain": "带对方逐条看材料或评分：Let's walk through the numbers. 也常说 walk me through。（语体：中性）",
+      "extensions": [
+        "go through"
+      ],
+      "function": "控场推进",
+      "register": "neutral",
+      "surface": "walk through",
+      "line_id": 1
+    },
+    "just this once": {
+      "ipa": "",
+      "pos": "地道搭配 · 施压谈判",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "就这一次",
+      "explain": "请求破例时的软化说法，买方听到要警惕：一次例外会变成惯例。（语体：随意）",
+      "extensions": [
+        "as a one-off"
+      ],
+      "function": "施压谈判",
+      "register": "casual",
+      "surface": "just this once",
+      "line_id": 3
+    },
+    "make an exception": {
+      "ipa": "",
+      "pos": "地道搭配 · 施压谈判",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "破例",
+      "explain": "make an exception for someone；拒绝时可说 We can't make exceptions on this。（语体：中性）",
+      "extensions": [
+        "bend the rules"
+      ],
+      "function": "施压谈判",
+      "register": "neutral",
+      "surface": "make an executive exception",
+      "line_id": 3
+    },
+    "I'm afraid not": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "恐怕不行",
+      "explain": "礼貌而坚定的拒绝开头，后面要给出理由（规则、授权、合规）。（语体：中性）",
+      "extensions": [
+        "Unfortunately, no"
+      ],
+      "function": "异议拒绝",
+      "register": "neutral",
+      "surface": "I'm afraid not",
+      "line_id": 4
+    },
+    "sign off on": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "批准、签字认可",
+      "explain": "sign off on a plan / budget；名词是 sign-off。（语体：中性）",
+      "extensions": [
+        "approve"
+      ],
+      "function": "汇报总结",
+      "register": "neutral",
+      "surface": "signed off on",
+      "line_id": 5
+    },
+    "put yourself in my shoes": {
+      "ipa": "",
+      "pos": "地道搭配 · 施压谈判",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "站在我的角度想想",
+      "explain": "对方打感情牌时常用。回应时先共情，再回到规则。（语体：随意）",
+      "extensions": [
+        "see it from my side"
+      ],
+      "function": "施压谈判",
+      "register": "casual",
+      "surface": "Put yourself in my shoes",
+      "line_id": 6
+    },
+    "be all over someone": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "（上级）紧盯、施压",
+      "explain": "My boss is all over me about this. 非正式，只用于口头。（语体：随意）",
+      "extensions": [
+        "be on my back"
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "all over me",
+      "line_id": 6
+    },
+    "audit trail": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "审计轨迹",
+      "explain": "指决策和审批全过程的可追溯记录。keep a clean audit trail 是采购合规常用说法。（语体：中性）",
+      "extensions": [
+        "paper trail"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "audit trail",
+      "line_id": 7
+    },
+    "push ... over budget": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "导致超出预算",
+      "explain": "落标反馈时点明具体原因，比笼统说 price too high 更有建设性。（语体：中性）",
+      "extensions": [
+        "take ... over budget"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "pushed you over budget",
+      "line_id": 8
+    },
+    "lose sleep over": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "为……睡不着、过度担心",
+      "explain": "常用否定：No point losing sleep over it。（语体：随意）",
+      "extensions": [
+        "worry too much about"
+      ],
+      "function": "同意让步",
+      "register": "casual",
+      "surface": "losing sleep over",
+      "line_id": 9
+    },
+    "in the running for": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "仍有机会竞争",
+      "explain": "告诉落标方还有后续机会：You're still in the running for phase two。（语体：中性）",
+      "extensions": [
+        "still in contention for"
+      ],
+      "function": "跟进收尾",
+      "register": "neutral",
+      "surface": "in the running for",
+      "line_id": 10
+    },
+    "be straight with": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "对……坦诚",
+      "explain": "感谢对方直说：I appreciate you being straight with me。（语体：随意）",
+      "extensions": [
+        "be upfront with"
+      ],
+      "function": "同意让步",
+      "register": "casual",
+      "surface": "being straight with",
+      "line_id": 11
+    },
+    "give ... a heads-up": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "提前打个招呼",
+      "explain": "请对方提前通知：Give me a heads-up before the RFP goes out。（语体：随意）",
+      "extensions": [
+        "let me know in advance"
+      ],
+      "function": "跟进收尾",
+      "register": "casual",
+      "surface": "give me a heads-up",
+      "line_id": 11
+    },
+    "you have my word": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "我保证",
+      "explain": "郑重承诺，语气比 I promise 更正式可靠。（语体：中性）",
+      "extensions": [
+        "I promise"
+      ],
+      "function": "同意让步",
+      "register": "neutral",
+      "surface": "You have my word",
+      "line_id": 12
+    },
+    "glad I caught you": {
+      "ipa": "",
+      "pos": "地道搭配 · 开场寒暄",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "还好碰到你",
+      "explain": "临时截住对方说话的开场，常接 Have you got a minute?（语体：随意）",
+      "extensions": [
+        "good timing"
+      ],
+      "function": "开场寒暄",
+      "register": "casual",
+      "surface": "glad I caught you",
+      "line_id": 13
+    },
+    "everybody knows everybody": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "大家都认识（圈子小）",
+      "explain": "暗示口碑重要、做事要体面，比 global village 自然。（语体：随意）",
+      "extensions": [
+        "it's a small world"
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "everybody knows everybody",
+      "line_id": 15
+    },
+    "that's the attitude": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "就是这个态度",
+      "explain": "肯定对方积极表态，收尾用。（语体：随意）",
+      "extensions": [
+        "love to hear it"
+      ],
+      "function": "跟进收尾",
+      "register": "casual",
+      "surface": "That's the attitude",
+      "line_id": 18
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "governance",
+      "stakeholder",
+      "alignment",
+      "mandate",
+      "waive",
+      "exception",
+      "override",
+      "delegation",
+      "tier",
+      "tiering"
+    ],
+    "chunk_count": 17,
+    "general_words": []
+  }
+}

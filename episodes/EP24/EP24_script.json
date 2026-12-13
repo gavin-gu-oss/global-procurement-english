@@ -1,0 +1,901 @@
+{
+  "episode_id": "EP24",
+  "title_en": "Open-Book Pricing: Cracking the Overhead Myth",
+  "title_zh": "开卷核价：用 Should-Cost 模型击穿虚高管理费",
+  "summary_zh": "Alex 在商务酒廊与欧洲外包供应商 Elena 做开卷核价，用自建 should-cost 模型拆穿 20% 管理费：人力成本应在费率里，同行也没人收这么高。CFO Sarah 到场强调要真降本而非成本规避，并要求费用能按内部结算分摊。Elena 同意降管理费、优化付款条件，并写进开卷报价。",
+  "title_en_v2": "Open-Book Pricing: Cracking the Overhead Myth",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Elena",
+      "en": "Welcome, Alex! Coffee before we start?",
+      "zh": "欢迎，Alex！开始之前先来杯咖啡？",
+      "en_orig": "Welcome, Alex! Let us share a warm coffee before our open-book review.",
+      "zh_orig": "欢迎，Alex！在开始开卷核价复盘前，我们先喝杯热咖啡吧。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Thanks, Elena. Sarah asked me to go through your pricing breakdown with fresh eyes.",
+      "zh": "谢谢，Elena。Sarah 让我用新的视角把你们的报价拆解过一遍。",
+      "en_orig": "Thanks, Elena. Sarah sent me to judge your pricing breakdown with fresh eyes.",
+      "zh_orig": "谢谢，Elena。Sarah 派我来用全新的视角审视你们的报价拆解。",
+      "domain_words_in_line": [
+        "breakdown"
+      ],
+      "chunks_in_line": [
+        "with fresh eyes"
+      ],
+      "explained_words": [
+        "breakdown",
+        "with fresh eyes"
+      ]
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Elena",
+      "en": "She's known for tough budget reviews, but I think you'll find our estimate's fair.",
+      "zh": "她出了名的预算审得严，不过我想你会发现我们的测算是公道的。",
+      "en_orig": "She is famous for tough budget reviews, yet our estimate is really fair.",
+      "zh_orig": "她向来以预算审查严苛闻名，但我们的测算真的非常公道。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "be known for",
+        "I think you'll find"
+      ],
+      "explained_words": [
+        "be known for",
+        "I think you'll find"
+      ]
+    },
+    {
+      "line_id": 4,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Let's start with overhead. Twenty percent looks more like habit than actual cost.",
+      "zh": "先从管理费说起。百分之二十看着更像是习惯定价，而不是真实成本。",
+      "en_orig": "Just look at this overhead line. Twenty percent feels like an old traditional habit.",
+      "zh_orig": "单看这项管理费分摊。收百分之二十简直像老派的传统惯例。",
+      "domain_words_in_line": [
+        "overhead"
+      ],
+      "chunks_in_line": [
+        "look more like A than B"
+      ],
+      "explained_words": [
+        "overhead",
+        "look more like A than B"
+      ]
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Elena",
+      "en": "Don't shoot the messenger! An independent survey shows labour costs in the region are high.",
+      "zh": "别怪传话的人！一份独立调研显示这个地区的人力成本确实高。",
+      "en_orig": "Do not shoot the writer! Our independent survey shows rich regional labor costs.",
+      "zh_orig": "别拿方案起草人开刀呀！我们的独立调研显示当地人力成本确实高。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "don't shoot the messenger"
+      ],
+      "explained_words": [
+        "don't shoot the messenger"
+      ],
+      "note_zh": "原句“shoot the writer”不是固定说法，习语是“don't shoot the messenger”。"
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "My should-cost model says otherwise. Labour belongs in your rate card, not in overhead, and none of your peers charge twenty percent.",
+      "zh": "我的应有成本模型可不是这么说的。人力成本应该体现在你们的人员费率里，而不是管理费里；而且你们的同行没有一家收百分之二十。",
+      "en_orig": "My should-cost benchmark tells a different scene. None of your vendor peers charge that.",
+      "zh_orig": "我的应有成本对标模型呈现出完全不同的画面。你们供应商同行里没人这么收。",
+      "domain_words_in_line": [
+        "should-cost",
+        "overhead"
+      ],
+      "chunks_in_line": [
+        "say otherwise"
+      ],
+      "explained_words": [
+        "should-cost",
+        "overhead",
+        "say otherwise"
+      ],
+      "note_zh": "补充了专业要点：人力成本应计入人员费率（rate card），不应再用来解释管理费率高，否则就是重复计费。"
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Sarah",
+      "en": "Sorry I'm late. Elena, I need real cost reduction here, not cost avoidance.",
+      "zh": "抱歉来晚了。Elena，这次我要的是真正的降本，不是成本规避。",
+      "en_orig": "Sorry I am late. Elena, I need real cost-reduction, not just cost-avoidance.",
+      "zh_orig": "抱歉来晚了。Elena，我要的是真金白银的硬降本，而不只是成本规避。",
+      "domain_words_in_line": [
+        "cost-avoidance",
+        "cost-reduction"
+      ],
+      "chunks_in_line": [
+        "cost reduction, not cost avoidance"
+      ],
+      "explained_words": [
+        "cost-avoidance",
+        "cost-reduction",
+        "cost reduction, not cost avoidance"
+      ]
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Elena",
+      "en": "Sarah, I designed this offer myself, to replace your current provider.",
+      "zh": "Sarah，这个方案是我亲自设计的，就是为了替换你们现在的服务商。",
+      "en_orig": "Sarah, I built this purchase offer myself to replace your slow legacy agent.",
+      "zh_orig": "Sarah，这份采购方案是我亲自操刀设计的，专门用来替代你们低效的老代理商。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": [],
+      "note_zh": "原句“slow legacy agent”含义模糊，改为“现有服务商”。"
+    },
+    {
+      "line_id": 9,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "It's clear, but we have to allocate every fee to the business units through chargeback. The cost lines need to map cleanly.",
+      "zh": "方案是清楚，但每一笔费用我们都要通过内部结算分摊到各业务单元，所以成本条目必须能一一对应。",
+      "en_orig": "Your communication is clear, yet we must allocate every fee by department chargeback.",
+      "zh_orig": "你的沟通很清晰，但我们必须把每项费用按部门内部扣款精准分摊。",
+      "domain_words_in_line": [
+        "allocate",
+        "chargeback"
+      ],
+      "chunks_in_line": [
+        "allocate ... to ...",
+        "map cleanly"
+      ],
+      "explained_words": [
+        "allocate",
+        "chargeback",
+        "allocate ... to ...",
+        "map cleanly"
+      ]
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Sarah",
+      "en": "Exactly. Without clean allocation rules, most of the business heads will block it.",
+      "zh": "没错。没有清楚的分摊规则，大部分业务负责人都会把它卡住。",
+      "en_orig": "Yes. Unless we see clean allocation rules, the majority of leaders will block it.",
+      "zh_orig": "没错。除非看到透明的分摊规则，否则绝大多数业务负责人都会拦下这单。",
+      "domain_words_in_line": [
+        "allocation"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "allocation"
+      ]
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Elena",
+      "en": "Come on, smile! Why the sudden pressure on a deal we all like?",
+      "zh": "笑一个嘛！大家都看好的一单，怎么突然压这么紧？",
+      "en_orig": "Give me a smile! Why suddenly put blood pressure on our favorite deal?",
+      "zh_orig": "笑一个嘛！干嘛突然给我们最看好的这笔合作上这么大压力？",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "why the sudden ...?"
+      ],
+      "explained_words": [
+        "why the sudden ...?"
+      ]
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Because our buyers check every line now, right down to the ledger.",
+      "zh": "因为我们的采购现在每一行都要查，一直查到账上。",
+      "en_orig": "Because our new generation of buyers checks every AP ledger and tariff line.",
+      "zh_orig": "因为我们新一代采购会核查每一笔应付账款和关税明细。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "right down to"
+      ],
+      "explained_words": [
+        "right down to"
+      ],
+      "note_zh": "原句提到“关税明细”，但本集是欧洲外包服务，不涉及关税，删去。"
+    },
+    {
+      "line_id": 13,
+      "scene_id": 3,
+      "speaker": "Sarah",
+      "en": "And I count every dollar of savings myself before I recommend we sign.",
+      "zh": "而且在我建议签约之前，每一美元的降本我都会亲自核算。",
+      "en_orig": "I count every dollar of savings before I recommend a single contract exchange.",
+      "zh_orig": "在批准任何一笔合同签约前，每一美元的降本我都会亲自核算。",
+      "domain_words_in_line": [
+        "savings"
+      ],
+      "chunks_in_line": [
+        "recommend we ..."
+      ],
+      "explained_words": [
+        "savings",
+        "recommend we ..."
+      ]
+    },
+    {
+      "line_id": 14,
+      "scene_id": 4,
+      "speaker": "Elena",
+      "en": "Fine, I see the difficulty. I'll bring the overhead down, and we can improve the payment terms.",
+      "zh": "好吧，我理解你们的难处。我把管理费降下来，付款条件也可以再优化。",
+      "en_orig": "Fine. I see the difficulty, so I will offer an appropriate discount and better payment terms.",
+      "zh_orig": "好吧。我理解你们的难处，我压低管理费，并在付款条款上给出折让。",
+      "domain_words_in_line": [
+        "overhead"
+      ],
+      "chunks_in_line": [
+        "bring ... down"
+      ],
+      "explained_words": [
+        "overhead",
+        "bring ... down"
+      ]
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Great. Put that in writing in your open-book submission, and we can announce the award soon.",
+      "zh": "很好。把这些写进你们的开卷报价里，我们很快就能宣布定标。",
+      "en_orig": "Great. Stick to that open-book request; our leverage lets us announce the award soon.",
+      "zh_orig": "很好。按这个开卷核价口径落实；凭借我们的议价筹码，很快就能宣布定标。",
+      "domain_words_in_line": [
+        "open-book"
+      ],
+      "chunks_in_line": [
+        "put that in writing",
+        "announce the award"
+      ],
+      "explained_words": [
+        "open-book",
+        "put that in writing",
+        "announce the award"
+      ],
+      "note_zh": "原句“our leverage lets us announce the award”逻辑不顺：能否定标取决于对方书面确认，不是议价筹码，改为“写进开卷报价后即可定标”。"
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Sarah",
+      "en": "Elena handled that well. We've got momentum.",
+      "zh": "Elena 应对得不错。现在势头在我们这边。",
+      "en_orig": "Elena handled herself well today. Now the wind is finally in our favor.",
+      "zh_orig": "Elena 今天应对得很专业。现在风向终于倒向我们这边了。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "handle that well"
+      ],
+      "explained_words": [
+        "handle that well"
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "with fresh eyes",
+      "surface": "with fresh eyes",
+      "line_id": 2,
+      "zh": "用新的视角",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "表示以全新、不带成见的角度重新审视，常用于复盘或审核。",
+      "alt": "take a fresh look at"
+    },
+    {
+      "chunk": "be known for",
+      "surface": "She's known for",
+      "line_id": 3,
+      "zh": "以……出名",
+      "function": "开场寒暄",
+      "register": "neutral",
+      "explain": "介绍某人的风格或特点，中性偏正面。",
+      "alt": "have a reputation for"
+    },
+    {
+      "chunk": "I think you'll find",
+      "surface": "I think you'll find",
+      "line_id": 3,
+      "zh": "我想你会发现",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "委婉地提出自己的判断，比 I'm sure 更礼貌，谈判中常用。",
+      "alt": "you'll see that"
+    },
+    {
+      "chunk": "look more like A than B",
+      "surface": "looks more like habit than actual cost",
+      "line_id": 4,
+      "zh": "看起来更像 A 而不是 B",
+      "function": "异议拒绝",
+      "register": "neutral",
+      "explain": "温和地质疑对方的数字，不直接说对方错。",
+      "alt": "seems closer to A than B"
+    },
+    {
+      "chunk": "don't shoot the messenger",
+      "surface": "Don't shoot the messenger!",
+      "line_id": 5,
+      "zh": "别怪传话的人",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "传达坏消息或数据时为自己开脱，带点幽默。",
+      "alt": "I'm just the messenger"
+    },
+    {
+      "chunk": "say otherwise",
+      "surface": "says otherwise",
+      "line_id": 6,
+      "zh": "结论不同、不是这么说的",
+      "function": "异议拒绝",
+      "register": "neutral",
+      "explain": "用数据或模型反驳对方，语气平稳有力。",
+      "alt": "points the other way"
+    },
+    {
+      "chunk": "cost reduction, not cost avoidance",
+      "surface": "real cost reduction here, not cost avoidance",
+      "line_id": 7,
+      "zh": "真正降本，而非成本规避",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "区分会减少实际支出的降本与“避免了涨价”的成本规避；CFO 常追问这一点。",
+      "alt": "hard savings, not soft savings"
+    },
+    {
+      "chunk": "allocate ... to ...",
+      "surface": "allocate every fee to the business units",
+      "line_id": 9,
+      "zh": "把……分摊到……",
+      "function": "专业搭配",
+      "register": "formal",
+      "explain": "成本分摊的标准动词；allocate 后接 to，不用 by。",
+      "alt": "charge back to"
+    },
+    {
+      "chunk": "map cleanly",
+      "surface": "map cleanly",
+      "line_id": 9,
+      "zh": "能一一对应",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "描述数据、科目、费用条目能直接对应到另一个结构上。",
+      "alt": "line up one-to-one"
+    },
+    {
+      "chunk": "why the sudden ...?",
+      "surface": "Why the sudden pressure",
+      "line_id": 11,
+      "zh": "怎么突然……？",
+      "function": "提问摸底",
+      "register": "casual",
+      "explain": "省略谓语的口语问句，询问对方态度为什么突然变化。",
+      "alt": "what's with the sudden ...?"
+    },
+    {
+      "chunk": "right down to",
+      "surface": "right down to the ledger",
+      "line_id": 12,
+      "zh": "一直细到……",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "强调检查或分析的细致程度。",
+      "alt": "all the way down to"
+    },
+    {
+      "chunk": "recommend we ...",
+      "surface": "before I recommend we sign",
+      "line_id": 13,
+      "zh": "建议我们……",
+      "function": "汇报总结",
+      "register": "neutral",
+      "explain": "recommend 后接 (that) + 主语 + 动词原形，不要说 recommend to sign。",
+      "alt": "advise that we"
+    },
+    {
+      "chunk": "bring ... down",
+      "surface": "bring the overhead down",
+      "line_id": 14,
+      "zh": "把……降下来",
+      "function": "同意让步",
+      "register": "neutral",
+      "explain": "谈判中让步降价的常用说法。",
+      "alt": "reduce"
+    },
+    {
+      "chunk": "put that in writing",
+      "surface": "Put that in writing",
+      "line_id": 15,
+      "zh": "写成书面形式",
+      "function": "跟进收尾",
+      "register": "neutral",
+      "explain": "口头让步后要求书面确认，采购必备说法。",
+      "alt": "confirm that in writing"
+    },
+    {
+      "chunk": "announce the award",
+      "surface": "announce the award",
+      "line_id": 15,
+      "zh": "宣布定标",
+      "function": "专业搭配",
+      "register": "formal",
+      "explain": "招标或寻源结束后公布中标结果；award 作名词。",
+      "alt": "notify the winning bidder"
+    },
+    {
+      "chunk": "handle that well",
+      "surface": "Elena handled that well.",
+      "line_id": 16,
+      "zh": "应对得好",
+      "function": "汇报总结",
+      "register": "neutral",
+      "explain": "会后评价某人表现，中性偏肯定。",
+      "alt": "did a good job there"
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "Twenty percent looks more like habit than actual cost.",
+      "zh": "百分之二十看着更像是习惯定价，而不是真实成本。",
+      "scenario": "质疑供应商管理费率"
+    },
+    {
+      "en": "My should-cost model says otherwise.",
+      "zh": "我的应有成本模型可不是这么说的。",
+      "scenario": "用自建成本模型反驳报价"
+    },
+    {
+      "en": "I need real cost reduction here, not cost avoidance.",
+      "zh": "这次我要的是真正的降本，不是成本规避。",
+      "scenario": "CFO 明确降本口径"
+    },
+    {
+      "en": "Put that in writing in your open-book submission",
+      "zh": "把这些写进你们的开卷报价里",
+      "scenario": "要求供应商书面确认让步"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Sarah 说要“cost reduction, not cost avoidance”，两者的区别是？",
+      "options": [
+        "A. 两者完全相同",
+        "B. cost reduction 是相对现有支出真实减少；cost avoidance 是避免了本会发生的涨价或新增支出",
+        "C. cost avoidance 才是硬降本",
+        "D. cost reduction 只指汇率收益"
+      ],
+      "answer": 1,
+      "explain": "CFO 只把实际支出减少记为硬降本；避免涨价属于成本规避，通常不计入利润。"
+    },
+    {
+      "q": "“should-cost model”指的是？",
+      "options": [
+        "A. 供应商给出的报价单",
+        "B. 根据材料、人工、管理费和合理利润自建的应有成本模型",
+        "C. 历史采购价格表",
+        "D. 预算审批表"
+      ],
+      "answer": 1,
+      "explain": "should-cost 是买方独立测算的“应该花多少”，用来验证报价是否合理。"
+    },
+    {
+      "q": "供应商口头答应降价后，你想要求书面确认，最地道的说法是？",
+      "options": [
+        "A. Stick to that open-book request.",
+        "B. Please write your words to paper.",
+        "C. Keep that in written.",
+        "D. Put that in writing in your open-book submission."
+      ],
+      "answer": 3,
+      "explain": "put that in writing 是要求书面确认的标准说法。"
+    },
+    {
+      "q": "你想温和地质疑对方的管理费比例，最合适的是？",
+      "options": [
+        "A. Your overhead is a lie.",
+        "B. Twenty percent is old traditional habit.",
+        "C. Twenty percent looks more like habit than actual cost.",
+        "D. I judge your overhead bad."
+      ],
+      "answer": 2,
+      "explain": "look more like A than B 委婉但有力，避免直接指责对方。"
+    },
+    {
+      "q": "Alex 为什么说人力成本不能用来解释管理费高？",
+      "options": [
+        "A. 人力成本应计入人员费率，放进管理费会重复计费",
+        "B. 人力成本不属于成本",
+        "C. 欧洲没有人力成本",
+        "D. 因为 Sarah 迟到了"
+      ],
+      "answer": 0,
+      "explain": "Alex 说 Labour belongs in your rate card, not in overhead——人力在费率里已体现，再算进管理费就是重复收费。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "savings": {
+      "ipa": "/ˈseɪvɪŋz/",
+      "pos": "n.(pl.)",
+      "zh": "降本额 / 节省金额（恒用复数）",
+      "is_domain": true,
+      "explain": "采购部向 CFO 交卷的核心 KPI，注意表达“降本金额”时必须用复数 savings，且要区分硬降本与成本规避。",
+      "extensions": [
+        "hard savings (硬降本/直接入损益表)",
+        "cost savings sign-off (财务降本确权)",
+        "realized savings (已兑现降本)"
+      ]
+    },
+    "cost-avoidance": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "成本规避（软降本）",
+      "is_domain": true,
+      "explain": "本集《付款条款与核价博弈：用 Should-Cost 与开卷定价击穿管理费虚高》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "not just cost-avoidance"
+      ]
+    },
+    "cost-reduction": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "硬降本（直接支出下降）",
+      "is_domain": true,
+      "explain": "本集《付款条款与核价博弈：用 Should-Cost 与开卷定价击穿管理费虚高》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "need real cost-reduction"
+      ]
+    },
+    "should-cost": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "应有成本（底层成本建模）",
+      "is_domain": true,
+      "explain": "本集《付款条款与核价博弈：用 Should-Cost 与开卷定价击穿管理费虚高》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "My should-cost model tells a different scene."
+      ]
+    },
+    "open-book": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "开卷核价（成本透明化）",
+      "is_domain": true,
+      "explain": "本集《付款条款与核价博弈：用 Should-Cost 与开卷定价击穿管理费虚高》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "before our open-book review"
+      ]
+    },
+    "breakdown": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "费用拆解 / 明细分解",
+      "is_domain": true,
+      "explain": "本集《付款条款与核价博弈：用 Should-Cost 与开卷定价击穿管理费虚高》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "judge your pricing breakdown"
+      ]
+    },
+    "overhead": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "管理费 / 间接运营费用",
+      "is_domain": true,
+      "explain": "本集《付款条款与核价博弈：用 Should-Cost 与开卷定价击穿管理费虚高》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "trim overhead to eight percent"
+      ]
+    },
+    "allocation": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "费用分摊 / 配额",
+      "is_domain": true,
+      "explain": "本集《付款条款与核价博弈：用 Should-Cost 与开卷定价击穿管理费虚高》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "clean allocation rules"
+      ]
+    },
+    "allocate": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "分摊 / 分配",
+      "is_domain": true,
+      "explain": "本集《付款条款与核价博弈：用 Should-Cost 与开卷定价击穿管理费虚高》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "allocate every fee by department"
+      ]
+    },
+    "chargeback": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "内部计费 / 部门扣款分摊",
+      "is_domain": true,
+      "explain": "本集《付款条款与核价博弈：用 Should-Cost 与开卷定价击穿管理费虚高》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "department chargeback rules"
+      ]
+    },
+    "with fresh eyes": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "用新的视角",
+      "explain": "表示以全新、不带成见的角度重新审视，常用于复盘或审核。（语体：中性）",
+      "extensions": [
+        "take a fresh look at"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "with fresh eyes",
+      "line_id": 2
+    },
+    "be known for": {
+      "ipa": "",
+      "pos": "地道搭配 · 开场寒暄",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "以……出名",
+      "explain": "介绍某人的风格或特点，中性偏正面。（语体：中性）",
+      "extensions": [
+        "have a reputation for"
+      ],
+      "function": "开场寒暄",
+      "register": "neutral",
+      "surface": "She's known for",
+      "line_id": 3
+    },
+    "I think you'll find": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "我想你会发现",
+      "explain": "委婉地提出自己的判断，比 I'm sure 更礼貌，谈判中常用。（语体：中性）",
+      "extensions": [
+        "you'll see that"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "I think you'll find",
+      "line_id": 3
+    },
+    "look more like A than B": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "看起来更像 A 而不是 B",
+      "explain": "温和地质疑对方的数字，不直接说对方错。（语体：中性）",
+      "extensions": [
+        "seems closer to A than B"
+      ],
+      "function": "异议拒绝",
+      "register": "neutral",
+      "surface": "looks more like habit than actual cost",
+      "line_id": 4
+    },
+    "don't shoot the messenger": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "别怪传话的人",
+      "explain": "传达坏消息或数据时为自己开脱，带点幽默。（语体：随意）",
+      "extensions": [
+        "I'm just the messenger"
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "Don't shoot the messenger!",
+      "line_id": 5
+    },
+    "say otherwise": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "结论不同、不是这么说的",
+      "explain": "用数据或模型反驳对方，语气平稳有力。（语体：中性）",
+      "extensions": [
+        "points the other way"
+      ],
+      "function": "异议拒绝",
+      "register": "neutral",
+      "surface": "says otherwise",
+      "line_id": 6
+    },
+    "cost reduction, not cost avoidance": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "真正降本，而非成本规避",
+      "explain": "区分会减少实际支出的降本与“避免了涨价”的成本规避；CFO 常追问这一点。（语体：中性）",
+      "extensions": [
+        "hard savings, not soft savings"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "real cost reduction here, not cost avoidance",
+      "line_id": 7
+    },
+    "allocate ... to ...": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "把……分摊到……",
+      "explain": "成本分摊的标准动词；allocate 后接 to，不用 by。（语体：正式）",
+      "extensions": [
+        "charge back to"
+      ],
+      "function": "专业搭配",
+      "register": "formal",
+      "surface": "allocate every fee to the business units",
+      "line_id": 9
+    },
+    "map cleanly": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "能一一对应",
+      "explain": "描述数据、科目、费用条目能直接对应到另一个结构上。（语体：中性）",
+      "extensions": [
+        "line up one-to-one"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "map cleanly",
+      "line_id": 9
+    },
+    "why the sudden ...?": {
+      "ipa": "",
+      "pos": "地道搭配 · 提问摸底",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "怎么突然……？",
+      "explain": "省略谓语的口语问句，询问对方态度为什么突然变化。（语体：随意）",
+      "extensions": [
+        "what's with the sudden ...?"
+      ],
+      "function": "提问摸底",
+      "register": "casual",
+      "surface": "Why the sudden pressure",
+      "line_id": 11
+    },
+    "right down to": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "一直细到……",
+      "explain": "强调检查或分析的细致程度。（语体：随意）",
+      "extensions": [
+        "all the way down to"
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "right down to the ledger",
+      "line_id": 12
+    },
+    "recommend we ...": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "建议我们……",
+      "explain": "recommend 后接 (that) + 主语 + 动词原形，不要说 recommend to sign。（语体：中性）",
+      "extensions": [
+        "advise that we"
+      ],
+      "function": "汇报总结",
+      "register": "neutral",
+      "surface": "before I recommend we sign",
+      "line_id": 13
+    },
+    "bring ... down": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "把……降下来",
+      "explain": "谈判中让步降价的常用说法。（语体：中性）",
+      "extensions": [
+        "reduce"
+      ],
+      "function": "同意让步",
+      "register": "neutral",
+      "surface": "bring the overhead down",
+      "line_id": 14
+    },
+    "put that in writing": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "写成书面形式",
+      "explain": "口头让步后要求书面确认，采购必备说法。（语体：中性）",
+      "extensions": [
+        "confirm that in writing"
+      ],
+      "function": "跟进收尾",
+      "register": "neutral",
+      "surface": "Put that in writing",
+      "line_id": 15
+    },
+    "announce the award": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "宣布定标",
+      "explain": "招标或寻源结束后公布中标结果；award 作名词。（语体：正式）",
+      "extensions": [
+        "notify the winning bidder"
+      ],
+      "function": "专业搭配",
+      "register": "formal",
+      "surface": "announce the award",
+      "line_id": 15
+    },
+    "handle that well": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "应对得好",
+      "explain": "会后评价某人表现，中性偏肯定。（语体：中性）",
+      "extensions": [
+        "did a good job there"
+      ],
+      "function": "汇报总结",
+      "register": "neutral",
+      "surface": "Elena handled that well.",
+      "line_id": 16
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "savings",
+      "cost-avoidance",
+      "cost-reduction",
+      "should-cost",
+      "open-book",
+      "breakdown",
+      "overhead",
+      "allocation",
+      "allocate",
+      "chargeback"
+    ],
+    "chunk_count": 16,
+    "general_words": []
+  }
+}

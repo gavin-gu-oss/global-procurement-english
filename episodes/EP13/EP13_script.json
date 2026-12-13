@@ -1,0 +1,890 @@
+{
+  "episode_id": "EP13",
+  "title_en": "Compliance Check: Unmasking a Shell Vendor",
+  "title_zh": "供应商资格预审与合规尽调：揪出空壳公司与关联风险",
+  "summary_zh": "资格预审中，Priya 收到一条举报，和 Alex 一起查出一家投标方地址造假、与前员工家属有关联、零部件涉及制裁和禁运，还试图送票行贿。两人向 Sarah 汇报，当天取消其短名单资格，并安排内审和法务收尾核查。",
+  "title_en_v2": "Compliance Check: Unmasking the Shell Vendor",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Priya",
+      "en": "Alex, we've just had a whistleblower tip about one of the bidders.",
+      "zh": "Alex，我们刚收到一条举报，涉及其中一家投标方。",
+      "en_orig": "Alex, we just received a whistleblower tip on a procurement bidding firm.",
+      "zh_orig": "Alex，我们刚收到一条关于某家采购投标公司的匿名举报线索。",
+      "domain_words_in_line": [
+        "whistleblower"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "whistleblower"
+      ]
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Okay, careful here. How serious is it?",
+      "zh": "好，这事得谨慎。有多严重？",
+      "en_orig": "Let us prepare our response carefully. How serious is this piece of news?",
+      "zh_orig": "我们谨慎准备应对方案。这条线索到底有多严重？",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "How serious is it?"
+      ],
+      "explained_words": [
+        "How serious is it?"
+      ]
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Priya",
+      "en": "They claim to resell cloud and hardware globally, but there's zero traceability on where their kit actually comes from.",
+      "zh": "他们号称在全球转售云服务和硬件，但设备到底从哪来，完全没有可追溯性。",
+      "en_orig": "They claim to run a global cloud store with poor traceability.",
+      "zh_orig": "他们号称运营全球云服务商店，但底层可追溯性极差。",
+      "domain_words_in_line": [
+        "traceability"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "traceability"
+      ]
+    },
+    {
+      "line_id": 4,
+      "scene_id": 1,
+      "speaker": "Priya",
+      "en": "And their registered address doesn't check out. It doesn't exist, and it doesn't match their bank records.",
+      "zh": "而且他们的注册地址对不上：地址根本不存在，跟银行记录也不一致。",
+      "en_orig": "Their registered street address fails compliance and does not exist in bank records.",
+      "zh_orig": "他们登记的街道地址没过合规核查，在银行系统里压根不存在。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "doesn't check out"
+      ],
+      "explained_words": [
+        "doesn't check out"
+      ]
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Hang on. Look at the name of the company president, the main contact here.",
+      "zh": "等一下。你看公司总裁、也就是主要联系人的名字。",
+      "en_orig": "Wait. Look at the company president and main contact name here.",
+      "zh_orig": "等等，你看这里的公司总裁和主要联系人名字。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "Hang on."
+      ],
+      "explained_words": [
+        "Hang on."
+      ]
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Priya",
+      "en": "She's the wife of a former employee from our regional office.",
+      "zh": "她是我们区域办公室一位前员工的妻子。",
+      "en_orig": "She is the wife of a former employee from our regional office.",
+      "zh_orig": "她是咱们区域办公室一位前员工的配偶。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "That's a potential conflict of interest. We need to cross-check every related party, including anyone on the evaluation team.",
+      "zh": "这可能涉及利益冲突。所有关联方都要交叉核查，包括评标小组里的人。",
+      "en_orig": "That is a textbook conflict-of-interest. We must compare every similar source.",
+      "zh_orig": "这是教科书级别的利益冲突，我们必须把所有类似关联方都交叉比对一遍。",
+      "domain_words_in_line": [
+        "conflict-of-interest"
+      ],
+      "chunks_in_line": [
+        "cross-check",
+        "related party"
+      ],
+      "explained_words": [
+        "conflict-of-interest",
+        "cross-check",
+        "related party"
+      ],
+      "note_zh": "原句称其为“教科书级利益冲突”。前员工的家属本身不一定构成利益冲突，关键要查是否和现任员工、特别是评标人员有关联，所以改为 potential（潜在）并补充核查对象。"
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Priya",
+      "en": "Even worse, some of their components trace back to a sanctioned entity in an embargoed country.",
+      "zh": "更糟的是，他们有些零部件能追溯到受制裁实体，产地还是被禁运的国家。",
+      "en_orig": "Even worse, some hardware parts link to a trade embargo and sanction list.",
+      "zh_orig": "更糟的是，他们部分硬件器件关联到了贸易禁运和制裁清单。",
+      "domain_words_in_line": [
+        "sanction",
+        "embargo"
+      ],
+      "chunks_in_line": [
+        "trace back to"
+      ],
+      "explained_words": [
+        "sanction",
+        "embargo",
+        "trace back to"
+      ]
+    },
+    {
+      "line_id": 9,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "If we'd missed that, we'd be looking at regulatory fines, maybe even a criminal investigation.",
+      "zh": "要是漏查了，我们可能面临监管罚款，甚至刑事调查。",
+      "en_orig": "Suppose we missed that. We could face court fines or police action.",
+      "zh_orig": "假如我们漏查了这一条，公司可能面临法庭重罚甚至警方调查。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "we'd be looking at"
+      ],
+      "explained_words": [
+        "we'd be looking at"
+      ],
+      "note_zh": "原句 court fines or police action 表述不准；违反制裁规定通常是监管罚款，严重的会有刑事调查。"
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Sarah",
+      "en": "Thanks for bringing this straight to me, both of you.",
+      "zh": "谢谢你们俩第一时间来找我。",
+      "en_orig": "I am glad you came to discuss this immediately, Alex and Priya.",
+      "zh_orig": "很高兴你们第一时间来汇报这件事，Alex、Priya。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "bring something straight to someone"
+      ],
+      "explained_words": [
+        "bring something straight to someone"
+      ]
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Their ESG and sustainability report is blank, and the warranty terms are thin.",
+      "zh": "他们的 ESG 和可持续发展报告是空白的，质保条款也很单薄。",
+      "en_orig": "Their ESG and sustainability report is blank, and their warranty is weak.",
+      "zh_orig": "他们的 ESG 和可持续发展报告一片空白，质保条款也很薄弱。",
+      "domain_words_in_line": [
+        "ESG",
+        "sustainability",
+        "warranty"
+      ],
+      "chunks_in_line": [
+        "warranty terms"
+      ],
+      "explained_words": [
+        "ESG",
+        "sustainability",
+        "warranty",
+        "warranty terms"
+      ]
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Priya",
+      "en": "And their regional head offered us season tickets to a sports club. That's bribery, plain and simple.",
+      "zh": "而且他们的区域负责人还要送我们体育俱乐部的季票。这就是行贿，没什么好说的。",
+      "en_orig": "Plus, their local leader offered a sport club ticket as subtle bribery.",
+      "zh_orig": "而且他们的区域负责人还试图送体育俱乐部门票，涉嫌变相商业贿赂。",
+      "domain_words_in_line": [
+        "bribery"
+      ],
+      "chunks_in_line": [
+        "plain and simple"
+      ],
+      "explained_words": [
+        "bribery",
+        "plain and simple"
+      ]
+    },
+    {
+      "line_id": 13,
+      "scene_id": 3,
+      "speaker": "Sarah",
+      "en": "Unbelievable. Do they think integrity's a joke?",
+      "zh": "太离谱了。他们觉得诚信是开玩笑吗？",
+      "en_orig": "Unbelievable. Do they think integrity is something to laugh at?",
+      "zh_orig": "简直荒唐。他们以为商业诚信是可以拿来开玩笑的吗？",
+      "domain_words_in_line": [
+        "integrity"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "integrity"
+      ]
+    },
+    {
+      "line_id": 14,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Bottom line, if shell companies can get through onboarding, we can't control our risk.",
+      "zh": "说到底，如果空壳公司都能通过准入，我们的风险就根本管不住。",
+      "en_orig": "Simply put, we cannot manage budget risk if shell vendors apply for approval.",
+      "zh_orig": "说白了，如果放任空壳公司申请准入审批，我们根本无法管控预算风险。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "bottom line",
+        "get through onboarding"
+      ],
+      "explained_words": [
+        "bottom line",
+        "get through onboarding"
+      ]
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Sarah",
+      "en": "Disqualify them from the shortlist today. And be firm about it.",
+      "zh": "今天就把他们从短名单里剔除，态度要坚决。",
+      "en_orig": "Fire them from our consolidation shortlist right now. Keep your voice firm.",
+      "zh_orig": "立刻把他们从供应商整合短名单里踢出去，表态要坚决。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "disqualify from the shortlist"
+      ],
+      "explained_words": [
+        "disqualify from the shortlist"
+      ],
+      "note_zh": "原句 fire them from... 中 fire 指解雇员工，取消投标人资格应该用 disqualify。"
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Will do. This is exactly what the rationalization program is meant to protect.",
+      "zh": "好的。供应商精简项目要守的就是这个。",
+      "en_orig": "Will do. This fight protects the heart of our rationalization program.",
+      "zh_orig": "明白。这场合规阻击战守住了我们供应商精简计划的核心底线。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "Will do."
+      ],
+      "explained_words": [
+        "Will do."
+      ]
+    },
+    {
+      "line_id": 17,
+      "scene_id": 4,
+      "speaker": "Priya",
+      "en": "I'll brief internal audit and close out the checks.",
+      "zh": "我去跟内审同步，把核查收尾。",
+      "en_orig": "I will arm our audit team with this knowledge and finish the check.",
+      "zh_orig": "我会把这些核查信息同步给审计团队，帮他们完成后续复核。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "close out"
+      ],
+      "explained_words": [
+        "close out"
+      ]
+    },
+    {
+      "line_id": 18,
+      "scene_id": 4,
+      "speaker": "Sarah",
+      "en": "Good. And on the multi-cloud contracts especially, help Legal verify every compliance document.",
+      "zh": "很好。尤其是多云合同，协助法务把每份合规文件都核实一遍。",
+      "en_orig": "Good. Particularly for multi-cloud contracts, help legal verify every compliance document.",
+      "zh_orig": "很好。尤其是多云架构合同，配合法务把每份合规文件都核实到位。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "How serious is it?",
+      "surface": "How serious is it?",
+      "line_id": 2,
+      "zh": "有多严重？",
+      "function": "提问摸底",
+      "register": "neutral",
+      "explain": "接到风险或问题时第一句摸底，简洁直接。",
+      "alt": "How bad is it?"
+    },
+    {
+      "chunk": "doesn't check out",
+      "surface": "doesn't check out",
+      "line_id": 4,
+      "zh": "核实不过、对不上",
+      "function": "风险提示",
+      "register": "casual",
+      "explain": "核查信息与事实不符时常说。反义：it checks out（核实无误）。",
+      "alt": "doesn't add up"
+    },
+    {
+      "chunk": "Hang on.",
+      "surface": "Hang on.",
+      "line_id": 5,
+      "zh": "等一下",
+      "function": "控场推进",
+      "register": "casual",
+      "explain": "打断对方、让大家注意某个细节。比 Wait 稍柔和。",
+      "alt": "Hold on."
+    },
+    {
+      "chunk": "cross-check",
+      "surface": "cross-check",
+      "line_id": 7,
+      "zh": "交叉核对",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "用多个来源互相核对信息，尽调与审计常用。",
+      "alt": "verify against"
+    },
+    {
+      "chunk": "related party",
+      "surface": "related party",
+      "line_id": 7,
+      "zh": "关联方",
+      "function": "专业搭配",
+      "register": "formal",
+      "explain": "财务与合规术语，指与公司或员工有关联关系的个人或企业。",
+      "alt": "connected party"
+    },
+    {
+      "chunk": "trace back to",
+      "surface": "trace back to",
+      "line_id": 8,
+      "zh": "追溯到",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "查来源、查供应链时常用，和 traceability 是一组。",
+      "alt": "be linked to"
+    },
+    {
+      "chunk": "we'd be looking at",
+      "surface": "we'd be looking at",
+      "line_id": 9,
+      "zh": "我们会面临",
+      "function": "风险提示",
+      "register": "neutral",
+      "explain": "描述可能后果，比 we would face 更口语。",
+      "alt": "we'd be facing"
+    },
+    {
+      "chunk": "bring something straight to someone",
+      "surface": "bringing this straight to me",
+      "line_id": 10,
+      "zh": "第一时间上报给某人",
+      "function": "开场寒暄",
+      "register": "neutral",
+      "explain": "领导肯定下属及时汇报时常用。",
+      "alt": "escalate this right away"
+    },
+    {
+      "chunk": "warranty terms",
+      "surface": "warranty terms",
+      "line_id": 11,
+      "zh": "质保条款",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "合同里关于质保期、范围、责任的条款。可说 warranty terms are thin/weak（条款单薄）。",
+      "alt": "warranty provisions"
+    },
+    {
+      "chunk": "plain and simple",
+      "surface": "plain and simple",
+      "line_id": 12,
+      "zh": "明摆着的，没什么好说的",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "放在判断后面加强语气，表示事情本质很清楚。",
+      "alt": "no two ways about it"
+    },
+    {
+      "chunk": "bottom line",
+      "surface": "Bottom line",
+      "line_id": 14,
+      "zh": "说到底、结论是",
+      "function": "汇报总结",
+      "register": "casual",
+      "explain": "给结论时开头用，也说 The bottom line is...",
+      "alt": "In short,"
+    },
+    {
+      "chunk": "get through onboarding",
+      "surface": "get through onboarding",
+      "line_id": 14,
+      "zh": "通过供应商准入",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "onboarding 在采购里指供应商准入建档流程。",
+      "alt": "pass vendor onboarding"
+    },
+    {
+      "chunk": "disqualify from the shortlist",
+      "surface": "Disqualify them from the shortlist",
+      "line_id": 15,
+      "zh": "从短名单中取消资格",
+      "function": "专业搭配",
+      "register": "formal",
+      "explain": "取消投标人资格的标准说法，不要用 fire。",
+      "alt": "remove them from the shortlist"
+    },
+    {
+      "chunk": "Will do.",
+      "surface": "Will do.",
+      "line_id": 16,
+      "zh": "好的，马上办",
+      "function": "跟进收尾",
+      "register": "casual",
+      "explain": "接受任务的简短回应，比 OK 更职业。",
+      "alt": "On it."
+    },
+    {
+      "chunk": "close out",
+      "surface": "close out the checks",
+      "line_id": 17,
+      "zh": "收尾、结案",
+      "function": "跟进收尾",
+      "register": "neutral",
+      "explain": "把一项工作做完并正式关闭，项目和审计常用。",
+      "alt": "wrap up"
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "That's a potential conflict of interest.",
+      "zh": "这可能涉及利益冲突。",
+      "scenario": "发现投标方与员工有关联时提示风险"
+    },
+    {
+      "en": "their registered address doesn't check out",
+      "zh": "他们的注册地址核实不过",
+      "scenario": "汇报供应商资质核查异常"
+    },
+    {
+      "en": "Disqualify them from the shortlist today.",
+      "zh": "今天就把他们从短名单里剔除。",
+      "scenario": "拍板取消违规投标方资格"
+    },
+    {
+      "en": "If we'd missed that, we'd be looking at regulatory fines",
+      "zh": "要是漏查了，我们可能面临监管罚款",
+      "scenario": "向管理层说明合规漏查的后果"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "whistleblower 指的是？",
+      "options": [
+        "A. 投标代理",
+        "B. 举报违规行为的人（吹哨人）",
+        "C. 外部审计师",
+        "D. 制裁名单"
+      ],
+      "answer": 1,
+      "explain": "本集一开始就是收到 whistleblower tip（举报线索）。"
+    },
+    {
+      "q": "sanction 和 embargo 在合规排查中的含义，哪项正确？",
+      "options": [
+        "A. sanction 是对特定个人/实体的制裁，embargo 是对国家或地区的贸易禁运",
+        "B. 两者都指质保条款",
+        "C. sanction 是批准，embargo 是关税",
+        "D. 两者都是 ESG 指标"
+      ],
+      "answer": 0,
+      "explain": "本集：零部件追溯到受制裁实体（sanctioned entity），产地是被禁运国家（embargoed country）。注意 sanction 作动词有时也有“批准”义，合规语境下是“制裁”。"
+    },
+    {
+      "q": "核查发现供应商信息与事实对不上，最自然的说法是？",
+      "options": [
+        "A. Their address is not correct truth.",
+        "B. Their address fails the checking.",
+        "C. Their address is wrong-wrong.",
+        "D. Their address doesn't check out."
+      ],
+      "answer": 3,
+      "explain": "doesn't check out 是“核实不过”的地道说法。"
+    },
+    {
+      "q": "向领导汇报时想先给结论，下面哪个开头最合适？",
+      "options": [
+        "A. Bottom line,",
+        "B. Let us say,",
+        "C. In my family,",
+        "D. Very very simply,"
+      ],
+      "answer": 0,
+      "explain": "Bottom line 用来直接给结论。B 用了生硬的 Let us，D 堆砌副词。"
+    },
+    {
+      "q": "为什么 Alex 说这是“潜在”利益冲突，而不是直接定性？",
+      "options": [
+        "A. 因为对方已经被列入制裁名单",
+        "B. 因为对方报价太高",
+        "C. 因为联系人只是前员工的妻子，还要查是否和现任员工、评标人员有关联",
+        "D. 因为 Sarah 不在场"
+      ],
+      "answer": 2,
+      "explain": "前员工家属本身不一定构成利益冲突，所以 Alex 要求交叉核查所有关联方，包括评标小组。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "bribery": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "商业贿赂",
+      "is_domain": true,
+      "explain": "本集《供应商资质预审与合规尽调：排查壳公司与关联风险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Offering luxury tickets counts as bribery."
+      ]
+    },
+    "whistleblower": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "匿名举报人 / 吹哨人",
+      "is_domain": true,
+      "explain": "本集《供应商资质预审与合规尽调：排查壳公司与关联风险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "A whistleblower tip flagged the shell company."
+      ]
+    },
+    "integrity": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "廉洁 / 商业诚信",
+      "is_domain": true,
+      "explain": "本集《供应商资质预审与合规尽调：排查壳公司与关联风险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Procurement integrity is non-negotiable."
+      ]
+    },
+    "conflict-of-interest": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "利益冲突（关联交易隐患）",
+      "is_domain": true,
+      "explain": "本集《供应商资质预审与合规尽调：排查壳公司与关联风险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Hiring a former employee's spouse creates a conflict-of-interest."
+      ]
+    },
+    "sanction": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "国际制裁（清单排查）",
+      "is_domain": true,
+      "explain": "本集《供应商资质预审与合规尽调：排查壳公司与关联风险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "We screen all vendors against global sanction lists."
+      ]
+    },
+    "embargo": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "贸易禁运",
+      "is_domain": true,
+      "explain": "本集《供应商资质预审与合规尽调：排查壳公司与关联风险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Hardware parts from an embargo region are banned."
+      ]
+    },
+    "ESG": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "环境、社会与公司治理",
+      "is_domain": true,
+      "explain": "本集《供应商资质预审与合规尽调：排查壳公司与关联风险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Every Tier-1 vendor must submit an ESG report."
+      ]
+    },
+    "sustainability": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "可持续发展能力",
+      "is_domain": true,
+      "explain": "本集《供应商资质预审与合规尽调：排查壳公司与关联风险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Sustainability scores carry ten percent weight."
+      ]
+    },
+    "traceability": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "供应链可追溯性",
+      "is_domain": true,
+      "explain": "本集《供应商资质预审与合规尽调：排查壳公司与关联风险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Poor traceability hides unapproved subcontractors."
+      ]
+    },
+    "warranty": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "质保 / 质量保证条款",
+      "is_domain": true,
+      "explain": "本集《供应商资质预审与合规尽调：排查壳公司与关联风险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Their three-year hardware warranty is too weak."
+      ]
+    },
+    "How serious is it?": {
+      "ipa": "",
+      "pos": "地道搭配 · 提问摸底",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "有多严重？",
+      "explain": "接到风险或问题时第一句摸底，简洁直接。（语体：中性）",
+      "extensions": [
+        "How bad is it?"
+      ],
+      "function": "提问摸底",
+      "register": "neutral",
+      "surface": "How serious is it?",
+      "line_id": 2
+    },
+    "doesn't check out": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "核实不过、对不上",
+      "explain": "核查信息与事实不符时常说。反义：it checks out（核实无误）。（语体：随意）",
+      "extensions": [
+        "doesn't add up"
+      ],
+      "function": "风险提示",
+      "register": "casual",
+      "surface": "doesn't check out",
+      "line_id": 4
+    },
+    "Hang on.": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "等一下",
+      "explain": "打断对方、让大家注意某个细节。比 Wait 稍柔和。（语体：随意）",
+      "extensions": [
+        "Hold on."
+      ],
+      "function": "控场推进",
+      "register": "casual",
+      "surface": "Hang on.",
+      "line_id": 5
+    },
+    "cross-check": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "交叉核对",
+      "explain": "用多个来源互相核对信息，尽调与审计常用。（语体：中性）",
+      "extensions": [
+        "verify against"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "cross-check",
+      "line_id": 7
+    },
+    "related party": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "关联方",
+      "explain": "财务与合规术语，指与公司或员工有关联关系的个人或企业。（语体：正式）",
+      "extensions": [
+        "connected party"
+      ],
+      "function": "专业搭配",
+      "register": "formal",
+      "surface": "related party",
+      "line_id": 7
+    },
+    "trace back to": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "追溯到",
+      "explain": "查来源、查供应链时常用，和 traceability 是一组。（语体：中性）",
+      "extensions": [
+        "be linked to"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "trace back to",
+      "line_id": 8
+    },
+    "we'd be looking at": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "我们会面临",
+      "explain": "描述可能后果，比 we would face 更口语。（语体：中性）",
+      "extensions": [
+        "we'd be facing"
+      ],
+      "function": "风险提示",
+      "register": "neutral",
+      "surface": "we'd be looking at",
+      "line_id": 9
+    },
+    "bring something straight to someone": {
+      "ipa": "",
+      "pos": "地道搭配 · 开场寒暄",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "第一时间上报给某人",
+      "explain": "领导肯定下属及时汇报时常用。（语体：中性）",
+      "extensions": [
+        "escalate this right away"
+      ],
+      "function": "开场寒暄",
+      "register": "neutral",
+      "surface": "bringing this straight to me",
+      "line_id": 10
+    },
+    "warranty terms": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "质保条款",
+      "explain": "合同里关于质保期、范围、责任的条款。可说 warranty terms are thin/weak（条款单薄）。（语体：中性）",
+      "extensions": [
+        "warranty provisions"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "warranty terms",
+      "line_id": 11
+    },
+    "plain and simple": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "明摆着的，没什么好说的",
+      "explain": "放在判断后面加强语气，表示事情本质很清楚。（语体：随意）",
+      "extensions": [
+        "no two ways about it"
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "plain and simple",
+      "line_id": 12
+    },
+    "bottom line": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "说到底、结论是",
+      "explain": "给结论时开头用，也说 The bottom line is...（语体：随意）",
+      "extensions": [
+        "In short,"
+      ],
+      "function": "汇报总结",
+      "register": "casual",
+      "surface": "Bottom line",
+      "line_id": 14
+    },
+    "get through onboarding": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "通过供应商准入",
+      "explain": "onboarding 在采购里指供应商准入建档流程。（语体：中性）",
+      "extensions": [
+        "pass vendor onboarding"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "get through onboarding",
+      "line_id": 14
+    },
+    "disqualify from the shortlist": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "从短名单中取消资格",
+      "explain": "取消投标人资格的标准说法，不要用 fire。（语体：正式）",
+      "extensions": [
+        "remove them from the shortlist"
+      ],
+      "function": "专业搭配",
+      "register": "formal",
+      "surface": "Disqualify them from the shortlist",
+      "line_id": 15
+    },
+    "Will do.": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "好的，马上办",
+      "explain": "接受任务的简短回应，比 OK 更职业。（语体：随意）",
+      "extensions": [
+        "On it."
+      ],
+      "function": "跟进收尾",
+      "register": "casual",
+      "surface": "Will do.",
+      "line_id": 16
+    },
+    "close out": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "收尾、结案",
+      "explain": "把一项工作做完并正式关闭，项目和审计常用。（语体：中性）",
+      "extensions": [
+        "wrap up"
+      ],
+      "function": "跟进收尾",
+      "register": "neutral",
+      "surface": "close out the checks",
+      "line_id": 17
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "bribery",
+      "whistleblower",
+      "integrity",
+      "conflict-of-interest",
+      "sanction",
+      "embargo",
+      "ESG",
+      "sustainability",
+      "traceability",
+      "warranty"
+    ],
+    "chunk_count": 15,
+    "general_words": []
+  }
+}

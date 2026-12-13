@@ -1,0 +1,941 @@
+{
+  "episode_id": "EP22",
+  "title_en": "Budget Season: CapEx, OpEx and Cashflow",
+  "title_zh": "预算编制与偏差分析：拉齐 CapEx/OpEx 与现金流口径",
+  "summary_zh": "新财年预算会上，CFO Sarah 和 Alex 拆解 SaaS 供应商 Marcus 的整年预付报价：预付提前消耗现金、拖累营运资金。Marcus 主动提出延长账期，Alex 要求让成本留在应付账款并对美元敞口做汇率对冲，Sarah 最后拍板切分 CapEx/OpEx、核对预测偏差并测算对冲方案。",
+  "title_en_v2": "Budgeting War: CapEx, OpEx, and Cashflow",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Sarah",
+      "en": "Okay, everyone, we're short on time. I want the budget direction settled this afternoon.",
+      "zh": "好了各位，时间不多了。今天下午我要把预算方向定下来。",
+      "en_orig": "Everybody, look at the clock. Let us define our budget direction this afternoon.",
+      "zh_orig": "各位看看时间。今天下午我们把新财年的预算方向定下来。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "short on time"
+      ],
+      "explained_words": [
+        "short on time"
+      ]
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Sure. Last year's software deal hurt us on OpEx, cashflow and working capital.",
+      "zh": "好的。去年那笔软件采购在运营支出、现金流和营运资金上都让我们吃了亏。",
+      "en_orig": "Okay, Sarah. Our previous software plan hurt OPEX, cashflow, and working-capital last year.",
+      "zh_orig": "好的，Sarah。去年的软件采购方案伤了运营支出、现金流和营运资金。",
+      "domain_words_in_line": [
+        "cashflow",
+        "working-capital"
+      ],
+      "chunks_in_line": [
+        "hurt us on"
+      ],
+      "explained_words": [
+        "cashflow",
+        "working-capital",
+        "hurt us on"
+      ]
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Marcus",
+      "en": "Which is why I've brought an option that should pay for itself.",
+      "zh": "所以我这次带来了一个能自己回本的方案。",
+      "en_orig": "As your professional partner, I brought a green light option to boost income.",
+      "zh_orig": "作为贵司的专业合作伙伴，我带了个能拉动收益的绿灯方案。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "pay for itself"
+      ],
+      "explained_words": [
+        "pay for itself"
+      ],
+      "note_zh": "原句“boost income（提升收入）”是供应商夸大其词且不准确，改为更常见的销售说法“pay for itself（自己回本）”。"
+    },
+    {
+      "line_id": 4,
+      "scene_id": 1,
+      "speaker": "Sarah",
+      "en": "Skip the pitch. What's the gross-margin impact?",
+      "zh": "推销就免了。对毛利率有什么影响？",
+      "en_orig": "Do not sing a sweet song yet, Marcus. Show me our gross-margin impact.",
+      "zh_orig": "先别唱高调，Marcus。给我看它对公司毛利率的实际影响。",
+      "domain_words_in_line": [
+        "margin",
+        "gross-margin"
+      ],
+      "chunks_in_line": [
+        "skip the pitch"
+      ],
+      "explained_words": [
+        "margin",
+        "gross-margin",
+        "skip the pitch"
+      ]
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Your contract bills the full year upfront. Cash goes out in month one, while our receivables lag well behind.",
+      "zh": "你们合同要求整年预付。现金第一个月就流出去了，而我们的应收款回笼要晚得多。",
+      "en_orig": "Because your contract bills upfront, our payable line jumps while receivable lags.",
+      "zh_orig": "因为你们合同要求预付，我们的应付账款猛增，而应收账款却滞后。",
+      "domain_words_in_line": [
+        "receivable"
+      ],
+      "chunks_in_line": [
+        "lag behind"
+      ],
+      "explained_words": [
+        "receivable",
+        "lag behind"
+      ],
+      "note_zh": "原句说“预付导致应付账款猛增”是错的：预付会直接消耗现金（形成预付资产），而不是增加应付账款。改为现金提前流出、应收回款滞后造成的错配。"
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Sarah",
+      "en": "Exactly. Liquidity and solvency matter more to me than a cheap sticker price.",
+      "zh": "没错。对我来说，流动性和偿债能力比一个便宜的标价重要得多。",
+      "en_orig": "Exactly. Strong liquidity and solvency matter more than a cheap upfront sticker.",
+      "zh_orig": "没错。稳健的流动性和偿债能力，比表面便宜的一次性报价重要得多。",
+      "domain_words_in_line": [
+        "liquidity",
+        "solvency"
+      ],
+      "chunks_in_line": [
+        "sticker price"
+      ],
+      "explained_words": [
+        "liquidity",
+        "solvency",
+        "sticker price"
+      ]
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Marcus",
+      "en": "I'd rather have that debate than guess. Would it help if we extended your credit terms?",
+      "zh": "我宁愿把这事摊开讨论，也不想瞎猜。如果我们给你们延长账期，会有帮助吗？",
+      "en_orig": "I prefer a useful debate over dark guesses. Can we extend our credit terms?",
+      "zh_orig": "我更喜欢有建设性的讨论，而不是盲猜。我们可以延长信用账期吗？",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "I'd rather ... than ...",
+        "extend credit terms"
+      ],
+      "explained_words": [
+        "I'd rather ... than ...",
+        "extend credit terms"
+      ]
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "It would. Then the cost sits in payables instead of leaving on day one. And since it's priced in dollars, we'll hedge the exchange-rate exposure.",
+      "zh": "会有帮助。这样这笔钱就挂在应付账款上，而不是第一天就付出去。另外它是美元计价，我们会对汇率敞口做对冲。",
+      "en_orig": "Yes, and we must maintain strict exchange-rate hedging against sudden tariff shocks.",
+      "zh_orig": "可以，而且我们必须保持严格的汇率对冲，防范突发的关税冲击。",
+      "domain_words_in_line": [
+        "exchange-rate",
+        "payable"
+      ],
+      "chunks_in_line": [
+        "sit in payables",
+        "hedge the exposure"
+      ],
+      "explained_words": [
+        "exchange-rate",
+        "payable",
+        "sit in payables",
+        "hedge the exposure"
+      ],
+      "note_zh": "原句说用汇率对冲防范“关税冲击”是错的：汇率对冲只能管汇率风险，管不了关税。改为对冲美元计价带来的汇率敞口。"
+    },
+    {
+      "line_id": 9,
+      "scene_id": 3,
+      "speaker": "Sarah",
+      "en": "Picture opening the weekend papers and finding our margin's been wiped out.",
+      "zh": "想象一下，周末翻开财经报纸，发现我们的利润率被吞得一干二净。",
+      "en_orig": "Imagine reading the newspaper on the weekend and finding our margin dead.",
+      "zh_orig": "试想一下，周末看财经新闻时突然发现我们的利润率全没了。",
+      "domain_words_in_line": [
+        "margin"
+      ],
+      "chunks_in_line": [
+        "wipe out"
+      ],
+      "explained_words": [
+        "margin",
+        "wipe out"
+      ]
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "We took a withholding hit in Q2.",
+      "zh": "二季度我们就吃过一次预提税的亏。",
+      "en_orig": "I still have a clear memory of that customs withholding hit in Q2.",
+      "zh_orig": "我对二季度那次海关预提税冲击依然记忆犹新。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "take a hit"
+      ],
+      "explained_words": [
+        "take a hit"
+      ],
+      "note_zh": "原句“customs withholding”混淆了海关关税与预提税，两者是不同的税种，改为预提税。"
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Marcus",
+      "en": "Fair point. Even my daughter laughed when I tried explaining corporate tax to her.",
+      "zh": "有道理。我给我女儿讲企业所得税的时候，她都笑了。",
+      "en_orig": "Fair point. Even my daughter laughed when I explained corporate tax property rules.",
+      "zh_orig": "有道理。连我女儿听我讲企业税务产权规则时都笑出声了。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": [],
+      "note_zh": "原句“corporate tax property rules”含义不清，简化为 corporate tax。"
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Sarah",
+      "en": "If a kid can spot bad cash timing, so can our board. Don't push back on governance here.",
+      "zh": "连小孩都看得出资金时点不对，我们董事会更看得出来。这件事上别跟治理要求对着干。",
+      "en_orig": "A child can spot bad cash timing! Do not object to clean governance.",
+      "zh_orig": "连小孩都能看出资金错配的问题！别抗拒规范的预算治理。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "push back on"
+      ],
+      "explained_words": [
+        "push back on"
+      ]
+    },
+    {
+      "line_id": 13,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Let's do a quick exercise and work out what paying upfront really costs us in interest.",
+      "zh": "我们快速算一笔账，看看预付实际让我们损失了多少利息。",
+      "en_orig": "Let us perform a quick exercise to discover every hidden interest cost.",
+      "zh_orig": "我们来做个快速测算，把所有隐性利息成本都挖出来。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "work out"
+      ],
+      "explained_words": [
+        "work out"
+      ]
+    },
+    {
+      "line_id": 14,
+      "scene_id": 4,
+      "speaker": "Marcus",
+      "en": "Have a look at this benchmark on cloud pricing. It should help us get stakeholders aligned.",
+      "zh": "看看这份云定价的对标数据，应该能帮我们把各业务方拉齐。",
+      "en_orig": "Look at this post on cloud pricing. My team can earn stakeholder alignment.",
+      "zh_orig": "看这篇云定价分析。我们团队一定能赢得各业务方的认可对齐。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "get stakeholders aligned"
+      ],
+      "explained_words": [
+        "get stakeholders aligned"
+      ]
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Sounds good, but if this goes wrong, it's my budget on the line.",
+      "zh": "听起来不错，但要是出了问题，担风险的是我的预算。",
+      "en_orig": "That ring of confidence sounds nice, yet the main risk is still mine.",
+      "zh_orig": "听上去很有底气，但核心预算风险最终还是得我来扛。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "on the line"
+      ],
+      "explained_words": [
+        "on the line"
+      ]
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Sarah",
+      "en": "Here's where I've landed. Split CapEx and OpEx cleanly, check forecast variance, and model the hedging options.",
+      "zh": "我的结论是：把资本性支出和运营支出切分干净，核对预测偏差，再把几种对冲方案测算一下。",
+      "en_orig": "Here is my conclusion: split CapEx cleanly, check forecast variance, and test hedging possibility.",
+      "zh_orig": "我的结论是：把资本性支出切分干净，核对预测偏差，并测试汇率对冲方案。",
+      "domain_words_in_line": [
+        "hedging"
+      ],
+      "chunks_in_line": [
+        "here's where I've landed"
+      ],
+      "explained_words": [
+        "hedging",
+        "here's where I've landed"
+      ],
+      "note_zh": "原句只说“切分 CapEx”，按主题补全为 CapEx 与 OpEx 分开：SaaS 订阅一般计入 OpEx，只有符合条件的实施费用才可能资本化。"
+    },
+    {
+      "line_id": 17,
+      "scene_id": 4,
+      "speaker": "Marcus",
+      "en": "Deal. Why don't we go through the revised numbers over dinner somewhere quiet?",
+      "zh": "成交。要不我们找个安静的地方，边吃饭边过一遍修订后的数字？",
+      "en_orig": "Deal. Let us finalize the revised numbers over dinner at a quiet restaurant.",
+      "zh_orig": "成交。我们找家安静的餐厅边吃边敲定修订后的数字吧。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": [],
+      "note_zh": "保留原情节。现实中谈判期间接受供应商宴请须遵守公司的礼品与招待政策，采购方通常会婉拒或自付。"
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "short on time",
+      "surface": "we're short on time",
+      "line_id": 1,
+      "zh": "时间不多了",
+      "function": "控场推进",
+      "register": "neutral",
+      "explain": "会议开场或收尾时催促推进，比 we don't have much time 更简洁。",
+      "alt": "we're tight on time"
+    },
+    {
+      "chunk": "hurt us on",
+      "surface": "hurt us on OpEx, cashflow and working capital",
+      "line_id": 2,
+      "zh": "在……方面让我们吃亏",
+      "function": "汇报总结",
+      "register": "neutral",
+      "explain": "复盘时说明某个决定在哪些指标上造成了损失，on 后接具体维度。",
+      "alt": "cost us on"
+    },
+    {
+      "chunk": "pay for itself",
+      "surface": "pay for itself",
+      "line_id": 3,
+      "zh": "自己回本",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "销售常用：投资带来的节省或收益能覆盖其成本。听到时要追问回本周期。",
+      "alt": "generate a positive ROI"
+    },
+    {
+      "chunk": "skip the pitch",
+      "surface": "Skip the pitch.",
+      "line_id": 4,
+      "zh": "推销就免了",
+      "function": "控场推进",
+      "register": "casual",
+      "explain": "让对方别讲套话、直接给数字，语气直接，对供应商可用，对上级慎用。",
+      "alt": "let's get to the numbers"
+    },
+    {
+      "chunk": "lag behind",
+      "surface": "lag well behind",
+      "line_id": 5,
+      "zh": "滞后、落后",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "常用于回款、交付、指标落后于预期，如 collections lag behind billing。",
+      "alt": "trail"
+    },
+    {
+      "chunk": "sticker price",
+      "surface": "a cheap sticker price",
+      "line_id": 6,
+      "zh": "标价、表面价格",
+      "function": "专业搭配",
+      "register": "casual",
+      "explain": "指未考虑账期、隐性费用前的名义价格，常与 TCO 对比。",
+      "alt": "list price"
+    },
+    {
+      "chunk": "I'd rather ... than ...",
+      "surface": "I'd rather have that debate than guess",
+      "line_id": 7,
+      "zh": "我宁愿……也不……",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "表达偏好的万能句式；rather 后接动词原形，than 后也接原形。",
+      "alt": "I'd prefer to ... rather than ..."
+    },
+    {
+      "chunk": "extend credit terms",
+      "surface": "extended your credit terms",
+      "line_id": 7,
+      "zh": "延长账期",
+      "function": "条件交换",
+      "register": "neutral",
+      "explain": "供应商给买方更长付款期限；谈判中常作为交换筹码。",
+      "alt": "give you longer payment terms"
+    },
+    {
+      "chunk": "sit in payables",
+      "surface": "the cost sits in payables",
+      "line_id": 8,
+      "zh": "挂在应付账款上",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "说明一笔支出尚未付现、仍在应付账款中，体现营运资金管理思路。",
+      "alt": "stay on the AP ledger"
+    },
+    {
+      "chunk": "hedge the exposure",
+      "surface": "hedge the exchange-rate exposure",
+      "line_id": 8,
+      "zh": "对冲敞口",
+      "function": "专业搭配",
+      "register": "formal",
+      "explain": "exposure 指风险敞口；hedge 是动词，不需要加 against 也可直接接 exposure。",
+      "alt": "lock in the rate"
+    },
+    {
+      "chunk": "wipe out",
+      "surface": "been wiped out",
+      "line_id": 9,
+      "zh": "吞噬殆尽、清零",
+      "function": "风险提示",
+      "register": "casual",
+      "explain": "形容利润、降本被一次性抹掉，语气强烈。",
+      "alt": "eat up"
+    },
+    {
+      "chunk": "take a hit",
+      "surface": "took a withholding hit",
+      "line_id": 10,
+      "zh": "遭受损失、挨了一刀",
+      "function": "汇报总结",
+      "register": "casual",
+      "explain": "描述财务上受到冲击，hit 前可加修饰语说明来源。",
+      "alt": "suffer a loss"
+    },
+    {
+      "chunk": "push back on",
+      "surface": "push back on governance",
+      "line_id": 12,
+      "zh": "抵制、反驳",
+      "function": "异议拒绝",
+      "register": "neutral",
+      "explain": "表示对要求或方案提出反对；push back on + 名词。常见错误：漏掉 on。",
+      "alt": "resist"
+    },
+    {
+      "chunk": "work out",
+      "surface": "work out what paying upfront really costs us",
+      "line_id": 13,
+      "zh": "算清楚、搞明白",
+      "function": "提问摸底",
+      "register": "casual",
+      "explain": "口语中计算或弄清某个数字的常用说法。",
+      "alt": "figure out"
+    },
+    {
+      "chunk": "get stakeholders aligned",
+      "surface": "get stakeholders aligned",
+      "line_id": 14,
+      "zh": "让各相关方对齐",
+      "function": "控场推进",
+      "register": "neutral",
+      "explain": "跨部门推动共识时常用；比 earn alignment 地道。",
+      "alt": "get everyone on the same page"
+    },
+    {
+      "chunk": "on the line",
+      "surface": "it's my budget on the line",
+      "line_id": 15,
+      "zh": "面临风险、押上了",
+      "function": "风险提示",
+      "register": "casual",
+      "explain": "表示某物会因结果受损，如 my reputation is on the line。",
+      "alt": "at stake"
+    },
+    {
+      "chunk": "here's where I've landed",
+      "surface": "Here's where I've landed.",
+      "line_id": 16,
+      "zh": "我的结论是",
+      "function": "汇报总结",
+      "register": "neutral",
+      "explain": "讨论后给出最终判断，比 my conclusion is 更口语、更像管理者说话。",
+      "alt": "here's my call"
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "Skip the pitch. What's the gross-margin impact?",
+      "zh": "推销就免了。对毛利率有什么影响？",
+      "scenario": "让供应商直接给财务影响"
+    },
+    {
+      "en": "Would it help if we extended your credit terms?",
+      "zh": "如果我们给你们延长账期，会有帮助吗？",
+      "scenario": "供应商主动用账期做交换"
+    },
+    {
+      "en": "Then the cost sits in payables instead of leaving on day one.",
+      "zh": "这样这笔钱就挂在应付账款上，而不是第一天就付出去。",
+      "scenario": "解释账期对营运资金的好处"
+    },
+    {
+      "en": "Here's where I've landed.",
+      "zh": "我的结论是。",
+      "scenario": "会议结尾拍板"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "SaaS 合同要求整年预付，对买方财务的直接影响是？",
+      "options": [
+        "A. 应付账款大幅增加",
+        "B. 现金提前流出，占用营运资金",
+        "C. 应收账款增加",
+        "D. 毛利率立即上升"
+      ],
+      "answer": 1,
+      "explain": "预付会直接消耗现金，形成预付资产，不会增加应付账款。所以 Alex 希望用账期让成本“sits in payables”。"
+    },
+    {
+      "q": "Alex 说美元计价要“hedge the exchange-rate exposure”，汇率对冲能管住的是？",
+      "options": [
+        "A. 关税突然上调",
+        "B. 预提税税率变化",
+        "C. 汇率波动带来的成本变化",
+        "D. 供应商涨价"
+      ],
+      "answer": 2,
+      "explain": "汇率对冲只处理货币汇率风险，不能防范关税或税率变化。"
+    },
+    {
+      "q": "你想让供应商别讲套话、直接说对毛利率的影响，最合适的说法是？",
+      "options": [
+        "A. Do not sing a sweet song yet.",
+        "B. Skip the pitch. What's the gross-margin impact?",
+        "C. Please stop your selling speech now.",
+        "D. No song, show margin."
+      ],
+      "answer": 1,
+      "explain": "Skip the pitch 简洁直接，是会议中常见说法。"
+    },
+    {
+      "q": "会议讨论完，你要给出自己的最终判断，最地道的开头是？",
+      "options": [
+        "A. Here is my conclusion speech:",
+        "B. My final landing is:",
+        "C. Let us conclude the direction:",
+        "D. Here's where I've landed."
+      ],
+      "answer": 3,
+      "explain": "Here's where I've landed 是管理者口语中常用的拍板开场。"
+    },
+    {
+      "q": "本集最后 Sarah 给出的三项指示不包括哪一项？",
+      "options": [
+        "A. 把 CapEx 和 OpEx 切分干净",
+        "B. 核对预测偏差",
+        "C. 测算对冲方案",
+        "D. 立即全额预付锁定价格"
+      ],
+      "answer": 3,
+      "explain": "Sarah 要求切分 CapEx/OpEx、核对预测偏差、测算对冲方案；全额预付正是大家反对的。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "exchange-rate": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "汇率",
+      "is_domain": true,
+      "explain": "本集《预算编制与偏差分析：拉齐 CapEx 与 OpEx 及现金流口径》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "strict exchange-rate hedging"
+      ]
+    },
+    "hedging": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "对冲 / 套期保值",
+      "is_domain": true,
+      "explain": "本集《预算编制与偏差分析：拉齐 CapEx 与 OpEx 及现金流口径》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "test every hedging possibility"
+      ]
+    },
+    "margin": {
+      "ipa": "/ˈmɑːrdʒɪn/",
+      "pos": "n.",
+      "zh": "利润率 / 毛利空间",
+      "is_domain": true,
+      "explain": "CFO 最关心的经营指标之一：间接采购每省下 1 美元，几乎等价于直接增厚税前利润。",
+      "extensions": [
+        "gross margin (毛利率)",
+        "protect our margin (守住利润率)",
+        "vendor margin (供应商利润空间)"
+      ]
+    },
+    "gross-margin": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "毛利率",
+      "is_domain": true,
+      "explain": "本集《预算编制与偏差分析：拉齐 CapEx 与 OpEx 及现金流口径》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Show me our gross-margin impact."
+      ]
+    },
+    "cashflow": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "现金流",
+      "is_domain": true,
+      "explain": "本集《预算编制与偏差分析：拉齐 CapEx 与 OpEx 及现金流口径》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "hurt cashflow and working-capital"
+      ]
+    },
+    "liquidity": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "流动性（资金变现能力）",
+      "is_domain": true,
+      "explain": "本集《预算编制与偏差分析：拉齐 CapEx 与 OpEx 及现金流口径》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Strong liquidity and solvency matter."
+      ]
+    },
+    "solvency": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "偿债能力",
+      "is_domain": true,
+      "explain": "本集《预算编制与偏差分析：拉齐 CapEx 与 OpEx 及现金流口径》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "protect liquidity and solvency"
+      ]
+    },
+    "working-capital": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "营运资金",
+      "is_domain": true,
+      "explain": "本集《预算编制与偏差分析：拉齐 CapEx 与 OpEx 及现金流口径》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "hurt cashflow and working-capital"
+      ]
+    },
+    "payable": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "应付账款",
+      "is_domain": true,
+      "explain": "本集《预算编制与偏差分析：拉齐 CapEx 与 OpEx 及现金流口径》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "our payable line jumps"
+      ]
+    },
+    "receivable": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "应收账款",
+      "is_domain": true,
+      "explain": "本集《预算编制与偏差分析：拉齐 CapEx 与 OpEx 及现金流口径》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "while receivable lags"
+      ]
+    },
+    "short on time": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "时间不多了",
+      "explain": "会议开场或收尾时催促推进，比 we don't have much time 更简洁。（语体：中性）",
+      "extensions": [
+        "we're tight on time"
+      ],
+      "function": "控场推进",
+      "register": "neutral",
+      "surface": "we're short on time",
+      "line_id": 1
+    },
+    "hurt us on": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "在……方面让我们吃亏",
+      "explain": "复盘时说明某个决定在哪些指标上造成了损失，on 后接具体维度。（语体：中性）",
+      "extensions": [
+        "cost us on"
+      ],
+      "function": "汇报总结",
+      "register": "neutral",
+      "surface": "hurt us on OpEx, cashflow and working capital",
+      "line_id": 2
+    },
+    "pay for itself": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "自己回本",
+      "explain": "销售常用：投资带来的节省或收益能覆盖其成本。听到时要追问回本周期。（语体：中性）",
+      "extensions": [
+        "generate a positive ROI"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "pay for itself",
+      "line_id": 3
+    },
+    "skip the pitch": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "推销就免了",
+      "explain": "让对方别讲套话、直接给数字，语气直接，对供应商可用，对上级慎用。（语体：随意）",
+      "extensions": [
+        "let's get to the numbers"
+      ],
+      "function": "控场推进",
+      "register": "casual",
+      "surface": "Skip the pitch.",
+      "line_id": 4
+    },
+    "lag behind": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "滞后、落后",
+      "explain": "常用于回款、交付、指标落后于预期，如 collections lag behind billing。（语体：中性）",
+      "extensions": [
+        "trail"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "lag well behind",
+      "line_id": 5
+    },
+    "sticker price": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "标价、表面价格",
+      "explain": "指未考虑账期、隐性费用前的名义价格，常与 TCO 对比。（语体：随意）",
+      "extensions": [
+        "list price"
+      ],
+      "function": "专业搭配",
+      "register": "casual",
+      "surface": "a cheap sticker price",
+      "line_id": 6
+    },
+    "I'd rather ... than ...": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "我宁愿……也不……",
+      "explain": "表达偏好的万能句式；rather 后接动词原形，than 后也接原形。（语体：中性）",
+      "extensions": [
+        "I'd prefer to ... rather than ..."
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "I'd rather have that debate than guess",
+      "line_id": 7
+    },
+    "extend credit terms": {
+      "ipa": "",
+      "pos": "地道搭配 · 条件交换",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "延长账期",
+      "explain": "供应商给买方更长付款期限；谈判中常作为交换筹码。（语体：中性）",
+      "extensions": [
+        "give you longer payment terms"
+      ],
+      "function": "条件交换",
+      "register": "neutral",
+      "surface": "extended your credit terms",
+      "line_id": 7
+    },
+    "sit in payables": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "挂在应付账款上",
+      "explain": "说明一笔支出尚未付现、仍在应付账款中，体现营运资金管理思路。（语体：中性）",
+      "extensions": [
+        "stay on the AP ledger"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "the cost sits in payables",
+      "line_id": 8
+    },
+    "hedge the exposure": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "对冲敞口",
+      "explain": "exposure 指风险敞口；hedge 是动词，不需要加 against 也可直接接 exposure。（语体：正式）",
+      "extensions": [
+        "lock in the rate"
+      ],
+      "function": "专业搭配",
+      "register": "formal",
+      "surface": "hedge the exchange-rate exposure",
+      "line_id": 8
+    },
+    "wipe out": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "吞噬殆尽、清零",
+      "explain": "形容利润、降本被一次性抹掉，语气强烈。（语体：随意）",
+      "extensions": [
+        "eat up"
+      ],
+      "function": "风险提示",
+      "register": "casual",
+      "surface": "been wiped out",
+      "line_id": 9
+    },
+    "take a hit": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "遭受损失、挨了一刀",
+      "explain": "描述财务上受到冲击，hit 前可加修饰语说明来源。（语体：随意）",
+      "extensions": [
+        "suffer a loss"
+      ],
+      "function": "汇报总结",
+      "register": "casual",
+      "surface": "took a withholding hit",
+      "line_id": 10
+    },
+    "push back on": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "抵制、反驳",
+      "explain": "表示对要求或方案提出反对；push back on + 名词。常见错误：漏掉 on。（语体：中性）",
+      "extensions": [
+        "resist"
+      ],
+      "function": "异议拒绝",
+      "register": "neutral",
+      "surface": "push back on governance",
+      "line_id": 12
+    },
+    "work out": {
+      "ipa": "",
+      "pos": "地道搭配 · 提问摸底",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "算清楚、搞明白",
+      "explain": "口语中计算或弄清某个数字的常用说法。（语体：随意）",
+      "extensions": [
+        "figure out"
+      ],
+      "function": "提问摸底",
+      "register": "casual",
+      "surface": "work out what paying upfront really costs us",
+      "line_id": 13
+    },
+    "get stakeholders aligned": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "让各相关方对齐",
+      "explain": "跨部门推动共识时常用；比 earn alignment 地道。（语体：中性）",
+      "extensions": [
+        "get everyone on the same page"
+      ],
+      "function": "控场推进",
+      "register": "neutral",
+      "surface": "get stakeholders aligned",
+      "line_id": 14
+    },
+    "on the line": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "面临风险、押上了",
+      "explain": "表示某物会因结果受损，如 my reputation is on the line。（语体：随意）",
+      "extensions": [
+        "at stake"
+      ],
+      "function": "风险提示",
+      "register": "casual",
+      "surface": "it's my budget on the line",
+      "line_id": 15
+    },
+    "here's where I've landed": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "我的结论是",
+      "explain": "讨论后给出最终判断，比 my conclusion is 更口语、更像管理者说话。（语体：中性）",
+      "extensions": [
+        "here's my call"
+      ],
+      "function": "汇报总结",
+      "register": "neutral",
+      "surface": "Here's where I've landed.",
+      "line_id": 16
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "exchange-rate",
+      "hedging",
+      "margin",
+      "gross-margin",
+      "cashflow",
+      "liquidity",
+      "solvency",
+      "working-capital",
+      "payable",
+      "receivable"
+    ],
+    "chunk_count": 17,
+    "general_words": []
+  }
+}

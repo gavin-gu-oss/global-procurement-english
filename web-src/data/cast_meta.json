@@ -1,0 +1,38 @@
+[
+ {
+  "name": "Alex",
+  "role": "01 全球采购经理（主角 / 内部）",
+  "accent": "标准美音 (en-US)",
+  "lang": "en-US"
+ },
+ {
+  "name": "Sarah",
+  "role": "02 海外 CFO 财务总监（内部）",
+  "accent": "干练英音 (en-GB)",
+  "lang": "en-GB"
+ },
+ {
+  "name": "Priya",
+  "role": "04 IT 架构师 / 合规顾问（内部）",
+  "accent": "新加坡亚太音 (en-SG)",
+  "lang": "en-SG"
+ },
+ {
+  "name": "Marcus",
+  "role": "03 欧美大厂 SaaS 销售总监（供应商）",
+  "accent": "澳/美商务音 (en-AU)",
+  "lang": "en-AU"
+ },
+ {
+  "name": "Kenji",
+  "role": "05 亚太/日系 IT 硬件与云交付总监（供应商）",
+  "accent": "亚太沉稳英文 (en-US)",
+  "lang": "en-US"
+ },
+ {
+  "name": "Elena",
+  "role": "06 欧洲外包实施与 RFP 挑战者（供应商）",
+  "accent": "欧洲干练英文 (en-IE)",
+  "lang": "en-IE"
+ }
+]

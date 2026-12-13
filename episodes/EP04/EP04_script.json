@@ -1,0 +1,940 @@
+{
+  "episode_id": "EP04",
+  "title_en": "Taking Control of the Call: The Auto-Renewal Trap",
+  "title_zh": "掌控视频会议：识破自动续约陷阱",
+  "summary_zh": "跨国视频会上，SaaS 供应商 Marcus 在合同草稿里埋了自动续约和两年排他；Alex 礼貌插话指出问题，以上市公司合规政策和即将到来的外部审计为由，要求审计权、便利终止权和退出方案，并用共享评分卡把续约与绩效挂钩，CFO Sarah 附条件批准。",
+  "title_en_v2": "Zoom Control: Killing the Auto-Renewal Trap",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Evening, Sarah — thanks for staying late in London. And hi, Marcus. Let's get aligned.",
+      "zh": "晚上好 Sarah——辛苦你在伦敦待到这么晚。Marcus 你好。我们先把重点对齐一下。",
+      "en_orig": "Good night in London, Sarah, and hello Marcus. Let us align together.",
+      "zh_orig": "伦敦那边晚安 Sarah，Marcus 你好。咱们一起把重点对齐一下。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "thanks for staying late"
+      ],
+      "explained_words": [
+        "thanks for staying late"
+      ],
+      "note_zh": "原句 Good night 在英语里是道别语，不能用来打招呼，改为 Evening 并感谢对方跨时区加班。"
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Marcus",
+      "en": "Great to speak with you both. Our product's already driving huge growth for clients like you in this market.",
+      "zh": "很高兴和两位连线。我们的产品已经在这个市场为像你们这样的客户带来了巨大增长。",
+      "en_orig": "Great to speak with you both. Our product drives huge local growth.",
+      "zh_orig": "很高兴和二位连线。我们的产品能带来巨大的本地业务增长。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Marcus",
+      "en": "We've already built fast onboarding and a smooth renewal path into section five.",
+      "zh": "我们已经在第五节写进了快速上线和顺畅的续约安排。",
+      "en_orig": "We already added fast onboarding and a smooth renewal line in section five.",
+      "zh_orig": "我们在第五节已经写好了快速上线和顺畅续约条款。",
+      "domain_words_in_line": [
+        "renewal",
+        "onboarding"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "renewal",
+        "onboarding"
+      ]
+    },
+    {
+      "line_id": 4,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Sorry to jump in, Marcus. One concern.",
+      "zh": "抱歉插一句，Marcus。有个顾虑。",
+      "en_orig": "Excuse me, Marcus. Let me jump in and check one major concern.",
+      "zh_orig": "打断一下 Marcus，我插一句，想核实一个重大顾虑。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "jump in"
+      ],
+      "explained_words": [
+        "jump in"
+      ]
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Your draft buries an auto-renewal clause and two years of strict exclusivity.",
+      "zh": "你们的草稿里埋了一条自动续约条款，还有两年的严格排他。",
+      "en_orig": "Your draft hides an auto-renewal term and strict exclusivity for two years.",
+      "zh_orig": "你们的草稿里暗藏了自动续约条款，还绑定了两年排他性。",
+      "domain_words_in_line": [
+        "exclusivity",
+        "renewal",
+        "auto-renewal"
+      ],
+      "chunks_in_line": [
+        "bury a clause"
+      ],
+      "explained_words": [
+        "exclusivity",
+        "renewal",
+        "auto-renewal",
+        "bury a clause"
+      ]
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Sarah",
+      "en": "That's a real risk. Who signed off on exclusivity on our side?",
+      "zh": "这风险可不小。我们这边是谁批准排他条款的？",
+      "en_orig": "That is quite a risk. Who approved exclusivity on our parent company side?",
+      "zh_orig": "这风险太大了。我们母公司这边是谁批的排他条款？",
+      "domain_words_in_line": [
+        "exclusivity"
+      ],
+      "chunks_in_line": [
+        "sign off on"
+      ],
+      "explained_words": [
+        "exclusivity",
+        "sign off on"
+      ]
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Marcus",
+      "en": "I know it looks tough, but exclusivity is what keeps your pricing this low.",
+      "zh": "我知道这看起来很硬，但正是排他才让你们的价格能这么低。",
+      "en_orig": "Although it looks hard, it keeps your price low within this city.",
+      "zh_orig": "虽然看起来硬了点，但这能帮你们把本市区的价格压低。",
+      "domain_words_in_line": [
+        "exclusivity"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "exclusivity"
+      ]
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Actually, as a listed company, our compliance policy doesn't allow auto-renewal with any vendor.",
+      "zh": "其实，作为上市公司，我们的合规政策不允许和任何供应商签自动续约。",
+      "en_orig": "Actually, our public compliance rules block auto-renewal for every vendor.",
+      "zh_orig": "实际上，我们的上市公司合规红线禁止对任何供应商签自动续约。",
+      "domain_words_in_line": [
+        "renewal",
+        "auto-renewal",
+        "compliance"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "renewal",
+        "auto-renewal",
+        "compliance"
+      ]
+    },
+    {
+      "line_id": 9,
+      "scene_id": 3,
+      "speaker": "Sarah",
+      "en": "For the record, an external auditor will be reviewing our governance process shortly.",
+      "zh": "我先说明一下，外部审计师很快就会审查我们的治理流程。",
+      "en_orig": "Let me confirm my view. An external auditor will check our governance process soon.",
+      "zh_orig": "我明确一下我的立场，外部审计师很快就会审查我们的内控治理流程。",
+      "domain_words_in_line": [
+        "auditor"
+      ],
+      "chunks_in_line": [
+        "For the record"
+      ],
+      "explained_words": [
+        "auditor",
+        "For the record"
+      ]
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Right. So we need a clear audit right, and termination for convenience with no exit fees.",
+      "zh": "对。所以我们需要明确的审计权，以及无退出费用的便利终止权。",
+      "en_orig": "Yes. We need a clear audit right and clean termination without fees.",
+      "zh_orig": "没错。我们需要明确的审计权，以及无违约金的干净解约条款。",
+      "domain_words_in_line": [
+        "termination",
+        "audit"
+      ],
+      "chunks_in_line": [
+        "audit right",
+        "termination for convenience"
+      ],
+      "explained_words": [
+        "termination",
+        "audit",
+        "audit right",
+        "termination for convenience"
+      ],
+      "note_zh": "原句 clean termination without fees 表述含糊，改为合同通行概念 termination for convenience（无需理由的解约权）且无退出费。"
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "We'll also need an offboarding plan, including data return, so we stay in control of our data.",
+      "zh": "我们还需要一份退出方案，包括数据返还，确保数据始终在我们手里。",
+      "en_orig": "We also need a simple offboarding plan to protect our data control.",
+      "zh_orig": "我们还需要一份清晰的退场迁移方案，确保数据控制权在自己手里。",
+      "domain_words_in_line": [
+        "offboarding"
+      ],
+      "chunks_in_line": [
+        "offboarding plan"
+      ],
+      "explained_words": [
+        "offboarding",
+        "offboarding plan"
+      ]
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Marcus",
+      "en": "Hang on — your team will be trained on our platform, so factor in our support costs too.",
+      "zh": "等一下——你们的团队要在我们平台上培训，那我们的支持成本也得算进去。",
+      "en_orig": "Wait, you train staff on our tool, so consider our support cost too.",
+      "zh_orig": "等等，你们员工都用我们的工具培训，也得考虑我们的支持成本吧。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "factor in"
+      ],
+      "explained_words": [
+        "factor in"
+      ]
+    },
+    {
+      "line_id": 13,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Fair. We're not here to nickel-and-dime you.",
+      "zh": "说得对。我们也不是来跟你斤斤计较的。",
+      "en_orig": "Sure, we value your support, rather than fighting over every small point.",
+      "zh_orig": "当然，我们认可你们的服务支持，也不想在每个细节上扯皮。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "nickel-and-dime"
+      ],
+      "explained_words": [
+        "nickel-and-dime"
+      ]
+    },
+    {
+      "line_id": 14,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Let me recap: both sides track SLA performance and milestone delivery on one shared scorecard.",
+      "zh": "我总结一下：双方在同一张共享评分卡上跟踪 SLA 表现和里程碑交付。",
+      "en_orig": "Let me recap: each party tracks SLA and milestone delivery on one scorecard.",
+      "zh_orig": "我复述确认一下：双方用同一张评分卡追踪 SLA 和里程碑交付。",
+      "domain_words_in_line": [
+        "scorecard"
+      ],
+      "chunks_in_line": [
+        "Let me recap",
+        "shared scorecard"
+      ],
+      "explained_words": [
+        "scorecard",
+        "Let me recap",
+        "shared scorecard"
+      ]
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Sarah",
+      "en": "And any renewal will hinge on you scoring at least ninety percent.",
+      "zh": "而且能否续约，取决于你们的评分至少达到 90%。",
+      "en_orig": "Whether you win the next renewal depends on at least ninety percent scores.",
+      "zh_orig": "下次能否续约，取决于你们的评分卡至少拿到 90% 以上。",
+      "domain_words_in_line": [
+        "renewal"
+      ],
+      "chunks_in_line": [
+        "hinge on"
+      ],
+      "explained_words": [
+        "renewal",
+        "hinge on"
+      ]
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "We usually go back to market after year one anyway.",
+      "zh": "反正我们通常在第一年后都会重新做市场寻源。",
+      "en_orig": "In this age of agile procurement, we often review sourcing after one year.",
+      "zh_orig": "在这个敏捷采购的时代，我们通常一年后就会重新复盘寻源。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "go back to market"
+      ],
+      "explained_words": [
+        "go back to market"
+      ],
+      "note_zh": "原句 In this age of agile procurement 是空洞口号，删去，保留“一年后复盘寻源”的事实。"
+    },
+    {
+      "line_id": 17,
+      "scene_id": 4,
+      "speaker": "Marcus",
+      "en": "Understood. Clean draft by end of day.",
+      "zh": "明白。今天下班前给你们干净版草稿。",
+      "en_orig": "Understood. I will present a clean draft as soon as possible today.",
+      "zh_orig": "明白。我今天会尽快提交一份干净的修改版合同。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "by end of day"
+      ],
+      "explained_words": [
+        "by end of day"
+      ]
+    },
+    {
+      "line_id": 18,
+      "scene_id": 4,
+      "speaker": "Sarah",
+      "en": "Good. Once we can verify the deliverables and the savings, you'll have my approval.",
+      "zh": "很好。等我们能核实交付物和降本效果，我就批准。",
+      "en_orig": "Good. Once we are able to verify every deliverable and savings, I grant approval.",
+      "zh_orig": "很好。只要我们能够核验清楚每一项交付物和降本收益，我就批准签字。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "you'll have my approval"
+      ],
+      "explained_words": [
+        "you'll have my approval"
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "thanks for staying late",
+      "surface": "thanks for staying late",
+      "line_id": 1,
+      "zh": "辛苦你待到这么晚",
+      "function": "开场寒暄",
+      "register": "casual",
+      "explain": "跨时区会议开场体贴对方时差的说法。",
+      "alt": "thanks for making the time so late"
+    },
+    {
+      "chunk": "jump in",
+      "surface": "Sorry to jump in",
+      "line_id": 4,
+      "zh": "插话、打断",
+      "function": "控场推进",
+      "register": "neutral",
+      "explain": "礼貌打断别人：Sorry to jump in / Can I jump in here?",
+      "alt": "Sorry to interrupt"
+    },
+    {
+      "chunk": "bury a clause",
+      "surface": "buries an auto-renewal clause",
+      "line_id": 5,
+      "zh": "（在合同里）暗埋条款",
+      "function": "风险提示",
+      "register": "neutral",
+      "explain": "指出对方把不利条款藏在不显眼处，略带批评语气。",
+      "alt": "slip in a clause"
+    },
+    {
+      "chunk": "sign off on",
+      "surface": "signed off on",
+      "line_id": 6,
+      "zh": "批准、签字同意（某事）",
+      "function": "提问摸底",
+      "register": "neutral",
+      "explain": "sign off on + 事项；问责时常用 Who signed off on this?",
+      "alt": "approve"
+    },
+    {
+      "chunk": "For the record",
+      "surface": "For the record",
+      "line_id": 9,
+      "zh": "郑重说明一下、我先声明",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "正式表态或要求记录在案时用。",
+      "alt": "Just so everyone's aware"
+    },
+    {
+      "chunk": "audit right",
+      "surface": "a clear audit right",
+      "line_id": 10,
+      "zh": "审计权",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "合同中买方（或其审计师）查验供应商记录与合规的权利。",
+      "alt": "right to audit"
+    },
+    {
+      "chunk": "termination for convenience",
+      "surface": "termination for convenience",
+      "line_id": 10,
+      "zh": "便利终止（无需理由的解约权）",
+      "function": "专业搭配",
+      "register": "formal",
+      "explain": "与 termination for cause（因违约解约）相对；买方常要求无退出费。",
+      "alt": "the right to terminate without cause"
+    },
+    {
+      "chunk": "offboarding plan",
+      "surface": "an offboarding plan",
+      "line_id": 11,
+      "zh": "退出/迁移方案",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "合同结束时的数据返还、知识转移和账号注销安排。",
+      "alt": "exit plan"
+    },
+    {
+      "chunk": "factor in",
+      "surface": "factor in our support costs",
+      "line_id": 12,
+      "zh": "把……考虑在内、算进去",
+      "function": "条件交换",
+      "register": "neutral",
+      "explain": "算成本或做决策时把某项计入。",
+      "alt": "take into account"
+    },
+    {
+      "chunk": "nickel-and-dime",
+      "surface": "nickel-and-dime you",
+      "line_id": 13,
+      "zh": "斤斤计较、抠小钱",
+      "function": "同意让步",
+      "register": "casual",
+      "explain": "表示不会在小钱上纠缠，缓和气氛。",
+      "alt": "haggle over every detail"
+    },
+    {
+      "chunk": "Let me recap",
+      "surface": "Let me recap",
+      "line_id": 14,
+      "zh": "我总结一下",
+      "function": "汇报总结",
+      "register": "neutral",
+      "explain": "会议中复述共识、确认理解时用。",
+      "alt": "To sum up"
+    },
+    {
+      "chunk": "shared scorecard",
+      "surface": "one shared scorecard",
+      "line_id": 14,
+      "zh": "双方共用的评分卡",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "供应商绩效管理工具，常含 SLA、交付、质量等指标。",
+      "alt": "joint scorecard"
+    },
+    {
+      "chunk": "hinge on",
+      "surface": "hinge on you scoring at least ninety percent",
+      "line_id": 15,
+      "zh": "取决于",
+      "function": "条件交换",
+      "register": "neutral",
+      "explain": "强调关键条件，比 depend on 更有分量。",
+      "alt": "depend on"
+    },
+    {
+      "chunk": "go back to market",
+      "surface": "go back to market",
+      "line_id": 16,
+      "zh": "重新到市场寻源/招标",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "合同到期或复盘时重新比较供应商。",
+      "alt": "re-tender"
+    },
+    {
+      "chunk": "by end of day",
+      "surface": "by end of day",
+      "line_id": 17,
+      "zh": "今天下班前",
+      "function": "跟进收尾",
+      "register": "neutral",
+      "explain": "承诺交付时间；书面常写 EOD。",
+      "alt": "by close of business"
+    },
+    {
+      "chunk": "you'll have my approval",
+      "surface": "you'll have my approval",
+      "line_id": 18,
+      "zh": "我就批准",
+      "function": "同意让步",
+      "register": "neutral",
+      "explain": "附条件批准时用，常接在 once/if 从句后。",
+      "alt": "I'll sign off"
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "Sorry to jump in, Marcus. One concern.",
+      "zh": "抱歉插一句，Marcus。有个顾虑。",
+      "scenario": "视频会议上礼貌打断对方"
+    },
+    {
+      "en": "Let me recap: both sides track SLA performance and milestone delivery on one shared scorecard.",
+      "zh": "我总结一下：双方在同一张共享评分卡上跟踪 SLA 和里程碑交付。",
+      "scenario": "会议收尾时复述共识"
+    },
+    {
+      "en": "termination for convenience with no exit fees",
+      "zh": "无退出费用的便利终止权",
+      "scenario": "合同谈判中争取灵活退出"
+    },
+    {
+      "en": "Who signed off on exclusivity on our side?",
+      "zh": "我们这边是谁批准排他条款的？",
+      "scenario": "追问内部审批责任"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "termination for convenience 指什么？",
+      "options": [
+        "A. 因供应商违约而解约",
+        "B. 合同到期自动终止",
+        "C. 无需说明理由即可解约的权利",
+        "D. 双方协商一致后续约"
+      ],
+      "answer": 2,
+      "explain": "termination for convenience 允许一方（通常是买方）无需理由提前解约，常配合通知期和退出费条款；因违约解约是 termination for cause。"
+    },
+    {
+      "q": "为什么买方常常反对 auto-renewal（自动续约）条款？",
+      "options": [
+        "A. 因为续约价格一定会下降",
+        "B. 因为容易错过通知期而被动续约，失去重新比价和谈判的机会",
+        "C. 因为法律禁止所有续约",
+        "D. 因为供应商不愿续约"
+      ],
+      "answer": 1,
+      "explain": "自动续约若无人提醒，合同会在通知期过后默认续期，买方失去重新寻源和压价的窗口，很多公司的合规政策因此禁止。"
+    },
+    {
+      "q": "视频会议中想礼貌地插话，最地道的是？",
+      "options": [
+        "A. Stop, I talk now.",
+        "B. Excuse me, let me jump in and check one major concern.",
+        "C. Sorry to jump in, Marcus.",
+        "D. Please wait my words."
+      ],
+      "answer": 2,
+      "explain": "Sorry to jump in 简洁礼貌；B 虽可理解但冗长生硬。"
+    },
+    {
+      "q": "想表达“能否续约取决于评分是否达到 90%”，最自然的是？",
+      "options": [
+        "A. Renewal will hinge on you scoring at least ninety percent.",
+        "B. Renewal is hinging at ninety percent score.",
+        "C. Renewal depends of your ninety percent.",
+        "D. Renewal hinges ninety percent on you."
+      ],
+      "answer": 0,
+      "explain": "hinge on + 名词/动名词，表示关键取决于。"
+    },
+    {
+      "q": "Marcus 为排他条款给出的理由是什么？",
+      "options": [
+        "A. 母公司已经批准",
+        "B. 排他能让买方的价格保持很低",
+        "C. 合规政策要求排他",
+        "D. 审计师建议排他"
+      ],
+      "answer": 1,
+      "explain": "Marcus 说 exclusivity is what keeps your pricing this low，用低价为排他辩护。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "exclusivity": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "排他性 / 独家合作条款",
+      "is_domain": true,
+      "explain": "本集《跨国视频会议：控场打断与自动续约陷阱》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "strict exclusivity for two years"
+      ]
+    },
+    "termination": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "合同终止 / 解约条款",
+      "is_domain": true,
+      "explain": "本集《跨国视频会议：控场打断与自动续约陷阱》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "clean termination without fees"
+      ]
+    },
+    "renewal": {
+      "ipa": "/rɪˈnjuːəl/",
+      "pos": "n.",
+      "zh": "续签 / 续费",
+      "is_domain": true,
+      "explain": "SaaS 与云服务最容易被涨价的节点，必须提前 90 天启动续约谈判并警惕自动续约条款。",
+      "extensions": [
+        "auto-renewal clause (自动续约条款)",
+        "renewal uplift cap (续约涨幅封顶)",
+        "early renewal (提前续签)"
+      ]
+    },
+    "auto-renewal": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "自动续约（SaaS常见隐形坑）",
+      "is_domain": true,
+      "explain": "本集《跨国视频会议：控场打断与自动续约陷阱》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Your draft hides an auto-renewal term."
+      ]
+    },
+    "compliance": {
+      "ipa": "/kəmˈplaɪəns/",
+      "pos": "n.",
+      "zh": "合规 / 符合规范",
+      "is_domain": true,
+      "explain": "跨国运营红线，涉及反腐败、GDPR/数据驻留、招投标程序正义与税务合规。",
+      "extensions": [
+        "in compliance with (符合……规定)",
+        "compliance check (合规审查)",
+        "regulatory compliance (监管合规)"
+      ]
+    },
+    "audit": {
+      "ipa": "/ˈɔːdɪt/",
+      "pos": "n./v.",
+      "zh": "审计 / 核查",
+      "is_domain": true,
+      "explain": "财务内控、IT 安全（SOC2）与供应商合规检查的高频动作，跨国公司所有例外采购都必须经得起审计。",
+      "extensions": [
+        "audit trail (审计追踪留痕)",
+        "security audit (安全审计)",
+        "pass an audit (通过审计)"
+      ]
+    },
+    "auditor": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "审计师",
+      "is_domain": true,
+      "explain": "本集《跨国视频会议：控场打断与自动续约陷阱》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "An external auditor will check this process."
+      ]
+    },
+    "onboarding": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "供应商准入 / 系统上线导入",
+      "is_domain": true,
+      "explain": "本集《跨国视频会议：控场打断与自动续约陷阱》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "added fast onboarding in section five"
+      ]
+    },
+    "offboarding": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "退场交接 / 数据迁出",
+      "is_domain": true,
+      "explain": "本集《跨国视频会议：控场打断与自动续约陷阱》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "a simple offboarding plan to protect data"
+      ]
+    },
+    "scorecard": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "供应商绩效评分卡",
+      "is_domain": true,
+      "explain": "本集《跨国视频会议：控场打断与自动续约陷阱》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "tracks SLA delivery on one scorecard"
+      ]
+    },
+    "thanks for staying late": {
+      "ipa": "",
+      "pos": "地道搭配 · 开场寒暄",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "辛苦你待到这么晚",
+      "explain": "跨时区会议开场体贴对方时差的说法。（语体：随意）",
+      "extensions": [
+        "thanks for making the time so late"
+      ],
+      "function": "开场寒暄",
+      "register": "casual",
+      "surface": "thanks for staying late",
+      "line_id": 1
+    },
+    "jump in": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "插话、打断",
+      "explain": "礼貌打断别人：Sorry to jump in / Can I jump in here?（语体：中性）",
+      "extensions": [
+        "Sorry to interrupt"
+      ],
+      "function": "控场推进",
+      "register": "neutral",
+      "surface": "Sorry to jump in",
+      "line_id": 4
+    },
+    "bury a clause": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "（在合同里）暗埋条款",
+      "explain": "指出对方把不利条款藏在不显眼处，略带批评语气。（语体：中性）",
+      "extensions": [
+        "slip in a clause"
+      ],
+      "function": "风险提示",
+      "register": "neutral",
+      "surface": "buries an auto-renewal clause",
+      "line_id": 5
+    },
+    "sign off on": {
+      "ipa": "",
+      "pos": "地道搭配 · 提问摸底",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "批准、签字同意（某事）",
+      "explain": "sign off on + 事项；问责时常用 Who signed off on this?（语体：中性）",
+      "extensions": [
+        "approve"
+      ],
+      "function": "提问摸底",
+      "register": "neutral",
+      "surface": "signed off on",
+      "line_id": 6
+    },
+    "For the record": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "郑重说明一下、我先声明",
+      "explain": "正式表态或要求记录在案时用。（语体：中性）",
+      "extensions": [
+        "Just so everyone's aware"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "For the record",
+      "line_id": 9
+    },
+    "audit right": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "审计权",
+      "explain": "合同中买方（或其审计师）查验供应商记录与合规的权利。（语体：中性）",
+      "extensions": [
+        "right to audit"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "a clear audit right",
+      "line_id": 10
+    },
+    "termination for convenience": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "便利终止（无需理由的解约权）",
+      "explain": "与 termination for cause（因违约解约）相对；买方常要求无退出费。（语体：正式）",
+      "extensions": [
+        "the right to terminate without cause"
+      ],
+      "function": "专业搭配",
+      "register": "formal",
+      "surface": "termination for convenience",
+      "line_id": 10
+    },
+    "offboarding plan": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "退出/迁移方案",
+      "explain": "合同结束时的数据返还、知识转移和账号注销安排。（语体：中性）",
+      "extensions": [
+        "exit plan"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "an offboarding plan",
+      "line_id": 11
+    },
+    "factor in": {
+      "ipa": "",
+      "pos": "地道搭配 · 条件交换",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "把……考虑在内、算进去",
+      "explain": "算成本或做决策时把某项计入。（语体：中性）",
+      "extensions": [
+        "take into account"
+      ],
+      "function": "条件交换",
+      "register": "neutral",
+      "surface": "factor in our support costs",
+      "line_id": 12
+    },
+    "nickel-and-dime": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "斤斤计较、抠小钱",
+      "explain": "表示不会在小钱上纠缠，缓和气氛。（语体：随意）",
+      "extensions": [
+        "haggle over every detail"
+      ],
+      "function": "同意让步",
+      "register": "casual",
+      "surface": "nickel-and-dime you",
+      "line_id": 13
+    },
+    "Let me recap": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "我总结一下",
+      "explain": "会议中复述共识、确认理解时用。（语体：中性）",
+      "extensions": [
+        "To sum up"
+      ],
+      "function": "汇报总结",
+      "register": "neutral",
+      "surface": "Let me recap",
+      "line_id": 14
+    },
+    "shared scorecard": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "双方共用的评分卡",
+      "explain": "供应商绩效管理工具，常含 SLA、交付、质量等指标。（语体：中性）",
+      "extensions": [
+        "joint scorecard"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "one shared scorecard",
+      "line_id": 14
+    },
+    "hinge on": {
+      "ipa": "",
+      "pos": "地道搭配 · 条件交换",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "取决于",
+      "explain": "强调关键条件，比 depend on 更有分量。（语体：中性）",
+      "extensions": [
+        "depend on"
+      ],
+      "function": "条件交换",
+      "register": "neutral",
+      "surface": "hinge on you scoring at least ninety percent",
+      "line_id": 15
+    },
+    "go back to market": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "重新到市场寻源/招标",
+      "explain": "合同到期或复盘时重新比较供应商。（语体：中性）",
+      "extensions": [
+        "re-tender"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "go back to market",
+      "line_id": 16
+    },
+    "by end of day": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "今天下班前",
+      "explain": "承诺交付时间；书面常写 EOD。（语体：中性）",
+      "extensions": [
+        "by close of business"
+      ],
+      "function": "跟进收尾",
+      "register": "neutral",
+      "surface": "by end of day",
+      "line_id": 17
+    },
+    "you'll have my approval": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "我就批准",
+      "explain": "附条件批准时用，常接在 once/if 从句后。（语体：中性）",
+      "extensions": [
+        "I'll sign off"
+      ],
+      "function": "同意让步",
+      "register": "neutral",
+      "surface": "you'll have my approval",
+      "line_id": 18
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "exclusivity",
+      "termination",
+      "renewal",
+      "auto-renewal",
+      "compliance",
+      "audit",
+      "auditor",
+      "onboarding",
+      "offboarding",
+      "scorecard"
+    ],
+    "chunk_count": 16,
+    "general_words": []
+  }
+}

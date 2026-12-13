@@ -1,0 +1,977 @@
+{
+  "episode_id": "EP01",
+  "title_en": "Day One at HQ: The Tender That Never Was",
+  "title_zh": "履新海外总部：跨时区启动会与首单招标风波",
+  "summary_zh": "Alex 上任全球采购经理第一天，在跨时区启动会上指出去年核心软件合同没走竞争性招标；他拒绝供应商只走 RFQ 的提议，决定发正式 RFP、邀请至少三家供应商投标，并获 CFO Sarah 支持。",
+  "title_en_v2": "Day One at HQ: The Broken Tender",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Sarah",
+      "en": "Welcome aboard, Alex. Let's kick off — we've got people dialing in from three time zones.",
+      "zh": "欢迎加入，Alex。我们开始吧——今天有三个时区的同事在线上接入。",
+      "en_orig": "Welcome to the overseas group, Alex. Let us begin our kickoff.",
+      "zh_orig": "欢迎加入海外团队，Alex。我们开始今天的项目启动会吧。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "kick off",
+        "dial in"
+      ],
+      "explained_words": [
+        "kick off",
+        "dial in"
+      ]
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Thanks, Sarah. I'm still settling in — we only moved over on Monday.",
+      "zh": "谢谢 Sarah。我还在适应——我们周一才搬过来。",
+      "en_orig": "Thanks, Sarah. I moved my family and home here since Monday.",
+      "zh_orig": "谢谢 Sarah。我周一刚把家和家人安顿在这边。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "settle in"
+      ],
+      "explained_words": [
+        "settle in"
+      ],
+      "note_zh": "删去为凑基础词硬塞的 my family and home，改成自然说法。"
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Sarah",
+      "en": "No rush. Everyone's keen to hear your procurement priorities, so the floor's yours.",
+      "zh": "不急。大家都想听听你的采购工作重点，接下来交给你。",
+      "en_orig": "Good. Every woman and man here hears your procurement plan today.",
+      "zh_orig": "很好。今天在座的每位同事都想听听你的全球采购规划。",
+      "domain_words_in_line": [
+        "procurement"
+      ],
+      "chunks_in_line": [
+        "the floor is yours"
+      ],
+      "explained_words": [
+        "procurement",
+        "the floor is yours"
+      ]
+    },
+    {
+      "line_id": 4,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Great. I've gone through the spend report you circulated last week.",
+      "zh": "好的。我把你上周发给大家的支出报告仔细看过了。",
+      "en_orig": "First, I studied the big spending report you sent around.",
+      "zh_orig": "首先，我仔细研究了你发给大家的那份大额支出报告。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "go through"
+      ],
+      "explained_words": [
+        "go through"
+      ],
+      "note_zh": "spending report 改为采购/财务常用的 spend report。"
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Honestly, our sourcing process looks broken, at least the way it worked under the old vendor setup.",
+      "zh": "说实话，至少按旧的供应商格局来看，我们的寻源流程基本是失灵的。",
+      "en_orig": "Our sourcing system seems broken under the old vendor setup.",
+      "zh_orig": "在旧的供应商架构下，我们的寻源体系明显出了问题。",
+      "domain_words_in_line": [
+        "sourcing",
+        "vendor"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "sourcing",
+        "vendor"
+      ]
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Sarah",
+      "en": "Big claim. What exactly did you find?",
+      "zh": "这话说得挺重。你具体发现了什么？",
+      "en_orig": "That is an important question. What kind of case did you find?",
+      "zh_orig": "这个问题很关键。你具体查到了什么情况？",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "What exactly did you find?"
+      ],
+      "explained_words": [
+        "What exactly did you find?"
+      ]
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Not many people realize we didn't run a single competitive tender last year.",
+      "zh": "很少有人意识到，我们去年一次竞争性招标都没做过。",
+      "en_orig": "Few people know we never ran a fair tender last year.",
+      "zh_orig": "很少有人知道，我们去年压根没走过一次公平招标。",
+      "domain_words_in_line": [
+        "tender"
+      ],
+      "chunks_in_line": [
+        "run a competitive tender"
+      ],
+      "explained_words": [
+        "tender",
+        "run a competitive tender"
+      ]
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "One small supplier won the core software bid without any open bidding.",
+      "zh": "一家小供应商没经过任何公开竞标，就拿下了核心软件的标。",
+      "en_orig": "One small supplier won the bid without any open bidding.",
+      "zh_orig": "一家小供应商在没有任何公开竞标的情况下直接中标了。",
+      "domain_words_in_line": [
+        "supplier",
+        "bid",
+        "bidding"
+      ],
+      "chunks_in_line": [
+        "win the bid"
+      ],
+      "explained_words": [
+        "supplier",
+        "bid",
+        "bidding",
+        "win the bid"
+      ]
+    },
+    {
+      "line_id": 9,
+      "scene_id": 3,
+      "speaker": "Marcus",
+      "en": "Hold on, Alex. We've always delivered, and fast.",
+      "zh": "等一下，Alex。我们一直都有交付，而且很快。",
+      "en_orig": "Hold on, Alex. We always bring fast results for this house.",
+      "zh_orig": "等一下，Alex。我们一直为贵司交付极快的结果。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "hold on"
+      ],
+      "explained_words": [
+        "hold on"
+      ]
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Marcus",
+      "en": "If it helps, send us an RFQ and we'll turn around a quote by Friday.",
+      "zh": "要是有帮助的话，你们发个 RFQ 过来，我们周五前就能回一份报价。",
+      "en_orig": "Of course, we can write a fresh RFQ quote before Friday.",
+      "zh_orig": "当然，我们可以在周五前重新写一份询价单报价。",
+      "domain_words_in_line": [
+        "RFQ"
+      ],
+      "chunks_in_line": [
+        "turn around a quote"
+      ],
+      "explained_words": [
+        "RFQ",
+        "turn around a quote"
+      ],
+      "note_zh": "原句 write a fresh RFQ quote 把 RFQ（买方发出的询价请求）说成供应商写的报价；改为买方发 RFQ、供应商回报价。"
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "An RFQ won't cut it for core software. We need to issue a full RFP.",
+      "zh": "核心软件光走 RFQ 不够，我们得发一份完整的 RFP。",
+      "en_orig": "A quick RFQ is not enough. We must issue a full RFP.",
+      "zh_orig": "只走快速询价不够，我们必须发一份完整的正式招标书（RFP）。",
+      "domain_words_in_line": [
+        "RFP",
+        "RFQ"
+      ],
+      "chunks_in_line": [
+        "won't cut it",
+        "issue an RFP"
+      ],
+      "explained_words": [
+        "RFP",
+        "RFQ",
+        "won't cut it",
+        "issue an RFP"
+      ]
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "And every bidder plays by the same rules this time — same information, same Q&A window, same deadline.",
+      "zh": "而且这次每个投标方都按同一套规则来——信息一样、答疑窗口一样、截止时间一样。",
+      "en_orig": "Every bidder must follow the same rule book during this tender.",
+      "zh_orig": "本次招标期间，每一位投标方都必须遵守同一套规则手册。",
+      "domain_words_in_line": [
+        "bidder"
+      ],
+      "chunks_in_line": [
+        "play by the same rules"
+      ],
+      "explained_words": [
+        "bidder",
+        "play by the same rules"
+      ]
+    },
+    {
+      "line_id": 13,
+      "scene_id": 4,
+      "speaker": "Sarah",
+      "en": "Agreed. Let's lock the process down.",
+      "zh": "同意。我们把流程先定死。",
+      "en_orig": "I agree. Let us set a strict process and keep it clean.",
+      "zh_orig": "我同意。我们立一套严格的流程，把内控做干净。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "lock ... down"
+      ],
+      "explained_words": [
+        "lock ... down"
+      ]
+    },
+    {
+      "line_id": 14,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "We'll invite at least three vendors to bid and get this spend back under control.",
+      "zh": "我们会邀请至少三家供应商投标，把这块支出重新管住。",
+      "en_orig": "We will include three strong vendors and turn this cost around.",
+      "zh_orig": "我们会引入三家强有力的供应商，把这块成本彻底扭转过来。",
+      "domain_words_in_line": [
+        "vendor",
+        "bid"
+      ],
+      "chunks_in_line": [
+        "invite vendors to bid",
+        "get ... back under control"
+      ],
+      "explained_words": [
+        "vendor",
+        "bid",
+        "invite vendors to bid",
+        "get ... back under control"
+      ],
+      "note_zh": "turn this cost around 改为更准确的 get this spend back under control；include three vendors 改为招标里标准说法 invite vendors to bid。"
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Marcus",
+      "en": "Fair enough. Send the RFP over and we'll earn the business.",
+      "zh": "行吧。把 RFP 发过来，我们凭实力拿下这单。",
+      "en_orig": "Fine. Send the RFP again, and we will earn the deal.",
+      "zh_orig": "行。把正式 RFP 再发过来吧，我们凭实力赢下这单。",
+      "domain_words_in_line": [
+        "RFP"
+      ],
+      "chunks_in_line": [
+        "fair enough"
+      ],
+      "explained_words": [
+        "RFP",
+        "fair enough"
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "kick off",
+      "surface": "kick off",
+      "line_id": 1,
+      "zh": "（会议/项目）开始",
+      "function": "控场推进",
+      "register": "neutral",
+      "explain": "主持人开场最常用，比 begin 自然；名词是 kickoff（启动会）。",
+      "alt": "Let's get started."
+    },
+    {
+      "chunk": "dial in",
+      "surface": "dialing in",
+      "line_id": 1,
+      "zh": "（电话/线上）接入会议",
+      "function": "开场寒暄",
+      "register": "neutral",
+      "explain": "跨时区会议常说 people dialing in from…；不要说 join in the phone。",
+      "alt": "join remotely"
+    },
+    {
+      "chunk": "settle in",
+      "surface": "settling in",
+      "line_id": 2,
+      "zh": "适应新环境、安顿下来",
+      "function": "开场寒暄",
+      "register": "casual",
+      "explain": "新到岗时自谦一句 I'm still settling in，很自然。",
+      "alt": "get my bearings"
+    },
+    {
+      "chunk": "the floor is yours",
+      "surface": "the floor's yours",
+      "line_id": 3,
+      "zh": "现在由你发言",
+      "function": "控场推进",
+      "register": "neutral",
+      "explain": "会议主持把发言权交给某人时用；口语常缩成 the floor's yours。",
+      "alt": "Over to you."
+    },
+    {
+      "chunk": "go through",
+      "surface": "gone through",
+      "line_id": 4,
+      "zh": "仔细看过、过一遍（文件）",
+      "function": "汇报总结",
+      "register": "neutral",
+      "explain": "I've gone through the report 表示认真读过，比 studied 更像职场口语。",
+      "alt": "I've reviewed"
+    },
+    {
+      "chunk": "What exactly did you find?",
+      "surface": "What exactly did you find?",
+      "line_id": 6,
+      "zh": "你具体发现了什么？",
+      "function": "提问摸底",
+      "register": "neutral",
+      "explain": "追问细节时用，exactly 表示要具体事实，不要泛泛而谈。",
+      "alt": "What did you turn up?"
+    },
+    {
+      "chunk": "run a competitive tender",
+      "surface": "run a single competitive tender",
+      "line_id": 7,
+      "zh": "组织一次竞争性招标",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "招标动词用 run / conduct a tender；单说 make a tender 不地道。",
+      "alt": "go out to tender"
+    },
+    {
+      "chunk": "win the bid",
+      "surface": "won the core software bid",
+      "line_id": 8,
+      "zh": "中标",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "供应商视角说 win the bid / be awarded the contract。",
+      "alt": "be awarded the contract"
+    },
+    {
+      "chunk": "hold on",
+      "surface": "Hold on",
+      "line_id": 9,
+      "zh": "等一下（打断/不同意）",
+      "function": "异议拒绝",
+      "register": "casual",
+      "explain": "想打断并表达不同意见时用，语气比 Wait 稍缓和。",
+      "alt": "Hang on a second."
+    },
+    {
+      "chunk": "turn around a quote",
+      "surface": "turn around a quote",
+      "line_id": 10,
+      "zh": "快速给出报价",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "turn around 表示处理并交回；供应商回应 RFQ 时常说。注意 RFQ 由买方发出。",
+      "alt": "get you a quote"
+    },
+    {
+      "chunk": "won't cut it",
+      "surface": "won't cut it",
+      "line_id": 11,
+      "zh": "不够用、不行",
+      "function": "异议拒绝",
+      "register": "casual",
+      "explain": "直接但不粗鲁地否定一个方案；正式场合可换 won't be sufficient。",
+      "alt": "isn't enough"
+    },
+    {
+      "chunk": "issue an RFP",
+      "surface": "issue a full RFP",
+      "line_id": 11,
+      "zh": "发出征求建议书（RFP）",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "RFP/RFQ/RFI 的动词用 issue 或 send out，不用 write out to。",
+      "alt": "send out an RFP"
+    },
+    {
+      "chunk": "play by the same rules",
+      "surface": "plays by the same rules",
+      "line_id": 12,
+      "zh": "遵守同一套规则",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "强调程序公平时用，与 a level playing field 意思相近。",
+      "alt": "a level playing field"
+    },
+    {
+      "chunk": "lock ... down",
+      "surface": "lock the process down",
+      "line_id": 13,
+      "zh": "把……定下来、敲定",
+      "function": "控场推进",
+      "register": "casual",
+      "explain": "表示把流程/范围/日期最终确定，防止再变。",
+      "alt": "nail down"
+    },
+    {
+      "chunk": "invite vendors to bid",
+      "surface": "invite at least three vendors to bid",
+      "line_id": 14,
+      "zh": "邀请供应商投标",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "招标里的标准说法；不要说 include vendors。",
+      "alt": "shortlist vendors for the tender"
+    },
+    {
+      "chunk": "get ... back under control",
+      "surface": "get this spend back under control",
+      "line_id": 14,
+      "zh": "把……重新管控住",
+      "function": "汇报总结",
+      "register": "neutral",
+      "explain": "向 CFO 承诺控费时常用，主语多为 spend / costs / budget。",
+      "alt": "rein in this spend"
+    },
+    {
+      "chunk": "fair enough",
+      "surface": "Fair enough",
+      "line_id": 15,
+      "zh": "行吧、有道理",
+      "function": "同意让步",
+      "register": "casual",
+      "explain": "勉强接受对方观点时用，带一点让步语气。",
+      "alt": "That's reasonable."
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "We need to issue a full RFP.",
+      "zh": "我们得发一份完整的 RFP。",
+      "scenario": "需求复杂、不能只比价时，拦住只走询价的做法"
+    },
+    {
+      "en": "every bidder plays by the same rules",
+      "zh": "每个投标方都按同一套规则来",
+      "scenario": "招标启动时声明程序公平"
+    },
+    {
+      "en": "What exactly did you find?",
+      "zh": "你具体发现了什么？",
+      "scenario": "会上追问同事给出具体事实"
+    },
+    {
+      "en": "get this spend back under control",
+      "zh": "把这块支出重新管住",
+      "scenario": "向 CFO 汇报控费目标"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "RFQ 和 RFP 的区别，哪项最准确？",
+      "options": [
+        "A. RFQ 由供应商发给买方，RFP 由买方发给供应商",
+        "B. RFQ 主要比价格，RFP 要求供应商提交完整方案，适合需求复杂的采购",
+        "C. RFQ 用于服务，RFP 只用于硬件",
+        "D. 两者完全相同，只是叫法不同"
+      ],
+      "answer": 1,
+      "explain": "RFQ（Request for Quotation）用于规格明确、主要比价的采购；RFP（Request for Proposal）要求供应商提交解决方案和报价，适合核心软件这类复杂需求。两者都由买方发出。"
+    },
+    {
+      "q": "Marcus 说要提供报价，下列哪种说法专业上正确？",
+      "options": [
+        "A. We'll write you an RFQ by Friday.",
+        "B. We'll issue an RFP to you by Friday.",
+        "C. Send us an RFQ and we'll turn around a quote by Friday.",
+        "D. We'll send our RFI quote by Friday."
+      ],
+      "answer": 2,
+      "explain": "RFQ/RFP/RFI 都是买方发出的文件，供应商回复的是 quote / proposal。"
+    },
+    {
+      "q": "会议主持人想把发言权交给新同事，最地道的说法是？",
+      "options": [
+        "A. Now you can speak your words.",
+        "B. The floor's yours.",
+        "C. Please begin your talking.",
+        "D. You have the speech now."
+      ],
+      "answer": 1,
+      "explain": "the floor is yours 是会议里交出发言权的固定说法。"
+    },
+    {
+      "q": "想直接但不失礼地说“光走询价不够”，最合适的是？",
+      "options": [
+        "A. An RFQ won't cut it for core software.",
+        "B. An RFQ is very very not enough.",
+        "C. RFQ cannot cutting it.",
+        "D. An RFQ is too small for us to love."
+      ],
+      "answer": 0,
+      "explain": "won't cut it 表示“不够用、不行”，口语常用且不粗鲁。"
+    },
+    {
+      "q": "Alex 发现了什么问题？",
+      "options": [
+        "A. 供应商报价高于市场基准",
+        "B. 去年核心软件合同由一家小供应商在没有公开竞标的情况下拿下",
+        "C. 财务报告数据造假",
+        "D. Marcus 拒绝参加投标"
+      ],
+      "answer": 1,
+      "explain": "Alex 指出去年没做过一次竞争性招标，一家小供应商没经公开竞标就中标了核心软件。"
+    }
+  ],
+  "flow_silent_prompts": [
+    {
+      "scene_id": 1,
+      "time_range": "00:00-00:08",
+      "duration_sec": 8,
+      "prompt_en": "Vertical 9:16, modern light-3D Pixar-inspired corporate animation. Inside a sleek glass international boardroom overlooking a city skyline, East Asian male procurement manager Alex in charcoal blazer and glasses taps a glowing spending report on his tablet while European female CFO Sarah in navy suit leans forward attentively. Silent video, no spoken dialogue, no lip-sync required, smooth cinematic dolly-in camera movement, expressive confident body language."
+    }
+  ],
+  "static_keyframe_prompts": [
+    {
+      "keyframe_id": 1,
+      "scene_id": 1,
+      "prompt_en": "Vertical 9:16 still frame, modern light-3D Pixar corporate animation. Alex standing calmly at a glass conference table welcoming the overseas team with a subtle confident smile, Sarah listening from the side."
+    },
+    {
+      "keyframe_id": 2,
+      "scene_id": 2,
+      "prompt_en": "Vertical 9:16 still frame, modern light-3D Pixar corporate animation. Close-up of Alex pointing at an upward red spending spike on a sleek glass dashboard, analytical focused expression."
+    },
+    {
+      "keyframe_id": 3,
+      "scene_id": 2,
+      "prompt_en": "Vertical 9:16 still frame, modern light-3D Pixar corporate animation. Sarah raising an eyebrow thoughtfully while reviewing vendor spend figures on her financial tablet."
+    },
+    {
+      "keyframe_id": 4,
+      "scene_id": 3,
+      "prompt_en": "Vertical 9:16 still frame, modern light-3D Pixar corporate animation. Vendor sales director Marcus in light blue shirt and grey vest raising both hands persuasively across the conference table."
+    },
+    {
+      "keyframe_id": 5,
+      "scene_id": 3,
+      "prompt_en": "Vertical 9:16 still frame, modern light-3D Pixar corporate animation. Alex firmly holding up a clean RFP rulebook folder, composed expression, setting clear bidding boundaries."
+    },
+    {
+      "keyframe_id": 6,
+      "scene_id": 4,
+      "prompt_en": "Vertical 9:16 still frame, modern light-3D Pixar corporate animation. Alex and Sarah exchanging a subtle nod of alignment in the sunlit glass boardroom as Marcus agrees to join the formal RFP."
+    }
+  ],
+  "vocab_details": {
+    "procurement": {
+      "ipa": "/prəˈkjʊərmənt/",
+      "pos": "n.",
+      "is_domain": true,
+      "zh": "采购（企业战略与全流程采购）",
+      "explain": "外企正式表达中，purchasing 偏日常下单买东西，而 procurement 指涵盖寻源、招投标、合同风控与供应商管理的端到端专业职能。",
+      "extensions": [
+        "indirect procurement（间接采购）",
+        "procurement policy（采购内控制度）",
+        "global procurement manager（全球采购经理）"
+      ]
+    },
+    "sourcing": {
+      "ipa": "/ˈsɔːrsɪŋ/",
+      "pos": "n./v.",
+      "is_domain": true,
+      "zh": "寻源（寻找、评估与引入供应商）",
+      "explain": "采购上游最核心动作，指从市场摸底、发标到筛选出合格供应商池的全过程。",
+      "extensions": [
+        "strategic sourcing（战略寻源）",
+        "dual sourcing（双源供应）",
+        "sole-source justification（单一来源说明）"
+      ]
+    },
+    "vendor": {
+      "ipa": "/ˈvendər/",
+      "pos": "n.",
+      "is_domain": true,
+      "zh": "供应商 / 服务商（IT 与间采高频）",
+      "explain": "在 IT 软硬件、SaaS 与间接服务采购中比 supplier 更常用，特指对外提供成品或专业服务的商业机构。",
+      "extensions": [
+        "vendor lock-in（供应商锁定）",
+        "vendor onboarding（供应商准入）",
+        "incumbent vendor（存量在位供应商）"
+      ]
+    },
+    "supplier": {
+      "ipa": "/səˈplaɪər/",
+      "pos": "n.",
+      "is_domain": true,
+      "zh": "供应商（通用/偏物料与硬件交付）",
+      "explain": "泛指任何上游供货方，在硬件集采、供应链绩效评分卡（Supplier Scorecard）中极为常见。",
+      "extensions": [
+        "tier-1 supplier（一级核心供应商）",
+        "supplier consolidation（供应商整合）",
+        "backup supplier（备选供应商）"
+      ]
+    },
+    "tender": {
+      "ipa": "/ˈtendər/",
+      "pos": "n./v.",
+      "is_domain": true,
+      "zh": "招标 / 标书流程",
+      "explain": "英式及国际跨国企业高频词，指正式、合规、多方参与的公开或邀请招标程序。",
+      "extensions": [
+        "run a fair tender（开展公平招标）",
+        "open tender（公开招标）",
+        "tender document（招标文件）"
+      ]
+    },
+    "bid": {
+      "ipa": "/bɪd/",
+      "pos": "n./v.",
+      "is_domain": true,
+      "zh": "投标 / 竞价报价",
+      "explain": "既可作名词指供应商提交的正式投标方案与报价，也可作动词表示参与竞标。",
+      "extensions": [
+        "win the bid（中标）",
+        "competitive bid（竞争性报价）",
+        "sealed bid（密封投标）"
+      ]
+    },
+    "bidder": {
+      "ipa": "/ˈbɪdər/",
+      "pos": "n.",
+      "is_domain": true,
+      "zh": "投标方 / 竞标人",
+      "explain": "指正式提交标书参与竞争的供应商，常用于招标公平性声明与评标汇报中。",
+      "extensions": [
+        "shortlisted bidder（入围短名单投标方）",
+        "lowest bidder（最低价投标方）",
+        "qualified bidder（合格投标方）"
+      ]
+    },
+    "bidding": {
+      "ipa": "/ˈbɪdɪŋ/",
+      "pos": "n.",
+      "is_domain": true,
+      "zh": "竞标 / 招投标过程",
+      "explain": "强调多家供应商同台竞争报价的动态过程，常见于反围标、逆向竞价等合规语境。",
+      "extensions": [
+        "open bidding（公开竞标）",
+        "bidding war（竞价大战）",
+        "bid rigging（围标串标）"
+      ]
+    },
+    "RFP": {
+      "ipa": "/ˌɑːr ef ˈpiː/",
+      "pos": "abbr.",
+      "is_domain": true,
+      "zh": "需求建议书（Request for Proposal）",
+      "explain": "用于复杂 IT 项目、SaaS 或咨询服务采购：不仅比价格，更重点评估技术方案、SLA 与实施能力。",
+      "extensions": [
+        "issue a full RFP（发布正式 RFP）",
+        "RFP evaluation matrix（RFP 评分矩阵）",
+        "RFP kickoff（招标启动会）"
+      ]
+    },
+    "RFQ": {
+      "ipa": "/ˌɑːr ef ˈkjuː/",
+      "pos": "abbr.",
+      "is_domain": true,
+      "zh": "询价单（Request for Quotation）",
+      "explain": "用于规格已经非常明确的标准品或硬件比价，核心只看单价、交期和付款条件；若拿 RFQ 替代复杂项目 RFP 容易留下范围漏洞。",
+      "extensions": [
+        "quick RFQ（快速询比价）",
+        "RFQ turnaround（询价回复周期）",
+        "compare RFQ quotes（拉齐比价）"
+      ]
+    },
+    "kick off": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "（会议/项目）开始",
+      "explain": "主持人开场最常用，比 begin 自然；名词是 kickoff（启动会）。（语体：中性）",
+      "extensions": [
+        "Let's get started."
+      ],
+      "function": "控场推进",
+      "register": "neutral",
+      "surface": "kick off",
+      "line_id": 1
+    },
+    "dial in": {
+      "ipa": "",
+      "pos": "地道搭配 · 开场寒暄",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "（电话/线上）接入会议",
+      "explain": "跨时区会议常说 people dialing in from…；不要说 join in the phone。（语体：中性）",
+      "extensions": [
+        "join remotely"
+      ],
+      "function": "开场寒暄",
+      "register": "neutral",
+      "surface": "dialing in",
+      "line_id": 1
+    },
+    "settle in": {
+      "ipa": "",
+      "pos": "地道搭配 · 开场寒暄",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "适应新环境、安顿下来",
+      "explain": "新到岗时自谦一句 I'm still settling in，很自然。（语体：随意）",
+      "extensions": [
+        "get my bearings"
+      ],
+      "function": "开场寒暄",
+      "register": "casual",
+      "surface": "settling in",
+      "line_id": 2
+    },
+    "the floor is yours": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "现在由你发言",
+      "explain": "会议主持把发言权交给某人时用；口语常缩成 the floor's yours。（语体：中性）",
+      "extensions": [
+        "Over to you."
+      ],
+      "function": "控场推进",
+      "register": "neutral",
+      "surface": "the floor's yours",
+      "line_id": 3
+    },
+    "go through": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "仔细看过、过一遍（文件）",
+      "explain": "I've gone through the report 表示认真读过，比 studied 更像职场口语。（语体：中性）",
+      "extensions": [
+        "I've reviewed"
+      ],
+      "function": "汇报总结",
+      "register": "neutral",
+      "surface": "gone through",
+      "line_id": 4
+    },
+    "What exactly did you find?": {
+      "ipa": "",
+      "pos": "地道搭配 · 提问摸底",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "你具体发现了什么？",
+      "explain": "追问细节时用，exactly 表示要具体事实，不要泛泛而谈。（语体：中性）",
+      "extensions": [
+        "What did you turn up?"
+      ],
+      "function": "提问摸底",
+      "register": "neutral",
+      "surface": "What exactly did you find?",
+      "line_id": 6
+    },
+    "run a competitive tender": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "组织一次竞争性招标",
+      "explain": "招标动词用 run / conduct a tender；单说 make a tender 不地道。（语体：中性）",
+      "extensions": [
+        "go out to tender"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "run a single competitive tender",
+      "line_id": 7
+    },
+    "win the bid": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "中标",
+      "explain": "供应商视角说 win the bid / be awarded the contract。（语体：中性）",
+      "extensions": [
+        "be awarded the contract"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "won the core software bid",
+      "line_id": 8
+    },
+    "hold on": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "等一下（打断/不同意）",
+      "explain": "想打断并表达不同意见时用，语气比 Wait 稍缓和。（语体：随意）",
+      "extensions": [
+        "Hang on a second."
+      ],
+      "function": "异议拒绝",
+      "register": "casual",
+      "surface": "Hold on",
+      "line_id": 9
+    },
+    "turn around a quote": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "快速给出报价",
+      "explain": "turn around 表示处理并交回；供应商回应 RFQ 时常说。注意 RFQ 由买方发出。（语体：中性）",
+      "extensions": [
+        "get you a quote"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "turn around a quote",
+      "line_id": 10
+    },
+    "won't cut it": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "不够用、不行",
+      "explain": "直接但不粗鲁地否定一个方案；正式场合可换 won't be sufficient。（语体：随意）",
+      "extensions": [
+        "isn't enough"
+      ],
+      "function": "异议拒绝",
+      "register": "casual",
+      "surface": "won't cut it",
+      "line_id": 11
+    },
+    "issue an RFP": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "发出征求建议书（RFP）",
+      "explain": "RFP/RFQ/RFI 的动词用 issue 或 send out，不用 write out to。（语体：中性）",
+      "extensions": [
+        "send out an RFP"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "issue a full RFP",
+      "line_id": 11
+    },
+    "play by the same rules": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "遵守同一套规则",
+      "explain": "强调程序公平时用，与 a level playing field 意思相近。（语体：中性）",
+      "extensions": [
+        "a level playing field"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "plays by the same rules",
+      "line_id": 12
+    },
+    "lock ... down": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "把……定下来、敲定",
+      "explain": "表示把流程/范围/日期最终确定，防止再变。（语体：随意）",
+      "extensions": [
+        "nail down"
+      ],
+      "function": "控场推进",
+      "register": "casual",
+      "surface": "lock the process down",
+      "line_id": 13
+    },
+    "invite vendors to bid": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "邀请供应商投标",
+      "explain": "招标里的标准说法；不要说 include vendors。（语体：中性）",
+      "extensions": [
+        "shortlist vendors for the tender"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "invite at least three vendors to bid",
+      "line_id": 14
+    },
+    "get ... back under control": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "把……重新管控住",
+      "explain": "向 CFO 承诺控费时常用，主语多为 spend / costs / budget。（语体：中性）",
+      "extensions": [
+        "rein in this spend"
+      ],
+      "function": "汇报总结",
+      "register": "neutral",
+      "surface": "get this spend back under control",
+      "line_id": 14
+    },
+    "fair enough": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "行吧、有道理",
+      "explain": "勉强接受对方观点时用，带一点让步语气。（语体：随意）",
+      "extensions": [
+        "That's reasonable."
+      ],
+      "function": "同意让步",
+      "register": "casual",
+      "surface": "Fair enough",
+      "line_id": 15
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "procurement",
+      "sourcing",
+      "vendor",
+      "supplier",
+      "tender",
+      "bid",
+      "bidder",
+      "bidding",
+      "RFP",
+      "RFQ"
+    ],
+    "chunk_count": 17,
+    "general_words": []
+  }
+}

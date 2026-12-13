@@ -1,0 +1,903 @@
+{
+  "episode_id": "EP09",
+  "title_en": "The Three-Sentence Brief: Cloud vs. On-Premise",
+  "title_zh": "周报与向上管理：三句话汇报上云方案",
+  "summary_zh": "CFO Sarah 只有五分钟，Alex 用三句话汇报：范围锁定、降本 15%、风险可控。IT 架构师 Priya 对比本地部署与 SaaS/PaaS/IaaS 方案；Sarah 追问订阅授权会侵蚀 EBITDA，Alex 承认并提出季度 true-up、发票与活跃用户核对，砍掉闲置席位。Sarah 当场批准，要求午饭前签约。",
+  "title_en_v2": "The Three-Sentence Brief: Cloud vs. On-Premise",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Sarah",
+      "en": "Alex, I've got five minutes before my next call. Give me the headlines.",
+      "zh": "Alex，我离下个电话只有五分钟。说重点。",
+      "en_orig": "Alex, I have five minutes before my phone call. Please draw the main picture.",
+      "zh_orig": "Alex，我离下个电话会还有五分钟，请直接划重点。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "give me the headlines"
+      ],
+      "explained_words": [
+        "give me the headlines"
+      ]
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Three things: scope's locked, we're at fifteen percent savings, and risk is low.",
+      "zh": "三点：范围已锁定，降本做到 15%，风险可控。",
+      "en_orig": "Three points, Sarah: scope is locked, budget savings hit fifteen percent, risk is low.",
+      "zh_orig": "三句话汇报 Sarah：范围已锁死，预算降本达 15%，风险可控。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "lock the scope"
+      ],
+      "explained_words": [
+        "lock the scope"
+      ]
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Sarah",
+      "en": "That's how I like it. Now, what's the real cost difference between on-premise and cloud?",
+      "zh": "我就喜欢这样汇报。那本地部署和上云，真实成本差在哪？",
+      "en_orig": "Strong practice. Now describe the key difference between on-premise and cloud costs.",
+      "zh_orig": "汇报习惯很扎实。现在说说本地部署和云端方案的核心成本差异。",
+      "domain_words_in_line": [
+        "on-premise",
+        "cloud"
+      ],
+      "chunks_in_line": [
+        "that's how I like it"
+      ],
+      "explained_words": [
+        "on-premise",
+        "cloud",
+        "that's how I like it"
+      ]
+    },
+    {
+      "line_id": 4,
+      "scene_id": 2,
+      "speaker": "Priya",
+      "en": "If we deploy SaaS and PaaS, we spend far less time maintaining our own servers.",
+      "zh": "如果我们用 SaaS 和 PaaS，自己维护服务器的工时会少很多。",
+      "en_orig": "If we deploy SaaS and PaaS, we cut our own server maintenance time.",
+      "zh_orig": "如果我们部署 SaaS 和 PaaS，能大幅削减自建服务器的运维工时。",
+      "domain_words_in_line": [
+        "SaaS",
+        "PaaS",
+        "deploy"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "SaaS",
+        "PaaS",
+        "deploy"
+      ]
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Priya",
+      "en": "We'd keep the core database on IaaS. We stay in control, and deployment's much faster.",
+      "zh": "核心数据库放在 IaaS 上。控制权还在我们手里，部署也快得多。",
+      "en_orig": "Our core database stays on IaaS for strong health and fast deployment.",
+      "zh_orig": "核心数据库放在 IaaS 上，系统更稳健，部署速度也更快。",
+      "domain_words_in_line": [
+        "IaaS",
+        "deployment"
+      ],
+      "chunks_in_line": [
+        "stay in control"
+      ],
+      "explained_words": [
+        "IaaS",
+        "deployment",
+        "stay in control"
+      ]
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Right, and it moves spend from CapEx to OpEx without adding headcount.",
+      "zh": "对，而且支出从 CapEx 转为 OpEx，还不用加人。",
+      "en_orig": "True, it shifts heavy CapEx into flexible OpEx without extra headcount.",
+      "zh_orig": "没错，这能把沉重的资本支出转为灵活运营支出，而且不用加人头。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "move spend from CapEx to OpEx"
+      ],
+      "explained_words": [
+        "move spend from CapEx to OpEx"
+      ]
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Sarah",
+      "en": "Wait. Won't annual subscription licensing eat into our EBITDA margin over time?",
+      "zh": "等等。按年订阅的授权费，时间长了不会吃掉我们的 EBITDA 利润率吗？",
+      "en_orig": "Wait. Does annual subscription licensing eat into our EBITDA margin over time?",
+      "zh_orig": "等等。按年订阅的软件授权费，久而久之会不会吞噬我们的 EBITDA 利润率？",
+      "domain_words_in_line": [
+        "licensing",
+        "subscription"
+      ],
+      "chunks_in_line": [
+        "eat into"
+      ],
+      "explained_words": [
+        "licensing",
+        "subscription",
+        "eat into"
+      ]
+    },
+    {
+      "line_id": 8,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Good catch. It will, because subscriptions sit above the EBITDA line. So we can't let unused user-seat licences pile up.",
+      "zh": "问得好。会的，因为订阅费计在 EBITDA 之上。所以绝不能让闲置的用户席位越积越多。",
+      "en_orig": "Good catch. Vendor fees rise fast if we ignore unused user-seat waste.",
+      "zh_orig": "点得太准了。如果我们不管闲置的用户席位浪费，供应商费用会涨得很快。",
+      "domain_words_in_line": [
+        "subscription",
+        "user-seat"
+      ],
+      "chunks_in_line": [
+        "good catch",
+        "pile up"
+      ],
+      "explained_words": [
+        "subscription",
+        "user-seat",
+        "good catch",
+        "pile up"
+      ],
+      "note_zh": "补充了原句缺失的财务逻辑：资本化资产的折旧在 EBITDA 之下，订阅费作为运营费用在 EBITDA 之上，所以 CapEx 转 OpEx 确实会压低 EBITDA，Sarah 的担心成立。"
+    },
+    {
+      "line_id": 9,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Especially with joiners and leavers, when nobody closes their accounts.",
+      "zh": "尤其是人员入离职时，常常没人去关账号。",
+      "en_orig": "Especially when teams join or leave and forget to close accounts themselves.",
+      "zh_orig": "尤其是员工入职或离职时，业务团队常常忘了自己去关账号。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "joiners and leavers"
+      ],
+      "explained_words": [
+        "joiners and leavers"
+      ]
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Priya",
+      "en": "Or someone keeps a licence they never use, and nobody checks.",
+      "zh": "或者有人一直占着用不上的授权，也没人去查。",
+      "en_orig": "Maybe one junior girl or guy keeps a tool, and nobody else checks.",
+      "zh_orig": "可能某个初级同事留着一个软件席位，其他人都没人去核查。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "So we'll run a quarterly true-up and check every invoice against active users.",
+      "zh": "所以我们每季度做一次席位校准（true-up），每张发票都和活跃用户数核对。",
+      "en_orig": "No vendor can bear losing our governance review. We audit every invoice.",
+      "zh_orig": "没有哪家供应商经得起丢掉我们的治理评审，我们每张发票都严查。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "true-up",
+        "check ... against"
+      ],
+      "explained_words": [
+        "true-up",
+        "check ... against"
+      ],
+      "note_zh": "原句“没有供应商经得起丢掉治理评审”逻辑不通，改为通行做法：季度 true-up 加发票与活跃用户数核对。"
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "We've also put together a table showing TCO savings by role.",
+      "zh": "我们还做了一张表，按岗位列出 TCO 降本空间。",
+      "en_orig": "We built a white paper table showing TCO savings for each particular role.",
+      "zh_orig": "我们做了一张白皮书对比表，按每个具体岗位列出了 TCO 降本空间。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "put together"
+      ],
+      "explained_words": [
+        "put together"
+      ],
+      "note_zh": "原句“white paper table”不是通行说法，改为普通对比表。"
+    },
+    {
+      "line_id": 13,
+      "scene_id": 4,
+      "speaker": "Sarah",
+      "en": "Very clear. The board will back this.",
+      "zh": "非常清楚。董事会会支持的。",
+      "en_orig": "I see every detail clearly. Even our board chair himself will support this.",
+      "zh_orig": "每个细节我都看得很清楚。连董事长本人都会支持这个方案。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "back"
+      ],
+      "explained_words": [
+        "back"
+      ]
+    },
+    {
+      "line_id": 14,
+      "scene_id": 4,
+      "speaker": "Sarah",
+      "en": "Let's retire the legacy tools. What's the next step?",
+      "zh": "把老旧系统下线吧。下一步做什么？",
+      "en_orig": "Old legacy tools should die gracefully. What is our next action step?",
+      "zh_orig": "老旧的遗留系统早就该体面退场了。我们下一步具体怎么推进？",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "what's the next step?"
+      ],
+      "explained_words": [
+        "what's the next step?"
+      ]
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Priya",
+      "en": "Get the MSA and SOW signed by a fixed date, then train our internal tech teams.",
+      "zh": "定一个日期把 MSA 和 SOW 签掉，然后培训内部技术团队。",
+      "en_orig": "Lock the MSA and SOW date, then train our internal tech community.",
+      "zh_orig": "先锁死 MSA 和 SOW 的签署日期，然后培训内部技术团队。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Part of the savings is already locked in. The hard part's done.",
+      "zh": "一部分降本已经锁定了。最难的部分已经过去。",
+      "en_orig": "Certain savings are available now. Difficult talks are done; we move forward.",
+      "zh_orig": "确定的降本收益已经到手。最难的谈判都啃下来了，咱们全速向前推进。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "lock in",
+        "the hard part's done"
+      ],
+      "explained_words": [
+        "lock in",
+        "the hard part's done"
+      ]
+    },
+    {
+      "line_id": 17,
+      "scene_id": 4,
+      "speaker": "Sarah",
+      "en": "Approved. Let's get it signed before lunch.",
+      "zh": "批了。午饭前签掉。",
+      "en_orig": "Final approval granted. Let us sign this decision before lunch today.",
+      "zh_orig": "正式审批通过。今天午饭前咱们就把这份决议签掉。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "give me the headlines",
+      "surface": "Give me the headlines",
+      "line_id": 1,
+      "zh": "说重点 / 讲要点",
+      "function": "控场推进",
+      "register": "casual",
+      "explain": "高管时间紧时要求简要汇报，比 \"tell me the summary\" 地道。",
+      "alt": "Give me the short version."
+    },
+    {
+      "chunk": "lock the scope",
+      "surface": "scope's locked",
+      "line_id": 2,
+      "zh": "锁定范围",
+      "function": "汇报总结",
+      "register": "neutral",
+      "explain": "项目汇报里说明范围已确定、不再变动；scope is locked / we've locked the scope。",
+      "alt": "the scope is frozen"
+    },
+    {
+      "chunk": "that's how I like it",
+      "surface": "That's how I like it",
+      "line_id": 3,
+      "zh": "我就喜欢这样",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "上级对简洁汇报的肯定，语气轻松。",
+      "alt": "Perfect, that's what I need."
+    },
+    {
+      "chunk": "stay in control",
+      "surface": "We stay in control",
+      "line_id": 5,
+      "zh": "保持掌控",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "说明方案不会让我们失去对数据或系统的控制权。",
+      "alt": "keep control"
+    },
+    {
+      "chunk": "move spend from CapEx to OpEx",
+      "surface": "moves spend from CapEx to OpEx",
+      "line_id": 6,
+      "zh": "把支出从资本支出转为运营支出",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "上云、订阅、租赁的常见财务效果；注意对 EBITDA 的影响。",
+      "alt": "shift spend to OpEx"
+    },
+    {
+      "chunk": "eat into",
+      "surface": "eat into our EBITDA margin",
+      "line_id": 7,
+      "zh": "蚕食 / 侵蚀",
+      "function": "风险提示",
+      "register": "neutral",
+      "explain": "描述成本逐步吃掉利润或预算：eat into margin / savings。",
+      "alt": "erode"
+    },
+    {
+      "chunk": "good catch",
+      "surface": "Good catch",
+      "line_id": 8,
+      "zh": "问得好 / 你注意到了关键",
+      "function": "同意让步",
+      "register": "casual",
+      "explain": "对方指出你忽略的问题时，大方认可；比 \"good question\" 更表示对方发现了问题。",
+      "alt": "Fair point."
+    },
+    {
+      "chunk": "pile up",
+      "surface": "pile up",
+      "line_id": 8,
+      "zh": "越积越多",
+      "function": "风险提示",
+      "register": "casual",
+      "explain": "描述闲置许可、未处理发票、待办等不断累积。",
+      "alt": "accumulate"
+    },
+    {
+      "chunk": "joiners and leavers",
+      "surface": "joiners and leavers",
+      "line_id": 9,
+      "zh": "入职和离职人员",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "IT 与 HR 流程常用词，账号开通/回收称 joiner-mover-leaver（JML）流程。",
+      "alt": "new hires and departures"
+    },
+    {
+      "chunk": "true-up",
+      "surface": "a quarterly true-up",
+      "line_id": 11,
+      "zh": "（许可/用量）定期校准结算",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "软件授权常见条款：按实际用量定期对账、多退少补。",
+      "alt": "license reconciliation"
+    },
+    {
+      "chunk": "check ... against",
+      "surface": "check every invoice against active users",
+      "line_id": 11,
+      "zh": "把……与……核对",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "核对用 check A against B，不用 check A with B 表示比对数字。",
+      "alt": "compare ... with"
+    },
+    {
+      "chunk": "put together",
+      "surface": "put together",
+      "line_id": 12,
+      "zh": "整理出 / 做出（材料）",
+      "function": "汇报总结",
+      "register": "neutral",
+      "explain": "准备汇报材料、表格、方案时常用。",
+      "alt": "prepare"
+    },
+    {
+      "chunk": "back",
+      "surface": "back this",
+      "line_id": 13,
+      "zh": "支持（方案）",
+      "function": "同意让步",
+      "register": "neutral",
+      "explain": "back a proposal 表示支持某方案，常用于董事会、管理层层面。",
+      "alt": "support"
+    },
+    {
+      "chunk": "what's the next step?",
+      "surface": "What's the next step?",
+      "line_id": 14,
+      "zh": "下一步做什么？",
+      "function": "控场推进",
+      "register": "neutral",
+      "explain": "推动会议从讨论转入行动。",
+      "alt": "Where do we go from here?"
+    },
+    {
+      "chunk": "lock in",
+      "surface": "locked in",
+      "line_id": 16,
+      "zh": "锁定（收益/价格）",
+      "function": "汇报总结",
+      "register": "neutral",
+      "explain": "说明降本或价格已经通过合同确定：lock in savings / a rate。",
+      "alt": "secure"
+    },
+    {
+      "chunk": "the hard part's done",
+      "surface": "The hard part's done",
+      "line_id": 16,
+      "zh": "最难的部分已经过去",
+      "function": "汇报总结",
+      "register": "casual",
+      "explain": "给上级信心、收尾时用，语气积极但不夸张。",
+      "alt": "We're over the hump."
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "Three things: scope's locked, we're at fifteen percent savings, and risk is low.",
+      "zh": "三点：范围已锁定，降本做到 15%，风险可控。",
+      "scenario": "用三句话向高管汇报进展、财务影响和风险"
+    },
+    {
+      "en": "Won't annual subscription licensing eat into our EBITDA margin over time?",
+      "zh": "按年订阅的授权费，时间长了不会吃掉 EBITDA 利润率吗？",
+      "scenario": "质疑上云方案的财务影响"
+    },
+    {
+      "en": "we can't let unused user-seat licences pile up",
+      "zh": "绝不能让闲置的用户席位越积越多",
+      "scenario": "说明 SaaS 降本的关键抓手"
+    },
+    {
+      "en": "we'll run a quarterly true-up and check every invoice against active users",
+      "zh": "每季度做一次 true-up，每张发票都和活跃用户数核对",
+      "scenario": "向管理层说明订阅费用的管控机制"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "SaaS、PaaS、IaaS 中，哪一种是由供应商提供完整应用、客户直接使用？",
+      "options": [
+        "A. IaaS",
+        "B. PaaS",
+        "C. SaaS",
+        "D. On-premise"
+      ],
+      "answer": 2,
+      "explain": "SaaS 是软件即服务，客户直接用应用；PaaS 提供开发运行平台；IaaS 提供服务器、存储等基础设施；on-premise 是自建本地部署。"
+    },
+    {
+      "q": "为什么从 CapEx 转为订阅制 OpEx 可能压低 EBITDA？",
+      "options": [
+        "A. 订阅费是运营费用，计在 EBITDA 之上；而资本化资产的折旧摊销在 EBITDA 之下",
+        "B. 因为订阅费要交更多增值税",
+        "C. 因为 OpEx 不能抵税",
+        "D. EBITDA 不受任何费用影响"
+      ],
+      "answer": 0,
+      "explain": "EBITDA 是扣除利息、税、折旧和摊销之前的利润；订阅费直接减少 EBITDA，而自购资产的折旧不影响 EBITDA。"
+    },
+    {
+      "q": "CFO 只有五分钟，想让你说重点，她最可能说哪句？",
+      "options": [
+        "A. Please describe everything in detail.",
+        "B. Give me the headlines.",
+        "C. Draw the main picture.",
+        "D. Speak shortly the points."
+      ],
+      "answer": 1,
+      "explain": "Give me the headlines 是地道的“说重点”；C 是原剧本里的中式直译，D 不成立。"
+    },
+    {
+      "q": "同事指出你方案里漏掉的问题，你想大方认可，最地道的说法是？",
+      "options": [
+        "A. You are very smart.",
+        "B. Your eye is good.",
+        "C. Good question, next.",
+        "D. Good catch."
+      ],
+      "answer": 3,
+      "explain": "Good catch 表示“你发现了关键问题”，既认可又自然；B 是直译，C 有敷衍之感。"
+    },
+    {
+      "q": "本集里，Alex 提出用什么办法控制订阅软件的浪费？",
+      "options": [
+        "A. 改回本地部署",
+        "B. 季度 true-up，并把每张发票与活跃用户数核对，及时回收闲置席位",
+        "C. 让供应商自行决定席位数",
+        "D. 每年只审一次发票"
+      ],
+      "answer": 1,
+      "explain": "Alex 指出闲置 user seat 会推高费用，提出季度 true-up 加发票与活跃用户核对，重点盯入离职人员的账号。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "SaaS": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "软件即服务（按账号订阅的云软件）",
+      "is_domain": true,
+      "explain": "本集《周报与向上管理：三句话汇报云迁移风险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "deploy SaaS and PaaS"
+      ]
+    },
+    "PaaS": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "平台即服务（云开发与运行平台）",
+      "is_domain": true,
+      "explain": "本集《周报与向上管理：三句话汇报云迁移风险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "deploy SaaS and PaaS"
+      ]
+    },
+    "IaaS": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "基础设施即服务（云服务器/存储）",
+      "is_domain": true,
+      "explain": "本集《周报与向上管理：三句话汇报云迁移风险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "core database stays on IaaS"
+      ]
+    },
+    "licensing": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "软件授权 / 许可模式",
+      "is_domain": true,
+      "explain": "本集《周报与向上管理：三句话汇报云迁移风险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "annual subscription licensing"
+      ]
+    },
+    "subscription": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "订阅制（按月/按年付费）",
+      "is_domain": true,
+      "explain": "本集《周报与向上管理：三句话汇报云迁移风险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "annual subscription licensing"
+      ]
+    },
+    "user-seat": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "用户席位（按人头计费账号）",
+      "is_domain": true,
+      "explain": "本集《周报与向上管理：三句话汇报云迁移风险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "ignore unused user-seat waste"
+      ]
+    },
+    "deployment": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "系统部署 / 上线实施",
+      "is_domain": true,
+      "explain": "本集《周报与向上管理：三句话汇报云迁移风险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "strong health and fast deployment"
+      ]
+    },
+    "deploy": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "部署 / 上线",
+      "is_domain": true,
+      "explain": "本集《周报与向上管理：三句话汇报云迁移风险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "If we deploy SaaS and PaaS"
+      ]
+    },
+    "on-premise": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "本地化部署（自建机房）",
+      "is_domain": true,
+      "explain": "本集《周报与向上管理：三句话汇报云迁移风险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "difference between on-premise and cloud costs"
+      ]
+    },
+    "cloud": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "云计算 / 云端架构",
+      "is_domain": true,
+      "explain": "本集《周报与向上管理：三句话汇报云迁移风险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "on-premise and cloud costs"
+      ]
+    },
+    "give me the headlines": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "说重点 / 讲要点",
+      "explain": "高管时间紧时要求简要汇报，比 \"tell me the summary\" 地道。（语体：随意）",
+      "extensions": [
+        "Give me the short version."
+      ],
+      "function": "控场推进",
+      "register": "casual",
+      "surface": "Give me the headlines",
+      "line_id": 1
+    },
+    "lock the scope": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "锁定范围",
+      "explain": "项目汇报里说明范围已确定、不再变动；scope is locked / we've locked the scope。（语体：中性）",
+      "extensions": [
+        "the scope is frozen"
+      ],
+      "function": "汇报总结",
+      "register": "neutral",
+      "surface": "scope's locked",
+      "line_id": 2
+    },
+    "that's how I like it": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "我就喜欢这样",
+      "explain": "上级对简洁汇报的肯定，语气轻松。（语体：随意）",
+      "extensions": [
+        "Perfect, that's what I need."
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "That's how I like it",
+      "line_id": 3
+    },
+    "stay in control": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "保持掌控",
+      "explain": "说明方案不会让我们失去对数据或系统的控制权。（语体：中性）",
+      "extensions": [
+        "keep control"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "We stay in control",
+      "line_id": 5
+    },
+    "move spend from CapEx to OpEx": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "把支出从资本支出转为运营支出",
+      "explain": "上云、订阅、租赁的常见财务效果；注意对 EBITDA 的影响。（语体：中性）",
+      "extensions": [
+        "shift spend to OpEx"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "moves spend from CapEx to OpEx",
+      "line_id": 6
+    },
+    "eat into": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "蚕食 / 侵蚀",
+      "explain": "描述成本逐步吃掉利润或预算：eat into margin / savings。（语体：中性）",
+      "extensions": [
+        "erode"
+      ],
+      "function": "风险提示",
+      "register": "neutral",
+      "surface": "eat into our EBITDA margin",
+      "line_id": 7
+    },
+    "good catch": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "问得好 / 你注意到了关键",
+      "explain": "对方指出你忽略的问题时，大方认可；比 \"good question\" 更表示对方发现了问题。（语体：随意）",
+      "extensions": [
+        "Fair point."
+      ],
+      "function": "同意让步",
+      "register": "casual",
+      "surface": "Good catch",
+      "line_id": 8
+    },
+    "pile up": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "越积越多",
+      "explain": "描述闲置许可、未处理发票、待办等不断累积。（语体：随意）",
+      "extensions": [
+        "accumulate"
+      ],
+      "function": "风险提示",
+      "register": "casual",
+      "surface": "pile up",
+      "line_id": 8
+    },
+    "joiners and leavers": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "入职和离职人员",
+      "explain": "IT 与 HR 流程常用词，账号开通/回收称 joiner-mover-leaver（JML）流程。（语体：中性）",
+      "extensions": [
+        "new hires and departures"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "joiners and leavers",
+      "line_id": 9
+    },
+    "true-up": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "（许可/用量）定期校准结算",
+      "explain": "软件授权常见条款：按实际用量定期对账、多退少补。（语体：中性）",
+      "extensions": [
+        "license reconciliation"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "a quarterly true-up",
+      "line_id": 11
+    },
+    "check ... against": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "把……与……核对",
+      "explain": "核对用 check A against B，不用 check A with B 表示比对数字。（语体：中性）",
+      "extensions": [
+        "compare ... with"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "check every invoice against active users",
+      "line_id": 11
+    },
+    "put together": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "整理出 / 做出（材料）",
+      "explain": "准备汇报材料、表格、方案时常用。（语体：中性）",
+      "extensions": [
+        "prepare"
+      ],
+      "function": "汇报总结",
+      "register": "neutral",
+      "surface": "put together",
+      "line_id": 12
+    },
+    "back": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "支持（方案）",
+      "explain": "back a proposal 表示支持某方案，常用于董事会、管理层层面。（语体：中性）",
+      "extensions": [
+        "support"
+      ],
+      "function": "同意让步",
+      "register": "neutral",
+      "surface": "back this",
+      "line_id": 13
+    },
+    "what's the next step?": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "下一步做什么？",
+      "explain": "推动会议从讨论转入行动。（语体：中性）",
+      "extensions": [
+        "Where do we go from here?"
+      ],
+      "function": "控场推进",
+      "register": "neutral",
+      "surface": "What's the next step?",
+      "line_id": 14
+    },
+    "lock in": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "锁定（收益/价格）",
+      "explain": "说明降本或价格已经通过合同确定：lock in savings / a rate。（语体：中性）",
+      "extensions": [
+        "secure"
+      ],
+      "function": "汇报总结",
+      "register": "neutral",
+      "surface": "locked in",
+      "line_id": 16
+    },
+    "the hard part's done": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "最难的部分已经过去",
+      "explain": "给上级信心、收尾时用，语气积极但不夸张。（语体：随意）",
+      "extensions": [
+        "We're over the hump."
+      ],
+      "function": "汇报总结",
+      "register": "casual",
+      "surface": "The hard part's done",
+      "line_id": 16
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "SaaS",
+      "PaaS",
+      "IaaS",
+      "licensing",
+      "subscription",
+      "user-seat",
+      "deployment",
+      "deploy",
+      "on-premise",
+      "cloud"
+    ],
+    "chunk_count": 16,
+    "general_words": []
+  }
+}

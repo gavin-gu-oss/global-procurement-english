@@ -1,0 +1,930 @@
+{
+  "episode_id": "EP05",
+  "title_en": "From Vague Asks to Clear Terms",
+  "title_zh": "内部需求对齐：把模糊想法变成清晰条款",
+  "summary_zh": "数据中心出现瓶颈，Priya 想立刻升级处理，Alex 先理清根因：需求模糊让供应商有空子可钻。两人补上缓解措施、应急预案和升级条款，用合同修订、补充协议和附录代替重新招标；CFO Sarah 关注 OpEx 影响，要求签字前先送审最终稿。",
+  "title_en_v2": "From Vague Ideas to a Clear Contract",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Priya",
+      "en": "Alex, walk with me to the data center. We've got a huge bottleneck, and it's getting worse by the day.",
+      "zh": "Alex，陪我去趟数据中心。我们遇到了一个很大的瓶颈，而且一天比一天严重。",
+      "en_orig": "Alex, walk with me to the data center. We have a huge bottleneck.",
+      "zh_orig": "Alex，跟我去趟数据中心，我们遇到了一个巨大的交付瓶颈。",
+      "domain_words_in_line": [
+        "bottleneck"
+      ],
+      "chunks_in_line": [
+        "walk with me"
+      ],
+      "explained_words": [
+        "bottleneck",
+        "walk with me"
+      ]
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "What happened? Power test fail again?",
+      "zh": "怎么了？电力测试又没过？",
+      "en_orig": "What is the matter? Did our power test fail again today?",
+      "zh_orig": "出什么事了？是今天的电力压力测试又没通过吗？",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Priya",
+      "en": "Nearly. Traffic's spiking; the vendor's done nothing.",
+      "zh": "差一点。流量在暴涨，供应商却什么都没做。",
+      "en_orig": "Almost. Our traffic continues to grow, yet the vendor did nothing.",
+      "zh_orig": "差点就崩了。我们的流量还在持续暴涨，供应商却毫无作为。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 4,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Hang on. Let's get the full picture before we escalate anything.",
+      "zh": "等等。在把事情往上升级之前，我们先把全貌搞清楚。",
+      "en_orig": "Wait. Let us sort out the whole story before we escalate anything.",
+      "zh_orig": "等等。在把事情升级之前，咱们先把来龙去脉理清楚。",
+      "domain_words_in_line": [
+        "escalate"
+      ],
+      "chunks_in_line": [
+        "get the full picture"
+      ],
+      "explained_words": [
+        "escalate",
+        "get the full picture"
+      ]
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Priya",
+      "en": "In the past, we'd send vague requests like 'make the servers faster.'",
+      "zh": "以前我们提的需求都很模糊，比如“把服务器弄快点”。",
+      "en_orig": "In the past, we sent vague requests like 'make servers faster.'",
+      "zh_orig": "以前我们发的需求都很模糊，类似“把服务器搞快点”。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "That's the root cause. Vague requirements give a vendor room to stall.",
+      "zh": "这就是根本原因。需求模糊，就给了供应商拖延的空间。",
+      "en_orig": "That is the root cause. Vague needs always allow a vendor to stall.",
+      "zh_orig": "这就是根本原因。模糊的需求总会给供应商留出拖延的空子。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "root cause",
+        "give ... room to stall"
+      ],
+      "explained_words": [
+        "root cause",
+        "give ... room to stall"
+      ]
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Priya",
+      "en": "Uptime's what I care about, so I need clear mitigation steps, and fast.",
+      "zh": "我最在意的是可用性，所以我需要明确的缓解措施，而且要快。",
+      "en_orig": "I care about uptime, so I expect clear mitigation steps soon.",
+      "zh_orig": "我最在意系统在线率，所以我希望尽快拿出明确的风险缓释措施。",
+      "domain_words_in_line": [
+        "mitigation"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "mitigation"
+      ]
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "To mitigate downtime, we need to put a solid contingency plan in place first.",
+      "zh": "为了降低宕机风险，我们得先把一套扎实的应急预案落实到位。",
+      "en_orig": "To mitigate downtime, we must build a strong contingency plan first.",
+      "zh_orig": "为了降低宕机风险，我们必须先制定一套扎实的应急预案。",
+      "domain_words_in_line": [
+        "contingency",
+        "mitigate"
+      ],
+      "chunks_in_line": [
+        "put ... in place"
+      ],
+      "explained_words": [
+        "contingency",
+        "mitigate",
+        "put ... in place"
+      ]
+    },
+    {
+      "line_id": 9,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "We'll also add an escalation clause with hard response times.",
+      "zh": "我们还要加一条升级条款，把响应时限写死。",
+      "en_orig": "We will also add a clear escalation clause with a strict response rate.",
+      "zh_orig": "我们还要加上明确的升级机制条款，写死响应时效标准。",
+      "domain_words_in_line": [
+        "escalation",
+        "clause"
+      ],
+      "chunks_in_line": [
+        "escalation clause",
+        "hard response times"
+      ],
+      "explained_words": [
+        "escalation",
+        "clause",
+        "escalation clause",
+        "hard response times"
+      ],
+      "note_zh": "原句 strict response rate 用词不当，SLA 里应为 response time（响应时限）。"
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Sarah",
+      "en": "I'm watching the OpEx impact here. Does this change our baseline budget?",
+      "zh": "我在盯这件事对运营支出（OpEx）的影响。这会改动我们的基准预算吗？",
+      "en_orig": "Let me watch the OPEX cost effect. Will this change our base budget deal?",
+      "zh_orig": "我得盯着运营支出（OPEX）的成本影响。这会改动我们原本的基础预算协议吗？",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "OpEx impact"
+      ],
+      "explained_words": [
+        "OpEx impact"
+      ]
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "No need to re-tender. A contract amendment will cover it.",
+      "zh": "不需要重新招标。签一份合同修订就能解决。",
+      "en_orig": "We do not need a new RFI. We can sign a clean contract amendment.",
+      "zh_orig": "不需要重跑 RFI，我们直接签一份清晰的合同修订案就行。",
+      "domain_words_in_line": [
+        "amendment"
+      ],
+      "chunks_in_line": [
+        "re-tender",
+        "cover it"
+      ],
+      "explained_words": [
+        "amendment",
+        "re-tender",
+        "cover it"
+      ],
+      "note_zh": "原句说“不需要新的 RFI”；RFI 只是信息征询，与现有供应商调整范围时真正可省去的是重新招标（re-tender），故改。"
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Priya",
+      "en": "And the new technical targets can go in an addendum, with the detailed specs in an appendix.",
+      "zh": "新的技术指标可以放进补充协议，详细规格放在附录里。",
+      "en_orig": "I suggest we attach technical targets in an addendum and an appendix.",
+      "zh_orig": "我建议把技术指标分别写进补充协议（Addendum）和附录（Appendix）。",
+      "domain_words_in_line": [
+        "addendum",
+        "appendix"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "addendum",
+        "appendix"
+      ],
+      "note_zh": "原句把 addendum 和 appendix 并列含糊；改为补充协议新增条款、附录承载详细规格，并与 L11 的 amendment（修改既有条款）区分。"
+    },
+    {
+      "line_id": 13,
+      "scene_id": 3,
+      "speaker": "Sarah",
+      "en": "Fine. Just make sure we don't give up our termination right or the renewal price benchmark.",
+      "zh": "可以。只要确保我们不放弃解约权和续约价格基准就行。",
+      "en_orig": "Good. Make sure we never lose our termination right or renewal benchmark.",
+      "zh_orig": "很好。确保我们绝不丢掉解约权和续约基准价。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "give up (a right)"
+      ],
+      "explained_words": [
+        "give up (a right)"
+      ]
+    },
+    {
+      "line_id": 14,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Will do. I'll get every stakeholder aligned and push back on the exclusivity in their quotation.",
+      "zh": "没问题。我会把各业务方拉齐，并在他们报价单里的排他条款上顶回去。",
+      "en_orig": "Yes, we will align every stakeholder and block exclusivity in their quotation.",
+      "zh_orig": "放心，我们会拉齐所有业务方，并挡掉他们报价单里的排他陷阱。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "Will do",
+        "get ... aligned",
+        "push back on"
+      ],
+      "explained_words": [
+        "Will do",
+        "get ... aligned",
+        "push back on"
+      ]
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Priya",
+      "en": "As my mum used to say, test the water before you jump in.",
+      "zh": "就像我妈常说的，跳下去之前先试试水。",
+      "en_orig": "My mother used to say: try to test the water before you jump.",
+      "zh_orig": "我妈妈常说：跳水前得先试试水深。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "test the water"
+      ],
+      "explained_words": [
+        "test the water"
+      ]
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Wise words. And if they slip again, we're ready to act.",
+      "zh": "说得好。他们要是再掉链子，我们随时出手。",
+      "en_orig": "Wise words. If their service ever falls short, we stand ready to act.",
+      "zh_orig": "至理名言。要是他们的服务再掉链子，我们随时准备好出手。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "Wise words"
+      ],
+      "explained_words": [
+        "Wise words"
+      ]
+    },
+    {
+      "line_id": 17,
+      "scene_id": 4,
+      "speaker": "Sarah",
+      "en": "They'll probably come in tomorrow. Bring me the final draft for approval before anyone signs.",
+      "zh": "他们明天大概会过来。在任何人签字之前，把最终稿拿给我审批。",
+      "en_orig": "They will probably visit next day. Return with signed papers for final approval.",
+      "zh_orig": "他们明天大概会来拜访。带着签好的文件回来找我做最终审批。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "for approval before anyone signs"
+      ],
+      "explained_words": [
+        "for approval before anyone signs"
+      ],
+      "note_zh": "原句让团队“带着签好的文件回来做最终审批”，顺序颠倒：内控上应先审批后签署，故改为签字前送审最终稿。"
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "walk with me",
+      "surface": "walk with me",
+      "line_id": 1,
+      "zh": "陪我走一趟（边走边说）",
+      "function": "控场推进",
+      "register": "casual",
+      "explain": "同事间临时拉人边走边谈，语气随意。",
+      "alt": "come with me"
+    },
+    {
+      "chunk": "get the full picture",
+      "surface": "get the full picture",
+      "line_id": 4,
+      "zh": "把全貌搞清楚",
+      "function": "澄清确认",
+      "register": "neutral",
+      "explain": "在下结论或升级前先了解全部情况。",
+      "alt": "get all the facts"
+    },
+    {
+      "chunk": "root cause",
+      "surface": "the root cause",
+      "line_id": 6,
+      "zh": "根本原因",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "问题分析常用；root cause analysis 即根因分析。",
+      "alt": "underlying cause"
+    },
+    {
+      "chunk": "give ... room to stall",
+      "surface": "give a vendor room to stall",
+      "line_id": 6,
+      "zh": "给……拖延的空间",
+      "function": "风险提示",
+      "register": "neutral",
+      "explain": "指出模糊需求或条款的风险。",
+      "alt": "let them drag their feet"
+    },
+    {
+      "chunk": "put ... in place",
+      "surface": "put a solid contingency plan in place",
+      "line_id": 8,
+      "zh": "把……落实到位",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "用于计划、流程、控制措施的建立。",
+      "alt": "set up"
+    },
+    {
+      "chunk": "escalation clause",
+      "surface": "an escalation clause",
+      "line_id": 9,
+      "zh": "升级条款",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "规定问题未在时限内解决时逐级上报的路径和时限。",
+      "alt": "escalation procedure"
+    },
+    {
+      "chunk": "hard response times",
+      "surface": "hard response times",
+      "line_id": 9,
+      "zh": "写死的响应时限",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "hard 表示硬性、不可商量；SLA 中区分 response time 与 resolution time。",
+      "alt": "fixed response times"
+    },
+    {
+      "chunk": "OpEx impact",
+      "surface": "OpEx impact",
+      "line_id": 10,
+      "zh": "对运营支出的影响",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "CFO 关注点；与 CapEx（资本支出）相对。",
+      "alt": "impact on operating costs"
+    },
+    {
+      "chunk": "re-tender",
+      "surface": "re-tender",
+      "line_id": 11,
+      "zh": "重新招标",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "与现有供应商调整范围时，常用合同修订代替重新招标，但要符合内控规定。",
+      "alt": "go back to market"
+    },
+    {
+      "chunk": "cover it",
+      "surface": "will cover it",
+      "line_id": 11,
+      "zh": "能解决、能涵盖",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "表示某个方案足够处理该问题。",
+      "alt": "will take care of it"
+    },
+    {
+      "chunk": "give up (a right)",
+      "surface": "give up our termination right",
+      "line_id": 13,
+      "zh": "放弃（某项权利）",
+      "function": "风险提示",
+      "register": "neutral",
+      "explain": "合同修订时提醒别让渡既有权利；正式说法 waive。",
+      "alt": "waive"
+    },
+    {
+      "chunk": "Will do",
+      "surface": "Will do",
+      "line_id": 14,
+      "zh": "好的，我来办",
+      "function": "跟进收尾",
+      "register": "casual",
+      "explain": "接受任务时的简短回应。",
+      "alt": "On it."
+    },
+    {
+      "chunk": "get ... aligned",
+      "surface": "get every stakeholder aligned",
+      "line_id": 14,
+      "zh": "让各方意见一致",
+      "function": "控场推进",
+      "register": "neutral",
+      "explain": "跨部门推进前统一认识。",
+      "alt": "align with every stakeholder"
+    },
+    {
+      "chunk": "push back on",
+      "surface": "push back on the exclusivity",
+      "line_id": 14,
+      "zh": "反对、顶回去",
+      "function": "异议拒绝",
+      "register": "neutral",
+      "explain": "对条款或要求提出反对，比 refuse 柔和、可谈。",
+      "alt": "challenge"
+    },
+    {
+      "chunk": "test the water",
+      "surface": "test the water",
+      "line_id": 15,
+      "zh": "先试探一下",
+      "function": "风险提示",
+      "register": "casual",
+      "explain": "正式行动前先小范围验证；也说 test the waters。",
+      "alt": "dip a toe in"
+    },
+    {
+      "chunk": "Wise words",
+      "surface": "Wise words",
+      "line_id": 16,
+      "zh": "说得在理",
+      "function": "同意让步",
+      "register": "casual",
+      "explain": "回应对方引用的俗语或建议。",
+      "alt": "Good advice."
+    },
+    {
+      "chunk": "for approval before anyone signs",
+      "surface": "for approval before anyone signs",
+      "line_id": 17,
+      "zh": "在任何人签字前送审",
+      "function": "风险提示",
+      "register": "neutral",
+      "explain": "强调先审批后签署的内控顺序。",
+      "alt": "get sign-off before signing"
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "Let's get the full picture before we escalate anything.",
+      "zh": "在往上升级之前，先把全貌搞清楚。",
+      "scenario": "问题刚冒头、避免过早升级"
+    },
+    {
+      "en": "Vague requirements give a vendor room to stall.",
+      "zh": "需求模糊会给供应商拖延的空间。",
+      "scenario": "说服业务部门把需求写清楚"
+    },
+    {
+      "en": "No need to re-tender. A contract amendment will cover it.",
+      "zh": "不需要重新招标，签合同修订就够了。",
+      "scenario": "现有合同内调整范围"
+    },
+    {
+      "en": "Bring me the final draft for approval before anyone signs.",
+      "zh": "签字之前把最终稿拿给我审批。",
+      "scenario": "CFO 把控审批顺序"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "合同 amendment 和 addendum 的常见区别是？",
+      "options": [
+        "A. 两者完全相同",
+        "B. amendment 修改既有条款，addendum 在原合同基础上新增内容",
+        "C. addendum 用于终止合同，amendment 用于续约",
+        "D. amendment 只能由供应商发起"
+      ],
+      "answer": 1,
+      "explain": "amendment 修改原合同已有条款；addendum 补充新增内容；appendix 通常是附带的详细资料，如技术规格。"
+    },
+    {
+      "q": "合同中的 escalation clause 主要规定什么？",
+      "options": [
+        "A. 价格每年自动上涨的比例",
+        "B. 问题未按时解决时逐级上报的路径和时限",
+        "C. 供应商的排他权",
+        "D. 付款账期"
+      ],
+      "answer": 1,
+      "explain": "escalation clause 规定问题处理的升级路径和时限。注意：价格上涨条款通常叫 price escalation clause，需结合上下文区分。"
+    },
+    {
+      "q": "同事要把问题直接捅到高层，你想先缓一缓，最地道的是？",
+      "options": [
+        "A. Let us sort the whole story first.",
+        "B. Stop escalate now.",
+        "C. Hang on. Let's get the full picture before we escalate anything.",
+        "D. Please no escalation, thank you."
+      ],
+      "answer": 2,
+      "explain": "get the full picture 表示先了解全貌；Let us 在口语中显得生硬。"
+    },
+    {
+      "q": "想说“我会对报价单里的排他条款提出反对”，最自然的是？",
+      "options": [
+        "A. I'll push back on the exclusivity in their quotation.",
+        "B. I'll push the exclusivity back to their quotation.",
+        "C. I'll back push exclusivity.",
+        "D. I'll refuse back on the exclusivity."
+      ],
+      "answer": 0,
+      "explain": "push back on + 名词，表示提出反对、顶回去，语气可谈。"
+    },
+    {
+      "q": "Sarah 最后要求什么？",
+      "options": [
+        "A. 带着已签好的合同回来",
+        "B. 签字前把最终稿拿给她审批",
+        "C. 立即重新招标",
+        "D. 取消续约"
+      ],
+      "answer": 1,
+      "explain": "Sarah 要求 Bring me the final draft for approval before anyone signs，先审批后签署。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "escalation": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "问题升级机制",
+      "is_domain": true,
+      "explain": "本集《内部需求对齐：把模糊想法变成清晰条款》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "add a clear escalation clause"
+      ]
+    },
+    "escalate": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "向上升级 / 提报高层介入",
+      "is_domain": true,
+      "explain": "本集《内部需求对齐：把模糊想法变成清晰条款》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "before we escalate anything"
+      ]
+    },
+    "bottleneck": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "瓶颈 / 卡点",
+      "is_domain": true,
+      "explain": "本集《内部需求对齐：把模糊想法变成清晰条款》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "We have a huge bottleneck."
+      ]
+    },
+    "contingency": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "应急预案 / 兜底方案",
+      "is_domain": true,
+      "explain": "本集《内部需求对齐：把模糊想法变成清晰条款》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "build a strong contingency plan"
+      ]
+    },
+    "mitigation": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "风险缓释（措施）",
+      "is_domain": true,
+      "explain": "本集《内部需求对齐：把模糊想法变成清晰条款》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "expect clear mitigation steps soon"
+      ]
+    },
+    "mitigate": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "缓释 / 降低（风险）",
+      "is_domain": true,
+      "explain": "本集《内部需求对齐：把模糊想法变成清晰条款》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "To mitigate downtime"
+      ]
+    },
+    "clause": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "合同条款",
+      "is_domain": true,
+      "explain": "本集《内部需求对齐：把模糊想法变成清晰条款》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "a clear escalation clause"
+      ]
+    },
+    "addendum": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "补充协议（合同增补页）",
+      "is_domain": true,
+      "explain": "本集《内部需求对齐：把模糊想法变成清晰条款》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "attach technical targets in an addendum"
+      ]
+    },
+    "amendment": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "合同修订案（修改原条款）",
+      "is_domain": true,
+      "explain": "本集《内部需求对齐：把模糊想法变成清晰条款》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "sign a clean contract amendment"
+      ]
+    },
+    "appendix": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "合同附录（技术清单/附件）",
+      "is_domain": true,
+      "explain": "本集《内部需求对齐：把模糊想法变成清晰条款》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "in an addendum and an appendix"
+      ]
+    },
+    "walk with me": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "陪我走一趟（边走边说）",
+      "explain": "同事间临时拉人边走边谈，语气随意。（语体：随意）",
+      "extensions": [
+        "come with me"
+      ],
+      "function": "控场推进",
+      "register": "casual",
+      "surface": "walk with me",
+      "line_id": 1
+    },
+    "get the full picture": {
+      "ipa": "",
+      "pos": "地道搭配 · 澄清确认",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "把全貌搞清楚",
+      "explain": "在下结论或升级前先了解全部情况。（语体：中性）",
+      "extensions": [
+        "get all the facts"
+      ],
+      "function": "澄清确认",
+      "register": "neutral",
+      "surface": "get the full picture",
+      "line_id": 4
+    },
+    "root cause": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "根本原因",
+      "explain": "问题分析常用；root cause analysis 即根因分析。（语体：中性）",
+      "extensions": [
+        "underlying cause"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "the root cause",
+      "line_id": 6
+    },
+    "give ... room to stall": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "给……拖延的空间",
+      "explain": "指出模糊需求或条款的风险。（语体：中性）",
+      "extensions": [
+        "let them drag their feet"
+      ],
+      "function": "风险提示",
+      "register": "neutral",
+      "surface": "give a vendor room to stall",
+      "line_id": 6
+    },
+    "put ... in place": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "把……落实到位",
+      "explain": "用于计划、流程、控制措施的建立。（语体：中性）",
+      "extensions": [
+        "set up"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "put a solid contingency plan in place",
+      "line_id": 8
+    },
+    "escalation clause": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "升级条款",
+      "explain": "规定问题未在时限内解决时逐级上报的路径和时限。（语体：中性）",
+      "extensions": [
+        "escalation procedure"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "an escalation clause",
+      "line_id": 9
+    },
+    "hard response times": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "写死的响应时限",
+      "explain": "hard 表示硬性、不可商量；SLA 中区分 response time 与 resolution time。（语体：中性）",
+      "extensions": [
+        "fixed response times"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "hard response times",
+      "line_id": 9
+    },
+    "OpEx impact": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "对运营支出的影响",
+      "explain": "CFO 关注点；与 CapEx（资本支出）相对。（语体：中性）",
+      "extensions": [
+        "impact on operating costs"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "OpEx impact",
+      "line_id": 10
+    },
+    "re-tender": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "重新招标",
+      "explain": "与现有供应商调整范围时，常用合同修订代替重新招标，但要符合内控规定。（语体：中性）",
+      "extensions": [
+        "go back to market"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "re-tender",
+      "line_id": 11
+    },
+    "cover it": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "能解决、能涵盖",
+      "explain": "表示某个方案足够处理该问题。（语体：随意）",
+      "extensions": [
+        "will take care of it"
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "will cover it",
+      "line_id": 11
+    },
+    "give up (a right)": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "放弃（某项权利）",
+      "explain": "合同修订时提醒别让渡既有权利；正式说法 waive。（语体：中性）",
+      "extensions": [
+        "waive"
+      ],
+      "function": "风险提示",
+      "register": "neutral",
+      "surface": "give up our termination right",
+      "line_id": 13
+    },
+    "Will do": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "好的，我来办",
+      "explain": "接受任务时的简短回应。（语体：随意）",
+      "extensions": [
+        "On it."
+      ],
+      "function": "跟进收尾",
+      "register": "casual",
+      "surface": "Will do",
+      "line_id": 14
+    },
+    "get ... aligned": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "让各方意见一致",
+      "explain": "跨部门推进前统一认识。（语体：中性）",
+      "extensions": [
+        "align with every stakeholder"
+      ],
+      "function": "控场推进",
+      "register": "neutral",
+      "surface": "get every stakeholder aligned",
+      "line_id": 14
+    },
+    "push back on": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "反对、顶回去",
+      "explain": "对条款或要求提出反对，比 refuse 柔和、可谈。（语体：中性）",
+      "extensions": [
+        "challenge"
+      ],
+      "function": "异议拒绝",
+      "register": "neutral",
+      "surface": "push back on the exclusivity",
+      "line_id": 14
+    },
+    "test the water": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "先试探一下",
+      "explain": "正式行动前先小范围验证；也说 test the waters。（语体：随意）",
+      "extensions": [
+        "dip a toe in"
+      ],
+      "function": "风险提示",
+      "register": "casual",
+      "surface": "test the water",
+      "line_id": 15
+    },
+    "Wise words": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "说得在理",
+      "explain": "回应对方引用的俗语或建议。（语体：随意）",
+      "extensions": [
+        "Good advice."
+      ],
+      "function": "同意让步",
+      "register": "casual",
+      "surface": "Wise words",
+      "line_id": 16
+    },
+    "for approval before anyone signs": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "在任何人签字前送审",
+      "explain": "强调先审批后签署的内控顺序。（语体：中性）",
+      "extensions": [
+        "get sign-off before signing"
+      ],
+      "function": "风险提示",
+      "register": "neutral",
+      "surface": "for approval before anyone signs",
+      "line_id": 17
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "escalation",
+      "escalate",
+      "bottleneck",
+      "contingency",
+      "mitigation",
+      "mitigate",
+      "clause",
+      "addendum",
+      "amendment",
+      "appendix"
+    ],
+    "chunk_count": 17,
+    "general_words": []
+  }
+}

@@ -1,0 +1,972 @@
+{
+  "episode_id": "EP31",
+  "title_en": "SaaS vs. On-Prem: The Five-Year Math",
+  "title_zh": "企业软件选型：SaaS 订阅与私有化买断的长期账",
+  "summary_zh": "CFO Sarah 想把五年 SaaS 订阅改成一次性买断走 CapEx，Priya 和 Alex 算出私有化部署要自己承担数据迁移、SSO/MFA 与 API 集成以及异地容灾成本，最终敲定混合方案，并要求供应商厘清跨境预提税。",
+  "title_en_v2": "SaaS vs. On-Premise: The Five-Year Math",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Sarah",
+      "en": "Alex, let's go through the software options before lunch.",
+      "zh": "Alex，午饭前我们把这几个软件方案过一遍吧。",
+      "en_orig": "Alex, let us go over this commercial software scheme before lunch.",
+      "zh_orig": "Alex，午饭前我们把这套商用软件选型方案过一遍吧。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "go through"
+      ],
+      "explained_words": [
+        "go through"
+      ]
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Sure. Whatever we pick, we need a payment model we can live with for the next five years.",
+      "zh": "好的。不管选哪个，付费模式都得是我们未来五年能接受的。",
+      "en_orig": "Sure, Sarah. Our next chapter in IT needs a clear payment model.",
+      "zh_orig": "好的，Sarah。我们 IT 下一阶段的建设需要清晰的付费模式。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "live with"
+      ],
+      "explained_words": [
+        "live with"
+      ]
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Sarah",
+      "en": "Looking at the P&L, five years of SaaS OpEx adds up to a lot of money for something we never own.",
+      "zh": "从利润表看，五年 SaaS 运营支出加起来是一大笔钱，而且东西永远不归我们。",
+      "en_orig": "On our P&L, a five-year SaaS OPEX plan looks like a mountain of waste.",
+      "zh_orig": "从利润表来看，五年 SaaS 运营支出（OPEX）简直像座浪费钱的大山。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "add up to"
+      ],
+      "explained_words": [
+        "add up to"
+      ]
+    },
+    {
+      "line_id": 4,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Fair point. And with FX moving the way it is, dollar-priced subscriptions add currency risk on top.",
+      "zh": "有道理。而且现在汇率这么波动，美元计价的订阅还要再叠加一层汇率风险。",
+      "en_orig": "I appreciate your sharp eye, plus FX fluctuation adds extra risk.",
+      "zh_orig": "我很认同你的敏锐判断，再加上汇率（FX）波动会带来额外风险。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "fair point",
+        "on top"
+      ],
+      "explained_words": [
+        "fair point",
+        "on top"
+      ]
+    },
+    {
+      "line_id": 5,
+      "scene_id": 1,
+      "speaker": "Sarah",
+      "en": "So why not buy perpetual licenses outright? It's CapEx, and the run cost drops after year one.",
+      "zh": "那为什么不直接买断永久许可？走资本支出，第一年之后运行成本就降下来了。",
+      "en_orig": "Then why not adopt a CAPEX buyout and keep hard-savings at home?",
+      "zh_orig": "那为什么不直接做资本支出（CAPEX）买断，把硬降本留在账面上呢？",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "buy outright"
+      ],
+      "explained_words": [
+        "buy outright"
+      ],
+      "note_zh": "原句说买断能“把硬降本留在账面上”，概念混用：买断是把 OpEx 变成 CapEx（折旧摊销），不等于硬降本。改为“走 CapEx、第一年后运行成本下降”。"
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Priya",
+      "en": "Hold on. Owning the license doesn't solve everything.",
+      "zh": "等一下。买断许可证并不能解决所有问题。",
+      "en_orig": "Hold on. Buying the license is not a secret magic bag.",
+      "zh_orig": "先等一下。买断许可证可不是什么万能的秘密法宝。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "hold on"
+      ],
+      "explained_words": [
+        "hold on"
+      ]
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Priya",
+      "en": "If we go on-prem, we migrate the data ourselves and foot the bill for the whole migration.",
+      "zh": "如果走本地部署，数据得我们自己迁，整个迁移的费用也得自己出。",
+      "en_orig": "If we migrate on-premise, we must fund full data migration ourselves.",
+      "zh_orig": "如果我们迁到本地私有化，整个数据迁移的钱都得自己掏。",
+      "domain_words_in_line": [
+        "migration",
+        "migrate"
+      ],
+      "chunks_in_line": [
+        "foot the bill"
+      ],
+      "explained_words": [
+        "migration",
+        "migrate",
+        "foot the bill"
+      ]
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Right, and the integration work alone would swamp a team our size.",
+      "zh": "没错，光是系统集成的工作量就能把我们这么小的团队压垮。",
+      "en_orig": "Right. That integration work is extremely tough for our small team.",
+      "zh_orig": "没错。这部分系统集成工作对我们小团队来说极其吃力。",
+      "domain_words_in_line": [
+        "integration"
+      ],
+      "chunks_in_line": [
+        "a team our size"
+      ],
+      "explained_words": [
+        "integration",
+        "a team our size"
+      ]
+    },
+    {
+      "line_id": 9,
+      "scene_id": 2,
+      "speaker": "Priya",
+      "en": "We'd also have to integrate SSO and MFA for every overseas office.",
+      "zh": "我们还得给每个海外办公室集成单点登录（SSO）和多因素认证（MFA）。",
+      "en_orig": "We have to integrate SSO and MFA across every overseas office.",
+      "zh_orig": "我们还得在所有海外办公室打通单点登录（SSO）和多因素认证（MFA）。",
+      "domain_words_in_line": [
+        "integrate",
+        "SSO",
+        "MFA"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "integrate",
+        "SSO",
+        "MFA"
+      ]
+    },
+    {
+      "line_id": 10,
+      "scene_id": 2,
+      "speaker": "Priya",
+      "en": "Plus the API and webhook connections into billing. That's all on us.",
+      "zh": "还有对接账单系统的 API 和 webhook。这些全都得我们自己扛。",
+      "en_orig": "We also need clean API and webhook links to connect billing.",
+      "zh_orig": "我们还需要稳定的 API 和 webhook 接口来对接账单系统。",
+      "domain_words_in_line": [
+        "API",
+        "webhook"
+      ],
+      "chunks_in_line": [
+        "be all on us"
+      ],
+      "explained_words": [
+        "API",
+        "webhook",
+        "be all on us"
+      ]
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Sarah",
+      "en": "Okay, bottom line. If the system goes down, how fast are we back up?",
+      "zh": "好，说重点。系统一旦宕机，我们多久能恢复？",
+      "en_orig": "Wait, do not hide the bottom line. What is our recovery duty?",
+      "zh_orig": "等等，别把底线藏着掖着。我们的容灾责任到底怎么算？",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "bottom line"
+      ],
+      "explained_words": [
+        "bottom line"
+      ]
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Priya",
+      "en": "To hit our RTO and RPO targets on-prem, we'd need a second site. The SaaS vendor already has that built in.",
+      "zh": "本地部署要达到我们的 RTO 和 RPO 指标，就得再建一个灾备站点。SaaS 厂商本身就自带这套能力。",
+      "en_orig": "Our strict RTO and RPO targets demonstrate the true cloud strength.",
+      "zh_orig": "我们严格的恢复时间（RTO）和恢复点（RPO）指标，正好体现出云端的真正优势。",
+      "domain_words_in_line": [
+        "RTO",
+        "RPO"
+      ],
+      "chunks_in_line": [
+        "hit a target",
+        "built in"
+      ],
+      "explained_words": [
+        "RTO",
+        "RPO",
+        "hit a target",
+        "built in"
+      ],
+      "note_zh": "原句说“RTO/RPO 指标体现云的优势”，逻辑不通：指标是我们的要求，优势在于 SaaS 厂商已内置异地容灾。按此改写。"
+    },
+    {
+      "line_id": 13,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Exactly. On-prem, we'd pay roughly twice the TCO just to match that uptime.",
+      "zh": "正是。本地部署的话，光是要达到同样的可用性，TCO 就差不多翻倍。",
+      "en_orig": "Unfortunately, an on-premise owner pays twice in TCO to equal that uptime.",
+      "zh_orig": "遗憾的是，私有化自持方在全生命周期成本（TCO）上要花双倍，才能达到同等可用性。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 14,
+      "scene_id": 3,
+      "speaker": "Sarah",
+      "en": "Fair enough. That's hard to argue with.",
+      "zh": "说得对。这点很难反驳。",
+      "en_orig": "You make a brief, strong point. Every colleague here sees that expression.",
+      "zh_orig": "你讲得简明有力。在座每位同事的表情都已经说明一切了。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "hard to argue with"
+      ],
+      "explained_words": [
+        "hard to argue with"
+      ]
+    },
+    {
+      "line_id": 15,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Enterprise software is a long-term commitment. It's more like a marriage than a one-off purchase.",
+      "zh": "企业软件是长期承诺。它更像一场婚姻，而不是一锤子买卖。",
+      "en_orig": "Think of software like a marriage, not a quick plane ticket.",
+      "zh_orig": "选企业软件就像结婚，可不是买张临时机票那么简单。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Priya",
+      "en": "Funny, a speaker at the last tech summit said exactly that.",
+      "zh": "巧了，上次技术峰会上有位演讲嘉宾也是这么说的。",
+      "en_orig": "A wise lady speaker at our tech summit said the same thing.",
+      "zh_orig": "上次技术峰会上有位很有见地的女演讲嘉宾也说过同样的话。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 17,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "So I'd propose a hybrid: SaaS for the core platform, with the billing integrations kept in-house. Best ROI, least disruption for the offices.",
+      "zh": "所以我建议走混合方案：核心平台用 SaaS，账单集成留在内部。ROI 最好，对各地办公室的冲击也最小。",
+      "en_orig": "Let us combine a hybrid SaaS deal for strong ROI and less cultural friction.",
+      "zh_orig": "我们不如组合一套高 ROI 的混合 SaaS 方案，也能减少跨国落地的文化摩擦。",
+      "domain_words_in_line": [
+        "integration"
+      ],
+      "chunks_in_line": [
+        "I'd propose"
+      ],
+      "explained_words": [
+        "integration",
+        "I'd propose"
+      ],
+      "note_zh": "原句“减少文化摩擦”在软件选型语境下不准确，改为“对各地办公室的业务冲击最小”。"
+    },
+    {
+      "line_id": 18,
+      "scene_id": 4,
+      "speaker": "Sarah",
+      "en": "Good. Set up the vendor call, and make sure they understand our withholding tax position on cross-border fees.",
+      "zh": "好。安排和供应商开会，并确保他们清楚我们对跨境服务费的预提税处理。",
+      "en_orig": "Good. Arrange the vendor call and repeat our repatriation tax rules.",
+      "zh_orig": "很好。安排供应商开会，再重申一遍我们的资金汇回税务要求。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "withholding tax position"
+      ],
+      "explained_words": [
+        "withholding tax position"
+      ],
+      "note_zh": "原句要求向供应商重申“资金汇回（repatriation）税务规则”，不对口：汇回是公司内部利润回流问题。与境外 SaaS 供应商要谈的是跨境付费的预提税（withholding tax）承担与合同价格是否含税，故改写。"
+    },
+    {
+      "line_id": 19,
+      "scene_id": 4,
+      "speaker": "Priya",
+      "en": "Nice work, Alex. Mind you, there's no such thing as a free lunch.",
+      "zh": "干得好，Alex。不过话说回来，天下没有免费的午餐。",
+      "en_orig": "Thanks for your contribution, Alex. No free bird gets this cheap.",
+      "zh_orig": "谢谢你的专业把关，Alex。天上可不会掉这么便宜的馅饼。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "no such thing as a free lunch"
+      ],
+      "explained_words": [
+        "no such thing as a free lunch"
+      ]
+    },
+    {
+      "line_id": 20,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Noted. Speaking of lunch, shall we?",
+      "zh": "记住了。说到午餐，咱们走吧？",
+      "en_orig": "Deal. Let us grab a quick meal and save real life budget.",
+      "zh_orig": "成交。咱们赶紧吃顿简餐，给公司省下真金白银的预算。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "go through",
+      "surface": "go through",
+      "line_id": 1,
+      "zh": "逐项过一遍、审阅",
+      "function": "控场推进",
+      "register": "neutral",
+      "explain": "会议开场提议逐项审阅材料或方案时用，比 review 更口语。注意不要说 go over through。",
+      "alt": "run through"
+    },
+    {
+      "chunk": "live with",
+      "surface": "live with",
+      "line_id": 2,
+      "zh": "能接受、能长期承受",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "表示某个方案虽不完美但可以接受，常用于评估长期条件：a price we can live with。",
+      "alt": "accept"
+    },
+    {
+      "chunk": "add up to",
+      "surface": "adds up to",
+      "line_id": 3,
+      "zh": "加起来达到、累计为",
+      "function": "汇报总结",
+      "register": "neutral",
+      "explain": "强调多期或多项费用累计后的总额，财务讨论常用。主语单数时用 adds up to。",
+      "alt": "come to"
+    },
+    {
+      "chunk": "fair point",
+      "surface": "Fair point.",
+      "line_id": 4,
+      "zh": "有道理、说得对",
+      "function": "同意让步",
+      "register": "casual",
+      "explain": "先认可对方观点再补充自己的看法，是会议里很自然的过渡。比 You are right 更轻松。",
+      "alt": "Good point."
+    },
+    {
+      "chunk": "on top",
+      "surface": "add currency risk on top",
+      "line_id": 4,
+      "zh": "在此之外再叠加",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "表示在已有问题之上再加一层，如 add risk on top。也可说 on top of that。",
+      "alt": "on top of that"
+    },
+    {
+      "chunk": "buy outright",
+      "surface": "buy perpetual licenses outright",
+      "line_id": 5,
+      "zh": "一次性买断",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "与订阅/租赁相对，指一次性付清取得所有权或永久许可。outright 放在宾语后面。",
+      "alt": "purchase a perpetual license"
+    },
+    {
+      "chunk": "hold on",
+      "surface": "Hold on.",
+      "line_id": 6,
+      "zh": "等一下（打断）",
+      "function": "异议拒绝",
+      "register": "casual",
+      "explain": "礼貌但坚定地打断，准备提出不同意见。正式场合可用 If I could just jump in。",
+      "alt": "Wait a second."
+    },
+    {
+      "chunk": "foot the bill",
+      "surface": "foot the bill",
+      "line_id": 7,
+      "zh": "买单、承担费用",
+      "function": "风险提示",
+      "register": "casual",
+      "explain": "指由谁承担成本，常用于谈判中厘清费用归属：Who foots the bill for the migration?",
+      "alt": "pay for"
+    },
+    {
+      "chunk": "a team our size",
+      "surface": "a team our size",
+      "line_id": 8,
+      "zh": "像我们这种规模的团队",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "用 a + 名词 + our size 表示“我们这种规模的……”，说明资源有限时很地道。口语里通常省略 of。",
+      "alt": "a small team like ours"
+    },
+    {
+      "chunk": "be all on us",
+      "surface": "That's all on us",
+      "line_id": 10,
+      "zh": "全由我们承担/负责",
+      "function": "风险提示",
+      "register": "casual",
+      "explain": "说明责任或成本全落在己方，常用于提醒风险。反过来可说 That's on you。",
+      "alt": "We'd own all of that."
+    },
+    {
+      "chunk": "bottom line",
+      "surface": "bottom line",
+      "line_id": 11,
+      "zh": "说重点、底线结论",
+      "function": "控场推进",
+      "register": "casual",
+      "explain": "领导要求跳过细节、直接给结论时用：Okay, bottom line…。也可作名词表示最终影响。",
+      "alt": "Long story short"
+    },
+    {
+      "chunk": "hit a target",
+      "surface": "hit our RTO and RPO targets",
+      "line_id": 12,
+      "zh": "达到指标",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "hit 搭配 target/number/deadline，表示达标；未达标用 miss a target。",
+      "alt": "meet our targets"
+    },
+    {
+      "chunk": "built in",
+      "surface": "built in",
+      "line_id": 12,
+      "zh": "内置的、自带的",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "描述功能或保障已包含在产品或价格里，无需额外付费：Redundancy is built in。",
+      "alt": "included out of the box"
+    },
+    {
+      "chunk": "hard to argue with",
+      "surface": "That's hard to argue with.",
+      "line_id": 14,
+      "zh": "很难反驳",
+      "function": "同意让步",
+      "register": "neutral",
+      "explain": "认可对方论据有力，同时保留一点体面，比 You win 更职业。",
+      "alt": "I can't argue with that."
+    },
+    {
+      "chunk": "I'd propose",
+      "surface": "I'd propose",
+      "line_id": 17,
+      "zh": "我建议",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "正式提出方案时用，比 I think we should 更有决策感，后接名词或 that 从句。",
+      "alt": "My recommendation is"
+    },
+    {
+      "chunk": "withholding tax position",
+      "surface": "withholding tax position",
+      "line_id": 18,
+      "zh": "预提税处理立场",
+      "function": "专业搭配",
+      "register": "formal",
+      "explain": "跨境付款时说明预提税由谁承担、价格是否含税（gross-up）等，采购与税务沟通高频。",
+      "alt": "how withholding tax is handled"
+    },
+    {
+      "chunk": "no such thing as a free lunch",
+      "surface": "there's no such thing as a free lunch",
+      "line_id": 19,
+      "zh": "天下没有免费的午餐",
+      "function": "风险提示",
+      "register": "casual",
+      "explain": "提醒低价背后总有代价。固定说法，不要改成 free meal。",
+      "alt": "You get what you pay for."
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "let's go through the software options before lunch",
+      "zh": "午饭前我们把这几个软件方案过一遍吧。",
+      "scenario": "软件选型评审会开场"
+    },
+    {
+      "en": "We'd also have to integrate SSO and MFA for every overseas office.",
+      "zh": "我们还得给每个海外办公室集成 SSO 和 MFA。",
+      "scenario": "向财务说明私有化部署的隐性集成工作"
+    },
+    {
+      "en": "To hit our RTO and RPO targets on-prem, we'd need a second site.",
+      "zh": "本地部署要达到 RTO 和 RPO 指标，就得再建一个灾备站点。",
+      "scenario": "论证 SaaS 容灾优势"
+    },
+    {
+      "en": "make sure they understand our withholding tax position on cross-border fees",
+      "zh": "确保他们清楚我们对跨境服务费的预提税处理。",
+      "scenario": "跨境采购前提醒税务条款"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "RPO（Recovery Point Objective）衡量的是什么？",
+      "options": [
+        "A. 系统宕机后恢复服务所需的最长时间",
+        "B. 发生故障时最多可接受丢失多长时间的数据",
+        "C. 供应商响应工单的时限",
+        "D. 年度可用性百分比"
+      ],
+      "answer": 1,
+      "explain": "RPO 是恢复点目标，即允许回退到多久之前的数据点；恢复服务所需时间是 RTO。"
+    },
+    {
+      "q": "与境外 SaaS 供应商谈跨境付费时，采购最需要和对方确认的税务问题是？",
+      "options": [
+        "A. 资金汇回（repatriation）税率",
+        "B. 预提税（withholding tax）由谁承担、价格是否需要 gross-up",
+        "C. 对方所在国的个人所得税",
+        "D. 我方的增值税留抵"
+      ],
+      "answer": 1,
+      "explain": "跨境服务费常涉及预提税，需在合同中约定价格是否含税、由谁承担。汇回税是公司内部利润回流问题，与供应商无关。"
+    },
+    {
+      "q": "同事指出你方案的一个漏洞，你想先认可再补充，最自然的说法是？",
+      "options": [
+        "A. Fair point. And on top of that…",
+        "B. You are correct, I accept your opinion.",
+        "C. Your point is very very good.",
+        "D. I agree with you totally and completely."
+      ],
+      "answer": 0,
+      "explain": "Fair point 简洁自然，再用 on top of that 补充；B 生硬，C 有 very very，D 啰嗦。"
+    },
+    {
+      "q": "想说明“迁移费用都得我们自己出”，最地道的是？",
+      "options": [
+        "A. We must pay the money of migration by ourselves.",
+        "B. The migration money is ours to give.",
+        "C. We'd foot the bill for the whole migration.",
+        "D. We will make payment for migrating."
+      ],
+      "answer": 2,
+      "explain": "foot the bill 是“买单、承担费用”的地道说法。"
+    },
+    {
+      "q": "本集最后团队选择了哪种方案？",
+      "options": [
+        "A. 全部私有化买断",
+        "B. 继续纯 SaaS 订阅，不做任何保留",
+        "C. 推迟决策到下一财年",
+        "D. 混合方案：核心平台用 SaaS，账单集成留在内部"
+      ],
+      "answer": 3,
+      "explain": "Alex 提出混合方案：SaaS 做核心平台，账单集成留在内部，兼顾 ROI 与落地冲击，Sarah 认可。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "RTO": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "恢复时间目标（宕机后多久恢复）",
+      "is_domain": true,
+      "explain": "本集《企业软件选型：SaaS 订阅与私有化买断的长期账》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Our strict RTO targets require cloud failover."
+      ]
+    },
+    "RPO": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "恢复点目标（最多允许丢失多久的数据）",
+      "is_domain": true,
+      "explain": "本集《企业软件选型：SaaS 订阅与私有化买断的长期账》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "We set a 15-minute RPO for billing data."
+      ]
+    },
+    "migration": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "系统/数据迁移",
+      "is_domain": true,
+      "explain": "本集《企业软件选型：SaaS 订阅与私有化买断的长期账》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "We must fund full data migration ourselves."
+      ]
+    },
+    "migrate": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "迁移（动词）",
+      "is_domain": true,
+      "explain": "本集《企业软件选型：SaaS 订阅与私有化买断的长期账》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "If we migrate on-premise, costs jump."
+      ]
+    },
+    "integration": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "系统集成",
+      "is_domain": true,
+      "explain": "本集《企业软件选型：SaaS 订阅与私有化买断的长期账》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "That integration work is tough for our team."
+      ]
+    },
+    "integrate": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "集成、打通（动词）",
+      "is_domain": true,
+      "explain": "本集《企业软件选型：SaaS 订阅与私有化买断的长期账》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "We have to integrate SSO across offices."
+      ]
+    },
+    "API": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "应用程序接口",
+      "is_domain": true,
+      "explain": "本集《企业软件选型：SaaS 订阅与私有化买断的长期账》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "We need clean API links to connect billing."
+      ]
+    },
+    "webhook": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "网络钩子（实时事件回调）",
+      "is_domain": true,
+      "explain": "本集《企业软件选型：SaaS 订阅与私有化买断的长期账》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "The webhook sends instant invoice alerts."
+      ]
+    },
+    "SSO": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "单点登录",
+      "is_domain": true,
+      "explain": "本集《企业软件选型：SaaS 订阅与私有化买断的长期账》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Every overseas office requires SSO login."
+      ]
+    },
+    "MFA": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "多因素认证",
+      "is_domain": true,
+      "explain": "本集《企业软件选型：SaaS 订阅与私有化买断的长期账》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "MFA is mandatory for all finance users."
+      ]
+    },
+    "go through": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "逐项过一遍、审阅",
+      "explain": "会议开场提议逐项审阅材料或方案时用，比 review 更口语。注意不要说 go over through。（语体：中性）",
+      "extensions": [
+        "run through"
+      ],
+      "function": "控场推进",
+      "register": "neutral",
+      "surface": "go through",
+      "line_id": 1
+    },
+    "live with": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "能接受、能长期承受",
+      "explain": "表示某个方案虽不完美但可以接受，常用于评估长期条件：a price we can live with。（语体：随意）",
+      "extensions": [
+        "accept"
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "live with",
+      "line_id": 2
+    },
+    "add up to": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "加起来达到、累计为",
+      "explain": "强调多期或多项费用累计后的总额，财务讨论常用。主语单数时用 adds up to。（语体：中性）",
+      "extensions": [
+        "come to"
+      ],
+      "function": "汇报总结",
+      "register": "neutral",
+      "surface": "adds up to",
+      "line_id": 3
+    },
+    "fair point": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "有道理、说得对",
+      "explain": "先认可对方观点再补充自己的看法，是会议里很自然的过渡。比 You are right 更轻松。（语体：随意）",
+      "extensions": [
+        "Good point."
+      ],
+      "function": "同意让步",
+      "register": "casual",
+      "surface": "Fair point.",
+      "line_id": 4
+    },
+    "on top": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "在此之外再叠加",
+      "explain": "表示在已有问题之上再加一层，如 add risk on top。也可说 on top of that。（语体：随意）",
+      "extensions": [
+        "on top of that"
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "add currency risk on top",
+      "line_id": 4
+    },
+    "buy outright": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "一次性买断",
+      "explain": "与订阅/租赁相对，指一次性付清取得所有权或永久许可。outright 放在宾语后面。（语体：中性）",
+      "extensions": [
+        "purchase a perpetual license"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "buy perpetual licenses outright",
+      "line_id": 5
+    },
+    "hold on": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "等一下（打断）",
+      "explain": "礼貌但坚定地打断，准备提出不同意见。正式场合可用 If I could just jump in。（语体：随意）",
+      "extensions": [
+        "Wait a second."
+      ],
+      "function": "异议拒绝",
+      "register": "casual",
+      "surface": "Hold on.",
+      "line_id": 6
+    },
+    "foot the bill": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "买单、承担费用",
+      "explain": "指由谁承担成本，常用于谈判中厘清费用归属：Who foots the bill for the migration?（语体：随意）",
+      "extensions": [
+        "pay for"
+      ],
+      "function": "风险提示",
+      "register": "casual",
+      "surface": "foot the bill",
+      "line_id": 7
+    },
+    "a team our size": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "像我们这种规模的团队",
+      "explain": "用 a + 名词 + our size 表示“我们这种规模的……”，说明资源有限时很地道。口语里通常省略 of。（语体：随意）",
+      "extensions": [
+        "a small team like ours"
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "a team our size",
+      "line_id": 8
+    },
+    "be all on us": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "全由我们承担/负责",
+      "explain": "说明责任或成本全落在己方，常用于提醒风险。反过来可说 That's on you。（语体：随意）",
+      "extensions": [
+        "We'd own all of that."
+      ],
+      "function": "风险提示",
+      "register": "casual",
+      "surface": "That's all on us",
+      "line_id": 10
+    },
+    "bottom line": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "说重点、底线结论",
+      "explain": "领导要求跳过细节、直接给结论时用：Okay, bottom line…。也可作名词表示最终影响。（语体：随意）",
+      "extensions": [
+        "Long story short"
+      ],
+      "function": "控场推进",
+      "register": "casual",
+      "surface": "bottom line",
+      "line_id": 11
+    },
+    "hit a target": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "达到指标",
+      "explain": "hit 搭配 target/number/deadline，表示达标；未达标用 miss a target。（语体：中性）",
+      "extensions": [
+        "meet our targets"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "hit our RTO and RPO targets",
+      "line_id": 12
+    },
+    "built in": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "内置的、自带的",
+      "explain": "描述功能或保障已包含在产品或价格里，无需额外付费：Redundancy is built in。（语体：中性）",
+      "extensions": [
+        "included out of the box"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "built in",
+      "line_id": 12
+    },
+    "hard to argue with": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "很难反驳",
+      "explain": "认可对方论据有力，同时保留一点体面，比 You win 更职业。（语体：中性）",
+      "extensions": [
+        "I can't argue with that."
+      ],
+      "function": "同意让步",
+      "register": "neutral",
+      "surface": "That's hard to argue with.",
+      "line_id": 14
+    },
+    "I'd propose": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "我建议",
+      "explain": "正式提出方案时用，比 I think we should 更有决策感，后接名词或 that 从句。（语体：中性）",
+      "extensions": [
+        "My recommendation is"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "I'd propose",
+      "line_id": 17
+    },
+    "withholding tax position": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "预提税处理立场",
+      "explain": "跨境付款时说明预提税由谁承担、价格是否含税（gross-up）等，采购与税务沟通高频。（语体：正式）",
+      "extensions": [
+        "how withholding tax is handled"
+      ],
+      "function": "专业搭配",
+      "register": "formal",
+      "surface": "withholding tax position",
+      "line_id": 18
+    },
+    "no such thing as a free lunch": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "天下没有免费的午餐",
+      "explain": "提醒低价背后总有代价。固定说法，不要改成 free meal。（语体：随意）",
+      "extensions": [
+        "You get what you pay for."
+      ],
+      "function": "风险提示",
+      "register": "casual",
+      "surface": "there's no such thing as a free lunch",
+      "line_id": 19
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "RTO",
+      "RPO",
+      "migration",
+      "migrate",
+      "integration",
+      "integrate",
+      "API",
+      "webhook",
+      "SSO",
+      "MFA"
+    ],
+    "chunk_count": 17,
+    "general_words": []
+  }
+}

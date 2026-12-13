@@ -1,0 +1,895 @@
+{
+  "episode_id": "EP12",
+  "title_en": "Drafting the RFP: Scope, Specs and Red Lines",
+  "title_zh": "起草与发布 RFP：明确范围、规格与红线",
+  "summary_zh": "Alex 和 IT 架构师 Priya、CFO Sarah 一起起草技术类 RFP：先做需求整合与供应商精简，统一规格书，要求交钥匙方案；费用上不接受不挂钩里程碑的固定服务费、改设按量返利，并把反回扣、审计权和静默期写成红线。",
+  "title_en_v2": "Drafting the RFP: Scope, Specs & Red Lines",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Priya, let's lock down the RFP scope and spec before Friday's deadline.",
+      "zh": "Priya，周五截止前我们把 RFP 的范围和规格定下来吧。",
+      "en_orig": "Priya, let us complete our RFP scope and spec before Friday's due date.",
+      "zh_orig": "Priya，我们在周五截止日前把这份 RFP 的范围和规格书定稿吧。",
+      "domain_words_in_line": [
+        "spec"
+      ],
+      "chunks_in_line": [
+        "lock down"
+      ],
+      "explained_words": [
+        "spec",
+        "lock down"
+      ]
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Priya",
+      "en": "Right now every region buys its own SaaS and IaaS, and nobody's coordinating across the business.",
+      "zh": "现在每个区域各买各的 SaaS 和 IaaS，整个公司没人统筹。",
+      "en_orig": "Right now, every regional team buys SaaS and IaaS with little coordination.",
+      "zh_orig": "目前各区域团队买 SaaS 和 IaaS 几乎各自为战、缺乏统筹。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "That's why supplier consolidation and rationalization have to come first.",
+      "zh": "所以供应商整合和精简必须放在第一步。",
+      "en_orig": "That is why supplier consolidation and rationalization must come up first.",
+      "zh_orig": "所以我才坚持把供应商整合和精简放在第一步。",
+      "domain_words_in_line": [
+        "consolidation",
+        "rationalization"
+      ],
+      "chunks_in_line": [
+        "come first"
+      ],
+      "explained_words": [
+        "consolidation",
+        "rationalization",
+        "come first"
+      ]
+    },
+    {
+      "line_id": 4,
+      "scene_id": 1,
+      "speaker": "Priya",
+      "en": "Agreed. If we consolidate demand across regions, we get better pricing and cut duplicate spend.",
+      "zh": "同意。把各区域需求归集起来，价格能谈得更好，重复支出也能砍掉。",
+      "en_orig": "Agreed. If we consolidate total demand, we save budget effort and reduce waste.",
+      "zh_orig": "同意。只要把总需求整合起来，既省预算精力又能减少浪费。",
+      "domain_words_in_line": [
+        "consolidate"
+      ],
+      "chunks_in_line": [
+        "cut duplicate spend"
+      ],
+      "explained_words": [
+        "consolidate",
+        "cut duplicate spend"
+      ]
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Sarah",
+      "en": "What standardization rules are we setting?",
+      "zh": "我们要定哪些标准化规则？",
+      "en_orig": "What common standardization rules will govern this current technology RFP?",
+      "zh_orig": "这份技术类 RFP 打算采用哪些统一的标准化规则？",
+      "domain_words_in_line": [
+        "standardization"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "standardization"
+      ]
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Priya",
+      "en": "Every bidder quotes against one specification, for the hardware and for the PaaS layer.",
+      "zh": "所有投标方都按同一套规格书报价，硬件和 PaaS 层都一样。",
+      "en_orig": "Every vendor must address one single specification for hardware material and PaaS.",
+      "zh_orig": "每家供应商都必须响应同一套硬件物料和 PaaS 平台规格要求。",
+      "domain_words_in_line": [
+        "specification"
+      ],
+      "chunks_in_line": [
+        "quote against a specification"
+      ],
+      "explained_words": [
+        "specification",
+        "quote against a specification"
+      ]
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "We're also asking for a turnkey option, with SLA targets and committed savings.",
+      "zh": "我们还要求报一个交钥匙方案，带 SLA 指标和承诺降本额。",
+      "en_orig": "We also ask for a turnkey option with clear SLA performance and savings.",
+      "zh_orig": "我们还要求提供交钥匙方案，并绑定清晰的 SLA 绩效与降本目标。",
+      "domain_words_in_line": [
+        "turnkey"
+      ],
+      "chunks_in_line": [
+        "committed savings"
+      ],
+      "explained_words": [
+        "turnkey",
+        "committed savings"
+      ]
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Sarah",
+      "en": "Watch the fee structure. I won't accept a flat retainer that isn't tied to milestones.",
+      "zh": "盯紧费用结构。不挂钩里程碑的固定服务费，我不会接受。",
+      "en_orig": "Check the fee structure. Do not accept a flat retainer without milestones.",
+      "zh_orig": "盯紧费用结构，绝不接受不挂钩里程碑的固定顾问费。",
+      "domain_words_in_line": [
+        "retainer"
+      ],
+      "chunks_in_line": [
+        "tied to milestones"
+      ],
+      "explained_words": [
+        "retainer",
+        "tied to milestones"
+      ]
+    },
+    {
+      "line_id": 9,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Understood. We've built a volume rebate into the pricing schedule instead.",
+      "zh": "明白。我们改成在报价表里设了按量返利。",
+      "en_orig": "Instead, we put a volume rebate right upon the pricing sheet.",
+      "zh_orig": "相反，我们把阶梯采购返利直接写进了报价表里。",
+      "domain_words_in_line": [
+        "rebate"
+      ],
+      "chunks_in_line": [
+        "build X into Y"
+      ],
+      "explained_words": [
+        "rebate",
+        "build X into Y"
+      ],
+      "note_zh": "原句 put a volume rebate right upon the pricing sheet 不地道，改为 build a volume rebate into the pricing schedule。"
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Sarah",
+      "en": "Good. And make sure the anti-kickback and audit-rights clauses are in there.",
+      "zh": "很好。另外确保反回扣条款和审计权条款都写进去。",
+      "en_orig": "Good. Pay close attention to compliance culture, audit rules, and anti-kickback terms.",
+      "zh_orig": "很好。重点把控合规文化、审计规则以及反回扣条款。",
+      "domain_words_in_line": [
+        "kickback"
+      ],
+      "chunks_in_line": [
+        "audit rights"
+      ],
+      "explained_words": [
+        "kickback",
+        "audit rights"
+      ]
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "They are. Personal gifts and kickbacks are a hard no under our code of conduct.",
+      "zh": "都写了。按我们的行为准则，私人礼品和回扣一律不允许。",
+      "en_orig": "Any personal gift or secret kickback is completely wrong under company ground rules.",
+      "zh_orig": "按公司底线规则，任何私人礼品或私下回扣都是绝对红线。",
+      "domain_words_in_line": [
+        "kickback"
+      ],
+      "chunks_in_line": [
+        "a hard no",
+        "code of conduct"
+      ],
+      "explained_words": [
+        "kickback",
+        "a hard no",
+        "code of conduct"
+      ]
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Priya",
+      "en": "Did you put in the no-contact rule for the blackout period?",
+      "zh": "静默期禁止私下接触的规定，你写进去了吗？",
+      "en_orig": "Did you mention a strict limit on sales calls during the quiet period?",
+      "zh_orig": "静默期禁止供应商私下拜访的限制条款，你写进去了吗？",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "blackout period"
+      ],
+      "explained_words": [
+        "blackout period"
+      ],
+      "note_zh": "原句 quiet period 多用于资本市场（如上市静默期）；招标中禁止供应商私下接触的期间一般叫 blackout period 或 no-contact period。"
+    },
+    {
+      "line_id": 13,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Yes. Anyone caught lying in their bid is disqualified on the spot.",
+      "zh": "写了。谁在投标中被查出造假，当场取消资格。",
+      "en_orig": "Yes. Anyone caught in a lie loses their chance to bid immediately.",
+      "zh_orig": "写了。任何人只要被查出弄虚作假，立刻取消投标资格。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "on the spot"
+      ],
+      "explained_words": [
+        "on the spot"
+      ]
+    },
+    {
+      "line_id": 14,
+      "scene_id": 3,
+      "speaker": "Sarah",
+      "en": "Auditors want a paper trail, not guesswork.",
+      "zh": "审计要的是书面留痕，不是猜测。",
+      "en_orig": "We live in a transparent century. Society expects hard evidence, not guesswork.",
+      "zh_orig": "如今是透明治理的时代，外界看的是确凿证据，不是凭空猜测。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "paper trail"
+      ],
+      "explained_words": [
+        "paper trail"
+      ],
+      "note_zh": "原句 We live in a transparent century... 是空洞口号，改为审计视角的具体要求。"
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Priya",
+      "en": "The incumbent's been treating this contract like it's theirs by right.",
+      "zh": "在位供应商一直把这份合同当成理所当然归他们的。",
+      "en_orig": "Our incumbent used to treat this contract like their own pet animal.",
+      "zh_orig": "之前的在位供应商总把这份合同当成自家囊中之物。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Not anymore. It's a level playing field.",
+      "zh": "以后不会了。大家公平竞争。",
+      "en_orig": "Now every challenger gets equal footing. Listen, we must stay patient and fair.",
+      "zh_orig": "现在所有挑战者站在同一起跑线上。大家保持耐心，守住公平。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "level playing field"
+      ],
+      "explained_words": [
+        "level playing field"
+      ]
+    },
+    {
+      "line_id": 17,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Let's stay patient, keep it fair, and get a clean pack out so strong bids come in on time.",
+      "zh": "我们保持耐心、守住公平，把标书发干净，让好的方案按时进来。",
+      "en_orig": "Let us put our best foot forward so strong bids arrive on time.",
+      "zh_orig": "我们把标书做扎实，好让优质方案按时投递进来。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "come in on time"
+      ],
+      "explained_words": [
+        "come in on time"
+      ]
+    },
+    {
+      "line_id": 18,
+      "scene_id": 4,
+      "speaker": "Sarah",
+      "en": "Once due diligence clears, we'll pick whichever option is genuinely best for the business, not just the familiar one.",
+      "zh": "等尽调通过，我们选真正对业务最好的方案，而不是选用惯了的那家。",
+      "en_orig": "Once due-diligence clears, we pick the smartest choice for the business.",
+      "zh_orig": "等尽调一过，我们就为业务选出最明智的合作伙伴。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "lock down",
+      "surface": "lock down",
+      "line_id": 1,
+      "zh": "敲定、定死",
+      "function": "控场推进",
+      "register": "casual",
+      "explain": "把范围、价格、日期最终确定下来，比 finalize 更口语。",
+      "alt": "finalize"
+    },
+    {
+      "chunk": "come first",
+      "surface": "have to come first",
+      "line_id": 3,
+      "zh": "放在第一位",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "表达优先级。也可说 X takes priority。",
+      "alt": "be the first priority"
+    },
+    {
+      "chunk": "cut duplicate spend",
+      "surface": "cut duplicate spend",
+      "line_id": 4,
+      "zh": "砍掉重复支出",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "需求整合的核心收益之一。duplicate spend 指多个部门重复买同类东西。",
+      "alt": "eliminate overlapping spend"
+    },
+    {
+      "chunk": "quote against a specification",
+      "surface": "quotes against one specification",
+      "line_id": 6,
+      "zh": "按规格书报价",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "against 表示“依据/对照”，招标里很常见：quote against the spec、bid against the scope。",
+      "alt": "price to the same spec"
+    },
+    {
+      "chunk": "committed savings",
+      "surface": "committed savings",
+      "line_id": 7,
+      "zh": "承诺降本额",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "供应商在合同里承诺的降本金额或比例，区别于估算的 projected savings。",
+      "alt": "guaranteed savings"
+    },
+    {
+      "chunk": "tied to milestones",
+      "surface": "tied to milestones",
+      "line_id": 8,
+      "zh": "与里程碑挂钩",
+      "function": "条件交换",
+      "register": "neutral",
+      "explain": "付款或费用按交付节点支付，审核咨询、外包报价时常用。",
+      "alt": "linked to deliverables"
+    },
+    {
+      "chunk": "build X into Y",
+      "surface": "built a volume rebate into",
+      "line_id": 9,
+      "zh": "把X写进/嵌入Y",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "把条款、机制嵌入合同或报价表。注意用 into，不是 upon。",
+      "alt": "include X in Y"
+    },
+    {
+      "chunk": "audit rights",
+      "surface": "audit-rights clauses",
+      "line_id": 10,
+      "zh": "审计权（条款）",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "买方有权审计供应商账目与合规的合同条款，常写作 right to audit。",
+      "alt": "right-to-audit clause"
+    },
+    {
+      "chunk": "a hard no",
+      "surface": "a hard no",
+      "line_id": 11,
+      "zh": "坚决不行",
+      "function": "异议拒绝",
+      "register": "casual",
+      "explain": "表示没有商量余地的拒绝，口语但很有力。",
+      "alt": "completely off-limits"
+    },
+    {
+      "chunk": "code of conduct",
+      "surface": "code of conduct",
+      "line_id": 11,
+      "zh": "行为准则",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "公司或供应商行为准则，常见 supplier code of conduct。",
+      "alt": "ethics policy"
+    },
+    {
+      "chunk": "blackout period",
+      "surface": "blackout period",
+      "line_id": 12,
+      "zh": "静默期（禁止私下接触）",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "招标期间禁止供应商与评审人员私下沟通的时段。",
+      "alt": "no-contact period"
+    },
+    {
+      "chunk": "on the spot",
+      "surface": "disqualified on the spot",
+      "line_id": 13,
+      "zh": "当场",
+      "function": "施压谈判",
+      "register": "neutral",
+      "explain": "表示立刻执行、不给缓冲，常用于宣布处罚或决定。",
+      "alt": "immediately"
+    },
+    {
+      "chunk": "paper trail",
+      "surface": "a paper trail",
+      "line_id": 14,
+      "zh": "书面留痕",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "审计和合规场景常用，指能追溯决策的书面记录。",
+      "alt": "documented evidence"
+    },
+    {
+      "chunk": "level playing field",
+      "surface": "a level playing field",
+      "line_id": 16,
+      "zh": "公平竞争的环境",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "强调所有投标方条件相同，招标场景高频说法。注意是 level，不是 equal。",
+      "alt": "equal footing"
+    },
+    {
+      "chunk": "come in on time",
+      "surface": "come in on time",
+      "line_id": 17,
+      "zh": "按时提交进来",
+      "function": "跟进收尾",
+      "register": "casual",
+      "explain": "说投标、报价、文件按时到位，口语常用。",
+      "alt": "arrive by the deadline"
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "If we consolidate demand across regions, we get better pricing and cut duplicate spend.",
+      "zh": "把各区域需求归集起来，价格更好，重复支出也砍掉。",
+      "scenario": "推动跨区域集中采购"
+    },
+    {
+      "en": "I won't accept a flat retainer that isn't tied to milestones.",
+      "zh": "不挂钩里程碑的固定服务费，我不接受。",
+      "scenario": "审核咨询/外包报价结构"
+    },
+    {
+      "en": "Every bidder quotes against one specification",
+      "zh": "所有投标方按同一套规格书报价",
+      "scenario": "确保 RFP 报价口径一致、可比"
+    },
+    {
+      "en": "Anyone caught lying in their bid is disqualified on the spot.",
+      "zh": "谁在投标中造假，当场取消资格。",
+      "scenario": "宣读招标合规红线"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "rebate 和 kickback 的本质区别是？",
+      "options": [
+        "A. 两者都是合法返利，只是叫法不同",
+        "B. kickback 是写进合同的阶梯返点",
+        "C. rebate 是公开写进合同的合规返利，kickback 是私下给个人的非法回扣",
+        "D. rebate 只能付给个人"
+      ],
+      "answer": 2,
+      "explain": "本集把 volume rebate 写进报价表（合规、透明），同时把 anti-kickback 作为红线。"
+    },
+    {
+      "q": "turnkey option 指的是？",
+      "options": [
+        "A. 交钥匙方案：供应商全包交付，买方拿到即可用",
+        "B. 只卖硬件钥匙",
+        "C. 按小时计费的咨询服务",
+        "D. 先付款后谈范围的方案"
+      ],
+      "answer": 0,
+      "explain": "turnkey 指从设计到上线由供应商一揽子负责。"
+    },
+    {
+      "q": "招标期间禁止供应商私下接触评审人员的时段，地道说法是？",
+      "options": [
+        "A. quiet century",
+        "B. silence time",
+        "C. closed season",
+        "D. blackout period"
+      ],
+      "answer": 3,
+      "explain": "招标/采购里常说 blackout period 或 no-contact period。quiet period 多用于资本市场。"
+    },
+    {
+      "q": "想强调“所有投标方条件相同、公平竞争”，最地道的是？",
+      "options": [
+        "A. Everyone stands on the same foot.",
+        "B. It's a level playing field.",
+        "C. We are all equal animals.",
+        "D. The field is flat for all bidders."
+      ],
+      "answer": 1,
+      "explain": "level playing field 是固定搭配。A、C、D 都是生造。"
+    },
+    {
+      "q": "Sarah 对费用结构提出了什么要求？",
+      "options": [
+        "A. 必须一次性预付全部费用",
+        "B. 只接受按小时计费",
+        "C. 不接受不挂钩里程碑的固定服务费（retainer）",
+        "D. 取消所有返利"
+      ],
+      "answer": 2,
+      "explain": "Sarah: I won't accept a flat retainer that isn't tied to milestones. Alex 随后把按量返利写进了报价表。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "consolidation": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "需求/供应商整合",
+      "is_domain": true,
+      "explain": "本集《起草与发布 RFI/RFP：明确范围、评分权重与红线》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Supplier consolidation lowers unit prices."
+      ]
+    },
+    "consolidate": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "整合 / 归集（动词）",
+      "is_domain": true,
+      "explain": "本集《起草与发布 RFI/RFP：明确范围、评分权重与红线》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Let us consolidate total regional demand."
+      ]
+    },
+    "rationalization": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "供应商精简与优化",
+      "is_domain": true,
+      "explain": "本集《起草与发布 RFI/RFP：明确范围、评分权重与红线》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Vendor rationalization removes duplicate tail spend."
+      ]
+    },
+    "standardization": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "需求标准化",
+      "is_domain": true,
+      "explain": "本集《起草与发布 RFI/RFP：明确范围、评分权重与红线》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Standardization makes quotes apples-to-apples."
+      ]
+    },
+    "specification": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "详细技术规格书",
+      "is_domain": true,
+      "explain": "本集《起草与发布 RFI/RFP：明确范围、评分权重与红线》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Every bidder must meet the same specification."
+      ]
+    },
+    "spec": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "规格简称",
+      "is_domain": true,
+      "explain": "本集《起草与发布 RFI/RFP：明确范围、评分权重与红线》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Let us finalize the RFP spec before Friday."
+      ]
+    },
+    "turnkey": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "交钥匙工程（全包交付）",
+      "is_domain": true,
+      "explain": "本集《起草与发布 RFI/RFP：明确范围、评分权重与红线》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "We requested a turnkey deployment option."
+      ]
+    },
+    "retainer": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "固定预付服务费/顾问费",
+      "is_domain": true,
+      "explain": "本集《起草与发布 RFI/RFP：明确范围、评分权重与红线》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Do not accept a flat retainer without milestones."
+      ]
+    },
+    "rebate": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "返利 / 阶梯回扣（合规商业返点）",
+      "is_domain": true,
+      "explain": "本集《起草与发布 RFI/RFP：明确范围、评分权重与红线》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "We added an annual volume rebate tier."
+      ]
+    },
+    "kickback": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "非法回扣 / 商业贿赂（红线词）",
+      "is_domain": true,
+      "explain": "本集《起草与发布 RFI/RFP：明确范围、评分权重与红线》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Zero tolerance for any secret kickback."
+      ]
+    },
+    "lock down": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "敲定、定死",
+      "explain": "把范围、价格、日期最终确定下来，比 finalize 更口语。（语体：随意）",
+      "extensions": [
+        "finalize"
+      ],
+      "function": "控场推进",
+      "register": "casual",
+      "surface": "lock down",
+      "line_id": 1
+    },
+    "come first": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "放在第一位",
+      "explain": "表达优先级。也可说 X takes priority。（语体：中性）",
+      "extensions": [
+        "be the first priority"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "have to come first",
+      "line_id": 3
+    },
+    "cut duplicate spend": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "砍掉重复支出",
+      "explain": "需求整合的核心收益之一。duplicate spend 指多个部门重复买同类东西。（语体：中性）",
+      "extensions": [
+        "eliminate overlapping spend"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "cut duplicate spend",
+      "line_id": 4
+    },
+    "quote against a specification": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "按规格书报价",
+      "explain": "against 表示“依据/对照”，招标里很常见：quote against the spec、bid against the scope。（语体：中性）",
+      "extensions": [
+        "price to the same spec"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "quotes against one specification",
+      "line_id": 6
+    },
+    "committed savings": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "承诺降本额",
+      "explain": "供应商在合同里承诺的降本金额或比例，区别于估算的 projected savings。（语体：中性）",
+      "extensions": [
+        "guaranteed savings"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "committed savings",
+      "line_id": 7
+    },
+    "tied to milestones": {
+      "ipa": "",
+      "pos": "地道搭配 · 条件交换",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "与里程碑挂钩",
+      "explain": "付款或费用按交付节点支付，审核咨询、外包报价时常用。（语体：中性）",
+      "extensions": [
+        "linked to deliverables"
+      ],
+      "function": "条件交换",
+      "register": "neutral",
+      "surface": "tied to milestones",
+      "line_id": 8
+    },
+    "build X into Y": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "把X写进/嵌入Y",
+      "explain": "把条款、机制嵌入合同或报价表。注意用 into，不是 upon。（语体：中性）",
+      "extensions": [
+        "include X in Y"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "built a volume rebate into",
+      "line_id": 9
+    },
+    "audit rights": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "审计权（条款）",
+      "explain": "买方有权审计供应商账目与合规的合同条款，常写作 right to audit。（语体：中性）",
+      "extensions": [
+        "right-to-audit clause"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "audit-rights clauses",
+      "line_id": 10
+    },
+    "a hard no": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "坚决不行",
+      "explain": "表示没有商量余地的拒绝，口语但很有力。（语体：随意）",
+      "extensions": [
+        "completely off-limits"
+      ],
+      "function": "异议拒绝",
+      "register": "casual",
+      "surface": "a hard no",
+      "line_id": 11
+    },
+    "code of conduct": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "行为准则",
+      "explain": "公司或供应商行为准则，常见 supplier code of conduct。（语体：中性）",
+      "extensions": [
+        "ethics policy"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "code of conduct",
+      "line_id": 11
+    },
+    "blackout period": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "静默期（禁止私下接触）",
+      "explain": "招标期间禁止供应商与评审人员私下沟通的时段。（语体：中性）",
+      "extensions": [
+        "no-contact period"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "blackout period",
+      "line_id": 12
+    },
+    "on the spot": {
+      "ipa": "",
+      "pos": "地道搭配 · 施压谈判",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "当场",
+      "explain": "表示立刻执行、不给缓冲，常用于宣布处罚或决定。（语体：中性）",
+      "extensions": [
+        "immediately"
+      ],
+      "function": "施压谈判",
+      "register": "neutral",
+      "surface": "disqualified on the spot",
+      "line_id": 13
+    },
+    "paper trail": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "书面留痕",
+      "explain": "审计和合规场景常用，指能追溯决策的书面记录。（语体：中性）",
+      "extensions": [
+        "documented evidence"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "a paper trail",
+      "line_id": 14
+    },
+    "level playing field": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "公平竞争的环境",
+      "explain": "强调所有投标方条件相同，招标场景高频说法。注意是 level，不是 equal。（语体：中性）",
+      "extensions": [
+        "equal footing"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "a level playing field",
+      "line_id": 16
+    },
+    "come in on time": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "按时提交进来",
+      "explain": "说投标、报价、文件按时到位，口语常用。（语体：随意）",
+      "extensions": [
+        "arrive by the deadline"
+      ],
+      "function": "跟进收尾",
+      "register": "casual",
+      "surface": "come in on time",
+      "line_id": 17
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "consolidation",
+      "consolidate",
+      "rationalization",
+      "standardization",
+      "specification",
+      "spec",
+      "turnkey",
+      "retainer",
+      "rebate",
+      "kickback"
+    ],
+    "chunk_count": 15,
+    "general_words": []
+  }
+}

@@ -1,0 +1,908 @@
+{
+  "episode_id": "EP38",
+  "title_en": "No-Excuse SLA: Compliance Proof and Service Credits",
+  "title_zh": "SLA 可用性与宕机赔付：合规证明、RTO/RPO 与服务抵扣",
+  "summary_zh": "签 SLA 前，Alex 与 CFO Sarah 要求 Marcus 提供 SOC2 Type II 报告、ISO27001 证书和 GDPR 合规证据，保证数据驻留与数据主权、数据匿名化、年度渗透测试和 24 小时泄露通知；最后把可用率、RTO、RPO 未达标与服务抵扣挂钩，由 Sarah 当天审批成交。",
+  "title_en_v2": "Zero-Excuse SLA: Breach Alerts & Credits",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Sarah",
+      "en": "Marcus, before we sign this SLA, leadership needs to be comfortable on compliance.",
+      "zh": "Marcus，签这份 SLA 之前，管理层得在合规上放心才行。",
+      "en_orig": "Marcus, our leadership wants full confidence and compliance before we sign this SLA.",
+      "zh_orig": "Marcus，签这份 SLA 之前，我们管理层需要百分之百的信心与合规保障。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "be comfortable on"
+      ],
+      "explained_words": [
+        "be comfortable on"
+      ]
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Let's start with your ticketing and helpdesk response times.",
+      "zh": "先从你们的工单系统和服务台响应时间说起。",
+      "en_orig": "First, let us review your ticketing and helpdesk response commitment.",
+      "zh_orig": "首先，我们来核对一下贵司工单系统和服务台的响应承诺。",
+      "domain_words_in_line": [
+        "ticketing",
+        "helpdesk"
+      ],
+      "chunks_in_line": [
+        "Let's start with",
+        "response time"
+      ],
+      "explained_words": [
+        "ticketing",
+        "helpdesk",
+        "Let's start with",
+        "response time"
+      ]
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Marcus",
+      "en": "Our support team's on call 24/7. We jump on any issue fast.",
+      "zh": "我们的支持团队 24 小时待命，任何问题都会马上处理。",
+      "en_orig": "Our industrial grade team can wake up fast and fix any error.",
+      "zh_orig": "我们工业级水准的运维团队随时能秒速响应并修复任何故障。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "on call 24/7"
+      ],
+      "explained_words": [
+        "on call 24/7"
+      ]
+    },
+    {
+      "line_id": 4,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "That's a nice line, Marcus, but we're past vague promises.",
+      "zh": "这话说得好听，Marcus，但我们已经不接受空泛的承诺了。",
+      "en_orig": "Nice frame, Marcus, but we do not play with vague promises anymore.",
+      "zh_orig": "框架画得很漂亮，Marcus，但我们不再吃口头空头支票那一套了。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "be past"
+      ],
+      "explained_words": [
+        "be past"
+      ]
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Sarah",
+      "en": "From a finance standpoint, each hour of downtime hits EBITDA directly.",
+      "zh": "从财务角度看，每一小时宕机都会直接冲击 EBITDA。",
+      "en_orig": "From a finance perspective, every downtime risk hurts our EBITDA and core asset.",
+      "zh_orig": "从财务视角看，每多一分宕机风险都在直接侵蚀我们的 EBITDA 和核心资产。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "from a finance standpoint"
+      ],
+      "explained_words": [
+        "from a finance standpoint"
+      ]
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "We'll need your SOC2 Type II report, your ISO27001 certificate, and evidence of GDPR compliance.",
+      "zh": "我们需要你们的 SOC2 Type II 报告、ISO27001 证书，以及 GDPR 合规的证明材料。",
+      "en_orig": "We require GDPR, SOC2, and ISO27001 proof for every relevant division.",
+      "zh_orig": "我们要求所有相关业务部门都必须提供 GDPR、SOC2 和 ISO27001 认证证明。",
+      "domain_words_in_line": [
+        "GDPR",
+        "SOC2",
+        "ISO27001"
+      ],
+      "chunks_in_line": [
+        "SOC2 Type II report"
+      ],
+      "explained_words": [
+        "GDPR",
+        "SOC2",
+        "ISO27001",
+        "SOC2 Type II report"
+      ],
+      "note_zh": "原句要求各部门提供 GDPR、SOC2、ISO27001 “认证证明”不准确：GDPR 是法规而非认证，只能提供合规证据（如 DPA、跨境传输条款）；SOC2 是审计报告（Type II），ISO27001 才是认证证书。"
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "The contract also has to guarantee data residency and data sovereignty.",
+      "zh": "合同里还必须保证数据驻留和数据主权。",
+      "en_orig": "Your contract must guarantee strict data residency and data sovereignty too.",
+      "zh_orig": "合同里还必须明文保障严格的数据驻留和数据主权。",
+      "domain_words_in_line": [
+        "data-residency",
+        "data-sovereignty"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "data-residency",
+        "data-sovereignty"
+      ]
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Marcus",
+      "en": "Hold on. That sounds like a threat.",
+      "zh": "等等，这听起来像是在威胁我们。",
+      "en_orig": "Hold on! Do not threaten us or point a finger like an arrest.",
+      "zh_orig": "等等！别像抓人一样拿手指着我们施压啊。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "That sounds like a threat."
+      ],
+      "explained_words": [
+        "That sounds like a threat."
+      ]
+    },
+    {
+      "line_id": 9,
+      "scene_id": 3,
+      "speaker": "Sarah",
+      "en": "Nobody's threatening anyone, Marcus. This is standard for any security review.",
+      "zh": "没人在威胁谁，Marcus。这是任何安全评审的标准要求。",
+      "en_orig": "Nobody is acting like a victim here, Marcus. Just read the security literature.",
+      "zh_orig": "这里没人装受害者，Marcus。你看看行业安全规范白皮书就懂了。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "be standard for"
+      ],
+      "explained_words": [
+        "be standard for"
+      ]
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "We also need full anonymization of analytics data and an annual penetration test on in-scope systems.",
+      "zh": "我们还要求分析数据全面匿名化，并且每年对范围内的系统做一次渗透测试。",
+      "en_orig": "We also need full anonymization plus a yearly penetration test on every device.",
+      "zh_orig": "我们还需要全面的数据匿名化，外加每年对所有设备做一次渗透测试。",
+      "domain_words_in_line": [
+        "anonymization",
+        "penetration-test"
+      ],
+      "chunks_in_line": [
+        "in-scope"
+      ],
+      "explained_words": [
+        "anonymization",
+        "penetration-test",
+        "in-scope"
+      ],
+      "note_zh": "原句“对每台设备做渗透测试”不符合惯例；渗透测试按约定范围（in-scope 的应用和系统）进行，故改为 in-scope systems。"
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "And breach notification has to reach us within 24 hours.",
+      "zh": "另外，数据泄露通知必须在 24 小时内送达我们。",
+      "en_orig": "And your breach notification clock must signal us within twenty-four hours.",
+      "zh_orig": "而且你们的数据泄露通知倒计时必须在二十四小时内向我们发出警报。",
+      "domain_words_in_line": [
+        "breach-notification"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "breach-notification"
+      ]
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Marcus",
+      "en": "Wait, we can't bring in an external lab for every SDK module.",
+      "zh": "等等，我们不可能每个 SDK 模块都请外部实验室来测。",
+      "en_orig": "Wait, we cannot necessarily hire an external lab for every SDK module.",
+      "zh_orig": "等等，我们未必能为每个 SDK 模块都单独请外部实验室测一遍。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "bring in"
+      ],
+      "explained_words": [
+        "bring in"
+      ]
+    },
+    {
+      "line_id": 13,
+      "scene_id": 3,
+      "speaker": "Sarah",
+      "en": "Then put real service credits behind it: any outage that breaches availability, RTO or RPO costs you.",
+      "zh": "那就用实打实的服务抵扣来兜底：任何一次宕机只要突破可用率、RTO 或 RPO 指标，你们就得赔。",
+      "en_orig": "Then tie real service credits to every container or plugin outage.",
+      "zh_orig": "那就把真金白银的服务抵扣和每一次容器或插件宕机直接挂钩。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "service credit"
+      ],
+      "explained_words": [
+        "service credit"
+      ],
+      "note_zh": "原句把服务抵扣挂在“每次容器或插件宕机”上不专业；服务抵扣按 SLA 指标触发，如可用率未达标或 RTO/RPO 超标，故改写并补上本集主题中的 RTO、RPO。"
+    },
+    {
+      "line_id": 14,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Let's not drag this out, Marcus. One audit gap can undermine our entire control framework.",
+      "zh": "别拖了，Marcus。一个审计漏洞就可能让我们整个内控体系失效。",
+      "en_orig": "Do not complain slowly, Marcus. One audit hole breaks our whole governance chain.",
+      "zh_orig": "别磨磨蹭蹭抱怨了，Marcus。一个审计漏洞就能拖垮整条治理链。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "drag out"
+      ],
+      "explained_words": [
+        "drag out"
+      ]
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Take our SLA tier definitions back to your team, and let's build something that holds up.",
+      "zh": "把我们的 SLA 分级定义带回去给团队看看，我们一起做一份经得起考验的方案。",
+      "en_orig": "Assess our internal SLA label and explore a secure bond with us.",
+      "zh_orig": "认真评估我们的内部 SLA 分级标签，和我们建立真正牢固的合作纽带。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "hold up"
+      ],
+      "explained_words": [
+        "hold up"
+      ],
+      "note_zh": "原句 assess our internal SLA label and explore a secure bond 语义不通，改为请供应商按买方的 SLA 分级定义回去评估方案。"
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Marcus",
+      "en": "Fair enough. We can work with that.",
+      "zh": "说得在理。这个我们能接受。",
+      "en_orig": "You two amaze me. Seeing the whole forest gives this deal a bright birth.",
+      "zh_orig": "你们俩真让我佩服。看清全局后，这笔新合作反而有了更亮眼的起点。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "We can work with that."
+      ],
+      "explained_words": [
+        "We can work with that."
+      ]
+    },
+    {
+      "line_id": 17,
+      "scene_id": 4,
+      "speaker": "Sarah",
+      "en": "Good. Send me the signed service credit schedule today and I'll approve it. We have a deal.",
+      "zh": "很好。今天把签好字的服务抵扣表发给我，我来批。就这么定了。",
+      "en_orig": "Good. Register the signed credit table for CFO approval today, and we have a deal.",
+      "zh_orig": "很好。今天把签好字的服务抵扣表提交 CFO 审批入档，咱们就正式成交。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "We have a deal."
+      ],
+      "explained_words": [
+        "We have a deal."
+      ],
+      "note_zh": "原句让 Sarah 把抵扣表“提交 CFO 审批”，但 Sarah 本人就是 CFO，故改为由她直接审批。"
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "be comfortable on",
+      "surface": "be comfortable on compliance",
+      "line_id": 1,
+      "zh": "在……方面放心",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "管理层/决策人对某风险点是否放心：We need to be comfortable on X before we sign。",
+      "alt": "be satisfied with"
+    },
+    {
+      "chunk": "Let's start with",
+      "surface": "Let's start with",
+      "line_id": 2,
+      "zh": "我们先从……开始",
+      "function": "控场推进",
+      "register": "neutral",
+      "explain": "主持会议、安排议程顺序时用，简单好用。",
+      "alt": "First up,"
+    },
+    {
+      "chunk": "response time",
+      "surface": "response times",
+      "line_id": 2,
+      "zh": "响应时间",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "SLA 核心指标之一，常与 resolution time（解决时间）区分。",
+      "alt": "time to respond"
+    },
+    {
+      "chunk": "on call 24/7",
+      "surface": "on call 24/7",
+      "line_id": 3,
+      "zh": "全天候待命",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "描述运维/支持团队值守；24/7 读作 twenty-four seven。",
+      "alt": "available around the clock"
+    },
+    {
+      "chunk": "be past",
+      "surface": "we're past vague promises",
+      "line_id": 4,
+      "zh": "已经不再接受……",
+      "function": "异议拒绝",
+      "register": "neutral",
+      "explain": "表示某种做法已经过时、不再管用：We're past that stage。",
+      "alt": "we're done with"
+    },
+    {
+      "chunk": "from a finance standpoint",
+      "surface": "From a finance standpoint",
+      "line_id": 5,
+      "zh": "从财务角度看",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "CFO、财务常用开场；standpoint 也可换成 perspective。",
+      "alt": "From a finance perspective"
+    },
+    {
+      "chunk": "SOC2 Type II report",
+      "surface": "SOC2 Type II report",
+      "line_id": 6,
+      "zh": "SOC2 二类审计报告",
+      "function": "专业搭配",
+      "register": "formal",
+      "explain": "Type II 覆盖一段期间内控制的运行有效性，比 Type I（时点设计）更有说服力；是报告不是证书。",
+      "alt": "SOC 2 attestation"
+    },
+    {
+      "chunk": "That sounds like a threat.",
+      "surface": "That sounds like a threat.",
+      "line_id": 8,
+      "zh": "这听起来像是威胁",
+      "function": "异议拒绝",
+      "register": "neutral",
+      "explain": "对方施压过度时的反击，语气偏强；谈判中慎用，容易激化。",
+      "alt": "That feels like pressure."
+    },
+    {
+      "chunk": "be standard for",
+      "surface": "This is standard for",
+      "line_id": 9,
+      "zh": "这是……的标准做法",
+      "function": "澄清确认",
+      "register": "neutral",
+      "explain": "把要求说成行业惯例，降低对方抵触：This is standard for any enterprise deal。",
+      "alt": "This is normal practice in"
+    },
+    {
+      "chunk": "in-scope",
+      "surface": "in-scope systems",
+      "line_id": 10,
+      "zh": "在范围内的",
+      "function": "专业搭配",
+      "register": "formal",
+      "explain": "审计、渗透测试、SOW 中界定范围：in-scope / out-of-scope；作定语要加连字符。",
+      "alt": "covered"
+    },
+    {
+      "chunk": "bring in",
+      "surface": "bring in an external lab",
+      "line_id": 12,
+      "zh": "请来、引入（外部资源）",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "引入外部顾问、实验室、第三方：bring in a third party。",
+      "alt": "engage"
+    },
+    {
+      "chunk": "service credit",
+      "surface": "service credits",
+      "line_id": 13,
+      "zh": "服务抵扣（SLA 赔付）",
+      "function": "专业搭配",
+      "register": "formal",
+      "explain": "SLA 未达标时按比例抵扣下期服务费，而非现金赔偿；常配 service credit schedule。",
+      "alt": "SLA credits"
+    },
+    {
+      "chunk": "drag out",
+      "surface": "drag this out",
+      "line_id": 14,
+      "zh": "拖延、拖长",
+      "function": "控场推进",
+      "register": "casual",
+      "explain": "催对方别再拖：Let's not drag this out。",
+      "alt": "stall"
+    },
+    {
+      "chunk": "hold up",
+      "surface": "holds up",
+      "line_id": 15,
+      "zh": "经得起考验、站得住",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "方案、论点或数据经得起推敲：Does that number hold up?",
+      "alt": "stand up to scrutiny"
+    },
+    {
+      "chunk": "We can work with that.",
+      "surface": "We can work with that.",
+      "line_id": 16,
+      "zh": "这个我们能接受",
+      "function": "同意让步",
+      "register": "neutral",
+      "explain": "表示可以接受对方条件，语气积极但不过度热情。",
+      "alt": "That works for us."
+    },
+    {
+      "chunk": "We have a deal.",
+      "surface": "We have a deal.",
+      "line_id": 17,
+      "zh": "成交/就这么定了",
+      "function": "跟进收尾",
+      "register": "neutral",
+      "explain": "谈判收尾确认成交；前提条件说完后再说这句。",
+      "alt": "It's a deal."
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "From a finance standpoint, each hour of downtime hits EBITDA directly.",
+      "zh": "从财务角度看，每小时宕机都会直接冲击 EBITDA。",
+      "scenario": "CFO 量化宕机损失、施压供应商"
+    },
+    {
+      "en": "This is standard for any security review.",
+      "zh": "这是任何安全评审的标准要求。",
+      "scenario": "把合规要求说成行业惯例"
+    },
+    {
+      "en": "breach notification has to reach us within 24 hours",
+      "zh": "数据泄露通知必须 24 小时内送达",
+      "scenario": "谈数据泄露通知时限"
+    },
+    {
+      "en": "Let's not drag this out",
+      "zh": "别拖了",
+      "scenario": "推动对方尽快做决定"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "下列哪一项是“认证证书”，而不是法规或审计报告？",
+      "options": [
+        "A. GDPR",
+        "B. SOC2 Type II",
+        "C. ISO27001",
+        "D. 数据驻留条款"
+      ],
+      "answer": 2,
+      "explain": "ISO27001 是信息安全管理体系认证证书；GDPR 是欧盟法规；SOC2 Type II 是第三方审计报告。"
+    },
+    {
+      "q": "SLA 里的 service credit 通常是指？",
+      "options": [
+        "A. 供应商给的信用额度",
+        "B. SLA 未达标时按比例抵扣服务费",
+        "C. 买方预付的保证金",
+        "D. 供应商的销售提成"
+      ],
+      "answer": 1,
+      "explain": "service credit 是服务抵扣：可用率、RTO/RPO 等指标未达标时，按约定比例减免后续服务费。"
+    },
+    {
+      "q": "CFO 想“从财务角度”发表看法，最自然的开头是？",
+      "options": [
+        "A. From a finance standpoint,",
+        "B. On finance side view,",
+        "C. In the finance's eye,",
+        "D. By finance angle,"
+      ],
+      "answer": 0,
+      "explain": "From a finance standpoint / perspective 是会议中常用的固定说法。"
+    },
+    {
+      "q": "接受对方条件时，语气专业不过度热情的说法是？",
+      "options": [
+        "A. That's a non-starter.",
+        "B. Let's not drag this out.",
+        "C. That sounds like a threat.",
+        "D. We can work with that."
+      ],
+      "answer": 3,
+      "explain": "We can work with that. 表示可以接受；A 是拒绝，B 是催促，C 是反击。"
+    },
+    {
+      "q": "Marcus 说不可能每个 SDK 模块都请外部实验室测试后，Sarah 提出了什么？",
+      "options": [
+        "A. 取消渗透测试要求",
+        "B. 改由买方自己付测试费",
+        "C. 用服务抵扣兜底：宕机突破可用率、RTO 或 RPO 指标就要赔付",
+        "D. 推迟签约一年"
+      ],
+      "answer": 2,
+      "explain": "Sarah 把压力转到 SLA 赔付上：只要宕机突破可用率、RTO 或 RPO 指标，就要给服务抵扣。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "ticketing": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "工单系统 / 工单流转",
+      "is_domain": true,
+      "explain": "本集《SLA 可用性与宕机赔付：谈透 RTO、RPO 与服务抵扣》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Review your ticketing response commitment."
+      ]
+    },
+    "helpdesk": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "技术支持服务台",
+      "is_domain": true,
+      "explain": "本集《SLA 可用性与宕机赔付：谈透 RTO、RPO 与服务抵扣》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Our helpdesk runs 24/7 for P1 alerts."
+      ]
+    },
+    "GDPR": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "欧盟通用数据保护条例",
+      "is_domain": true,
+      "explain": "本集《SLA 可用性与宕机赔付：谈透 RTO、RPO 与服务抵扣》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Require GDPR proof for European users."
+      ]
+    },
+    "SOC2": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "服务组织控制报告2（云安全审计）",
+      "is_domain": true,
+      "explain": "本集《SLA 可用性与宕机赔付：谈透 RTO、RPO 与服务抵扣》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Share your latest SOC2 Type II report."
+      ]
+    },
+    "ISO27001": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "信息安全管理体系国际标准",
+      "is_domain": true,
+      "explain": "本集《SLA 可用性与宕机赔付：谈透 RTO、RPO 与服务抵扣》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Maintain valid ISO27001 certification."
+      ]
+    },
+    "data-residency": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "数据驻留（本地化存储要求）",
+      "is_domain": true,
+      "explain": "本集《SLA 可用性与宕机赔付：谈透 RTO、RPO 与服务抵扣》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Guarantee strict regional data residency."
+      ]
+    },
+    "data-sovereignty": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "数据主权",
+      "is_domain": true,
+      "explain": "本集《SLA 可用性与宕机赔付：谈透 RTO、RPO 与服务抵扣》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Protect local data sovereignty by contract."
+      ]
+    },
+    "anonymization": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "数据匿名化（去标识化）",
+      "is_domain": true,
+      "explain": "本集《SLA 可用性与宕机赔付：谈透 RTO、RPO 与服务抵扣》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Apply full anonymization before analytics."
+      ]
+    },
+    "breach-notification": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "数据泄露通知机制",
+      "is_domain": true,
+      "explain": "本集《SLA 可用性与宕机赔付：谈透 RTO、RPO 与服务抵扣》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Send breach notification within 24 hours."
+      ]
+    },
+    "penetration-test": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "渗透测试（安全攻防演练）",
+      "is_domain": true,
+      "explain": "本集《SLA 可用性与宕机赔付：谈透 RTO、RPO 与服务抵扣》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Run a yearly penetration test on all apps."
+      ]
+    },
+    "be comfortable on": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "在……方面放心",
+      "explain": "管理层/决策人对某风险点是否放心：We need to be comfortable on X before we sign。（语体：中性）",
+      "extensions": [
+        "be satisfied with"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "be comfortable on compliance",
+      "line_id": 1
+    },
+    "Let's start with": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "我们先从……开始",
+      "explain": "主持会议、安排议程顺序时用，简单好用。（语体：中性）",
+      "extensions": [
+        "First up,"
+      ],
+      "function": "控场推进",
+      "register": "neutral",
+      "surface": "Let's start with",
+      "line_id": 2
+    },
+    "response time": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "响应时间",
+      "explain": "SLA 核心指标之一，常与 resolution time（解决时间）区分。（语体：中性）",
+      "extensions": [
+        "time to respond"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "response times",
+      "line_id": 2
+    },
+    "on call 24/7": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "全天候待命",
+      "explain": "描述运维/支持团队值守；24/7 读作 twenty-four seven。（语体：中性）",
+      "extensions": [
+        "available around the clock"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "on call 24/7",
+      "line_id": 3
+    },
+    "be past": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "已经不再接受……",
+      "explain": "表示某种做法已经过时、不再管用：We're past that stage。（语体：中性）",
+      "extensions": [
+        "we're done with"
+      ],
+      "function": "异议拒绝",
+      "register": "neutral",
+      "surface": "we're past vague promises",
+      "line_id": 4
+    },
+    "from a finance standpoint": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "从财务角度看",
+      "explain": "CFO、财务常用开场；standpoint 也可换成 perspective。（语体：中性）",
+      "extensions": [
+        "From a finance perspective"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "From a finance standpoint",
+      "line_id": 5
+    },
+    "SOC2 Type II report": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "SOC2 二类审计报告",
+      "explain": "Type II 覆盖一段期间内控制的运行有效性，比 Type I（时点设计）更有说服力；是报告不是证书。（语体：正式）",
+      "extensions": [
+        "SOC 2 attestation"
+      ],
+      "function": "专业搭配",
+      "register": "formal",
+      "surface": "SOC2 Type II report",
+      "line_id": 6
+    },
+    "That sounds like a threat.": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "这听起来像是威胁",
+      "explain": "对方施压过度时的反击，语气偏强；谈判中慎用，容易激化。（语体：中性）",
+      "extensions": [
+        "That feels like pressure."
+      ],
+      "function": "异议拒绝",
+      "register": "neutral",
+      "surface": "That sounds like a threat.",
+      "line_id": 8
+    },
+    "be standard for": {
+      "ipa": "",
+      "pos": "地道搭配 · 澄清确认",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "这是……的标准做法",
+      "explain": "把要求说成行业惯例，降低对方抵触：This is standard for any enterprise deal。（语体：中性）",
+      "extensions": [
+        "This is normal practice in"
+      ],
+      "function": "澄清确认",
+      "register": "neutral",
+      "surface": "This is standard for",
+      "line_id": 9
+    },
+    "in-scope": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "在范围内的",
+      "explain": "审计、渗透测试、SOW 中界定范围：in-scope / out-of-scope；作定语要加连字符。（语体：正式）",
+      "extensions": [
+        "covered"
+      ],
+      "function": "专业搭配",
+      "register": "formal",
+      "surface": "in-scope systems",
+      "line_id": 10
+    },
+    "bring in": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "请来、引入（外部资源）",
+      "explain": "引入外部顾问、实验室、第三方：bring in a third party。（语体：中性）",
+      "extensions": [
+        "engage"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "bring in an external lab",
+      "line_id": 12
+    },
+    "service credit": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "服务抵扣（SLA 赔付）",
+      "explain": "SLA 未达标时按比例抵扣下期服务费，而非现金赔偿；常配 service credit schedule。（语体：正式）",
+      "extensions": [
+        "SLA credits"
+      ],
+      "function": "专业搭配",
+      "register": "formal",
+      "surface": "service credits",
+      "line_id": 13
+    },
+    "drag out": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "拖延、拖长",
+      "explain": "催对方别再拖：Let's not drag this out。（语体：随意）",
+      "extensions": [
+        "stall"
+      ],
+      "function": "控场推进",
+      "register": "casual",
+      "surface": "drag this out",
+      "line_id": 14
+    },
+    "hold up": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "经得起考验、站得住",
+      "explain": "方案、论点或数据经得起推敲：Does that number hold up?（语体：中性）",
+      "extensions": [
+        "stand up to scrutiny"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "holds up",
+      "line_id": 15
+    },
+    "We can work with that.": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "这个我们能接受",
+      "explain": "表示可以接受对方条件，语气积极但不过度热情。（语体：中性）",
+      "extensions": [
+        "That works for us."
+      ],
+      "function": "同意让步",
+      "register": "neutral",
+      "surface": "We can work with that.",
+      "line_id": 16
+    },
+    "We have a deal.": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "成交/就这么定了",
+      "explain": "谈判收尾确认成交；前提条件说完后再说这句。（语体：中性）",
+      "extensions": [
+        "It's a deal."
+      ],
+      "function": "跟进收尾",
+      "register": "neutral",
+      "surface": "We have a deal.",
+      "line_id": 17
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "ticketing",
+      "helpdesk",
+      "GDPR",
+      "SOC2",
+      "ISO27001",
+      "data-residency",
+      "data-sovereignty",
+      "anonymization",
+      "breach-notification",
+      "penetration-test"
+    ],
+    "chunk_count": 16,
+    "general_words": []
+  }
+}

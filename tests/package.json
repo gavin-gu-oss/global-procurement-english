@@ -1,0 +1,6 @@
+{
+  "name": "gpe-tests",
+  "private": true,
+  "description": "jsdom 冒烟测试：node smoke.js ../web/index.html；node mobile_check.js ../web/mobile.html",
+  "dependencies": { "jsdom": "^24.0.0", "fake-indexeddb": "^6.0.0" }
+}

@@ -1,0 +1,926 @@
+{
+  "episode_id": "EP07",
+  "title_en": "The 30-Minute Screening Call: Testing the Numbers",
+  "title_zh": "海外供应商初筛：30 分钟电话摸底与财务验真",
+  "summary_zh": "30 分钟的初筛电话上，欧洲外包服务商 Elena 用季度折扣和免费上线吸引注意；Alex 把话题拉回三年 TCO，CFO Sarah 按预算制度追问 ROI、NPV、IRR，以及预提数据与偏差预警。最后买方亮出红线：不接受排他、必须有无因解约权，并要求 Elena 当天发来逐项三年 TCO 明细。",
+  "title_en_v2": "The 30-Minute Screening: Testing the Numbers",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Welcome, Elena. We've only got thirty minutes, so I'd like to get a feel for what your team can really do.",
+      "zh": "欢迎，Elena。我们只有三十分钟，我想摸一摸你们团队的真实能力。",
+      "en_orig": "Welcome, Elena. We have a short period to screen your full team.",
+      "zh_orig": "欢迎 Elena。我们时间有限，今天重点摸底你们整支团队的实力。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "get a feel for"
+      ],
+      "explained_words": [
+        "get a feel for"
+      ]
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Elena",
+      "en": "Happy to be here, Alex. We've got a strong track record across Europe.",
+      "zh": "很高兴参加，Alex。我们在欧洲有很扎实的过往业绩。",
+      "en_orig": "Happy to join, Alex. Our history in Europe will sound very strong.",
+      "zh_orig": "很高兴参会，Alex。我们在欧洲的过往履历听起来会很有说服力。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "track record"
+      ],
+      "explained_words": [
+        "track record"
+      ]
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Elena",
+      "en": "And this quarter we're offering a sizeable discount, with setup thrown in free of charge.",
+      "zh": "而且这个季度我们有可观的折扣，上线配置还免费赠送。",
+      "en_orig": "We drive a huge sale discount this quarter with free setup support.",
+      "zh_orig": "这个季度我们有大幅促销折扣，而且免费提供上线配置支持。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "free of charge"
+      ],
+      "explained_words": [
+        "free of charge"
+      ]
+    },
+    {
+      "line_id": 4,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Free setup's nice, but let's dig deeper.",
+      "zh": "免费配置不错，但我们再往深里看看。",
+      "en_orig": "Wait a moment. Free setup looks easy, yet let us look further.",
+      "zh_orig": "稍等一下。免费配置听起来很香，但我们得往深里看。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "dig deeper"
+      ],
+      "explained_words": [
+        "dig deeper"
+      ]
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "I tend to look at three-year TCO across all our sites, not just the year-one price.",
+      "zh": "我习惯看所有站点三年的总拥有成本（TCO），而不只是第一年的价格。",
+      "en_orig": "In general, I keep an eye on three-year TCO across every site.",
+      "zh_orig": "通常来说，我更盯紧所有站点加起来的三年总拥有成本（TCO）。",
+      "domain_words_in_line": [
+        "TCO"
+      ],
+      "chunks_in_line": [
+        "year-one price"
+      ],
+      "explained_words": [
+        "TCO",
+        "year-one price"
+      ]
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Sarah",
+      "en": "Exactly. Under our budgeting policy, any investment this size needs ROI, NPV and IRR.",
+      "zh": "没错。按我们的预算制度，这种规模的投入必须算 ROI、NPV 和 IRR。",
+      "en_orig": "Exactly. Our budgeting policy requires clear ROI, NPV, and IRR numbers.",
+      "zh_orig": "说得太对了。我们的预算制度要求明确算出 ROI、NPV 和 IRR 指标。",
+      "domain_words_in_line": [
+        "budgeting",
+        "ROI",
+        "NPV",
+        "IRR"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "budgeting",
+        "ROI",
+        "NPV",
+        "IRR"
+      ]
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Elena",
+      "en": "Noted, Sarah. Our business case shows a positive NPV and an IRR of around twenty percent.",
+      "zh": "收到，Sarah。我们的商业论证显示 NPV 为正，IRR 大约 20%。",
+      "en_orig": "Good note, Sarah. Our model shows a positive NPV and twenty-percent IRR.",
+      "zh_orig": "记下了，Sarah。我们的测算模型显示净现值为正，内部收益率达 20%。",
+      "domain_words_in_line": [
+        "NPV",
+        "IRR"
+      ],
+      "chunks_in_line": [
+        "business case"
+      ],
+      "explained_words": [
+        "NPV",
+        "IRR",
+        "business case"
+      ]
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Sarah",
+      "en": "How do we get the data for our monthly accrual? And how do you flag a variance in peak months?",
+      "zh": "我们每月做预提（accrual）的数据从哪来？旺季出现预算偏差（variance）你们怎么预警？",
+      "en_orig": "How do you handle monthly accrual and cost variance during peak months?",
+      "zh_orig": "在业务高峰期，你们怎么处理月度预提（Accrual）和预算差异（Variance）？",
+      "domain_words_in_line": [
+        "accrual",
+        "variance"
+      ],
+      "chunks_in_line": [
+        "flag a variance"
+      ],
+      "explained_words": [
+        "accrual",
+        "variance",
+        "flag a variance"
+      ],
+      "note_zh": "原句问供应商“你们怎么处理月度预提”不准确：accrual 是买方自己的会计处理，供应商只能提供用量数据。改为问数据来源和偏差预警。"
+    },
+    {
+      "line_id": 9,
+      "scene_id": 3,
+      "speaker": "Elena",
+      "en": "We send a usage statement by working day three, so you can accrue accurately. You'll also get a weekly forecast.",
+      "zh": "我们在每月第三个工作日前发用量明细，方便你们准确预提；另外每周还会给一份预测。",
+      "en_orig": "We accrue fees cleanly by usage and share a weekly forecast report.",
+      "zh_orig": "我们按实际用量清晰预提费用，并且每周同步一份预测报告。",
+      "domain_words_in_line": [
+        "forecast",
+        "accrue"
+      ],
+      "chunks_in_line": [
+        "by working day three"
+      ],
+      "explained_words": [
+        "forecast",
+        "accrue",
+        "by working day three"
+      ],
+      "note_zh": "原句“我们按用量预提费用”主体错了：预提由买方做，供应商提供用量对账单支持买方预提。"
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Good. That kind of forecasting builds trust with finance.",
+      "zh": "很好。这样的预测能力最能赢得财务的信任。",
+      "en_orig": "Smart forecasting builds trust. That makes real business sense to us.",
+      "zh_orig": "精准的预测能力最能建立信任，这对我们来说非常务实。",
+      "domain_words_in_line": [
+        "forecast",
+        "forecasting"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "forecast",
+        "forecasting"
+      ]
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Sarah",
+      "en": "Are there any hidden renewal fees or black-box charges in this scope?",
+      "zh": "这个范围里有没有隐藏的续约费或说不清的黑箱收费？",
+      "en_orig": "Does this scope involve any hidden renewal fees or black box charges?",
+      "zh_orig": "这份工作范围里，有没有藏着隐形续约费或者黑箱收费？",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "hidden fees"
+      ],
+      "explained_words": [
+        "hidden fees"
+      ]
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Elena",
+      "en": "None. Every fee's itemized in our standard MSA and the draft SOW.",
+      "zh": "没有。每一项费用都在我们的标准 MSA 和 SOW 草稿里逐项列明。",
+      "en_orig": "None. Every individual cost type is open in our MSA and SOW.",
+      "zh_orig": "绝对没有。每一项独立费用类型都在我们的 MSA 和 SOW 里公开透明。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "itemized"
+      ],
+      "explained_words": [
+        "itemized"
+      ],
+      "note_zh": "筛选阶段双方尚未签约，改为“标准 MSA 和 SOW 草稿”。"
+    },
+    {
+      "line_id": 13,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "No offence, but we care about cash flow and margin, not the sales pitch.",
+      "zh": "无意冒犯，但我们看重的是现金流和利润率，不是销售话术。",
+      "en_orig": "We play no political game here. We guard cash flow, margin, not sweet music.",
+      "zh_orig": "我们这里不玩职场政治游戏，我们守的是现金流和利润率，不要场面话。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "no offence, but"
+      ],
+      "explained_words": [
+        "no offence, but"
+      ]
+    },
+    {
+      "line_id": 14,
+      "scene_id": 4,
+      "speaker": "Elena",
+      "en": "For what it's worth, an independent firm audits our supply chain every year.",
+      "zh": "顺带一提，我们的供应链每年都由独立机构审计。",
+      "en_orig": "I think the same thing. Our social impact body also audits our supply chain.",
+      "zh_orig": "我完全同意。我们的社会责任合规机构也会同步审计供应链。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "for what it's worth"
+      ],
+      "explained_words": [
+        "for what it's worth"
+      ]
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Sarah",
+      "en": "The numbers look solid so far. But exclusivity is a non-starter, and we need termination for convenience.",
+      "zh": "目前数据看着挺扎实。但排他条款我们不可能接受，而且必须有无因解约权。",
+      "en_orig": "Your numbers appear solid. We require zero exclusivity and clean termination.",
+      "zh_orig": "你们的数据看起来很扎实。我们要求零排他条款和干净的解约权。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "a non-starter",
+        "termination for convenience"
+      ],
+      "explained_words": [
+        "a non-starter",
+        "termination for convenience"
+      ]
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Can you send a three-year TCO breakdown, line by line? Then we'll agree next steps.",
+      "zh": "能发一份逐项列明的三年 TCO 明细吗？然后我们再定下一步。",
+      "en_orig": "Create a color coded TCO sheet, and let us reach a decision along the way.",
+      "zh_orig": "做一份分色标注的 TCO 明细表，咱们顺着这个节奏推进决策。",
+      "domain_words_in_line": [
+        "TCO"
+      ],
+      "chunks_in_line": [
+        "line by line"
+      ],
+      "explained_words": [
+        "TCO",
+        "line by line"
+      ]
+    },
+    {
+      "line_id": 17,
+      "scene_id": 4,
+      "speaker": "Elena",
+      "en": "You'll have it by end of day.",
+      "zh": "今天下班前发给您。",
+      "en_orig": "You will receive it today. We move toward compliance approval and a win.",
+      "zh_orig": "今天就会发到您邮箱，我们正朝着合规审批与双赢迈进。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "by end of day"
+      ],
+      "explained_words": [
+        "by end of day"
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "get a feel for",
+      "surface": "get a feel for",
+      "line_id": 1,
+      "zh": "大致摸清 / 了解一下",
+      "function": "提问摸底",
+      "register": "neutral",
+      "explain": "初次接触时说明目的：想先了解对方的情况，语气友好不审问。",
+      "alt": "get a sense of"
+    },
+    {
+      "chunk": "track record",
+      "surface": "a strong track record",
+      "line_id": 2,
+      "zh": "过往业绩 / 履历",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "供应商资审常问 \"What's your track record in ...?\"；不要说 history record。",
+      "alt": "proven experience"
+    },
+    {
+      "chunk": "free of charge",
+      "surface": "free of charge",
+      "line_id": 3,
+      "zh": "免费",
+      "function": "专业搭配",
+      "register": "formal",
+      "explain": "合同和报价里比 free 更正式；thrown in free of charge 表示“附送”。",
+      "alt": "at no extra cost"
+    },
+    {
+      "chunk": "dig deeper",
+      "surface": "let's dig deeper",
+      "line_id": 4,
+      "zh": "深入挖掘 / 往深里看",
+      "function": "提问摸底",
+      "register": "casual",
+      "explain": "对方抛出亮点时，表示要看细节、不被表面吸引。",
+      "alt": "take a closer look"
+    },
+    {
+      "chunk": "year-one price",
+      "surface": "the year-one price",
+      "line_id": 5,
+      "zh": "首年价格",
+      "function": "风险提示",
+      "register": "neutral",
+      "explain": "提醒不要只看首年报价，要看全生命周期成本；常与 TCO 对比使用。",
+      "alt": "the upfront price"
+    },
+    {
+      "chunk": "business case",
+      "surface": "Our business case",
+      "line_id": 7,
+      "zh": "商业论证 / 立项测算",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "说明投资回报依据的文件或测算，通常含 ROI、NPV、IRR、回收期。",
+      "alt": "investment case"
+    },
+    {
+      "chunk": "flag a variance",
+      "surface": "flag a variance",
+      "line_id": 8,
+      "zh": "提示（预算）偏差",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "财务语境里 flag 表示主动预警；variance 指实际与预算/预测的差异。",
+      "alt": "raise a variance"
+    },
+    {
+      "chunk": "by working day three",
+      "surface": "by working day three",
+      "line_id": 9,
+      "zh": "每月第三个工作日前",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "月结常用工作日（WD1、WD3）表示时间点，比 \"the 3rd\" 更精确。",
+      "alt": "by WD3"
+    },
+    {
+      "chunk": "hidden fees",
+      "surface": "hidden renewal fees",
+      "line_id": 11,
+      "zh": "隐藏费用",
+      "function": "提问摸底",
+      "register": "neutral",
+      "explain": "谈判中直接追问有没有隐藏费用，常见搭配 hidden fees / hidden charges。",
+      "alt": "undisclosed charges"
+    },
+    {
+      "chunk": "itemized",
+      "surface": "itemized",
+      "line_id": 12,
+      "zh": "逐项列明的",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "报价、发票、费用逐项列出用 itemized；美式拼写，英式为 itemised。",
+      "alt": "broken down line by line"
+    },
+    {
+      "chunk": "no offence, but",
+      "surface": "No offence, but",
+      "line_id": 13,
+      "zh": "无意冒犯，但……",
+      "function": "异议拒绝",
+      "register": "casual",
+      "explain": "说比较直的话前先缓冲；英式拼写 offence，美式 offense。",
+      "alt": "With respect,"
+    },
+    {
+      "chunk": "for what it's worth",
+      "surface": "For what it's worth",
+      "line_id": 14,
+      "zh": "顺带一提 / 仅供参考",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "补充一个对方未必在意但可能有用的信息，语气谦和。",
+      "alt": "If it helps,"
+    },
+    {
+      "chunk": "a non-starter",
+      "surface": "a non-starter",
+      "line_id": 15,
+      "zh": "根本不可能接受 / 免谈",
+      "function": "异议拒绝",
+      "register": "neutral",
+      "explain": "明确划红线，比 \"we can't accept\" 更干脆但不粗鲁。",
+      "alt": "a deal-breaker"
+    },
+    {
+      "chunk": "termination for convenience",
+      "surface": "termination for convenience",
+      "line_id": 15,
+      "zh": "无因解约权",
+      "function": "专业搭配",
+      "register": "formal",
+      "explain": "合同术语：买方无需对方违约即可提前解约（通常需提前通知）。与 termination for cause（因违约解约）相对。",
+      "alt": "the right to terminate without cause"
+    },
+    {
+      "chunk": "line by line",
+      "surface": "line by line",
+      "line_id": 16,
+      "zh": "逐项地",
+      "function": "澄清确认",
+      "register": "neutral",
+      "explain": "要求对方把明细拆开逐项列出，便于核对。",
+      "alt": "item by item"
+    },
+    {
+      "chunk": "by end of day",
+      "surface": "by end of day",
+      "line_id": 17,
+      "zh": "今天下班前",
+      "function": "跟进收尾",
+      "register": "neutral",
+      "explain": "承诺交付时间的常用说法，缩写 EOD。",
+      "alt": "by close of business"
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "I tend to look at three-year TCO across all our sites, not just the year-one price.",
+      "zh": "我习惯看所有站点三年的 TCO，而不只是第一年的价格。",
+      "scenario": "供应商用首年折扣吸引你时，把话题拉回全生命周期成本"
+    },
+    {
+      "en": "how do you flag a variance in peak months?",
+      "zh": "旺季出现预算偏差你们怎么预警？",
+      "scenario": "向供应商摸底财务管控能力"
+    },
+    {
+      "en": "exclusivity is a non-starter",
+      "zh": "排他条款免谈",
+      "scenario": "在初筛阶段就亮出合同红线"
+    },
+    {
+      "en": "Can you send a three-year TCO breakdown, line by line?",
+      "zh": "能发一份逐项列明的三年 TCO 明细吗？",
+      "scenario": "电话收尾时布置具体的跟进材料"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "关于 accrual（预提），下列说法正确的是？",
+      "options": [
+        "A. 由供应商替买方记账",
+        "B. 买方在收到发票前，按已发生的费用在当期入账",
+        "C. 指供应商给的季度折扣",
+        "D. 指付款后冲销发票"
+      ],
+      "answer": 1,
+      "explain": "accrual 是买方按权责发生制，在发票到之前把当期已发生的费用先入账；供应商能做的是及时提供用量数据。"
+    },
+    {
+      "q": "CFO 要求同时看 NPV 和 IRR，这两个指标的关系是？",
+      "options": [
+        "A. NPV 是现金流折现后的净值，IRR 是使 NPV 为 0 的折现率",
+        "B. 两者都是首年采购价格",
+        "C. IRR 越低项目越好",
+        "D. NPV 只适用于硬件"
+      ],
+      "answer": 0,
+      "explain": "NPV＞0 说明项目按要求回报率折现后仍赚钱；IRR 是让 NPV 恰好为 0 的折现率，高于公司资金成本才值得投。"
+    },
+    {
+      "q": "想说“排他条款我们免谈”，最地道、又不失礼的说法是？",
+      "options": [
+        "A. Exclusivity is very very bad.",
+        "B. We hate exclusivity.",
+        "C. Exclusivity is a non-starter for us.",
+        "D. Exclusivity is not our cup of tea, maybe."
+      ],
+      "answer": 2,
+      "explain": "a non-starter 明确表示不可接受，专业而不粗鲁；A 不地道，B 情绪化，D 太软、像在开玩笑。"
+    },
+    {
+      "q": "电话快结束时，想让供应商今天下班前把材料发来，最自然的说法是？",
+      "options": [
+        "A. Please give it to me in today's ending.",
+        "B. Send it when you are free.",
+        "C. Give me the paper before the sun goes down.",
+        "D. Could you send it over by end of day?"
+      ],
+      "answer": 3,
+      "explain": "by end of day（EOD）是职场常用的时间承诺；send it over 自然口语。"
+    },
+    {
+      "q": "本集里 Alex 和 Sarah 没有被 Elena 的折扣打动，他们最终要求 Elena 做什么？",
+      "options": [
+        "A. 立刻签独家合同",
+        "B. 再降价 20%",
+        "C. 提供逐项列明的三年 TCO 明细，并接受无排他、可无因解约",
+        "D. 免费延长服务一年"
+      ],
+      "answer": 2,
+      "explain": "Sarah 明确排他条款免谈、要求无因解约权；Alex 要求一份逐项列明的三年 TCO 明细，再决定下一步。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "budgeting": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "预算编制 / 预算管理",
+      "is_domain": true,
+      "explain": "本集《海外供应商初筛：30 分钟摸底与财务验真》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Our budgeting policy requires clear ROI."
+      ]
+    },
+    "forecast": {
+      "ipa": "/ˈfɔːrkæst/",
+      "pos": "n./v.",
+      "zh": "预测 / 滚动预算预测",
+      "is_domain": true,
+      "explain": "财务与采购按月/按季对齐的滚动支出预测，避免年底突发超支或云账单爆表。",
+      "extensions": [
+        "quarterly spend forecast (季度支出预测)",
+        "update the forecast (更新预测)",
+        "demand forecast (需求预测)"
+      ]
+    },
+    "forecasting": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "滚动预测（能力与过程）",
+      "is_domain": true,
+      "explain": "本集《海外供应商初筛：30 分钟摸底与财务验真》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Smart forecasting builds trust."
+      ]
+    },
+    "accrual": {
+      "ipa": "/əˈkruːəl/",
+      "pos": "n.",
+      "zh": "预提费用 / 权责发生计提",
+      "is_domain": true,
+      "explain": "财务月末关账高频词：服务已交付但供应商发票未到时，采购须通知财务做费用预提。",
+      "extensions": [
+        "monthly accrual (月度费用预提)",
+        "accrual reversal (预提冲回)",
+        "submit accrual estimates (提交预提估算)"
+      ]
+    },
+    "accrue": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "计提 / 累积（费用）",
+      "is_domain": true,
+      "explain": "本集《海外供应商初筛：30 分钟摸底与财务验真》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "We accrue fees cleanly by usage."
+      ]
+    },
+    "variance": {
+      "ipa": "/ˈveriəns/",
+      "pos": "n.",
+      "zh": "偏差 / 差异（实际与预算之差）",
+      "is_domain": true,
+      "explain": "CFO 月度复盘高频词，指实际发生额与预算之间的正负差额，采购需解释每一笔大额偏差。",
+      "extensions": [
+        "budget variance (预算偏差)",
+        "favorable variance (有利差异/节余)",
+        "explain the variance (解释差异原因)"
+      ]
+    },
+    "TCO": {
+      "ipa": "/ˌtiː siː ˈoʊ/",
+      "pos": "n.",
+      "zh": "总拥有成本 (Total Cost of Ownership)",
+      "is_domain": true,
+      "explain": "跨国 IT 与硬件选型的核心标尺：把采购价、实施费、运维费、跨境关税与退出成本一并算清。",
+      "extensions": [
+        "3-year TCO model (三年期总拥有成本模型)",
+        "reduce TCO (降低全生命周期成本)",
+        "hidden TCO (隐性总成本)"
+      ]
+    },
+    "ROI": {
+      "ipa": "/ˌɑːr oʊ ˈaɪ/",
+      "pos": "n.",
+      "zh": "投资回报率 (Return on Investment)",
+      "is_domain": true,
+      "explain": "说服 CFO 批准数字化工具或新供应商投入的必答指标，常与回本周期（Payback Period）并用。",
+      "extensions": [
+        "measurable ROI (可量化投资回报)",
+        "clear ROI case (清晰的回报测算)",
+        "positive ROI (正向回报)"
+      ]
+    },
+    "NPV": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "净现值（Net Present Value）",
+      "is_domain": true,
+      "explain": "本集《海外供应商初筛：30 分钟摸底与财务验真》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "shows a positive NPV"
+      ]
+    },
+    "IRR": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "内部收益率（Internal Rate of Return）",
+      "is_domain": true,
+      "explain": "本集《海外供应商初筛：30 分钟摸底与财务验真》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "twenty-percent IRR"
+      ]
+    },
+    "get a feel for": {
+      "ipa": "",
+      "pos": "地道搭配 · 提问摸底",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "大致摸清 / 了解一下",
+      "explain": "初次接触时说明目的：想先了解对方的情况，语气友好不审问。（语体：中性）",
+      "extensions": [
+        "get a sense of"
+      ],
+      "function": "提问摸底",
+      "register": "neutral",
+      "surface": "get a feel for",
+      "line_id": 1
+    },
+    "track record": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "过往业绩 / 履历",
+      "explain": "供应商资审常问 \"What's your track record in ...?\"；不要说 history record。（语体：中性）",
+      "extensions": [
+        "proven experience"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "a strong track record",
+      "line_id": 2
+    },
+    "free of charge": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "免费",
+      "explain": "合同和报价里比 free 更正式；thrown in free of charge 表示“附送”。（语体：正式）",
+      "extensions": [
+        "at no extra cost"
+      ],
+      "function": "专业搭配",
+      "register": "formal",
+      "surface": "free of charge",
+      "line_id": 3
+    },
+    "dig deeper": {
+      "ipa": "",
+      "pos": "地道搭配 · 提问摸底",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "深入挖掘 / 往深里看",
+      "explain": "对方抛出亮点时，表示要看细节、不被表面吸引。（语体：随意）",
+      "extensions": [
+        "take a closer look"
+      ],
+      "function": "提问摸底",
+      "register": "casual",
+      "surface": "let's dig deeper",
+      "line_id": 4
+    },
+    "year-one price": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "首年价格",
+      "explain": "提醒不要只看首年报价，要看全生命周期成本；常与 TCO 对比使用。（语体：中性）",
+      "extensions": [
+        "the upfront price"
+      ],
+      "function": "风险提示",
+      "register": "neutral",
+      "surface": "the year-one price",
+      "line_id": 5
+    },
+    "business case": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "商业论证 / 立项测算",
+      "explain": "说明投资回报依据的文件或测算，通常含 ROI、NPV、IRR、回收期。（语体：中性）",
+      "extensions": [
+        "investment case"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "Our business case",
+      "line_id": 7
+    },
+    "flag a variance": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "提示（预算）偏差",
+      "explain": "财务语境里 flag 表示主动预警；variance 指实际与预算/预测的差异。（语体：中性）",
+      "extensions": [
+        "raise a variance"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "flag a variance",
+      "line_id": 8
+    },
+    "by working day three": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "每月第三个工作日前",
+      "explain": "月结常用工作日（WD1、WD3）表示时间点，比 \"the 3rd\" 更精确。（语体：中性）",
+      "extensions": [
+        "by WD3"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "by working day three",
+      "line_id": 9
+    },
+    "hidden fees": {
+      "ipa": "",
+      "pos": "地道搭配 · 提问摸底",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "隐藏费用",
+      "explain": "谈判中直接追问有没有隐藏费用，常见搭配 hidden fees / hidden charges。（语体：中性）",
+      "extensions": [
+        "undisclosed charges"
+      ],
+      "function": "提问摸底",
+      "register": "neutral",
+      "surface": "hidden renewal fees",
+      "line_id": 11
+    },
+    "itemized": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "逐项列明的",
+      "explain": "报价、发票、费用逐项列出用 itemized；美式拼写，英式为 itemised。（语体：中性）",
+      "extensions": [
+        "broken down line by line"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "itemized",
+      "line_id": 12
+    },
+    "no offence, but": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "无意冒犯，但……",
+      "explain": "说比较直的话前先缓冲；英式拼写 offence，美式 offense。（语体：随意）",
+      "extensions": [
+        "With respect,"
+      ],
+      "function": "异议拒绝",
+      "register": "casual",
+      "surface": "No offence, but",
+      "line_id": 13
+    },
+    "for what it's worth": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "顺带一提 / 仅供参考",
+      "explain": "补充一个对方未必在意但可能有用的信息，语气谦和。（语体：中性）",
+      "extensions": [
+        "If it helps,"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "For what it's worth",
+      "line_id": 14
+    },
+    "a non-starter": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "根本不可能接受 / 免谈",
+      "explain": "明确划红线，比 \"we can't accept\" 更干脆但不粗鲁。（语体：中性）",
+      "extensions": [
+        "a deal-breaker"
+      ],
+      "function": "异议拒绝",
+      "register": "neutral",
+      "surface": "a non-starter",
+      "line_id": 15
+    },
+    "termination for convenience": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "无因解约权",
+      "explain": "合同术语：买方无需对方违约即可提前解约（通常需提前通知）。与 termination for cause（因违约解约）相对。（语体：正式）",
+      "extensions": [
+        "the right to terminate without cause"
+      ],
+      "function": "专业搭配",
+      "register": "formal",
+      "surface": "termination for convenience",
+      "line_id": 15
+    },
+    "line by line": {
+      "ipa": "",
+      "pos": "地道搭配 · 澄清确认",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "逐项地",
+      "explain": "要求对方把明细拆开逐项列出，便于核对。（语体：中性）",
+      "extensions": [
+        "item by item"
+      ],
+      "function": "澄清确认",
+      "register": "neutral",
+      "surface": "line by line",
+      "line_id": 16
+    },
+    "by end of day": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "今天下班前",
+      "explain": "承诺交付时间的常用说法，缩写 EOD。（语体：中性）",
+      "extensions": [
+        "by close of business"
+      ],
+      "function": "跟进收尾",
+      "register": "neutral",
+      "surface": "by end of day",
+      "line_id": 17
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "budgeting",
+      "forecast",
+      "forecasting",
+      "accrual",
+      "accrue",
+      "variance",
+      "TCO",
+      "ROI",
+      "NPV",
+      "IRR"
+    ],
+    "chunk_count": 16,
+    "general_words": []
+  }
+}

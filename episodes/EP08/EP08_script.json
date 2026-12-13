@@ -1,0 +1,918 @@
+{
+  "episode_id": "EP08",
+  "title_en": "Business Dinner Boundaries: CapEx, OpEx & Billing",
+  "title_zh": "跨文化商务餐叙：寒暄边界与账单对账",
+  "summary_zh": "亚太硬件总监 Kenji 在商务餐叙中拉近关系，Alex 礼貌寒暄但坚持按公司规定各付各的。次日与 CFO Sarah 讨论：这笔支出算 CapEx 还是 OpEx、租赁在 IFRS 16 下依然要折旧、软件摊销与税汇对利润率的影响；又针对上季度开票错误，要求供应商指定专人付款前逐张对账，并让 Alex 的预测达成降本目标。",
+  "title_en_v2": "Business Dinner Boundaries: CapEx, OpEx & Billing",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Kenji",
+      "en": "Good evening, Alex. Nice place, isn't it? It's just round the corner from our showroom.",
+      "zh": "晚上好，Alex。这地方不错吧？就在我们展厅拐角。",
+      "en_orig": "Good evening, Alex. This special lounge near our shop has great design.",
+      "zh_orig": "晚上好，Alex。我们展厅旁边这家特色酒廊设计得真不错。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "round the corner"
+      ],
+      "explained_words": [
+        "round the corner"
+      ]
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "It's lovely, Kenji. My father's a big fan of classic Japanese film, actually.",
+      "zh": "很不错，Kenji。说起来，我父亲特别喜欢日本经典电影。",
+      "en_orig": "Lovely event, Kenji. My father also enjoys classic Japanese film and art.",
+      "zh_orig": "很棒的聚会，Kenji。我父亲也很喜欢经典的日本电影和艺术。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Kenji",
+      "en": "I always think it helps to get to know each other before we talk hardware.",
+      "zh": "我一直觉得，先彼此熟悉一下，再谈硬件会更好。",
+      "en_orig": "Sometimes human connection helps most before we talk about computer hardware.",
+      "zh_orig": "有时候在聊电脑硬件采购之前，人与人之间的信任最关键。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "get to know each other"
+      ],
+      "explained_words": [
+        "get to know each other"
+      ]
+    },
+    {
+      "line_id": 4,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Agreed. Just so you know, though, our policy says we split the bill tonight.",
+      "zh": "同意。不过先跟你说一声，按我们公司规定，今晚得各付各的。",
+      "en_orig": "I agree. Still, our compliance rule requires we split this dinner bill.",
+      "zh_orig": "我赞同。不过按我们的合规红线，今晚这顿餐费必须 AA 各自结账。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "just so you know",
+        "split the bill"
+      ],
+      "explained_words": [
+        "just so you know",
+        "split the bill"
+      ]
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Kenji",
+      "en": "Of course. Maybe we could go over the volume discount tomorrow morning?",
+      "zh": "当然。要不明天上午我们过一下批量折扣？",
+      "en_orig": "Fair position. Perhaps we can review our major hardware discount tomorrow morning?",
+      "zh_orig": "很公正的立场。要不我们明天一早再过一下大额硬件折扣方案？",
+      "domain_words_in_line": [
+        "discount"
+      ],
+      "chunks_in_line": [
+        "go over"
+      ],
+      "explained_words": [
+        "discount",
+        "go over"
+      ]
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Sure. I'll run the pricing summary by Sarah first.",
+      "zh": "好。我先把报价摘要给 Sarah 过目。",
+      "en_orig": "Sure. Let us pass the short pricing paper to Sarah for review.",
+      "zh_orig": "没问题。明天咱们把简版报价单交给 Sarah 审一下。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "run ... by"
+      ],
+      "explained_words": [
+        "run ... by"
+      ]
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Sarah",
+      "en": "Morning, both. Before we approve anything, is this CapEx or OpEx?",
+      "zh": "二位早。批之前先确认：这笔算资本支出（CapEx）还是运营支出（OpEx）？",
+      "en_orig": "Morning, both. Before approval, should we book this as CapEx or OpEx?",
+      "zh_orig": "二位早。在审批前，这笔支出我们该记成资本支出（CapEx）还是运营支出（OpEx）？",
+      "domain_words_in_line": [
+        "CapEx",
+        "OpEx"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "CapEx",
+        "OpEx"
+      ]
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Leasing protects cash flow. But under IFRS 16 it still sits on the balance sheet, so the depreciation doesn't go away.",
+      "zh": "租赁能保护现金流。但按 IFRS 16，租赁仍要上资产负债表，折旧并不会消失。",
+      "en_orig": "Our research shows leasing saves cash flow and avoids heavy server depreciation.",
+      "zh_orig": "我们的测算显示，采用租赁能保护现金流，还能避免沉重的服务器折旧。",
+      "domain_words_in_line": [
+        "depreciation"
+      ],
+      "chunks_in_line": [
+        "on the balance sheet"
+      ],
+      "explained_words": [
+        "depreciation",
+        "on the balance sheet"
+      ],
+      "note_zh": "原句说“租赁能避免服务器折旧”不准确：按 IFRS 16（及美国 ASC 842），租赁要确认使用权资产并计提折旧，只是现金流更平滑。已改正。"
+    },
+    {
+      "line_id": 9,
+      "scene_id": 2,
+      "speaker": "Sarah",
+      "en": "Good point. Factor in software amortization too, and local tax and FX both hit our margin.",
+      "zh": "说得对。软件摊销也要算进去，当地税和汇率都会侵蚀我们的利润率。",
+      "en_orig": "Good point. Software amortization and local tax also affect our FX margin.",
+      "zh_orig": "说得对。软件摊销和当地税负也会影响我们的外汇利润率。",
+      "domain_words_in_line": [
+        "amortization"
+      ],
+      "chunks_in_line": [
+        "factor in",
+        "hit our margin"
+      ],
+      "explained_words": [
+        "amortization",
+        "factor in",
+        "hit our margin"
+      ],
+      "note_zh": "原句“FX margin（外汇利润率）”不是通行说法，改为“税和汇率影响利润率”。"
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Kenji",
+      "en": "We issue one consolidated billing statement a month, fully compliant with local tax rules.",
+      "zh": "我们每月出一份合并账单，完全符合当地税务规定。",
+      "en_orig": "We produce clean monthly billing under local law to cover everything.",
+      "zh_orig": "我们严格按当地法律出具清晰的月度账单，覆盖所有明细。",
+      "domain_words_in_line": [
+        "billing"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "billing"
+      ]
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Hang on. Last quarter, invoicing errors held up our month-end close.",
+      "zh": "等等。上个季度开票出错，拖慢了我们的月结。",
+      "en_orig": "Wait. Last quarter, invoicing errors caused a major account bottleneck.",
+      "zh_orig": "等等。上个季度，开票错误曾导致严重的账务卡点。",
+      "domain_words_in_line": [
+        "invoicing"
+      ],
+      "chunks_in_line": [
+        "hold up",
+        "month-end close"
+      ],
+      "explained_words": [
+        "invoicing",
+        "hold up",
+        "month-end close"
+      ]
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Sarah",
+      "en": "We need a named contact on your side to reconcile every invoice against the PO before we pay.",
+      "zh": "你们那边得指定一个专人，付款前把每张发票和 PO 逐一核对。",
+      "en_orig": "Someone on your staff must reconcile every invoice before we pay.",
+      "zh_orig": "你们团队必须指定专人，在付款前把每一张发票对平。",
+      "domain_words_in_line": [
+        "invoice",
+        "reconcile"
+      ],
+      "chunks_in_line": [
+        "a named contact",
+        "reconcile against the PO"
+      ],
+      "explained_words": [
+        "invoice",
+        "reconcile",
+        "a named contact",
+        "reconcile against the PO"
+      ]
+    },
+    {
+      "line_id": 13,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Right. Quick reconciliation means we pay on terms and nothing gets flagged in the audit.",
+      "zh": "对。对账快，我们就能按账期付款，审计时也不会被挑出问题。",
+      "en_orig": "Right. Fast reconciliation prevents payment terms delays and avoids an audit escalation.",
+      "zh_orig": "没错。快速对账能防止付款账期延误，也能避免触发审计升级。",
+      "domain_words_in_line": [
+        "reconciliation"
+      ],
+      "chunks_in_line": [
+        "pay on terms"
+      ],
+      "explained_words": [
+        "reconciliation",
+        "pay on terms"
+      ]
+    },
+    {
+      "line_id": 14,
+      "scene_id": 3,
+      "speaker": "Kenji",
+      "en": "Understood. We'll assign a dedicated billing contact.",
+      "zh": "明白。我们会指派专职的账单对接人。",
+      "en_orig": "We carry no price war here. We will add dedicated billing support.",
+      "zh_orig": "我们不打无序价格战，我们会专门增配对账支持人员。",
+      "domain_words_in_line": [
+        "billing"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "billing"
+      ],
+      "note_zh": "原句“我们不打价格战”与上下文无关，删去，保留“增配专人对账支持”这一承诺。"
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Sarah",
+      "en": "Alex, make sure the forecast reflects these terms and still clears our savings target.",
+      "zh": "Alex，确保预测反映这些条款，并且仍然达到降本目标。",
+      "en_orig": "Make sure your budgeting forecast matches this condition above our savings goal.",
+      "zh_orig": "确保你的预算预测符合这个条件，并且稳稳超过我们的降本目标。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "clear a target"
+      ],
+      "explained_words": [
+        "clear a target"
+      ],
+      "note_zh": "原句让供应商的“预算预测”超过买方降本目标，逻辑不通；改为 CFO 要求 Alex 的预测体现新条款并达成降本目标。"
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Will do. I'll flag billing issues early.",
+      "zh": "好的。账单有问题我会提前预警。",
+      "en_orig": "Yes. Clean forecasting lets us escalate any billing situation early.",
+      "zh_orig": "明白。精准预测能让我们提前把任何账单异常升级处理。",
+      "domain_words_in_line": [
+        "billing"
+      ],
+      "chunks_in_line": [
+        "will do"
+      ],
+      "explained_words": [
+        "billing",
+        "will do"
+      ]
+    },
+    {
+      "line_id": 17,
+      "scene_id": 4,
+      "speaker": "Kenji",
+      "en": "Thanks, both. Billing should be the last thing you need to worry about.",
+      "zh": "谢谢二位。账单这事，应该是你们最不用操心的。",
+      "en_orig": "Glad you choose our vendor team. We sell reliability across every activity.",
+      "zh_orig": "很高兴你们选择我们团队，我们在每一项交付活动中都以可靠立身。",
+      "domain_words_in_line": [
+        "billing"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "billing"
+      ],
+      "note_zh": "原句“很高兴你们选择了我们”与剧情不符（尚未定标），改为供应商对账单服务的承诺。"
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "round the corner",
+      "surface": "just round the corner",
+      "line_id": 1,
+      "zh": "就在附近 / 拐角处",
+      "function": "开场寒暄",
+      "register": "casual",
+      "explain": "寒暄时介绍地点；英式说 round the corner，美式多说 around the corner。",
+      "alt": "nearby"
+    },
+    {
+      "chunk": "get to know each other",
+      "surface": "get to know each other",
+      "line_id": 3,
+      "zh": "彼此熟悉",
+      "function": "开场寒暄",
+      "register": "neutral",
+      "explain": "商务餐叙中先建立关系的自然说法，不要说 know each other more。",
+      "alt": "build a relationship first"
+    },
+    {
+      "chunk": "just so you know",
+      "surface": "Just so you know",
+      "line_id": 4,
+      "zh": "先跟你说一声",
+      "function": "风险提示",
+      "register": "casual",
+      "explain": "提前打招呼说明规定或限制，语气友好、避免尴尬。",
+      "alt": "For the record,"
+    },
+    {
+      "chunk": "split the bill",
+      "surface": "split the bill",
+      "line_id": 4,
+      "zh": "各付各的 / AA",
+      "function": "专业搭配",
+      "register": "casual",
+      "explain": "合规场景下拒绝供应商请客的体面说法；也可说 go Dutch（较口语）。",
+      "alt": "pay separately"
+    },
+    {
+      "chunk": "go over",
+      "surface": "go over the volume discount",
+      "line_id": 5,
+      "zh": "过一遍 / 讨论",
+      "function": "控场推进",
+      "register": "neutral",
+      "explain": "约时间一起看材料或条款：go over the numbers / the contract。",
+      "alt": "walk through"
+    },
+    {
+      "chunk": "run ... by",
+      "surface": "run the pricing summary by Sarah",
+      "line_id": 6,
+      "zh": "给某人过目 / 征求意见",
+      "function": "跟进收尾",
+      "register": "neutral",
+      "explain": "在决定前先让上级或同事看一眼；run it by me first。",
+      "alt": "check ... with"
+    },
+    {
+      "chunk": "on the balance sheet",
+      "surface": "sits on the balance sheet",
+      "line_id": 8,
+      "zh": "在资产负债表上（确认）",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "说明某项资产或负债要入表；off-balance-sheet 指表外。",
+      "alt": "be capitalized"
+    },
+    {
+      "chunk": "factor in",
+      "surface": "Factor in",
+      "line_id": 9,
+      "zh": "把……考虑进去",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "算成本或做测算时提醒加入某因素：factor in tax / FX / amortization。",
+      "alt": "take into account"
+    },
+    {
+      "chunk": "hit our margin",
+      "surface": "hit our margin",
+      "line_id": 9,
+      "zh": "侵蚀利润率",
+      "function": "风险提示",
+      "register": "neutral",
+      "explain": "hit 在财务口语里表示“造成负面影响”：hit the P&L / hit margin。",
+      "alt": "eat into our margin"
+    },
+    {
+      "chunk": "hold up",
+      "surface": "held up",
+      "line_id": 11,
+      "zh": "拖延 / 卡住",
+      "function": "风险提示",
+      "register": "neutral",
+      "explain": "说明某问题导致流程延误：the invoice held up payment。",
+      "alt": "delay"
+    },
+    {
+      "chunk": "month-end close",
+      "surface": "month-end close",
+      "line_id": 11,
+      "zh": "月结",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "财务每月关账流程；也说 month-end closing / period close。",
+      "alt": "period-end close"
+    },
+    {
+      "chunk": "a named contact",
+      "surface": "a named contact",
+      "line_id": 12,
+      "zh": "指定对接人",
+      "function": "条件交换",
+      "register": "neutral",
+      "explain": "要求对方指定具体某个人负责，而不是笼统的“团队”；合同里常见。",
+      "alt": "a single point of contact"
+    },
+    {
+      "chunk": "reconcile against the PO",
+      "surface": "reconcile every invoice against the PO",
+      "line_id": 12,
+      "zh": "把发票与 PO 核对",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "对账用 reconcile A against B；三单匹配指 PO、收货单、发票三者一致。",
+      "alt": "match invoices to POs"
+    },
+    {
+      "chunk": "pay on terms",
+      "surface": "pay on terms",
+      "line_id": 13,
+      "zh": "按账期付款",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "按合同约定的付款期（如 net 60）准时付款；反义为 pay late / outside terms。",
+      "alt": "pay within terms"
+    },
+    {
+      "chunk": "clear a target",
+      "surface": "clears our savings target",
+      "line_id": 15,
+      "zh": "达到 / 超过目标",
+      "function": "汇报总结",
+      "register": "neutral",
+      "explain": "clear 表示“越过门槛”：clear the hurdle rate / clear our target。",
+      "alt": "meet our target"
+    },
+    {
+      "chunk": "will do",
+      "surface": "Will do",
+      "line_id": 16,
+      "zh": "好的，照办",
+      "function": "跟进收尾",
+      "register": "casual",
+      "explain": "接到任务时的简短回应，比 OK 更有执行感。",
+      "alt": "On it."
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "our policy says we split the bill tonight",
+      "zh": "按我们公司规定，今晚得各付各的",
+      "scenario": "商务餐叙中体面拒绝供应商买单"
+    },
+    {
+      "en": "is this CapEx or OpEx?",
+      "zh": "这笔算资本支出还是运营支出？",
+      "scenario": "审批前确认支出的会计归类"
+    },
+    {
+      "en": "reconcile every invoice against the PO before we pay",
+      "zh": "付款前把每张发票和 PO 逐一核对",
+      "scenario": "要求供应商配合对账"
+    },
+    {
+      "en": "Factor in software amortization too",
+      "zh": "软件摊销也要算进去",
+      "scenario": "提醒同事测算时别漏掉成本项"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "按 IFRS 16，公司租赁服务器后，下列说法正确的是？",
+      "options": [
+        "A. 租赁完全不影响资产负债表",
+        "B. 租赁费可以全部计入资本支出",
+        "C. 一般要确认使用权资产并计提折旧，现金流更平滑但折旧不会消失",
+        "D. 租赁后服务器不需要做任何会计处理"
+      ],
+      "answer": 2,
+      "explain": "IFRS 16 下承租人需确认使用权资产和租赁负债，资产要折旧；租赁的好处主要是避免一次性大额现金支出。本集已改正原句“租赁能避免折旧”的说法。"
+    },
+    {
+      "q": "amortization 和 depreciation 的区别是？",
+      "options": [
+        "A. amortization 用于无形资产（如软件许可），depreciation 用于有形资产（如服务器）",
+        "B. 两者完全相同",
+        "C. amortization 指汇率损益",
+        "D. depreciation 只用于房地产"
+      ],
+      "answer": 0,
+      "explain": "两者都是把成本分摊到使用年限；无形资产叫摊销（amortization），有形资产叫折旧（depreciation）。"
+    },
+    {
+      "q": "供应商要请客，你想友好地说明公司规定要 AA，最自然的说法是？",
+      "options": [
+        "A. You cannot pay, it is forbidden.",
+        "B. Just so you know, our policy says we split the bill.",
+        "C. Let us divide the money of dinner.",
+        "D. I will pay all, you go."
+      ],
+      "answer": 1,
+      "explain": "Just so you know 先打招呼，split the bill 是地道的“各付各的”；A 太生硬，C 不地道，D 与合规要求相反。"
+    },
+    {
+      "q": "想在月结邮件中说“开票错误拖慢了我们的月结”，最地道的说法是？",
+      "options": [
+        "A. Invoice wrong made our month slow.",
+        "B. The invoicing errors made the month-end very very late.",
+        "C. Invoicing mistakes closed our month.",
+        "D. Invoicing errors held up our month-end close."
+      ],
+      "answer": 3,
+      "explain": "hold up 表示拖延，month-end close 是财务标准说法。"
+    },
+    {
+      "q": "本集次日会议上，CFO Sarah 对供应商提出的关键要求是？",
+      "options": [
+        "A. 指定专人在付款前把每张发票与 PO 核对",
+        "B. 降价 30%",
+        "C. 改用现金结算",
+        "D. 取消月度账单"
+      ],
+      "answer": 0,
+      "explain": "Sarah 要求 Kenji 方指定一名专人（a named contact），付款前逐张对账；Kenji 承诺指派专职账单对接人。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "CapEx": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "资本性支出（长期资产采购，如买断服务器）",
+      "is_domain": true,
+      "explain": "本集《跨文化商务餐叙：寒暄边界与账单对账》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "book this as CapEx or OpEx"
+      ]
+    },
+    "OpEx": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "运营性支出（日常费用，如租赁/订阅）",
+      "is_domain": true,
+      "explain": "本集《跨文化商务餐叙：寒暄边界与账单对账》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "book this as CapEx or OpEx"
+      ]
+    },
+    "invoice": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "发票 / 付款账单",
+      "is_domain": true,
+      "explain": "本集《跨文化商务餐叙：寒暄边界与账单对账》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "reconcile every invoice before we pay"
+      ]
+    },
+    "invoicing": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "开票流程 / 发票开具",
+      "is_domain": true,
+      "explain": "本集《跨文化商务餐叙：寒暄边界与账单对账》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "invoicing errors caused a major bottleneck"
+      ]
+    },
+    "billing": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "计费 / 账单结算",
+      "is_domain": true,
+      "explain": "本集《跨文化商务餐叙：寒暄边界与账单对账》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "produce clean monthly billing"
+      ]
+    },
+    "reconciliation": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "对账（账实/账单核对）",
+      "is_domain": true,
+      "explain": "本集《跨文化商务餐叙：寒暄边界与账单对账》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Fast reconciliation prevents payment delays."
+      ]
+    },
+    "reconcile": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "核对 / 对平账目",
+      "is_domain": true,
+      "explain": "本集《跨文化商务餐叙：寒暄边界与账单对账》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "reconcile every invoice before we pay"
+      ]
+    },
+    "amortization": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "摊销（无形资产/软件授权分摊）",
+      "is_domain": true,
+      "explain": "本集《跨文化商务餐叙：寒暄边界与账单对账》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Software amortization affects our margin."
+      ]
+    },
+    "depreciation": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "折旧（固定资产/硬件价值分摊）",
+      "is_domain": true,
+      "explain": "本集《跨文化商务餐叙：寒暄边界与账单对账》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "avoids heavy server depreciation"
+      ]
+    },
+    "discount": {
+      "ipa": "/ˈdɪskaʊnt/",
+      "pos": "n./v.",
+      "zh": "折扣 / 价格让步",
+      "is_domain": true,
+      "explain": "商务谈判直接产出，常见有阶梯量折、多年锁价折扣与早付现金折扣。",
+      "extensions": [
+        "volume discount (阶梯量折)",
+        "early-payment discount (早付折扣)",
+        "multi-year discount (多年期折扣)"
+      ]
+    },
+    "round the corner": {
+      "ipa": "",
+      "pos": "地道搭配 · 开场寒暄",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "就在附近 / 拐角处",
+      "explain": "寒暄时介绍地点；英式说 round the corner，美式多说 around the corner。（语体：随意）",
+      "extensions": [
+        "nearby"
+      ],
+      "function": "开场寒暄",
+      "register": "casual",
+      "surface": "just round the corner",
+      "line_id": 1
+    },
+    "get to know each other": {
+      "ipa": "",
+      "pos": "地道搭配 · 开场寒暄",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "彼此熟悉",
+      "explain": "商务餐叙中先建立关系的自然说法，不要说 know each other more。（语体：中性）",
+      "extensions": [
+        "build a relationship first"
+      ],
+      "function": "开场寒暄",
+      "register": "neutral",
+      "surface": "get to know each other",
+      "line_id": 3
+    },
+    "just so you know": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "先跟你说一声",
+      "explain": "提前打招呼说明规定或限制，语气友好、避免尴尬。（语体：随意）",
+      "extensions": [
+        "For the record,"
+      ],
+      "function": "风险提示",
+      "register": "casual",
+      "surface": "Just so you know",
+      "line_id": 4
+    },
+    "split the bill": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "各付各的 / AA",
+      "explain": "合规场景下拒绝供应商请客的体面说法；也可说 go Dutch（较口语）。（语体：随意）",
+      "extensions": [
+        "pay separately"
+      ],
+      "function": "专业搭配",
+      "register": "casual",
+      "surface": "split the bill",
+      "line_id": 4
+    },
+    "go over": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "过一遍 / 讨论",
+      "explain": "约时间一起看材料或条款：go over the numbers / the contract。（语体：中性）",
+      "extensions": [
+        "walk through"
+      ],
+      "function": "控场推进",
+      "register": "neutral",
+      "surface": "go over the volume discount",
+      "line_id": 5
+    },
+    "run ... by": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "给某人过目 / 征求意见",
+      "explain": "在决定前先让上级或同事看一眼；run it by me first。（语体：中性）",
+      "extensions": [
+        "check ... with"
+      ],
+      "function": "跟进收尾",
+      "register": "neutral",
+      "surface": "run the pricing summary by Sarah",
+      "line_id": 6
+    },
+    "on the balance sheet": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "在资产负债表上（确认）",
+      "explain": "说明某项资产或负债要入表；off-balance-sheet 指表外。（语体：中性）",
+      "extensions": [
+        "be capitalized"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "sits on the balance sheet",
+      "line_id": 8
+    },
+    "factor in": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "把……考虑进去",
+      "explain": "算成本或做测算时提醒加入某因素：factor in tax / FX / amortization。（语体：中性）",
+      "extensions": [
+        "take into account"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "Factor in",
+      "line_id": 9
+    },
+    "hit our margin": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "侵蚀利润率",
+      "explain": "hit 在财务口语里表示“造成负面影响”：hit the P&L / hit margin。（语体：中性）",
+      "extensions": [
+        "eat into our margin"
+      ],
+      "function": "风险提示",
+      "register": "neutral",
+      "surface": "hit our margin",
+      "line_id": 9
+    },
+    "hold up": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "拖延 / 卡住",
+      "explain": "说明某问题导致流程延误：the invoice held up payment。（语体：中性）",
+      "extensions": [
+        "delay"
+      ],
+      "function": "风险提示",
+      "register": "neutral",
+      "surface": "held up",
+      "line_id": 11
+    },
+    "month-end close": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "月结",
+      "explain": "财务每月关账流程；也说 month-end closing / period close。（语体：中性）",
+      "extensions": [
+        "period-end close"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "month-end close",
+      "line_id": 11
+    },
+    "a named contact": {
+      "ipa": "",
+      "pos": "地道搭配 · 条件交换",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "指定对接人",
+      "explain": "要求对方指定具体某个人负责，而不是笼统的“团队”；合同里常见。（语体：中性）",
+      "extensions": [
+        "a single point of contact"
+      ],
+      "function": "条件交换",
+      "register": "neutral",
+      "surface": "a named contact",
+      "line_id": 12
+    },
+    "reconcile against the PO": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "把发票与 PO 核对",
+      "explain": "对账用 reconcile A against B；三单匹配指 PO、收货单、发票三者一致。（语体：中性）",
+      "extensions": [
+        "match invoices to POs"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "reconcile every invoice against the PO",
+      "line_id": 12
+    },
+    "pay on terms": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "按账期付款",
+      "explain": "按合同约定的付款期（如 net 60）准时付款；反义为 pay late / outside terms。（语体：中性）",
+      "extensions": [
+        "pay within terms"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "pay on terms",
+      "line_id": 13
+    },
+    "clear a target": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "达到 / 超过目标",
+      "explain": "clear 表示“越过门槛”：clear the hurdle rate / clear our target。（语体：中性）",
+      "extensions": [
+        "meet our target"
+      ],
+      "function": "汇报总结",
+      "register": "neutral",
+      "surface": "clears our savings target",
+      "line_id": 15
+    },
+    "will do": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "好的，照办",
+      "explain": "接到任务时的简短回应，比 OK 更有执行感。（语体：随意）",
+      "extensions": [
+        "On it."
+      ],
+      "function": "跟进收尾",
+      "register": "casual",
+      "surface": "Will do",
+      "line_id": 16
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "CapEx",
+      "OpEx",
+      "invoice",
+      "invoicing",
+      "billing",
+      "reconciliation",
+      "reconcile",
+      "amortization",
+      "depreciation",
+      "discount"
+    ],
+    "chunk_count": 16,
+    "general_words": []
+  }
+}

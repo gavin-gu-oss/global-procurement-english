@@ -1,0 +1,921 @@
+{
+  "episode_id": "EP40",
+  "title_en": "Annual QBR Finale: Scorecard and Renewal",
+  "title_zh": "年度核心供应商 QBR：绩效评分与多年期框架续签",
+  "summary_zh": "第四季收官。Alex 与 CFO Sarah 和核心供应商 Kenji 开年度 QBR：FinOps 与 DevOps 让 TCO 下降，ITAM 审计砍掉闲置工作站租赁费；Sarah 指出虚拟化许可与归档存储费超预算，Kenji 同意下调费率并给批量折扣，治理委员会在无隐藏收费的前提下批准多年期续约。",
+  "title_en_v2": "Annual QBR Finale: Scorecard & Renewal",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Kenji, welcome back. Grab a tea before we kick off the annual QBR.",
+      "zh": "Kenji，欢迎回来。年度 QBR 开始前先喝杯茶。",
+      "en_orig": "Kenji, welcome back. Grab some lovely tea before our annual QBR.",
+      "zh_orig": "Kenji，欢迎回来。年度 QBR 复盘开始前，先喝杯好茶吧。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "kick off"
+      ],
+      "explained_words": [
+        "kick off"
+      ]
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Kenji",
+      "en": "Thanks, Alex. Good to be here.",
+      "zh": "谢谢，Alex。很高兴来这儿。",
+      "en_orig": "Thank you, Alex. There is a very practical, warm atmosphere in here.",
+      "zh_orig": "谢谢你，Alex。这里既有务实的专业感，氛围又很融洽。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "Good to be here."
+      ],
+      "explained_words": [
+        "Good to be here."
+      ]
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Sarah",
+      "en": "Let's be clear up front: the scorecard drives the renewal decision.",
+      "zh": "我们先把话说在前面：续不续签，看评分卡。",
+      "en_orig": "Let us set the theme clearly: every supplier scorecard number must drive renewal.",
+      "zh_orig": "我们把今天的主基调定清楚：供应商绩效评分卡上的每个数字都将决定明年续签。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "up front",
+        "drive the decision"
+      ],
+      "explained_words": [
+        "up front",
+        "drive the decision"
+      ]
+    },
+    {
+      "line_id": 4,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "First, the good news: FinOps reviews and DevOps automation brought our TCO down this year.",
+      "zh": "先说好消息：今年通过 FinOps 复盘和 DevOps 自动化，我们的总拥有成本降下来了。",
+      "en_orig": "First, our FinOps and DevOps TCO comparison showed strong ROI savings this year.",
+      "zh_orig": "首先，我们今年的 FinOps 和 DevOps 全生命周期成本对标展现了强劲的 ROI 降本成果。",
+      "domain_words_in_line": [
+        "FinOps",
+        "DevOps"
+      ],
+      "chunks_in_line": [
+        "bring ... down"
+      ],
+      "explained_words": [
+        "FinOps",
+        "DevOps",
+        "bring ... down"
+      ],
+      "note_zh": "原句“FinOps 和 DevOps 的 TCO 对比带来强劲 ROI 降本”概念混杂：ROI 是回报率，不是降本额；改为 FinOps 复盘和 DevOps 自动化让 TCO 下降。"
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "The ITAM audit tightened asset management and cut lease costs on idle workstations.",
+      "zh": "IT 资产审计收紧了资产管理，砍掉了闲置工作站的租赁费用。",
+      "en_orig": "Our ITAM and asset management audit cut empty workstation rent cleanly.",
+      "zh_orig": "我们的 IT 资产管理审计把闲置工作站的租金干净利落地砍掉了。",
+      "domain_words_in_line": [
+        "workstation",
+        "asset-management",
+        "ITAM"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "workstation",
+        "asset-management",
+        "ITAM"
+      ],
+      "note_zh": "原句 ITAM and asset management 重复（ITAM 即 IT 资产管理）；工作站一般是租赁（lease）而非 rent，故改写。"
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Kenji",
+      "en": "And every peripheral and compute node is now tracked against a single asset ID.",
+      "zh": "而且现在每个外设和计算节点都对应唯一的资产编号来追踪。",
+      "en_orig": "Every desk peripheral and compute node now tracks under one identity.",
+      "zh_orig": "现在每台桌面外设和算力节点都在统一身份体系下全程可追踪。",
+      "domain_words_in_line": [
+        "compute-node",
+        "peripheral"
+      ],
+      "chunks_in_line": [
+        "track against"
+      ],
+      "explained_words": [
+        "compute-node",
+        "peripheral",
+        "track against"
+      ]
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Sarah",
+      "en": "Good. But something looks off in your virtualization licensing bill.",
+      "zh": "很好。不过你们的虚拟化许可账单有点不对劲。",
+      "en_orig": "Good. Yet I spotted an odd problem in your virtualization license bill.",
+      "zh_orig": "很好。但我在你们的虚拟化许可证账单里发现了一个蹊跷的问题。",
+      "domain_words_in_line": [
+        "virtualization"
+      ],
+      "chunks_in_line": [
+        "look off"
+      ],
+      "explained_words": [
+        "virtualization",
+        "look off"
+      ]
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Sarah",
+      "en": "Your hypervisor renewal and archival storage fees are way over our budget.",
+      "zh": "你们的虚拟化管理程序续费和归档存储费用远超我们的预算。",
+      "en_orig": "Your hypervisor archival fee looks wild compared to our narrow budget.",
+      "zh_orig": "对比我们紧凑的预算，你们的虚拟化管理程序归档费简直高得离谱。",
+      "domain_words_in_line": [
+        "archival",
+        "hypervisor"
+      ],
+      "chunks_in_line": [
+        "way over budget"
+      ],
+      "explained_words": [
+        "archival",
+        "hypervisor",
+        "way over budget"
+      ],
+      "note_zh": "原句 hypervisor archival fee 把两类费用混在一起：虚拟化管理程序是许可续费，归档是存储费用，故拆成 hypervisor renewal 和 archival storage fees。"
+    },
+    {
+      "line_id": 9,
+      "scene_id": 3,
+      "speaker": "Kenji",
+      "en": "Fair point. Those still sit on a legacy setup we haven't modernized yet.",
+      "zh": "说得对。那些还挂在我们没来得及改造的老架构上。",
+      "en_orig": "Fair judgment, Sarah. That legacy module still waited for modernization.",
+      "zh_orig": "判断很精准，Sarah。那个老旧模块之前确实还在等现代化改造。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "fair point"
+      ],
+      "explained_words": [
+        "fair point"
+      ]
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Then decommission that legacy setup and drop those charges before we sign off on next year.",
+      "zh": "那就在我们批明年合同之前，把那套老架构下线，相关收费一并取消。",
+      "en_orig": "Seriously, Kenji, decommission that old fee before we approve next year.",
+      "zh_orig": "说真的，Kenji，在我们批复明年协议前，先把那笔老旧费用彻底下线。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "sign off on"
+      ],
+      "explained_words": [
+        "sign off on"
+      ],
+      "note_zh": "原句 decommission that old fee 用法不当：decommission 指系统或设备下线退役，不能用于“费用”，改为下线老架构并取消相关收费。"
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "We pay for measurable value, not nice-looking slides.",
+      "zh": "我们买的是能量化的价值，不是好看的幻灯片。",
+      "en_orig": "We rely on a clear definition of value, not surface appearance.",
+      "zh_orig": "我们看重的是清晰可量化的价值定义，而不是流于表面的汇报包装。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "measurable value"
+      ],
+      "explained_words": [
+        "measurable value"
+      ]
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Kenji",
+      "en": "Understood. I'll cut that rate and add a reasonable volume discount.",
+      "zh": "明白。我会下调那项费率，再给一个合理的批量折扣。",
+      "en_orig": "Understood. I will cut that rate and guarantee a reasonable volume discount.",
+      "zh_orig": "明白。我马上把那块费率砍掉，并保证给贵司合理的阶梯量折扣。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "volume discount"
+      ],
+      "explained_words": [
+        "volume discount"
+      ]
+    },
+    {
+      "line_id": 13,
+      "scene_id": 3,
+      "speaker": "Sarah",
+      "en": "That's what a real partner does.",
+      "zh": "这才是真正的合作伙伴该做的。",
+      "en_orig": "That is a unique characteristic of a true partner, not a short loan.",
+      "zh_orig": "这才是真正长期伙伴独有的特质，而不是一锤子买卖式的短期借贷。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": [],
+      "note_zh": "原句 not a short loan（不是短期借贷）比喻不通，删去，只保留“这才是真正伙伴的做法”。"
+    },
+    {
+      "line_id": 14,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Honestly, this framework stacks up well against best-in-class benchmarks.",
+      "zh": "说实话，这份框架协议放到业内标杆里比也不逊色。",
+      "en_orig": "Any investor or trade association would elect this framework as best-in-class.",
+      "zh_orig": "不管哪家投资机构或行业协会，都会把这份框架协议评为业内标杆。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "stack up against"
+      ],
+      "explained_words": [
+        "stack up against"
+      ],
+      "note_zh": "原句“任何投资机构或行业协会都会把这份框架评为最佳”属夸大且无依据，改为与业内标杆对比表现良好。"
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Kenji",
+      "en": "We're in this for the long haul. We'll keep at it until it pays off for both sides.",
+      "zh": "我们是打算长期合作的，会一直投入，直到双方都见到回报。",
+      "en_orig": "Like a patient farmer, we tend this partnership till both sides succeed.",
+      "zh_orig": "就像耐心的农夫一样，我们用心耕耘这份合作，直到双方共赢成功。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "in it for the long haul"
+      ],
+      "explained_words": [
+        "in it for the long haul"
+      ]
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Sarah",
+      "en": "As long as there are no hidden fees, our governance board will approve the multi-year renewal.",
+      "zh": "只要没有隐藏收费，我们的治理委员会就会批准多年期续约。",
+      "en_orig": "No extra commission tricks—our governance board will permit the multi-year renewal.",
+      "zh_orig": "没有暗箱佣金套路——我们的治理委员会将正式批准这份多年期框架续签。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "as long as"
+      ],
+      "explained_words": [
+        "as long as"
+      ],
+      "note_zh": "原句 No extra commission tricks 指“佣金套路”不准确，供应商框架协议中的风险是隐藏收费（hidden fees），故改。"
+    },
+    {
+      "line_id": 17,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Let's keep the momentum going next year, Kenji. Our goals are aligned.",
+      "zh": "明年继续保持这个势头，Kenji。我们的目标是一致的。",
+      "en_orig": "Give it your best shot next year, Kenji. Our goals are wed together.",
+      "zh_orig": "明年继续全力以赴吧，Kenji。我们的长期目标已经深度绑定在一起了。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "keep the momentum going"
+      ],
+      "explained_words": [
+        "keep the momentum going"
+      ]
+    },
+    {
+      "line_id": 18,
+      "scene_id": 4,
+      "speaker": "Sarah",
+      "en": "Procurement's become a real growth lever for us. Nice work, Alex!",
+      "zh": "采购现在真成了我们的增长杠杆。干得漂亮，Alex！",
+      "en_orig": "Procurement is now our finest growth instrument. Way to lead, Alex!",
+      "zh_orig": "全球采购现在成了我们最锋利的增长引擎。干得太漂亮了，Alex！",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "kick off",
+      "surface": "kick off",
+      "line_id": 1,
+      "zh": "开始（会议、项目）",
+      "function": "控场推进",
+      "register": "casual",
+      "explain": "会议或项目启动：kick off the meeting / the project；名词 kickoff。",
+      "alt": "start"
+    },
+    {
+      "chunk": "Good to be here.",
+      "surface": "Good to be here.",
+      "line_id": 2,
+      "zh": "很高兴来这里",
+      "function": "开场寒暄",
+      "register": "neutral",
+      "explain": "回应欢迎的简短客套，比 There is a very warm atmosphere 自然得多。",
+      "alt": "Glad to be here."
+    },
+    {
+      "chunk": "up front",
+      "surface": "up front",
+      "line_id": 3,
+      "zh": "事先、开门见山地",
+      "function": "控场推进",
+      "register": "neutral",
+      "explain": "先亮规则或条件：Let's be clear up front / pay up front。",
+      "alt": "from the start"
+    },
+    {
+      "chunk": "drive the decision",
+      "surface": "drives the renewal decision",
+      "line_id": 3,
+      "zh": "决定、主导决策",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "说明决策依据：Data drives the decision。比 decide 更强调因果。",
+      "alt": "determine"
+    },
+    {
+      "chunk": "bring ... down",
+      "surface": "brought our TCO down",
+      "line_id": 4,
+      "zh": "把……降下来",
+      "function": "汇报总结",
+      "register": "neutral",
+      "explain": "汇报降本成果：bring costs / TCO / headcount down。",
+      "alt": "reduce"
+    },
+    {
+      "chunk": "track against",
+      "surface": "tracked against",
+      "line_id": 6,
+      "zh": "按……追踪/对照",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "资产、预算、进度按某标准追踪：track spend against budget。",
+      "alt": "map to"
+    },
+    {
+      "chunk": "look off",
+      "surface": "looks off",
+      "line_id": 7,
+      "zh": "看起来不对劲",
+      "function": "风险提示",
+      "register": "casual",
+      "explain": "发现数字或账单异常时委婉指出：Something looks off here。",
+      "alt": "seem wrong"
+    },
+    {
+      "chunk": "way over budget",
+      "surface": "way over our budget",
+      "line_id": 8,
+      "zh": "远超预算",
+      "function": "异议拒绝",
+      "register": "casual",
+      "explain": "way 加强语气，口语常用；正式场合说 significantly over budget。",
+      "alt": "well above budget"
+    },
+    {
+      "chunk": "fair point",
+      "surface": "Fair point.",
+      "line_id": 9,
+      "zh": "说得对",
+      "function": "同意让步",
+      "register": "neutral",
+      "explain": "承认对方观点的简短反应，常接解释或补救。",
+      "alt": "Good point."
+    },
+    {
+      "chunk": "sign off on",
+      "surface": "sign off on",
+      "line_id": 10,
+      "zh": "批准、签字同意",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "正式批准合同、预算：sign off on next year's contract。",
+      "alt": "approve"
+    },
+    {
+      "chunk": "measurable value",
+      "surface": "measurable value",
+      "line_id": 11,
+      "zh": "可量化的价值",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "采购和财务评估供应商时强调结果可量化：deliver measurable value。",
+      "alt": "quantifiable value"
+    },
+    {
+      "chunk": "volume discount",
+      "surface": "volume discount",
+      "line_id": 12,
+      "zh": "批量折扣",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "按采购量给的折扣，常见阶梯式（tiered volume discount）。",
+      "alt": "tiered pricing"
+    },
+    {
+      "chunk": "stack up against",
+      "surface": "stacks up well against",
+      "line_id": 14,
+      "zh": "与……相比表现如何",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "对标比较：How does this stack up against the market? 常与 well / poorly 连用。",
+      "alt": "compare with"
+    },
+    {
+      "chunk": "in it for the long haul",
+      "surface": "in this for the long haul",
+      "line_id": 15,
+      "zh": "打算长期投入",
+      "function": "同意让步",
+      "register": "casual",
+      "explain": "表达长期合作诚意；it 可换成 this。",
+      "alt": "committed long term"
+    },
+    {
+      "chunk": "as long as",
+      "surface": "As long as",
+      "line_id": 16,
+      "zh": "只要……",
+      "function": "条件交换",
+      "register": "neutral",
+      "explain": "提出条件交换的标准开头：As long as X, we'll Y。",
+      "alt": "Provided that"
+    },
+    {
+      "chunk": "keep the momentum going",
+      "surface": "keep the momentum going",
+      "line_id": 17,
+      "zh": "保持势头",
+      "function": "跟进收尾",
+      "register": "neutral",
+      "explain": "会议收尾鼓励延续好成绩，适合年度复盘结尾。",
+      "alt": "keep it up"
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "Let's be clear up front: the scorecard drives the renewal decision.",
+      "zh": "先把话说在前面：续不续签看评分卡。",
+      "scenario": "QBR 开场定规则"
+    },
+    {
+      "en": "something looks off in your virtualization licensing bill",
+      "zh": "你们的虚拟化许可账单有点不对劲",
+      "scenario": "委婉指出供应商账单异常"
+    },
+    {
+      "en": "We pay for measurable value, not nice-looking slides.",
+      "zh": "我们买的是可量化的价值，不是好看的幻灯片。",
+      "scenario": "要求供应商用数据说话"
+    },
+    {
+      "en": "As long as there are no hidden fees",
+      "zh": "只要没有隐藏收费",
+      "scenario": "设定续约前提条件"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "ITAM 指的是？",
+      "options": [
+        "A. 云成本治理",
+        "B. 开发运维一体化",
+        "C. 虚拟化管理程序",
+        "D. IT 资产全生命周期管理"
+      ],
+      "answer": 3,
+      "explain": "ITAM（IT Asset Management）管理硬件、软件许可等 IT 资产从采购到退役的全生命周期。"
+    },
+    {
+      "q": "FinOps 的主要目标是？",
+      "options": [
+        "A. 把云成本变透明并持续优化",
+        "B. 加快代码发布速度",
+        "C. 管理办公外设采购",
+        "D. 审计供应商的廉洁合规"
+      ],
+      "answer": 0,
+      "explain": "FinOps 是云财务运营，让工程、财务、采购共同对云支出负责并持续优化；加快发布是 DevOps 的目标。"
+    },
+    {
+      "q": "发现账单数字有异常，想委婉指出，最自然的是？",
+      "options": [
+        "A. Your bill is a lie.",
+        "B. Your bill has odd problem.",
+        "C. Something looks off in your bill.",
+        "D. I spotted wild in your bill."
+      ],
+      "answer": 2,
+      "explain": "Something looks off 委婉指出异常，不直接指控。"
+    },
+    {
+      "q": "想提出“只要……我们就……”的续约条件，最合适的是？",
+      "options": [
+        "A. If only no hidden fees, approve.",
+        "B. As long as there are no hidden fees, we'll approve the renewal.",
+        "C. Until no hidden fees, we approve.",
+        "D. Unless hidden fees, we approve."
+      ],
+      "answer": 1,
+      "explain": "As long as 引出前提条件，是谈判中条件交换的标准句式。"
+    },
+    {
+      "q": "Sarah 在 QBR 上发现了什么问题？",
+      "options": [
+        "A. 外设没有资产编号",
+        "B. DevOps 发布太慢",
+        "C. 虚拟化管理程序续费和归档存储费远超预算",
+        "D. 工作站数量不够"
+      ],
+      "answer": 2,
+      "explain": "Sarah 指出虚拟化许可账单异常：hypervisor 续费和归档存储费远超预算，Kenji 承认是老架构尚未改造所致。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "archival": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "归档存储 / 历史数据归档",
+      "is_domain": true,
+      "explain": "本集《年度核心供应商 QBR 复盘：绩效打分与下一年框架重签》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Lower our cold archival storage fee."
+      ]
+    },
+    "compute-node": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "计算节点 / 算力节点",
+      "is_domain": true,
+      "explain": "本集《年度核心供应商 QBR 复盘：绩效打分与下一年框架重签》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Every compute node is tracked cleanly."
+      ]
+    },
+    "virtualization": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "虚拟化技术",
+      "is_domain": true,
+      "explain": "本集《年度核心供应商 QBR 复盘：绩效打分与下一年框架重签》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Audit our virtualization license spend."
+      ]
+    },
+    "hypervisor": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "虚拟化管理程序（如 VMware/KVM）",
+      "is_domain": true,
+      "explain": "本集《年度核心供应商 QBR 复盘：绩效打分与下一年框架重签》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Review the hypervisor renewal rate."
+      ]
+    },
+    "workstation": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "专业工作站",
+      "is_domain": true,
+      "explain": "本集《年度核心供应商 QBR 复盘：绩效打分与下一年框架重签》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Cut empty workstation rent across offices."
+      ]
+    },
+    "peripheral": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "外设（显示器、键鼠、扩展坞等）",
+      "is_domain": true,
+      "explain": "本集《年度核心供应商 QBR 复盘：绩效打分与下一年框架重签》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Standardize every desk peripheral SKU."
+      ]
+    },
+    "asset-management": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "资产管理",
+      "is_domain": true,
+      "explain": "本集《年度核心供应商 QBR 复盘：绩效打分与下一年框架重签》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Tighten global IT asset management."
+      ]
+    },
+    "ITAM": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "IT 资产管理（全生命周期管控）",
+      "is_domain": true,
+      "explain": "本集《年度核心供应商 QBR 复盘：绩效打分与下一年框架重签》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Our ITAM audit reclaimed idle devices."
+      ]
+    },
+    "FinOps": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "云财务运营（云成本治理）",
+      "is_domain": true,
+      "explain": "本集《年度核心供应商 QBR 复盘：绩效打分与下一年框架重签》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "FinOps reviews cut cloud waste by 25%."
+      ]
+    },
+    "DevOps": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "开发运维一体化",
+      "is_domain": true,
+      "explain": "本集《年度核心供应商 QBR 复盘：绩效打分与下一年框架重签》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Align DevOps speed with budget discipline."
+      ]
+    },
+    "kick off": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "开始（会议、项目）",
+      "explain": "会议或项目启动：kick off the meeting / the project；名词 kickoff。（语体：随意）",
+      "extensions": [
+        "start"
+      ],
+      "function": "控场推进",
+      "register": "casual",
+      "surface": "kick off",
+      "line_id": 1
+    },
+    "Good to be here.": {
+      "ipa": "",
+      "pos": "地道搭配 · 开场寒暄",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "很高兴来这里",
+      "explain": "回应欢迎的简短客套，比 There is a very warm atmosphere 自然得多。（语体：中性）",
+      "extensions": [
+        "Glad to be here."
+      ],
+      "function": "开场寒暄",
+      "register": "neutral",
+      "surface": "Good to be here.",
+      "line_id": 2
+    },
+    "up front": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "事先、开门见山地",
+      "explain": "先亮规则或条件：Let's be clear up front / pay up front。（语体：中性）",
+      "extensions": [
+        "from the start"
+      ],
+      "function": "控场推进",
+      "register": "neutral",
+      "surface": "up front",
+      "line_id": 3
+    },
+    "drive the decision": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "决定、主导决策",
+      "explain": "说明决策依据：Data drives the decision。比 decide 更强调因果。（语体：中性）",
+      "extensions": [
+        "determine"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "drives the renewal decision",
+      "line_id": 3
+    },
+    "bring ... down": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "把……降下来",
+      "explain": "汇报降本成果：bring costs / TCO / headcount down。（语体：中性）",
+      "extensions": [
+        "reduce"
+      ],
+      "function": "汇报总结",
+      "register": "neutral",
+      "surface": "brought our TCO down",
+      "line_id": 4
+    },
+    "track against": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "按……追踪/对照",
+      "explain": "资产、预算、进度按某标准追踪：track spend against budget。（语体：中性）",
+      "extensions": [
+        "map to"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "tracked against",
+      "line_id": 6
+    },
+    "look off": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "看起来不对劲",
+      "explain": "发现数字或账单异常时委婉指出：Something looks off here。（语体：随意）",
+      "extensions": [
+        "seem wrong"
+      ],
+      "function": "风险提示",
+      "register": "casual",
+      "surface": "looks off",
+      "line_id": 7
+    },
+    "way over budget": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "远超预算",
+      "explain": "way 加强语气，口语常用；正式场合说 significantly over budget。（语体：随意）",
+      "extensions": [
+        "well above budget"
+      ],
+      "function": "异议拒绝",
+      "register": "casual",
+      "surface": "way over our budget",
+      "line_id": 8
+    },
+    "fair point": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "说得对",
+      "explain": "承认对方观点的简短反应，常接解释或补救。（语体：中性）",
+      "extensions": [
+        "Good point."
+      ],
+      "function": "同意让步",
+      "register": "neutral",
+      "surface": "Fair point.",
+      "line_id": 9
+    },
+    "sign off on": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "批准、签字同意",
+      "explain": "正式批准合同、预算：sign off on next year's contract。（语体：中性）",
+      "extensions": [
+        "approve"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "sign off on",
+      "line_id": 10
+    },
+    "measurable value": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "可量化的价值",
+      "explain": "采购和财务评估供应商时强调结果可量化：deliver measurable value。（语体：中性）",
+      "extensions": [
+        "quantifiable value"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "measurable value",
+      "line_id": 11
+    },
+    "volume discount": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "批量折扣",
+      "explain": "按采购量给的折扣，常见阶梯式（tiered volume discount）。（语体：中性）",
+      "extensions": [
+        "tiered pricing"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "volume discount",
+      "line_id": 12
+    },
+    "stack up against": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "与……相比表现如何",
+      "explain": "对标比较：How does this stack up against the market? 常与 well / poorly 连用。（语体：中性）",
+      "extensions": [
+        "compare with"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "stacks up well against",
+      "line_id": 14
+    },
+    "in it for the long haul": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "打算长期投入",
+      "explain": "表达长期合作诚意；it 可换成 this。（语体：随意）",
+      "extensions": [
+        "committed long term"
+      ],
+      "function": "同意让步",
+      "register": "casual",
+      "surface": "in this for the long haul",
+      "line_id": 15
+    },
+    "as long as": {
+      "ipa": "",
+      "pos": "地道搭配 · 条件交换",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "只要……",
+      "explain": "提出条件交换的标准开头：As long as X, we'll Y。（语体：中性）",
+      "extensions": [
+        "Provided that"
+      ],
+      "function": "条件交换",
+      "register": "neutral",
+      "surface": "As long as",
+      "line_id": 16
+    },
+    "keep the momentum going": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "保持势头",
+      "explain": "会议收尾鼓励延续好成绩，适合年度复盘结尾。（语体：中性）",
+      "extensions": [
+        "keep it up"
+      ],
+      "function": "跟进收尾",
+      "register": "neutral",
+      "surface": "keep the momentum going",
+      "line_id": 17
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "archival",
+      "compute-node",
+      "virtualization",
+      "hypervisor",
+      "workstation",
+      "peripheral",
+      "asset-management",
+      "ITAM",
+      "FinOps",
+      "DevOps"
+    ],
+    "chunk_count": 16,
+    "general_words": []
+  }
+}

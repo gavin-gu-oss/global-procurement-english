@@ -1,0 +1,960 @@
+{
+  "episode_id": "EP26",
+  "title_en": "Escrow and Credit Risk: Untangling a Duplicate Invoice",
+  "title_zh": "对账与发票异常：用托管账户与里程碑付款锁住信用风险",
+  "summary_zh": "亚太硬件供应商同一批货重复开票且带双重汇差，其分包商又濒临资不抵债。Alex 与 CFO Sarah 约谈 Kenji，用预付款硬上限、超门槛资金托管和凭验收放款的里程碑付款锁住信用风险。",
+  "title_en_v2": "Escrow & Credit Risk: Resolving the Invoice Clash",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Sarah, the ERP shows Kenji's team billed us twice for the same shipment, and both invoices carry an FX adjustment.",
+      "zh": "Sarah，ERP 显示 Kenji 那边同一批货给我们开了两次票，而且两张发票都带了汇率调整。",
+      "en_orig": "Sarah, our primary software ledger shows a double charge from vendor Kenji's ship order.",
+      "zh_orig": "Sarah，我们的主软件总账显示供应商 Kenji 那批海运订单被重复扣款了。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "bill someone twice"
+      ],
+      "explained_words": [
+        "bill someone twice"
+      ],
+      "note_zh": "原句“software ledger shows a double charge from ship order”不地道；改为同一批货重复开票（duplicate billing）并带汇差，与本集“双重汇差”情节对应。"
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Sarah",
+      "en": "Before we release any payment, tell me where they stand against the credit limit we set for advances.",
+      "zh": "放款之前，先告诉我他们相对我们给预付款设的信用额度现在用到哪了。",
+      "en_orig": "Before we release any AP disbursement, inform me about their credit-limit status.",
+      "zh_orig": "在我们放行任何应付拨款前，先把他们的信用额度状况告诉我。",
+      "domain_words_in_line": [
+        "credit-limit"
+      ],
+      "chunks_in_line": [
+        "release a payment",
+        "where someone stands against"
+      ],
+      "explained_words": [
+        "credit-limit",
+        "release a payment",
+        "where someone stands against"
+      ],
+      "note_zh": "买方语境下的 credit limit 指我们对该供应商预付款/垫款敞口设的上限，已在句中点明。"
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Not great. Their main subcontractor is close to insolvency, and bankruptcy next quarter is a real possibility.",
+      "zh": "情况不妙。他们的主要分包商已经接近资不抵债，下季度破产的可能性不小。",
+      "en_orig": "Negative news. Their subcontractor faces insolvency and possible bankruptcy next quarter.",
+      "zh_orig": "不是好消息。他们的二级分包商下季度可能面临资不抵债甚至破产。",
+      "domain_words_in_line": [
+        "bankruptcy",
+        "insolvency"
+      ],
+      "chunks_in_line": [
+        "be close to insolvency"
+      ],
+      "explained_words": [
+        "bankruptcy",
+        "insolvency",
+        "be close to insolvency"
+      ]
+    },
+    {
+      "line_id": 4,
+      "scene_id": 1,
+      "speaker": "Sarah",
+      "en": "Serious exposure, then. Are they still creditworthy?",
+      "zh": "那这个风险敞口可不小。他们现在还算资信良好吗？",
+      "en_orig": "That is a highly expensive compliance risk. Could they really still be creditworthy?",
+      "zh_orig": "这合规风险代价太高了。他们现在真的还具备信用资质吗？",
+      "domain_words_in_line": [
+        "creditworthy"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "creditworthy"
+      ],
+      "note_zh": "原句称其为 compliance risk（合规风险）不准确，这是信用/供应风险，改为 exposure（风险敞口）。"
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Kenji",
+      "en": "Alex, thanks for jumping on a video call at short notice. Sorry, the storm pushed back our port inspection.",
+      "zh": "Alex，谢谢你临时上线开视频会。抱歉，暴风雨把我们的港口验货推迟了。",
+      "en_orig": "Alex, thanks for the quick video connection. Bad weather delayed our port tour.",
+      "zh_orig": "Alex，谢谢快速连线。恶劣天气耽误了我们的港口巡检。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "at short notice",
+        "push back"
+      ],
+      "explained_words": [
+        "at short notice",
+        "push back"
+      ]
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Let's be direct, Kenji. Your team can't chase us for payment on an invoice that's failed our three-way match.",
+      "zh": "直说吧，Kenji。一张三单匹配都没通过的发票，你们团队不能来催我们付款。",
+      "en_orig": "Let us talk straight, Kenji. Your collection attitude cannot ignore our audit principle.",
+      "zh_orig": "我们有话直说吧，Kenji。你们的催款态度不能无视我们的审计原则。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "let's be direct",
+        "chase someone for payment",
+        "fail the three-way match"
+      ],
+      "explained_words": [
+        "let's be direct",
+        "chase someone for payment",
+        "fail the three-way match"
+      ],
+      "note_zh": "原句“collection attitude cannot ignore our audit principle”语义模糊；改为具体的应付控制：发票未通过 PO/收货/发票三单匹配就不付款。"
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Kenji",
+      "en": "We've worked together for years. Take a look at the inspection report. The shipments went out as planned.",
+      "zh": "我们合作这么多年了。看看验货报告吧，货都是按计划发出去的。",
+      "en_orig": "I trust our long partnership. Please collect the sample report and see our flow.",
+      "zh_orig": "我相信我们的长期合作。请收下抽检报告，看看我们的交付流转情况。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Sarah",
+      "en": "With respect, trust isn't collateral.",
+      "zh": "恕我直言，信任不能当抵押担保。",
+      "en_orig": "Look, my relative runs a small farm, yet even he checks collateral first.",
+      "zh_orig": "听着，我有个亲戚只经营小农场，可连他做交易前都知道先看抵押担保。",
+      "domain_words_in_line": [
+        "collateral"
+      ],
+      "chunks_in_line": [
+        "with respect"
+      ],
+      "explained_words": [
+        "collateral",
+        "with respect"
+      ],
+      "note_zh": "原句用“亲戚开农场”类比属硬塞基础词，删去，保留 CFO 要求担保的立场。"
+    },
+    {
+      "line_id": 9,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Here's how we handle it: a hard cap on prepayments, and the credit limit is the ceiling. No exceptions.",
+      "zh": "我们的做法是：预付款设硬上限，信用额度就是天花板，没有例外。",
+      "en_orig": "In our school of risk management, we hang a hard cap over every ceiling.",
+      "zh_orig": "按照我们的风控铁律，每个金额天花板上方都必须挂一把硬上限锁。",
+      "domain_words_in_line": [
+        "credit-limit",
+        "ceiling",
+        "cap"
+      ],
+      "chunks_in_line": [
+        "a hard cap on",
+        "no exceptions"
+      ],
+      "explained_words": [
+        "credit-limit",
+        "ceiling",
+        "cap",
+        "a hard cap on",
+        "no exceptions"
+      ],
+      "note_zh": "原句“hang a hard cap over every ceiling”逻辑不通；改为预付款硬上限、信用额度即天花板。"
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Kenji",
+      "en": "A hard cap feels a bit heavy-handed. We've already given you a discounted freight rate.",
+      "zh": "设硬上限有点太强硬了吧。我们已经给了你们折扣运费价。",
+      "en_orig": "A flat cap sounds harsh! Our AR team already signed a cheap shipping band.",
+      "zh_orig": "一刀切设上限太苛刻了！我们应收团队已经签了很便宜的运价区间。",
+      "domain_words_in_line": [
+        "cap"
+      ],
+      "chunks_in_line": [
+        "heavy-handed"
+      ],
+      "explained_words": [
+        "cap",
+        "heavy-handed"
+      ]
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Sarah",
+      "en": "Let's keep emotion out of it. Anything above this threshold sits in escrow.",
+      "zh": "咱们别带情绪。超过这个金额门槛的部分，一律放进第三方托管账户。",
+      "en_orig": "Do not appeal to emotion. Above this threshold, funds must sit in escrow.",
+      "zh_orig": "别打感情牌。超过这个金额阈值，资金就必须放进第三方托管账户。",
+      "domain_words_in_line": [
+        "escrow",
+        "threshold"
+      ],
+      "chunks_in_line": [
+        "keep emotion out of it",
+        "sit in escrow"
+      ],
+      "explained_words": [
+        "escrow",
+        "threshold",
+        "keep emotion out of it",
+        "sit in escrow"
+      ]
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Right. And under the payment terms, each server batch is a milestone payment, released on signed acceptance, not on shipment.",
+      "zh": "对。而且按付款条款，每批服务器都是一笔里程碑付款，凭签字验收放款，不是发货就付。",
+      "en_orig": "Yes. Our contract payment terms tie each pair of servers to strict milestone-payment gates.",
+      "zh_orig": "没错。我们的合同付款条款把每组服务器都绑定在严格的里程碑验收节点上。",
+      "domain_words_in_line": [
+        "milestone-payment"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "milestone-payment"
+      ],
+      "note_zh": "原句“each pair of servers”为凑词，改为每批服务器（server batch）；并明确里程碑以签字验收为放款条件。"
+    },
+    {
+      "line_id": 13,
+      "scene_id": 3,
+      "speaker": "Kenji",
+      "en": "Look, we treat every customer the same way, whatever their size or region. We're not trying to squeeze you.",
+      "zh": "听我说，我们对所有客户一视同仁，不管规模大小、哪个区域。我们没想压榨你们。",
+      "en_orig": "We treat every buyer with fair rules regardless of age, sex, or regional office size.",
+      "zh_orig": "无论客户背景、性别或区域办公室规模如何，我们一向遵循公平规则一视同仁。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": [],
+      "note_zh": "删去原句中硬塞的“age, sex”等与商务无关的词。"
+    },
+    {
+      "line_id": 14,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Good. Then put in writing who covers any additional costs if you miss a milestone.",
+      "zh": "好。那就书面写清楚，如果你们错过某个里程碑，额外费用由谁承担。",
+      "en_orig": "Good, then show us who is responsible for any additional reimbursement if you miss.",
+      "zh_orig": "很好，那请写明如果交付延期，由谁承担额外的费用补偿责任。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "put in writing"
+      ],
+      "explained_words": [
+        "put in writing"
+      ]
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Kenji",
+      "en": "Absolutely. Our HQ will stand behind the escrow arrangement, and we'll deliver every unit clean.",
+      "zh": "没问题。我们总部会为托管安排兜底，每台设备都会完好交付。",
+      "en_orig": "Absolutely. My HQ will back the escrow alternative and deliver every unit clean.",
+      "zh_orig": "没问题。我们总部会为托管替代方案兜底，并把每台设备干干净净交到位。",
+      "domain_words_in_line": [
+        "escrow"
+      ],
+      "chunks_in_line": [
+        "stand behind"
+      ],
+      "explained_words": [
+        "escrow",
+        "stand behind"
+      ]
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Sarah",
+      "en": "Great. Once the escrow terms are approved, our cash is protected and we can close out this dispute.",
+      "zh": "很好。托管条款一批下来，我们的资金就有保障了，这次争议也就可以了结。",
+      "en_orig": "Wonderful. Once approval clears the escrow terms, we protect cash flow and close this dispute.",
+      "zh_orig": "太好了。只要审批通过托管条款，我们就能守住现金流并结清这笔争议。",
+      "domain_words_in_line": [
+        "escrow"
+      ],
+      "chunks_in_line": [
+        "close out"
+      ],
+      "explained_words": [
+        "escrow",
+        "close out"
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "bill someone twice",
+      "surface": "billed us twice",
+      "line_id": 1,
+      "zh": "重复开票、重复收费",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "对账发现重复开票时最直接的说法；书面可用 duplicate invoice / duplicate billing。",
+      "alt": "We've received a duplicate invoice for the same shipment."
+    },
+    {
+      "chunk": "release a payment",
+      "surface": "release any payment",
+      "line_id": 2,
+      "zh": "放款、放行付款",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "财务语境里“放款”用 release，不要说 open/let go a payment。",
+      "alt": "Before we approve any payment run,"
+    },
+    {
+      "chunk": "where someone stands against",
+      "surface": "where they stand against",
+      "line_id": 2,
+      "zh": "相对某标准/额度处于什么位置",
+      "function": "提问摸底",
+      "register": "neutral",
+      "explain": "问对方现状与某个上限、预算或目标相比如何，比 what is their status 自然得多。",
+      "alt": "how close they are to"
+    },
+    {
+      "chunk": "be close to insolvency",
+      "surface": "is close to insolvency",
+      "line_id": 3,
+      "zh": "接近资不抵债",
+      "function": "风险提示",
+      "register": "neutral",
+      "explain": "insolvency 指资不抵债/无力偿债，bankruptcy 是进入法律破产程序，两者不要混用。",
+      "alt": "is in financial distress"
+    },
+    {
+      "chunk": "at short notice",
+      "surface": "at short notice",
+      "line_id": 5,
+      "zh": "临时、仓促通知下",
+      "function": "开场寒暄",
+      "register": "neutral",
+      "explain": "感谢对方临时抽时间时常用；美式也说 on short notice。",
+      "alt": "on such short notice"
+    },
+    {
+      "chunk": "push back",
+      "surface": "pushed back",
+      "line_id": 5,
+      "zh": "推迟（日程、会议、交期）",
+      "function": "汇报总结",
+      "register": "casual",
+      "explain": "push back 作“推迟”时后接事项；push back on 才是“反驳、顶回去”，别混。",
+      "alt": "delayed"
+    },
+    {
+      "chunk": "let's be direct",
+      "surface": "Let's be direct",
+      "line_id": 6,
+      "zh": "我们直说吧",
+      "function": "控场推进",
+      "register": "neutral",
+      "explain": "准备说重话前的定调句，比 Let us talk straight 地道；语气坚定但不失礼。",
+      "alt": "I'll be frank with you"
+    },
+    {
+      "chunk": "chase someone for payment",
+      "surface": "chase us for payment",
+      "line_id": 6,
+      "zh": "催某人付款",
+      "function": "专业搭配",
+      "register": "casual",
+      "explain": "英式商务常用 chase；正式书面可写 follow up on an overdue payment。",
+      "alt": "follow up with us on payment"
+    },
+    {
+      "chunk": "fail the three-way match",
+      "surface": "failed our three-way match",
+      "line_id": 6,
+      "zh": "未通过三单匹配",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "three-way match 指 PO、收货单、发票三者核对一致后才付款，是应付控制的基本功。",
+      "alt": "doesn't match the PO and goods receipt"
+    },
+    {
+      "chunk": "with respect",
+      "surface": "With respect",
+      "line_id": 8,
+      "zh": "恕我直言",
+      "function": "异议拒绝",
+      "register": "formal",
+      "explain": "表示不同意前的缓冲语，语气其实偏硬；不要说 with my respect。",
+      "alt": "With all due respect"
+    },
+    {
+      "chunk": "a hard cap on",
+      "surface": "a hard cap on prepayments",
+      "line_id": 9,
+      "zh": "对……设硬上限",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "hard cap 指不可突破的上限，与可协商的 soft cap 相对；后接 on + 名词。",
+      "alt": "a strict ceiling on prepayments"
+    },
+    {
+      "chunk": "no exceptions",
+      "surface": "No exceptions",
+      "line_id": 9,
+      "zh": "没有例外",
+      "function": "异议拒绝",
+      "register": "neutral",
+      "explain": "短句收尾表明底线，单独成句很常见。",
+      "alt": "That's non-negotiable."
+    },
+    {
+      "chunk": "heavy-handed",
+      "surface": "heavy-handed",
+      "line_id": 10,
+      "zh": "过于强硬、手段太重",
+      "function": "异议拒绝",
+      "register": "neutral",
+      "explain": "供应商委婉抱怨买方条件过严时常用，前面加 a bit 可以软化。",
+      "alt": "a bit harsh"
+    },
+    {
+      "chunk": "keep emotion out of it",
+      "surface": "keep emotion out of it",
+      "line_id": 11,
+      "zh": "别带情绪、就事论事",
+      "function": "控场推进",
+      "register": "neutral",
+      "explain": "谈判中对方打感情牌时拉回事实；比 Do not appeal to emotion 自然。",
+      "alt": "Let's stick to the facts."
+    },
+    {
+      "chunk": "sit in escrow",
+      "surface": "sits in escrow",
+      "line_id": 11,
+      "zh": "存放在第三方托管账户",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "资金托管常说 sit/be held in escrow，放入托管是 put/place funds into escrow。",
+      "alt": "is held in escrow"
+    },
+    {
+      "chunk": "put in writing",
+      "surface": "put in writing",
+      "line_id": 14,
+      "zh": "落到书面",
+      "function": "跟进收尾",
+      "register": "neutral",
+      "explain": "要求对方书面确认承诺；也可说 put it in writing / confirm in writing。",
+      "alt": "confirm in writing"
+    },
+    {
+      "chunk": "stand behind",
+      "surface": "stand behind",
+      "line_id": 15,
+      "zh": "为……担保、兜底",
+      "function": "同意让步",
+      "register": "neutral",
+      "explain": "表示公司对某安排或产品负责到底，常见于总部担保、质量承诺。",
+      "alt": "guarantee"
+    },
+    {
+      "chunk": "close out",
+      "surface": "close out this dispute",
+      "line_id": 16,
+      "zh": "了结、结案",
+      "function": "跟进收尾",
+      "register": "neutral",
+      "explain": "close out 强调彻底收尾（争议、项目、PO），比 close 更完整。",
+      "alt": "resolve this dispute"
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "Anything above this threshold sits in escrow.",
+      "zh": "超过这个金额门槛的部分，一律放进第三方托管账户。",
+      "scenario": "高风险订单的付款保护"
+    },
+    {
+      "en": "put in writing who covers any additional costs if you miss a milestone",
+      "zh": "书面写清楚错过里程碑时额外费用由谁承担",
+      "scenario": "交付违约责任落实到合同"
+    },
+    {
+      "en": "Let's keep emotion out of it.",
+      "zh": "咱们别带情绪，就事论事。",
+      "scenario": "谈判对方打感情牌时拉回正题"
+    },
+    {
+      "en": "released on signed acceptance, not on shipment",
+      "zh": "凭签字验收放款，而不是发货就付",
+      "scenario": "里程碑付款条件谈判"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "本集中 insolvency 与 bankruptcy 的区别，哪项最准确？",
+      "options": [
+        "A. 两者完全同义，可以随意互换",
+        "B. insolvency 指资不抵债的财务状态，bankruptcy 是进入法律破产程序",
+        "C. bankruptcy 只适用于个人，insolvency 只适用于公司",
+        "D. insolvency 指暂时现金不足，与负债无关"
+      ],
+      "answer": 1,
+      "explain": "insolvency 是无力偿债的财务状态，bankruptcy 是法律程序；Alex 说分包商“接近资不抵债、下季度可能破产”，正是这个递进关系。"
+    },
+    {
+      "q": "Alex 说付款要 “released on signed acceptance, not on shipment”，这体现的是哪种付款机制？",
+      "options": [
+        "A. 预付全款",
+        "B. 货到付款（COD）",
+        "C. 里程碑付款：以签字验收为放款条件",
+        "D. 信用证即期付款"
+      ],
+      "answer": 2,
+      "explain": "milestone payment 把每笔款项与可验证的交付节点（签字验收）挂钩，降低买方预付风险。"
+    },
+    {
+      "q": "供应商来催一张没通过三单匹配的发票，你想坚定但专业地开场，最地道的是？",
+      "options": [
+        "A. Let's be direct. We can't pay an invoice that's failed our three-way match.",
+        "B. Let us talk straight about your collection attitude.",
+        "C. Your invoice is very very wrong.",
+        "D. I hope this finds you well, but no money."
+      ],
+      "answer": 0,
+      "explain": "Let's be direct 是自然的定调句；B 是翻译腔，C 用了 very very，D 套话且不专业。"
+    },
+    {
+      "q": "对方抱怨你方条件太苛刻，下面哪句最像供应商会说的地道表达？",
+      "options": [
+        "A. Your cap is too much hard.",
+        "B. This feels a bit heavy-handed.",
+        "C. You are very strict person.",
+        "D. Please appeal to our emotion."
+      ],
+      "answer": 1,
+      "explain": "heavy-handed 表示手段过重，加 a bit 语气更软；其他选项有语法或用法错误。"
+    },
+    {
+      "q": "本集最终如何处理 Kenji 的付款风险？",
+      "options": [
+        "A. 直接终止合同并起诉",
+        "B. 先全额付款再慢慢对账",
+        "C. 接受 Kenji 的运费折扣作为补偿，取消上限",
+        "D. 超过门槛的款项进托管，按里程碑验收放款，并由其总部为托管安排兜底"
+      ],
+      "answer": 3,
+      "explain": "Sarah 要求超门槛资金进托管，Alex 坚持里程碑验收付款，Kenji 同意总部为托管安排兜底。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "milestone-payment": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "里程碑付款",
+      "is_domain": true,
+      "explain": "本集《对账与发票异常：用托管账户与里程碑付款锁死信用风险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "strict milestone-payment gates"
+      ]
+    },
+    "escrow": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "第三方托管账户",
+      "is_domain": true,
+      "explain": "本集《对账与发票异常：用托管账户与里程碑付款锁死信用风险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "funds must sit in escrow"
+      ]
+    },
+    "collateral": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "抵押物 / 履约担保",
+      "is_domain": true,
+      "explain": "本集《对账与发票异常：用托管账户与里程碑付款锁死信用风险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "checks collateral first"
+      ]
+    },
+    "credit-limit": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "信用额度",
+      "is_domain": true,
+      "explain": "本集《对账与发票异常：用托管账户与里程碑付款锁死信用风险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "check their credit-limit status"
+      ]
+    },
+    "creditworthy": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "有信用资质的 / 资信良好的",
+      "is_domain": true,
+      "explain": "本集《对账与发票异常：用托管账户与里程碑付款锁死信用风险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "still be creditworthy"
+      ]
+    },
+    "bankruptcy": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "破产",
+      "is_domain": true,
+      "explain": "本集《对账与发票异常：用托管账户与里程碑付款锁死信用风险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "possible bankruptcy next quarter"
+      ]
+    },
+    "insolvency": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "资不抵债 / 无力偿债",
+      "is_domain": true,
+      "explain": "本集《对账与发票异常：用托管账户与里程碑付款锁死信用风险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "subcontractor faces insolvency"
+      ]
+    },
+    "threshold": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "阈值 / 触发门槛",
+      "is_domain": true,
+      "explain": "本集《对账与发票异常：用托管账户与里程碑付款锁死信用风险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Above this threshold, use escrow."
+      ]
+    },
+    "ceiling": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "最高限额 / 天花板",
+      "is_domain": true,
+      "explain": "本集《对账与发票异常：用托管账户与里程碑付款锁死信用风险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "a hard cap over every ceiling"
+      ]
+    },
+    "cap": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "上限 / 封顶额",
+      "is_domain": true,
+      "explain": "本集《对账与发票异常：用托管账户与里程碑付款锁死信用风险》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "hang a hard cap on exposure"
+      ]
+    },
+    "bill someone twice": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "重复开票、重复收费",
+      "explain": "对账发现重复开票时最直接的说法；书面可用 duplicate invoice / duplicate billing。（语体：中性）",
+      "extensions": [
+        "We've received a duplicate invoice for the same shipment."
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "billed us twice",
+      "line_id": 1
+    },
+    "release a payment": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "放款、放行付款",
+      "explain": "财务语境里“放款”用 release，不要说 open/let go a payment。（语体：中性）",
+      "extensions": [
+        "Before we approve any payment run,"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "release any payment",
+      "line_id": 2
+    },
+    "where someone stands against": {
+      "ipa": "",
+      "pos": "地道搭配 · 提问摸底",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "相对某标准/额度处于什么位置",
+      "explain": "问对方现状与某个上限、预算或目标相比如何，比 what is their status 自然得多。（语体：中性）",
+      "extensions": [
+        "how close they are to"
+      ],
+      "function": "提问摸底",
+      "register": "neutral",
+      "surface": "where they stand against",
+      "line_id": 2
+    },
+    "be close to insolvency": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "接近资不抵债",
+      "explain": "insolvency 指资不抵债/无力偿债，bankruptcy 是进入法律破产程序，两者不要混用。（语体：中性）",
+      "extensions": [
+        "is in financial distress"
+      ],
+      "function": "风险提示",
+      "register": "neutral",
+      "surface": "is close to insolvency",
+      "line_id": 3
+    },
+    "at short notice": {
+      "ipa": "",
+      "pos": "地道搭配 · 开场寒暄",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "临时、仓促通知下",
+      "explain": "感谢对方临时抽时间时常用；美式也说 on short notice。（语体：中性）",
+      "extensions": [
+        "on such short notice"
+      ],
+      "function": "开场寒暄",
+      "register": "neutral",
+      "surface": "at short notice",
+      "line_id": 5
+    },
+    "push back": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "推迟（日程、会议、交期）",
+      "explain": "push back 作“推迟”时后接事项；push back on 才是“反驳、顶回去”，别混。（语体：随意）",
+      "extensions": [
+        "delayed"
+      ],
+      "function": "汇报总结",
+      "register": "casual",
+      "surface": "pushed back",
+      "line_id": 5
+    },
+    "let's be direct": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "我们直说吧",
+      "explain": "准备说重话前的定调句，比 Let us talk straight 地道；语气坚定但不失礼。（语体：中性）",
+      "extensions": [
+        "I'll be frank with you"
+      ],
+      "function": "控场推进",
+      "register": "neutral",
+      "surface": "Let's be direct",
+      "line_id": 6
+    },
+    "chase someone for payment": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "催某人付款",
+      "explain": "英式商务常用 chase；正式书面可写 follow up on an overdue payment。（语体：随意）",
+      "extensions": [
+        "follow up with us on payment"
+      ],
+      "function": "专业搭配",
+      "register": "casual",
+      "surface": "chase us for payment",
+      "line_id": 6
+    },
+    "fail the three-way match": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "未通过三单匹配",
+      "explain": "three-way match 指 PO、收货单、发票三者核对一致后才付款，是应付控制的基本功。（语体：中性）",
+      "extensions": [
+        "doesn't match the PO and goods receipt"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "failed our three-way match",
+      "line_id": 6
+    },
+    "with respect": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "恕我直言",
+      "explain": "表示不同意前的缓冲语，语气其实偏硬；不要说 with my respect。（语体：正式）",
+      "extensions": [
+        "With all due respect"
+      ],
+      "function": "异议拒绝",
+      "register": "formal",
+      "surface": "With respect",
+      "line_id": 8
+    },
+    "a hard cap on": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "对……设硬上限",
+      "explain": "hard cap 指不可突破的上限，与可协商的 soft cap 相对；后接 on + 名词。（语体：中性）",
+      "extensions": [
+        "a strict ceiling on prepayments"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "a hard cap on prepayments",
+      "line_id": 9
+    },
+    "no exceptions": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "没有例外",
+      "explain": "短句收尾表明底线，单独成句很常见。（语体：中性）",
+      "extensions": [
+        "That's non-negotiable."
+      ],
+      "function": "异议拒绝",
+      "register": "neutral",
+      "surface": "No exceptions",
+      "line_id": 9
+    },
+    "heavy-handed": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "过于强硬、手段太重",
+      "explain": "供应商委婉抱怨买方条件过严时常用，前面加 a bit 可以软化。（语体：中性）",
+      "extensions": [
+        "a bit harsh"
+      ],
+      "function": "异议拒绝",
+      "register": "neutral",
+      "surface": "heavy-handed",
+      "line_id": 10
+    },
+    "keep emotion out of it": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "别带情绪、就事论事",
+      "explain": "谈判中对方打感情牌时拉回事实；比 Do not appeal to emotion 自然。（语体：中性）",
+      "extensions": [
+        "Let's stick to the facts."
+      ],
+      "function": "控场推进",
+      "register": "neutral",
+      "surface": "keep emotion out of it",
+      "line_id": 11
+    },
+    "sit in escrow": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "存放在第三方托管账户",
+      "explain": "资金托管常说 sit/be held in escrow，放入托管是 put/place funds into escrow。（语体：中性）",
+      "extensions": [
+        "is held in escrow"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "sits in escrow",
+      "line_id": 11
+    },
+    "put in writing": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "落到书面",
+      "explain": "要求对方书面确认承诺；也可说 put it in writing / confirm in writing。（语体：中性）",
+      "extensions": [
+        "confirm in writing"
+      ],
+      "function": "跟进收尾",
+      "register": "neutral",
+      "surface": "put in writing",
+      "line_id": 14
+    },
+    "stand behind": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "为……担保、兜底",
+      "explain": "表示公司对某安排或产品负责到底，常见于总部担保、质量承诺。（语体：中性）",
+      "extensions": [
+        "guarantee"
+      ],
+      "function": "同意让步",
+      "register": "neutral",
+      "surface": "stand behind",
+      "line_id": 15
+    },
+    "close out": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "了结、结案",
+      "explain": "close out 强调彻底收尾（争议、项目、PO），比 close 更完整。（语体：中性）",
+      "extensions": [
+        "resolve this dispute"
+      ],
+      "function": "跟进收尾",
+      "register": "neutral",
+      "surface": "close out this dispute",
+      "line_id": 16
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "milestone-payment",
+      "escrow",
+      "collateral",
+      "credit-limit",
+      "creditworthy",
+      "bankruptcy",
+      "insolvency",
+      "threshold",
+      "ceiling",
+      "cap"
+    ],
+    "chunk_count": 18,
+    "general_words": []
+  }
+}

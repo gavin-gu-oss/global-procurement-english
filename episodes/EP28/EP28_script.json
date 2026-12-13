@@ -1,0 +1,901 @@
+{
+  "episode_id": "EP28",
+  "title_en": "Hard Savings on the P&L: Building a Clean Audit Trail",
+  "title_zh": "法务协同审合同（下）：硬降本入 P&L 与完整审计留痕",
+  "summary_zh": "欧洲外包合同终审会上，Alex 和 IT 架构师 Priya 要求供应商 Elena 开具贷项通知单冲回错扣款、把数据合规与 SLA 写进合同、补齐知识产权退出条款，确保每笔节约都经得起损益表核查、审计留痕完整。",
+  "title_en_v2": "Hard Savings on the P&L: Building an Unbreakable Audit Trail",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Priya",
+      "en": "Alex, our lead auditor will sample every vendor voucher and receipt under the new procedure.",
+      "zh": "Alex，我们的主审计师会按新流程抽查每一张供应商凭证和收据。",
+      "en_orig": "Alex, our chief auditor will test every vendor voucher and receipt through the new procedure.",
+      "zh_orig": "Alex，我们的主审官会按新流程抽查供应商的每一张凭证和收据。",
+      "domain_words_in_line": [
+        "voucher",
+        "receipt"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "voucher",
+        "receipt"
+      ]
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Good. We need a clean audit trail before this contract goes for signature.",
+      "zh": "好。这份合同送签之前，审计留痕必须干干净净。",
+      "en_orig": "Good. We must ensure a clean audit-trail before we lift this contract to signature.",
+      "zh_orig": "很好。在把这份合同呈送签字前，我们必须确保审计留痕干干净净。",
+      "domain_words_in_line": [
+        "audit-trail"
+      ],
+      "chunks_in_line": [
+        "a clean audit trail",
+        "go for signature"
+      ],
+      "explained_words": [
+        "audit-trail",
+        "a clean audit trail",
+        "go for signature"
+      ]
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Elena",
+      "en": "Hello, everyone! Our European team has put together a guide for your global stakeholders.",
+      "zh": "大家好！我们欧洲团队为贵司全球的相关方准备了一份方案指南。",
+      "en_orig": "Hello team! Our European camp prepared an excellent guide for your global audience.",
+      "zh_orig": "大家好！我们欧洲团队为贵司全球管理层准备了一份极佳的方案指南。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "put together"
+      ],
+      "explained_words": [
+        "put together"
+      ]
+    },
+    {
+      "line_id": 4,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Thanks, Elena. Just so you know, finance only counts hard savings that hit the P&L.",
+      "zh": "谢谢，Elena。先说明一下，财务只认能直接体现在损益表上的硬降本。",
+      "en_orig": "Thanks, Elena. Stay cool, because finance only counts hard-savings on the P&L.",
+      "zh_orig": "谢谢，Elena。先别急，因为财务部只认能直接落进损益表的硬降本。",
+      "domain_words_in_line": [
+        "hard-savings",
+        "P&L"
+      ],
+      "chunks_in_line": [
+        "just so you know",
+        "hit the P&L"
+      ],
+      "explained_words": [
+        "hard-savings",
+        "P&L",
+        "just so you know",
+        "hit the P&L"
+      ]
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Priya",
+      "en": "Exactly. Soft savings don't move EBITDA, and they won't show up on the balance sheet.",
+      "zh": "没错。软降本既拉不动 EBITDA，也不会体现在资产负债表上。",
+      "en_orig": "Exactly. Soft-savings do not boost EBITDA or clean up our balance-sheet surface.",
+      "zh_orig": "没错。软降本既拉不动税息折旧及摊销前利润，也优化不了资产负债表。",
+      "domain_words_in_line": [
+        "soft-savings",
+        "EBITDA",
+        "balance-sheet"
+      ],
+      "chunks_in_line": [
+        "show up on"
+      ],
+      "explained_words": [
+        "soft-savings",
+        "EBITDA",
+        "balance-sheet",
+        "show up on"
+      ]
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Elena",
+      "en": "To be fair, our cloud specialist saved you a lot of manual work.",
+      "zh": "说句公道话，我们的云专家确实帮你们省了大量人工。",
+      "en_orig": "I see the importance! Still, our cloud sector expert saved you high labor pain.",
+      "zh_orig": "我明白这很重要！不过我们云行业专家确实帮你们省下了高昂的人力痛点成本。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "to be fair"
+      ],
+      "explained_words": [
+        "to be fair"
+      ]
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "We're not taking promises. Issue a proper credit note to reverse last month's incorrect debit.",
+      "zh": "我们不收空头承诺。请开一张正式的贷项通知单，冲回上个月那笔错扣款。",
+      "en_orig": "Do not feed us dry promises. Issue a real credit-note for last month's debit mistake.",
+      "zh_orig": "别拿空口承诺敷衍我们。先把上个月那笔错扣款开出正式的贷项通知单。",
+      "domain_words_in_line": [
+        "debit",
+        "credit-note"
+      ],
+      "chunks_in_line": [
+        "issue a credit note",
+        "reverse a debit"
+      ],
+      "explained_words": [
+        "debit",
+        "credit-note",
+        "issue a credit note",
+        "reverse a debit"
+      ],
+      "note_zh": "原句“credit-note for the debit mistake”表述不清；贷项通知单的作用是冲减/冲回多收款项，已写明 reverse。"
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Priya",
+      "en": "Also, any file with customer data needs a defined compliance scope and SLA written into the contract.",
+      "zh": "另外，凡是涉及客户数据的文件，都要把合规范围和 SLA 写进合同。",
+      "en_orig": "Also, every consumer data file needs strict compliance scope and SLA rules in our library.",
+      "zh_orig": "另外，所有客户数据文件都必须在安全档案库里写死合规范围和 SLA 条款。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "write into the contract"
+      ],
+      "explained_words": [
+        "write into the contract"
+      ],
+      "note_zh": "原句把合规范围和 SLA 写进“library（档案库）”不准确，这些应写进合同条款。"
+    },
+    {
+      "line_id": 9,
+      "scene_id": 3,
+      "speaker": "Elena",
+      "en": "Hold your horses! Even a bank takes time to agree to full exit rights.",
+      "zh": "别急嘛！就算是银行，同意完整的退出权也需要时间。",
+      "en_orig": "Hold your horse! Even a banking institution takes time to grant full exit rights.",
+      "zh_orig": "先别这么急呀！连银行机构批复完整退出条款也需要时间呢。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "hold your horses"
+      ],
+      "explained_words": [
+        "hold your horses"
+      ],
+      "note_zh": "原句习语写成“Hold your horse”有误，正确为 Hold your horses。"
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "No favors here, Elena. If a single payment receipt is missing, the deal stalls.",
+      "zh": "这里不讲人情，Elena。只要少一张付款收据，这单就卡住。",
+      "en_orig": "No favor here, Elena. If we spot one missing disbursement receipt, the deal stalls.",
+      "zh_orig": "这里不讲人情，Elena。只要我们发现漏了一张付款收据，整单就会卡住。",
+      "domain_words_in_line": [
+        "receipt"
+      ],
+      "chunks_in_line": [
+        "the deal stalls"
+      ],
+      "explained_words": [
+        "receipt",
+        "the deal stalls"
+      ]
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Priya",
+      "en": "We came over from the south data center just to check your audit logs in person.",
+      "zh": "我们专门从南区数据中心赶过来，就是为了当面核查你们的审计日志。",
+      "en_orig": "We took a taxi from the south datacenter just to verify your audit logs.",
+      "zh_orig": "我们特意从南部数据中心打车赶过来，就是为了当面核验你们的审计日志。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Elena",
+      "en": "Fair enough. You don't let anything slide.",
+      "zh": "好吧。你们真是一点都不放过。",
+      "en_orig": "You feel the heat and still keep your edge. That will excite any tough reader.",
+      "zh_orig": "顶着这么大压力还能保持锋芒，任何挑剔的审阅人看了都会佩服。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "let something slide"
+      ],
+      "explained_words": [
+        "let something slide"
+      ]
+    },
+    {
+      "line_id": 13,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "We want a long-term partner, not a string of reimbursement disputes across time zones.",
+      "zh": "我们要的是长期伙伴，而不是隔着时区没完没了的报销纠纷。",
+      "en_orig": "We want a long-term partner, not a wave of reimbursement fights from a distance.",
+      "zh_orig": "我们要的是长期伙伴，而不是隔着半个地球没完没了扯皮报销争议。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "a string of"
+      ],
+      "explained_words": [
+        "a string of"
+      ]
+    },
+    {
+      "line_id": 14,
+      "scene_id": 4,
+      "speaker": "Elena",
+      "en": "We'll make sure every saving we claim stands up to scrutiny on your P&L, and we'll drop the old escalation clause too.",
+      "zh": "我们会确保我们宣称的每一笔节约都经得起你们损益表的核查，旧的调价条款也一并删掉。",
+      "en_orig": "Eventually we will satisfy every P&L rule and drop the old escalation-clause too.",
+      "zh_orig": "最终我们会满足每一条损益表口径，并且把旧的自动涨价条款也一并拿掉。",
+      "domain_words_in_line": [
+        "P&L"
+      ],
+      "chunks_in_line": [
+        "stand up to scrutiny"
+      ],
+      "explained_words": [
+        "P&L",
+        "stand up to scrutiny"
+      ]
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Priya",
+      "en": "Great. Send the signed credit note and the IP exit clause so we can take them into today's budget review.",
+      "zh": "很好。把签好的贷项通知单和知识产权退出条款发过来，我们今天就拿去预算评审。",
+      "en_orig": "Great. Send the signed credit-note and IP exit clause so we can use them for budget review.",
+      "zh_orig": "太好了。把签好字的贷项通知单和退出条款发来，我们今天就用于预算复核。",
+      "domain_words_in_line": [
+        "credit-note"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "credit-note"
+      ]
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Good. That closes every blind spot.",
+      "zh": "好。这样所有盲区都堵上了。",
+      "en_orig": "Now both finance and security have zero blind spots on this rollout.",
+      "zh_orig": "这样一来，财务和安全团队在这次上线里就彻底没有盲区了。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "close a blind spot"
+      ],
+      "explained_words": [
+        "close a blind spot"
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "a clean audit trail",
+      "surface": "a clean audit trail",
+      "line_id": 2,
+      "zh": "完整无瑕的审计留痕",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "审计语境常用 clean / complete audit trail；说 keep an audit trail 也行。",
+      "alt": "full documentation"
+    },
+    {
+      "chunk": "go for signature",
+      "surface": "goes for signature",
+      "line_id": 2,
+      "zh": "送签",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "合同进入签字环节的说法；也可说 go out for signature / send for signature。",
+      "alt": "is sent for signature"
+    },
+    {
+      "chunk": "put together",
+      "surface": "put together",
+      "line_id": 3,
+      "zh": "整理出、准备好（方案/文件）",
+      "function": "汇报总结",
+      "register": "neutral",
+      "explain": "准备材料、方案、团队都可用，比 prepare 更口语。",
+      "alt": "prepared"
+    },
+    {
+      "chunk": "just so you know",
+      "surface": "Just so you know",
+      "line_id": 4,
+      "zh": "先跟你说一声",
+      "function": "澄清确认",
+      "register": "casual",
+      "explain": "提前说明规则或底线，语气友好但有提醒作用。",
+      "alt": "For context"
+    },
+    {
+      "chunk": "hit the P&L",
+      "surface": "hit the P&L",
+      "line_id": 4,
+      "zh": "体现在损益表上",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "硬降本的核心判断标准：能否真实反映在损益表（P&L）上；hit 在此是中性的“计入”。",
+      "alt": "flow through to the P&L"
+    },
+    {
+      "chunk": "show up on",
+      "surface": "show up on the balance sheet",
+      "line_id": 5,
+      "zh": "体现在（报表）上",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "说某项目是否出现在报表上，比 appear in 更口语。",
+      "alt": "be reflected on"
+    },
+    {
+      "chunk": "to be fair",
+      "surface": "To be fair",
+      "line_id": 6,
+      "zh": "说句公道话",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "替自己或他人争取一点认可时的缓冲语，后面通常跟一个让步性事实。",
+      "alt": "In fairness"
+    },
+    {
+      "chunk": "issue a credit note",
+      "surface": "Issue a proper credit note",
+      "line_id": 7,
+      "zh": "开具贷项通知单",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "供应商冲减多收款项时开 credit note；买方对供应商扣款常用 debit note。",
+      "alt": "raise a credit note"
+    },
+    {
+      "chunk": "reverse a debit",
+      "surface": "reverse last month's incorrect debit",
+      "line_id": 7,
+      "zh": "冲回一笔扣款",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "会计上“冲回”用 reverse；不要说 cancel back。",
+      "alt": "credit back"
+    },
+    {
+      "chunk": "write into the contract",
+      "surface": "written into the contract",
+      "line_id": 8,
+      "zh": "写进合同",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "要求把要求落成合同条款时用，常见被动 be written into the contract。",
+      "alt": "included in the contract"
+    },
+    {
+      "chunk": "hold your horses",
+      "surface": "Hold your horses",
+      "line_id": 9,
+      "zh": "别急、慢着",
+      "function": "异议拒绝",
+      "register": "casual",
+      "explain": "口语里请对方放慢节奏，带点玩笑；必须是复数 horses。",
+      "alt": "Slow down a bit"
+    },
+    {
+      "chunk": "the deal stalls",
+      "surface": "the deal stalls",
+      "line_id": 10,
+      "zh": "交易卡住",
+      "function": "风险提示",
+      "register": "neutral",
+      "explain": "stall 指停滞不前，用来警告进度会被卡住。",
+      "alt": "the deal is on hold"
+    },
+    {
+      "chunk": "let something slide",
+      "surface": "let anything slide",
+      "line_id": 12,
+      "zh": "对……睁一只眼闭一只眼",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "否定句 don't let anything slide 表示一丝不苟，常用于评价审核严格。",
+      "alt": "You're thorough"
+    },
+    {
+      "chunk": "a string of",
+      "surface": "a string of reimbursement disputes",
+      "line_id": 13,
+      "zh": "一连串",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "用于一连串负面事件（disputes、delays、complaints）。",
+      "alt": "a series of"
+    },
+    {
+      "chunk": "stand up to scrutiny",
+      "surface": "stands up to scrutiny",
+      "line_id": 14,
+      "zh": "经得起审查",
+      "function": "专业搭配",
+      "register": "formal",
+      "explain": "审计、财务、法务场景常用，表示数据或说法经得起核查。",
+      "alt": "holds up under audit"
+    },
+    {
+      "chunk": "close a blind spot",
+      "surface": "closes every blind spot",
+      "line_id": 16,
+      "zh": "消除盲区",
+      "function": "汇报总结",
+      "register": "neutral",
+      "explain": "汇报风控进展时常用；blind spot 指看不见的风险点。",
+      "alt": "leaves no gaps"
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "finance only counts hard savings that hit the P&L",
+      "zh": "财务只认能直接体现在损益表上的硬降本",
+      "scenario": "向供应商或业务说明降本口径"
+    },
+    {
+      "en": "Issue a proper credit note to reverse last month's incorrect debit.",
+      "zh": "请开一张正式的贷项通知单，冲回上个月那笔错扣款。",
+      "scenario": "对账发现多扣款时要求冲回"
+    },
+    {
+      "en": "We need a clean audit trail before this contract goes for signature.",
+      "zh": "这份合同送签之前，审计留痕必须干干净净。",
+      "scenario": "合同签署前的内控要求"
+    },
+    {
+      "en": "Hold your horses!",
+      "zh": "别急嘛！",
+      "scenario": "对方催得太急时缓一缓"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "关于 hard savings 与 soft savings，下列说法最准确的是？",
+      "options": [
+        "A. 软降本是指金额小于一万美元的降本",
+        "B. 两者都必须计入资产负债表",
+        "C. 硬降本只适用于 IT 采购",
+        "D. 硬降本能真实体现在损益表（P&L）和 EBITDA 上，软降本（如省下的人工、规避的成本）通常不直接体现"
+      ],
+      "answer": 3,
+      "explain": "硬降本是可计入 P&L 的真实支出下降；软降本多为效率提升或成本规避，财务通常不计入利润。"
+    },
+    {
+      "q": "供应商多扣了我们一笔钱，正确的纠正方式是？",
+      "options": [
+        "A. 供应商开具贷项通知单（credit note）冲回该款项",
+        "B. 买方再开一张采购订单",
+        "C. 把收据作废即可",
+        "D. 让审计师手工调账"
+      ],
+      "answer": 0,
+      "explain": "credit note 用于冲减已开票金额，是更正多收款项的标准做法，也能留下审计痕迹。"
+    },
+    {
+      "q": "对方催得太急，你想用轻松的口语说“别急”，最地道的是？",
+      "options": [
+        "A. Hold your horse!",
+        "B. Hold your horses!",
+        "C. Keep your horse calm!",
+        "D. Please slow your speed!"
+      ],
+      "answer": 1,
+      "explain": "固定习语是 Hold your horses，必须用复数。"
+    },
+    {
+      "q": "你想夸对方审核“一点都不放过”，最自然的是？",
+      "options": [
+        "A. You don't let anything slide.",
+        "B. You are very very careful.",
+        "C. You check every hour.",
+        "D. You slide nothing."
+      ],
+      "answer": 0,
+      "explain": "don't let anything slide 是地道表达；B、C 是硬凑的说法，D 不成立。"
+    },
+    {
+      "q": "本集中 Elena 最终承诺了什么？",
+      "options": [
+        "A. 只提供一份方案指南",
+        "B. 用软降本替代硬降本",
+        "C. 确保所报节约经得起 P&L 核查，并删除旧调价条款，签署贷项通知单与知识产权退出条款",
+        "D. 拒绝开具贷项通知单"
+      ],
+      "answer": 2,
+      "explain": "Elena 承诺节约经得起损益表核查并删掉旧调价条款，Priya 要求发来签好的贷项通知单和退出条款。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "hard-savings": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "硬降本（直接体现于P&L的支出下降）",
+      "is_domain": true,
+      "explain": "本集《法务协同审合同（下）：锁定硬降本入 P&L 与完整审计留痕》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "finance only counts hard-savings on the P&L"
+      ]
+    },
+    "soft-savings": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "软降本（效率提升或成本规避）",
+      "is_domain": true,
+      "explain": "本集《法务协同审合同（下）：锁定硬降本入 P&L 与完整审计留痕》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Soft-savings do not boost EBITDA."
+      ]
+    },
+    "P&L": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "损益表 / 利润表（Profit & Loss）",
+      "is_domain": true,
+      "explain": "本集《法务协同审合同（下）：锁定硬降本入 P&L 与完整审计留痕》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "hard-savings on the P&L"
+      ]
+    },
+    "EBITDA": {
+      "ipa": "/ˌiːbɪtˈdɑː/",
+      "pos": "n.",
+      "zh": "息税折旧摊销前利润",
+      "is_domain": true,
+      "explain": "海外上市公司与 CFO 衡量核心盈利能力的关键口径，OPEX 降本可直接改善 EBITDA。",
+      "extensions": [
+        "EBITDA impact (对 EBITDA 的影响)",
+        "improve EBITDA margin (提升 EBITDA 利润率)",
+        "EBITDA target (盈利目标)"
+      ]
+    },
+    "balance-sheet": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "资产负债表",
+      "is_domain": true,
+      "explain": "本集《法务协同审合同（下）：锁定硬降本入 P&L 与完整审计留痕》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "clean up our balance-sheet"
+      ]
+    },
+    "audit-trail": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "审计留痕 / 审计轨迹",
+      "is_domain": true,
+      "explain": "本集《法务协同审合同（下）：锁定硬降本入 P&L 与完整审计留痕》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "ensure a clean audit-trail"
+      ]
+    },
+    "voucher": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "会计凭证 / 付款凭单",
+      "is_domain": true,
+      "explain": "本集《法务协同审合同（下）：锁定硬降本入 P&L 与完整审计留痕》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "test every voucher and receipt"
+      ]
+    },
+    "receipt": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "收据 / 票据",
+      "is_domain": true,
+      "explain": "本集《法务协同审合同（下）：锁定硬降本入 P&L 与完整审计留痕》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "missing disbursement receipt"
+      ]
+    },
+    "debit": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "借记 / 扣款项",
+      "is_domain": true,
+      "explain": "本集《法务协同审合同（下）：锁定硬降本入 P&L 与完整审计留痕》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "last month's debit mistake"
+      ]
+    },
+    "credit-note": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "贷项通知单 / 红字冲销单",
+      "is_domain": true,
+      "explain": "本集《法务协同审合同（下）：锁定硬降本入 P&L 与完整审计留痕》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Issue a real credit-note."
+      ]
+    },
+    "a clean audit trail": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "完整无瑕的审计留痕",
+      "explain": "审计语境常用 clean / complete audit trail；说 keep an audit trail 也行。（语体：中性）",
+      "extensions": [
+        "full documentation"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "a clean audit trail",
+      "line_id": 2
+    },
+    "go for signature": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "送签",
+      "explain": "合同进入签字环节的说法；也可说 go out for signature / send for signature。（语体：中性）",
+      "extensions": [
+        "is sent for signature"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "goes for signature",
+      "line_id": 2
+    },
+    "put together": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "整理出、准备好（方案/文件）",
+      "explain": "准备材料、方案、团队都可用，比 prepare 更口语。（语体：中性）",
+      "extensions": [
+        "prepared"
+      ],
+      "function": "汇报总结",
+      "register": "neutral",
+      "surface": "put together",
+      "line_id": 3
+    },
+    "just so you know": {
+      "ipa": "",
+      "pos": "地道搭配 · 澄清确认",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "先跟你说一声",
+      "explain": "提前说明规则或底线，语气友好但有提醒作用。（语体：随意）",
+      "extensions": [
+        "For context"
+      ],
+      "function": "澄清确认",
+      "register": "casual",
+      "surface": "Just so you know",
+      "line_id": 4
+    },
+    "hit the P&L": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "体现在损益表上",
+      "explain": "硬降本的核心判断标准：能否真实反映在损益表（P&L）上；hit 在此是中性的“计入”。（语体：中性）",
+      "extensions": [
+        "flow through to the P&L"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "hit the P&L",
+      "line_id": 4
+    },
+    "show up on": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "体现在（报表）上",
+      "explain": "说某项目是否出现在报表上，比 appear in 更口语。（语体：中性）",
+      "extensions": [
+        "be reflected on"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "show up on the balance sheet",
+      "line_id": 5
+    },
+    "to be fair": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "说句公道话",
+      "explain": "替自己或他人争取一点认可时的缓冲语，后面通常跟一个让步性事实。（语体：随意）",
+      "extensions": [
+        "In fairness"
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "To be fair",
+      "line_id": 6
+    },
+    "issue a credit note": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "开具贷项通知单",
+      "explain": "供应商冲减多收款项时开 credit note；买方对供应商扣款常用 debit note。（语体：中性）",
+      "extensions": [
+        "raise a credit note"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "Issue a proper credit note",
+      "line_id": 7
+    },
+    "reverse a debit": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "冲回一笔扣款",
+      "explain": "会计上“冲回”用 reverse；不要说 cancel back。（语体：中性）",
+      "extensions": [
+        "credit back"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "reverse last month's incorrect debit",
+      "line_id": 7
+    },
+    "write into the contract": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "写进合同",
+      "explain": "要求把要求落成合同条款时用，常见被动 be written into the contract。（语体：中性）",
+      "extensions": [
+        "included in the contract"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "written into the contract",
+      "line_id": 8
+    },
+    "hold your horses": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "别急、慢着",
+      "explain": "口语里请对方放慢节奏，带点玩笑；必须是复数 horses。（语体：随意）",
+      "extensions": [
+        "Slow down a bit"
+      ],
+      "function": "异议拒绝",
+      "register": "casual",
+      "surface": "Hold your horses",
+      "line_id": 9
+    },
+    "the deal stalls": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "交易卡住",
+      "explain": "stall 指停滞不前，用来警告进度会被卡住。（语体：中性）",
+      "extensions": [
+        "the deal is on hold"
+      ],
+      "function": "风险提示",
+      "register": "neutral",
+      "surface": "the deal stalls",
+      "line_id": 10
+    },
+    "let something slide": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "对……睁一只眼闭一只眼",
+      "explain": "否定句 don't let anything slide 表示一丝不苟，常用于评价审核严格。（语体：随意）",
+      "extensions": [
+        "You're thorough"
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "let anything slide",
+      "line_id": 12
+    },
+    "a string of": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "一连串",
+      "explain": "用于一连串负面事件（disputes、delays、complaints）。（语体：中性）",
+      "extensions": [
+        "a series of"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "a string of reimbursement disputes",
+      "line_id": 13
+    },
+    "stand up to scrutiny": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "经得起审查",
+      "explain": "审计、财务、法务场景常用，表示数据或说法经得起核查。（语体：正式）",
+      "extensions": [
+        "holds up under audit"
+      ],
+      "function": "专业搭配",
+      "register": "formal",
+      "surface": "stands up to scrutiny",
+      "line_id": 14
+    },
+    "close a blind spot": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "消除盲区",
+      "explain": "汇报风控进展时常用；blind spot 指看不见的风险点。（语体：中性）",
+      "extensions": [
+        "leaves no gaps"
+      ],
+      "function": "汇报总结",
+      "register": "neutral",
+      "surface": "closes every blind spot",
+      "line_id": 16
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "hard-savings",
+      "soft-savings",
+      "P&L",
+      "EBITDA",
+      "balance-sheet",
+      "audit-trail",
+      "voucher",
+      "receipt",
+      "debit",
+      "credit-note"
+    ],
+    "chunk_count": 16,
+    "general_words": []
+  }
+}

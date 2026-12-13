@@ -1,0 +1,926 @@
+{
+  "episode_id": "EP36",
+  "title_en": "Cutover Night: Locking Down Acceptance Criteria",
+  "title_zh": "系统集成与数据迁移：锁定验收标准与并行运行保障",
+  "summary_zh": "核心系统切换前夜，Alex 与 Priya 和外包实施方 Elena 逐项锁定 SRM、CRM、ITSM、PLM、MES、HRIS 的集成验收标准，划清标准配置与定制开发的边界，按报价人天封顶定制工作量，并把里程碑付款与验收签字绑定。",
+  "title_en_v2": "Cutover Night: Locking Acceptance Criteria",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Elena, thanks for coming in. Tonight we need to lock down the cutover plan.",
+      "zh": "Elena，谢谢你过来。今晚我们得把切换方案定死。",
+      "en_orig": "Elena, welcome as our guest. Tonight procurement locks our vendor cutover plan.",
+      "zh_orig": "Elena，欢迎来访。今晚采购部要把贵司的系统切换方案彻底锁死。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "lock down"
+      ],
+      "explained_words": [
+        "lock down"
+      ]
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Elena",
+      "en": "Happy to. Our implementation team has run global rollouts like yours before.",
+      "zh": "没问题。我们的实施团队以前做过和你们类似的全球上线项目。",
+      "en_orig": "Gladly, Alex. Our implementation team is familiar with your global delivery.",
+      "zh_orig": "乐意之至，Alex。我们的实施团队对贵司的全球交付非常熟悉。",
+      "domain_words_in_line": [
+        "implementation"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "implementation"
+      ]
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Priya",
+      "en": "The SRM, CRM and ITSM integrations have to work cleanly across every overseas hub.",
+      "zh": "SRM、CRM 和 ITSM 的集成必须在每个海外中心都跑通、跑稳。",
+      "en_orig": "We must link SRM, CRM, and ITSM between every overseas hub cleanly.",
+      "zh_orig": "我们必须在各个海外中心之间把 SRM、CRM 和 ITSM 彻底打通。",
+      "domain_words_in_line": [
+        "SRM",
+        "CRM",
+        "ITSM"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "SRM",
+        "CRM",
+        "ITSM"
+      ]
+    },
+    {
+      "line_id": 4,
+      "scene_id": 1,
+      "speaker": "Priya",
+      "en": "And on the factory side, PLM, MES and HRIS all pull from the same master data.",
+      "zh": "工厂这边，PLM、MES 和 HRIS 用的都是同一套主数据。",
+      "en_orig": "Our factory PLM, MES, and HRIS also share one live data load.",
+      "zh_orig": "我们工厂的 PLM、MES 和 HRIS 也要共享同一套实时数据负载。",
+      "domain_words_in_line": [
+        "PLM",
+        "MES",
+        "HRIS"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "PLM",
+        "MES",
+        "HRIS"
+      ]
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Walk me through your man-day estimate. Why is the customization line so high?",
+      "zh": "给我讲讲你们的人天估算。定制开发这一项为什么这么高？",
+      "en_orig": "Look at your man-day quote. Why does customization climb so high?",
+      "zh_orig": "看看你的人天报价。为什么定制化费用涨得这么高？",
+      "domain_words_in_line": [
+        "man-day",
+        "customization"
+      ],
+      "chunks_in_line": [
+        "walk me through"
+      ],
+      "explained_words": [
+        "man-day",
+        "customization",
+        "walk me through"
+      ]
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Elena",
+      "en": "Custom code always takes more effort than out-of-the-box configuration. That's normal.",
+      "zh": "定制代码本来就比开箱即用的标准配置费工时，这很正常。",
+      "en_orig": "Normally, custom code takes more work than basic software configuration.",
+      "zh_orig": "通常来说，定制开发本来就比基础软件配置要费工时得多。",
+      "domain_words_in_line": [
+        "configuration"
+      ],
+      "chunks_in_line": [
+        "out of the box"
+      ],
+      "explained_words": [
+        "configuration",
+        "out of the box"
+      ]
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Priya",
+      "en": "Hang on. We want configuration, not heavy customization that breaks every upgrade.",
+      "zh": "等一下。我们要的是标准配置，不是那种每次升级都会出问题的重度定制。",
+      "en_orig": "Wait. We want clean configuration mainly, not heavy code that can destroy upgrades.",
+      "zh_orig": "等等。我们主要采用标准配置，不要那些会毁掉未来升级的重度定制代码。",
+      "domain_words_in_line": [
+        "customization",
+        "configuration"
+      ],
+      "chunks_in_line": [
+        "hang on"
+      ],
+      "explained_words": [
+        "customization",
+        "configuration",
+        "hang on"
+      ]
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Priya",
+      "en": "Our Kubernetes clusters and servers can take the full load, so infrastructure isn't the bottleneck.",
+      "zh": "我们的 Kubernetes 集群和服务器扛得住全部负载，所以瓶颈不在基础设施。",
+      "en_orig": "Our Kubernetes container clusters and server hardware can handle the full load.",
+      "zh_orig": "我们的 Kubernetes 容器集群和服务器硬件完全扛得住全部负载。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "the bottleneck"
+      ],
+      "explained_words": [
+        "the bottleneck"
+      ]
+    },
+    {
+      "line_id": 9,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Bottom line: the acceptance criteria are non-negotiable. And don't touch the parallel-run window.",
+      "zh": "说到底，验收标准没得商量。还有，并行运行的窗口期一天都不能压缩。",
+      "en_orig": "Basically, nobody can ignore SLA acceptance rules. Do not deny our testing window.",
+      "zh_orig": "说白了，谁都不能无视 SLA 验收标准。千万别压缩我们的并行测试窗口。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "bottom line",
+        "non-negotiable"
+      ],
+      "explained_words": [
+        "bottom line",
+        "non-negotiable"
+      ],
+      "note_zh": "原句把 SLA 和验收标准混为一谈：SLA 是上线后的服务水平承诺，验收标准（acceptance criteria）写在 SOW 里，用于判断交付是否达标、能否付款，故改为 acceptance criteria。"
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "A bad cutover hits domestic orders, and nobody here wants to own that risk.",
+      "zh": "切换一旦出问题就会影响国内订单，这个风险在座谁都不想背。",
+      "en_orig": "Any bad cutover would hurt domestic orders, raise risk, and generate huge noise.",
+      "zh_orig": "切换一旦出岔子，就会冲击本土订单、放大风险并引发巨大的业务混乱。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "own the risk"
+      ],
+      "explained_words": [
+        "own the risk"
+      ]
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Elena",
+      "en": "Understood. Hear me out.",
+      "zh": "明白。先听我说完。",
+      "en_orig": "Hold your fire, Alex! Put the gun down and hear our civil manner.",
+      "zh_orig": "别开火啊，Alex！先放下枪，听听我们稳妥的方案。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "hear me out"
+      ],
+      "explained_words": [
+        "hear me out"
+      ]
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Elena",
+      "en": "We'll close out every Sev-1 and Sev-2 defect before parallel run starts.",
+      "zh": "进入并行运行之前，我们会把所有一级、二级缺陷全部关闭。",
+      "en_orig": "We will locate every bug in sight before the parallel switch occasion.",
+      "zh_orig": "在并行切换那场硬仗前，我们会把视线内的每个漏洞都定位清零。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "close out"
+      ],
+      "explained_words": [
+        "close out"
+      ],
+      "note_zh": "原句 parallel switch occasion 不是专业说法；系统切换的标准流程是先并行运行（parallel run），核对一致后再正式切换（cutover），故改写。"
+    },
+    {
+      "line_id": 13,
+      "scene_id": 3,
+      "speaker": "Priya",
+      "en": "Good. And nobody panics on go-live night.",
+      "zh": "很好。上线那晚谁都别慌。",
+      "en_orig": "Good. Keep the room temperature cool and avoid any panic violence.",
+      "zh_orig": "很好。保持团队冷静，别在上线夜乱了阵脚。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 14,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Our governance committee's position is simple: no milestone payment until acceptance is signed off.",
+      "zh": "我们治理委员会的立场很简单：验收没签字，里程碑款就不付。",
+      "en_orig": "Our governance council holds a firm belief: payment approval follows verified acceptance.",
+      "zh_orig": "我们的治理委员会坚持一个原则：验收达标才批付款审批。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "milestone payment",
+        "sign off"
+      ],
+      "explained_words": [
+        "milestone payment",
+        "sign off"
+      ]
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "And customization gets capped at the man-days you've quoted. Anything over that is on you.",
+      "zh": "另外，定制开发以你们报的人天数封顶，超出部分由你们自己承担。",
+      "en_orig": "Even a government minister or strict editor checks every square affair.",
+      "zh_orig": "哪怕是高官或者严苛的主编，也会把每件正事查得方方正正。",
+      "domain_words_in_line": [
+        "man-day",
+        "customization"
+      ],
+      "chunks_in_line": [
+        "cap ... at",
+        "be on you"
+      ],
+      "explained_words": [
+        "man-day",
+        "customization",
+        "cap ... at",
+        "be on you"
+      ],
+      "note_zh": "原句为凑词的比喻，与剧情无关；按本集摘要的“人天封顶”改为以报价人天数封顶定制开发（cap ... at），超出由供应商承担。"
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Elena",
+      "en": "That's fair. We'll hold to the estimate.",
+      "zh": "合理。我们会守住这个估算。",
+      "en_orig": "Fair enough. Every citizen of this world wants gold quality, not a gift.",
+      "zh_orig": "很公平。这世上每个人都要真金白银的品质，而不是靠施舍。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "hold to"
+      ],
+      "explained_words": [
+        "hold to"
+      ]
+    },
+    {
+      "line_id": 17,
+      "scene_id": 4,
+      "speaker": "Priya",
+      "en": "And nobody signs off until the parallel-run logs reconcile.",
+      "zh": "并行运行的日志对不平之前，谁也不能签字放行。",
+      "en_orig": "Do not let anybody sleep in their bedroom until parallel logs match.",
+      "zh_orig": "在并行系统日志完全对平之前，谁都别想回卧室睡觉。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 18,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Agreed. Once acceptance is signed, Sarah's team books the accrual and we go live.",
+      "zh": "同意。验收一签，Sarah 的团队就做计提，我们正式上线。",
+      "en_orig": "Agreed. Keep your mouth on compliance facts, book the accrual, and let us launch.",
+      "zh_orig": "同意。用合规事实说话，做好财务计提，咱们准备切换上线。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "book the accrual"
+      ],
+      "explained_words": [
+        "book the accrual"
+      ],
+      "note_zh": "原句让 Alex 叫供应商“做好计提”不对：计提（accrual）由买方财务在服务验收后入账，供应商不做买方的计提，故改为 Sarah 的财务团队计提。"
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "lock down",
+      "surface": "lock down",
+      "line_id": 1,
+      "zh": "敲定、定死（方案、范围）",
+      "function": "控场推进",
+      "register": "neutral",
+      "explain": "会前点明目标时用：lock down the plan / scope / dates。比 decide 更强调“定了就不再改”。",
+      "alt": "finalize"
+    },
+    {
+      "chunk": "walk me through",
+      "surface": "Walk me through",
+      "line_id": 5,
+      "zh": "给我逐项讲讲",
+      "function": "提问摸底",
+      "register": "neutral",
+      "explain": "请对方把报价、方案一步步解释清楚，语气礼貌但带审查意味；不要说 explain me。",
+      "alt": "Talk me through"
+    },
+    {
+      "chunk": "out of the box",
+      "surface": "out-of-the-box",
+      "line_id": 6,
+      "zh": "开箱即用的、标准自带的",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "IT 采购常用来区分标准功能和定制开发；作定语时加连字符 out-of-the-box configuration。",
+      "alt": "standard"
+    },
+    {
+      "chunk": "hang on",
+      "surface": "Hang on.",
+      "line_id": 7,
+      "zh": "等一下（插话打断）",
+      "function": "控场推进",
+      "register": "casual",
+      "explain": "会上想打断别人、提出异议时用，比 Wait 更口语自然。",
+      "alt": "Hold on."
+    },
+    {
+      "chunk": "the bottleneck",
+      "surface": "isn't the bottleneck",
+      "line_id": 8,
+      "zh": "瓶颈",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "说明问题不在某处：X isn't the bottleneck。注意 bottleneck 前常带 the。",
+      "alt": "the constraint"
+    },
+    {
+      "chunk": "bottom line",
+      "surface": "Bottom line:",
+      "line_id": 9,
+      "zh": "说到底、底线是",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "总结立场、亮底牌时放句首；可说 The bottom line is...。",
+      "alt": "At the end of the day,"
+    },
+    {
+      "chunk": "non-negotiable",
+      "surface": "non-negotiable",
+      "line_id": 9,
+      "zh": "没得商量的",
+      "function": "异议拒绝",
+      "register": "neutral",
+      "explain": "谈判中划红线：X is non-negotiable。比 cannot change 更干脆专业。",
+      "alt": "a hard requirement"
+    },
+    {
+      "chunk": "own the risk",
+      "surface": "own that risk",
+      "line_id": 10,
+      "zh": "承担/背这个风险",
+      "function": "风险提示",
+      "register": "neutral",
+      "explain": "own 表示“对某事负责到底”，常见 own the risk / own the outcome。",
+      "alt": "take on that risk"
+    },
+    {
+      "chunk": "hear me out",
+      "surface": "Hear me out.",
+      "line_id": 11,
+      "zh": "先听我说完",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "对方情绪激动或要否定你时，请他先听完再下结论。",
+      "alt": "Let me finish."
+    },
+    {
+      "chunk": "close out",
+      "surface": "close out",
+      "line_id": 12,
+      "zh": "关闭、了结（缺陷、事项）",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "项目管理常用：close out defects / actions / tickets，强调彻底收尾。",
+      "alt": "resolve"
+    },
+    {
+      "chunk": "milestone payment",
+      "surface": "milestone payment",
+      "line_id": 14,
+      "zh": "里程碑付款",
+      "function": "专业搭配",
+      "register": "formal",
+      "explain": "按交付里程碑分期付款，常与验收挂钩：no milestone payment until sign-off。",
+      "alt": "stage payment"
+    },
+    {
+      "chunk": "sign off",
+      "surface": "signed off",
+      "line_id": 14,
+      "zh": "签字确认、正式批准",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "sign off on something 表示正式批准；名词为 sign-off。验收、预算、变更都可用。",
+      "alt": "approved"
+    },
+    {
+      "chunk": "cap ... at",
+      "surface": "capped at",
+      "line_id": 15,
+      "zh": "把……封顶在……",
+      "function": "条件交换",
+      "register": "neutral",
+      "explain": "谈判控费常用：cap the fees at X / be capped at X。不要说 limit to the top。",
+      "alt": "limited to"
+    },
+    {
+      "chunk": "be on you",
+      "surface": "is on you",
+      "line_id": 15,
+      "zh": "由你方承担/是你的责任",
+      "function": "施压谈判",
+      "register": "casual",
+      "explain": "划清责任和费用归属：Anything over that is on you. 语气直接，适合施压。",
+      "alt": "is at your cost"
+    },
+    {
+      "chunk": "hold to",
+      "surface": "hold to the estimate",
+      "line_id": 16,
+      "zh": "坚守（承诺、估算）",
+      "function": "同意让步",
+      "register": "neutral",
+      "explain": "供应商承诺不超出报价时用：We'll hold to the estimate / the price。",
+      "alt": "stick to"
+    },
+    {
+      "chunk": "book the accrual",
+      "surface": "books the accrual",
+      "line_id": 18,
+      "zh": "做计提（入账预提费用）",
+      "function": "专业搭配",
+      "register": "formal",
+      "explain": "财务在服务已验收但发票未到时预提费用；由买方财务做，不是供应商。",
+      "alt": "accrue the cost"
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "Walk me through your man-day estimate.",
+      "zh": "给我讲讲你们的人天估算。",
+      "scenario": "审核外包报价、要求供应商拆解工时"
+    },
+    {
+      "en": "the acceptance criteria are non-negotiable",
+      "zh": "验收标准没得商量",
+      "scenario": "上线前守住交付质量底线"
+    },
+    {
+      "en": "no milestone payment until acceptance is signed off",
+      "zh": "验收没签字，里程碑款就不付",
+      "scenario": "把付款和验收绑定"
+    },
+    {
+      "en": "Anything over that is on you.",
+      "zh": "超出部分由你们承担。",
+      "scenario": "人天封顶、超支由供应商兜底"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "本集里，Priya 坚持“要 configuration，不要 heavy customization”，二者的核心区别是？",
+      "options": [
+        "A. configuration 收费更高，customization 免费",
+        "B. configuration 用系统自带参数实现，customization 要写定制代码、影响后续升级",
+        "C. 两者是同义词，只是叫法不同",
+        "D. customization 指硬件扩容，configuration 指软件安装"
+      ],
+      "answer": 1,
+      "explain": "configuration 是在标准产品内调参数、配流程；customization 是二次开发写代码，成本高且常常导致每次版本升级都要返工。"
+    },
+    {
+      "q": "Alex 把付款和什么挂钩？下列哪项最准确？",
+      "options": [
+        "A. 和 SLA 月度可用率挂钩",
+        "B. 和供应商开票时间挂钩",
+        "C. 和项目启动日挂钩",
+        "D. 和验收签字（acceptance sign-off）挂钩"
+      ],
+      "answer": 3,
+      "explain": "本集原句把 SLA 当成验收标准，改写后更正为：里程碑款在验收签字后才付。SLA 管的是上线后的服务水平，不是交付验收。"
+    },
+    {
+      "q": "想请供应商把报价一项项解释清楚，最地道的说法是？",
+      "options": [
+        "A. Walk me through your quote.",
+        "B. Explain me your quote.",
+        "C. Say me your quote details.",
+        "D. Open your quote to me."
+      ],
+      "answer": 0,
+      "explain": "walk me through 是会议里请对方逐项讲解的标准说法；explain me 是常见语法错误。"
+    },
+    {
+      "q": "想表示“超出封顶部分由你们自己承担”，哪句最合适？",
+      "options": [
+        "A. Anything over that is your gift.",
+        "B. Anything over that, we pay together.",
+        "C. Anything over that is on you.",
+        "D. Anything over that is not our noise."
+      ],
+      "answer": 2,
+      "explain": "be on you 表示责任或费用归你方，简洁直接，适合谈判中划清责任。"
+    },
+    {
+      "q": "本集中，谁负责在验收后做计提（accrual）？",
+      "options": [
+        "A. Elena 的实施团队",
+        "B. Priya 的 IT 团队",
+        "C. Sarah 的财务团队",
+        "D. 供应商的区域总部"
+      ],
+      "answer": 2,
+      "explain": "计提是买方财务在服务已验收、发票未到时预提费用，所以是 Sarah 的财务团队来做。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "SRM": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "供应商关系管理系统",
+      "is_domain": true,
+      "explain": "本集《系统集成与数据迁移：绑定验收标准与并行切换保障》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Link SRM and CRM cleanly before go-live."
+      ]
+    },
+    "CRM": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "客户关系管理系统",
+      "is_domain": true,
+      "explain": "本集《系统集成与数据迁移：绑定验收标准与并行切换保障》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Sync customer orders from CRM."
+      ]
+    },
+    "ITSM": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "IT 服务管理系统",
+      "is_domain": true,
+      "explain": "本集《系统集成与数据迁移：绑定验收标准与并行切换保障》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Route all cutover tickets through ITSM."
+      ]
+    },
+    "PLM": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "产品生命周期管理系统",
+      "is_domain": true,
+      "explain": "本集《系统集成与数据迁移：绑定验收标准与并行切换保障》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Factory PLM shares live bill-of-materials data."
+      ]
+    },
+    "MES": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "制造执行系统",
+      "is_domain": true,
+      "explain": "本集《系统集成与数据迁移：绑定验收标准与并行切换保障》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "MES tracks shop-floor production in real time."
+      ]
+    },
+    "HRIS": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "人力资源信息系统",
+      "is_domain": true,
+      "explain": "本集《系统集成与数据迁移：绑定验收标准与并行切换保障》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "HRIS syncs user permissions automatically."
+      ]
+    },
+    "implementation": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "系统实施与落地",
+      "is_domain": true,
+      "explain": "本集《系统集成与数据迁移：绑定验收标准与并行切换保障》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Our implementation team knows global delivery."
+      ]
+    },
+    "man-day": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "人天（外包计费单位）",
+      "is_domain": true,
+      "explain": "本集《系统集成与数据迁移：绑定验收标准与并行切换保障》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Audit every man-day line in the quote."
+      ]
+    },
+    "customization": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "二次开发 / 深度定制",
+      "is_domain": true,
+      "explain": "本集《系统集成与数据迁移：绑定验收标准与并行切换保障》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Heavy customization raises upgrade costs."
+      ]
+    },
+    "configuration": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "标准参数配置",
+      "is_domain": true,
+      "explain": "本集《系统集成与数据迁移：绑定验收标准与并行切换保障》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Prefer clean configuration over custom code."
+      ]
+    },
+    "lock down": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "敲定、定死（方案、范围）",
+      "explain": "会前点明目标时用：lock down the plan / scope / dates。比 decide 更强调“定了就不再改”。（语体：中性）",
+      "extensions": [
+        "finalize"
+      ],
+      "function": "控场推进",
+      "register": "neutral",
+      "surface": "lock down",
+      "line_id": 1
+    },
+    "walk me through": {
+      "ipa": "",
+      "pos": "地道搭配 · 提问摸底",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "给我逐项讲讲",
+      "explain": "请对方把报价、方案一步步解释清楚，语气礼貌但带审查意味；不要说 explain me。（语体：中性）",
+      "extensions": [
+        "Talk me through"
+      ],
+      "function": "提问摸底",
+      "register": "neutral",
+      "surface": "Walk me through",
+      "line_id": 5
+    },
+    "out of the box": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "开箱即用的、标准自带的",
+      "explain": "IT 采购常用来区分标准功能和定制开发；作定语时加连字符 out-of-the-box configuration。（语体：中性）",
+      "extensions": [
+        "standard"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "out-of-the-box",
+      "line_id": 6
+    },
+    "hang on": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "等一下（插话打断）",
+      "explain": "会上想打断别人、提出异议时用，比 Wait 更口语自然。（语体：随意）",
+      "extensions": [
+        "Hold on."
+      ],
+      "function": "控场推进",
+      "register": "casual",
+      "surface": "Hang on.",
+      "line_id": 7
+    },
+    "the bottleneck": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "瓶颈",
+      "explain": "说明问题不在某处：X isn't the bottleneck。注意 bottleneck 前常带 the。（语体：中性）",
+      "extensions": [
+        "the constraint"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "isn't the bottleneck",
+      "line_id": 8
+    },
+    "bottom line": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "说到底、底线是",
+      "explain": "总结立场、亮底牌时放句首；可说 The bottom line is...。（语体：中性）",
+      "extensions": [
+        "At the end of the day,"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "Bottom line:",
+      "line_id": 9
+    },
+    "non-negotiable": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "没得商量的",
+      "explain": "谈判中划红线：X is non-negotiable。比 cannot change 更干脆专业。（语体：中性）",
+      "extensions": [
+        "a hard requirement"
+      ],
+      "function": "异议拒绝",
+      "register": "neutral",
+      "surface": "non-negotiable",
+      "line_id": 9
+    },
+    "own the risk": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "承担/背这个风险",
+      "explain": "own 表示“对某事负责到底”，常见 own the risk / own the outcome。（语体：中性）",
+      "extensions": [
+        "take on that risk"
+      ],
+      "function": "风险提示",
+      "register": "neutral",
+      "surface": "own that risk",
+      "line_id": 10
+    },
+    "hear me out": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "先听我说完",
+      "explain": "对方情绪激动或要否定你时，请他先听完再下结论。（语体：随意）",
+      "extensions": [
+        "Let me finish."
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "Hear me out.",
+      "line_id": 11
+    },
+    "close out": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "关闭、了结（缺陷、事项）",
+      "explain": "项目管理常用：close out defects / actions / tickets，强调彻底收尾。（语体：中性）",
+      "extensions": [
+        "resolve"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "close out",
+      "line_id": 12
+    },
+    "milestone payment": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "里程碑付款",
+      "explain": "按交付里程碑分期付款，常与验收挂钩：no milestone payment until sign-off。（语体：正式）",
+      "extensions": [
+        "stage payment"
+      ],
+      "function": "专业搭配",
+      "register": "formal",
+      "surface": "milestone payment",
+      "line_id": 14
+    },
+    "sign off": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "签字确认、正式批准",
+      "explain": "sign off on something 表示正式批准；名词为 sign-off。验收、预算、变更都可用。（语体：中性）",
+      "extensions": [
+        "approved"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "signed off",
+      "line_id": 14
+    },
+    "cap ... at": {
+      "ipa": "",
+      "pos": "地道搭配 · 条件交换",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "把……封顶在……",
+      "explain": "谈判控费常用：cap the fees at X / be capped at X。不要说 limit to the top。（语体：中性）",
+      "extensions": [
+        "limited to"
+      ],
+      "function": "条件交换",
+      "register": "neutral",
+      "surface": "capped at",
+      "line_id": 15
+    },
+    "be on you": {
+      "ipa": "",
+      "pos": "地道搭配 · 施压谈判",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "由你方承担/是你的责任",
+      "explain": "划清责任和费用归属：Anything over that is on you. 语气直接，适合施压。（语体：随意）",
+      "extensions": [
+        "is at your cost"
+      ],
+      "function": "施压谈判",
+      "register": "casual",
+      "surface": "is on you",
+      "line_id": 15
+    },
+    "hold to": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "坚守（承诺、估算）",
+      "explain": "供应商承诺不超出报价时用：We'll hold to the estimate / the price。（语体：中性）",
+      "extensions": [
+        "stick to"
+      ],
+      "function": "同意让步",
+      "register": "neutral",
+      "surface": "hold to the estimate",
+      "line_id": 16
+    },
+    "book the accrual": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "做计提（入账预提费用）",
+      "explain": "财务在服务已验收但发票未到时预提费用；由买方财务做，不是供应商。（语体：正式）",
+      "extensions": [
+        "accrue the cost"
+      ],
+      "function": "专业搭配",
+      "register": "formal",
+      "surface": "books the accrual",
+      "line_id": 18
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "SRM",
+      "CRM",
+      "ITSM",
+      "PLM",
+      "MES",
+      "HRIS",
+      "implementation",
+      "man-day",
+      "customization",
+      "configuration"
+    ],
+    "chunk_count": 16,
+    "general_words": []
+  }
+}

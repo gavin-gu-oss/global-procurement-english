@@ -1,0 +1,914 @@
+{
+  "episode_id": "EP23",
+  "title_en": "The TCO Trap: Hidden Run-Rate Costs",
+  "title_zh": "TCO 全生命周期建模：识破低买价高运维的隐形陷阱",
+  "summary_zh": "Priya 发现亚太机房服务器方案买价便宜、年化运维费却是预算的两倍。Alex 和 Priya 当面指出供应商 Kenji 的发票对不上应付、维护费没走审批、科目记账混乱，并以另一家投标方的透明 TCO 模型施压。Kenji 承诺整改，中午前交付对过账的明细。",
+  "title_en_v2": "The TCO Trap: Hidden Run-Rate Costs",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Priya",
+      "en": "Alex, take a look at my screen. This server proposal is hiding a lot of cost.",
+      "zh": "Alex，看一下我的屏幕。这份服务器方案里藏了不少成本。",
+      "en_orig": "Alex, look at the screen immediately. This server proposal has a hidden weight.",
+      "zh_orig": "Alex，快看屏幕。这份服务器方案里藏着很重的隐性成本。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Go on. Is our quarterly OpEx burn rate climbing at the APAC facility?",
+      "zh": "你说。亚太机房的季度运营支出消耗速度是不是在往上走？",
+      "en_orig": "Tell me, Priya. Is our quarterly OPEX burn-rate climbing across the APAC facility?",
+      "zh_orig": "说说看，Priya。我们亚太机房的季度运营消耗率在飙升吗？",
+      "domain_words_in_line": [
+        "quarterly",
+        "burn-rate"
+      ],
+      "chunks_in_line": [
+        "go on"
+      ],
+      "explained_words": [
+        "quarterly",
+        "burn-rate",
+        "go on"
+      ]
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Priya",
+      "en": "Yeah, badly. The hardware looks cheap, but the annualized support run-rate is double what we budgeted.",
+      "zh": "对，涨得很厉害。硬件看着便宜，可按年化算的运维费用是预算的两倍。",
+      "en_orig": "Yeah, completely. The original hardware looked cheap, yet the annualized run-rate doubles.",
+      "zh_orig": "是的，彻底超了。初始硬件看着便宜，但年化运维成本直接翻倍。",
+      "domain_words_in_line": [
+        "annualized",
+        "run-rate"
+      ],
+      "chunks_in_line": [
+        "double what we budgeted"
+      ],
+      "explained_words": [
+        "annualized",
+        "run-rate",
+        "double what we budgeted"
+      ],
+      "note_zh": "原句说“年化运维成本翻倍”，未说明与什么比较，补为“是预算的两倍”。"
+    },
+    {
+      "line_id": 4,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Then every dollar and pound has to tie back to our fiscal baseline and the general ledger.",
+      "zh": "那每一美元、每一英镑都得能对回我们的财年基线和总账。",
+      "en_orig": "Every dollar and pound must match our fiscal baseline in the general ledger.",
+      "zh_orig": "每一美元和英镑都必须对得上总账里的财年成本基线。",
+      "domain_words_in_line": [
+        "ledger",
+        "fiscal",
+        "baseline"
+      ],
+      "chunks_in_line": [
+        "tie back to"
+      ],
+      "explained_words": [
+        "ledger",
+        "fiscal",
+        "baseline",
+        "tie back to"
+      ]
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Kenji",
+      "en": "Morning, all! Our latest version comes with a whole range of cloud management tools.",
+      "zh": "各位早！我们最新版本自带一整套云管理工具。",
+      "en_orig": "Good morning! Our latest version offers a wide variety of daily cloud tools.",
+      "zh_orig": "早安！我们最新版本提供丰富多样的日常云管理工具。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "come with"
+      ],
+      "explained_words": [
+        "come with"
+      ]
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Kenji, let's be straight with each other. Our AP team can't match your invoices, and your AR team keeps chasing us anyway.",
+      "zh": "Kenji，咱们有话直说。我们应付团队对不上你们的发票，你们应收团队却一直在催款。",
+      "en_orig": "Kenji, let us have an honest conversation. Your AP and AR billing is messy.",
+      "zh_orig": "Kenji，我们坦诚聊聊。你们的应付和应收账单口径非常混乱。",
+      "domain_words_in_line": [
+        "AP",
+        "AR"
+      ],
+      "chunks_in_line": [
+        "be straight with",
+        "chase sb"
+      ],
+      "explained_words": [
+        "AP",
+        "AR",
+        "be straight with",
+        "chase sb"
+      ],
+      "note_zh": "原句“你们的 AP 和 AR 账单很乱”不准确：供应商只有 AR（应收），买方才有 AP（应付）。改为“我方 AP 对不上发票、你方 AR 还在催款”。"
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Priya",
+      "en": "And look at this GL code. Neither finance nor legal ever approved this maintenance fee.",
+      "zh": "再看这个总账科目。这笔维护费财务和法务都没批过。",
+      "en_orig": "Look at this GL code. Neither our finance agency nor legal approved this fee.",
+      "zh_orig": "看这个总账科目。无论是财务代理还是法务都没批过这项维护费。",
+      "domain_words_in_line": [
+        "GL"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "GL"
+      ],
+      "note_zh": "原句“finance agency（财务代理）”不符合场景，改为公司内部的 finance。"
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Kenji",
+      "en": "Ah. Someone on my team forgot to fix the catalogue entry before it went out.",
+      "zh": "啊，是我团队里有人在发出去之前忘了改目录条目。",
+      "en_orig": "Somebody on my team forgot to fix the catalogue entry before sending it.",
+      "zh_orig": "我团队里有人发报价前忘了修正目录里的条目。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 9,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "We can't track costs if every country codes them to a different GL account.",
+      "zh": "如果每个国家都把成本记到不同的总账科目，我们根本没法追踪。",
+      "en_orig": "We cannot track costs easily if every country uses a different GL shape.",
+      "zh_orig": "如果每个国家都用不同的总账格式，我们根本没法轻松追踪成本。",
+      "domain_words_in_line": [
+        "GL"
+      ],
+      "chunks_in_line": [
+        "code to a GL account"
+      ],
+      "explained_words": [
+        "GL",
+        "code to a GL account"
+      ],
+      "note_zh": "原句“different GL shape”不是地道说法，改为“记到不同的总账科目（code to a GL account）”。"
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Priya",
+      "en": "Classic trap: cheap upfront, expensive support.",
+      "zh": "典型陷阱：前期便宜，运维昂贵。",
+      "en_orig": "Even a university student can see that low upfront fees hide support traps.",
+      "zh_orig": "连大学生都能看出来，低前期报价背后藏着高额运维陷阱。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "classic trap"
+      ],
+      "explained_words": [
+        "classic trap"
+      ]
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Kenji",
+      "en": "I get it. My sister runs a small garden shop, and she hates surprise bills too.",
+      "zh": "我明白。我妹妹开了家小园艺店，她也最讨厌意外账单。",
+      "en_orig": "My sister runs a small garden shop and hates surprise bills too.",
+      "zh_orig": "我妹妹开了家小园艺店，她也最讨厌意料之外的账单。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "I get it"
+      ],
+      "explained_words": [
+        "I get it"
+      ]
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Then you'll understand. We're not tiptoeing around this, and we're not going over budget.",
+      "zh": "那你应该能理解。这件事我们不会绕着走，也不会超预算。",
+      "en_orig": "We will not dance around a rock of debt or cross our budget line.",
+      "zh_orig": "我们绝不会绕着债务雷区跳舞，也绝不越过预算红线。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "tiptoe around",
+        "go over budget"
+      ],
+      "explained_words": [
+        "tiptoe around",
+        "go over budget"
+      ]
+    },
+    {
+      "line_id": 13,
+      "scene_id": 3,
+      "speaker": "Priya",
+      "en": "Another bidder has already sent a clean TCO model with punchout catalogue pricing.",
+      "zh": "另一家投标方已经交了一份很清楚的 TCO 模型，还附带 punchout 目录定价。",
+      "en_orig": "One female candidate vendor already offered a very clean punchout TCO model.",
+      "zh_orig": "另一家女性总监带队的候选供应商已经交出了非常透明的直连目录 TCO 模型。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": [],
+      "note_zh": "原句强调候选供应商是“女性”，与业务无关，删去；“punchout TCO model”搭配不当，改为 TCO 模型 + punchout 目录定价。"
+    },
+    {
+      "line_id": 14,
+      "scene_id": 4,
+      "speaker": "Kenji",
+      "en": "Please don't cut us out yet! I'll take full responsibility for fixing this.",
+      "zh": "先别把我们踢出局！整改的事我全权负责。",
+      "en_orig": "Please do not drop us into the sea! I take full responsibility ahead.",
+      "zh_orig": "请别把我们直接踢出局！接下来的整改责任我全权承担。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "cut sb out",
+        "take full responsibility for"
+      ],
+      "explained_words": [
+        "cut sb out",
+        "take full responsibility for"
+      ]
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Fine. Drop the bells and whistles, benchmark the SLA, and cap your margin.",
+      "zh": "行。去掉那些花哨的附加功能，SLA 按行业基准来，再给你们的利润率设个上限。",
+      "en_orig": "Fine. Strip out the fancy magazine clothes and lock a benchmark SLA margin cap.",
+      "zh_orig": "行。去掉那些花哨的包装噱头，把对标行业基准的 SLA 和利润上限锁死。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "bells and whistles",
+        "cap your margin"
+      ],
+      "explained_words": [
+        "bells and whistles",
+        "cap your margin"
+      ],
+      "note_zh": "原句“lock a benchmark SLA margin cap”把三件事混在一起，拆成：SLA 对标基准、利润率设上限。"
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Priya",
+      "en": "And build the FX assumptions into the baseline, so the TCO actually holds up.",
+      "zh": "另外把汇率假设也放进基线里，这样 TCO 才站得住。",
+      "en_orig": "Also tie exchange-rate hedging into the baseline so our dream TCO stays real.",
+      "zh_orig": "同时把汇率对冲绑进成本基线里，这样我们理想的 TCO 才不会落空。",
+      "domain_words_in_line": [
+        "baseline"
+      ],
+      "chunks_in_line": [
+        "hold up"
+      ],
+      "explained_words": [
+        "baseline",
+        "hold up"
+      ],
+      "note_zh": "原句说把“汇率对冲”绑进基线，更准确的做法是把汇率假设（或对冲锁定汇率）纳入成本基线。"
+    },
+    {
+      "line_id": 17,
+      "scene_id": 4,
+      "speaker": "Kenji",
+      "en": "Understood. A reconciled ledger, by noon.",
+      "zh": "明白。中午前给你们一份对过账的明细。",
+      "en_orig": "Understood. I will send a clean, audited ledger sheet before noon today.",
+      "zh_orig": "明白。我今天中午前就把核对干净的总账明细表发过来。",
+      "domain_words_in_line": [
+        "ledger"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "ledger"
+      ],
+      "note_zh": "原句“audited ledger”意为经审计的账，几小时内不可能完成外部审计，改为 reconciled（已对账）。"
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "go on",
+      "surface": "Go on.",
+      "line_id": 2,
+      "zh": "你说、继续说",
+      "function": "控场推进",
+      "register": "casual",
+      "explain": "示意对方继续讲下去，简短自然。",
+      "alt": "I'm listening."
+    },
+    {
+      "chunk": "double what we budgeted",
+      "surface": "double what we budgeted",
+      "line_id": 3,
+      "zh": "是预算的两倍",
+      "function": "汇报总结",
+      "register": "neutral",
+      "explain": "double/triple + what 从句，用于和预算或去年数对比，比 doubles 更清楚。",
+      "alt": "twice the budget"
+    },
+    {
+      "chunk": "tie back to",
+      "surface": "tie back to our fiscal baseline",
+      "line_id": 4,
+      "zh": "能对回、勾稽到",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "财务对账常用：数字要能对回总账、预算或合同。",
+      "alt": "reconcile to"
+    },
+    {
+      "chunk": "come with",
+      "surface": "comes with a whole range of",
+      "line_id": 5,
+      "zh": "自带、附带",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "描述产品包含的功能或服务；听到时要问是否另收费。",
+      "alt": "include"
+    },
+    {
+      "chunk": "be straight with",
+      "surface": "let's be straight with each other",
+      "line_id": 6,
+      "zh": "坦诚相待、有话直说",
+      "function": "开场寒暄",
+      "register": "casual",
+      "explain": "进入尖锐话题前的铺垫，比 honest conversation 更口语。",
+      "alt": "let's be upfront"
+    },
+    {
+      "chunk": "chase sb",
+      "surface": "your AR team keeps chasing us",
+      "line_id": 6,
+      "zh": "向某人催款",
+      "function": "专业搭配",
+      "register": "casual",
+      "explain": "chase 指催款、催进度，财务和采购中极常用。",
+      "alt": "follow up on payment"
+    },
+    {
+      "chunk": "code to a GL account",
+      "surface": "codes them to a different GL account",
+      "line_id": 9,
+      "zh": "记入某总账科目",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "code 作动词表示把费用归入某个科目或成本中心。",
+      "alt": "book to"
+    },
+    {
+      "chunk": "classic trap",
+      "surface": "Classic trap",
+      "line_id": 10,
+      "zh": "典型陷阱",
+      "function": "风险提示",
+      "register": "casual",
+      "explain": "点出常见坑，后接冒号或解释。",
+      "alt": "the usual trap"
+    },
+    {
+      "chunk": "I get it",
+      "surface": "I get it.",
+      "line_id": 11,
+      "zh": "我明白",
+      "function": "同意让步",
+      "register": "casual",
+      "explain": "表示理解对方立场，不一定代表同意。",
+      "alt": "I understand."
+    },
+    {
+      "chunk": "tiptoe around",
+      "surface": "We're not tiptoeing around this",
+      "line_id": 12,
+      "zh": "小心回避、绕着走",
+      "function": "异议拒绝",
+      "register": "casual",
+      "explain": "表示不会回避问题，要正面处理。",
+      "alt": "dance around"
+    },
+    {
+      "chunk": "go over budget",
+      "surface": "we're not going over budget",
+      "line_id": 12,
+      "zh": "超预算",
+      "function": "风险提示",
+      "register": "neutral",
+      "explain": "最常用的超支说法；不要说 cross the budget line。",
+      "alt": "exceed the budget"
+    },
+    {
+      "chunk": "cut sb out",
+      "surface": "don't cut us out",
+      "line_id": 14,
+      "zh": "把某人排除在外",
+      "function": "施压谈判",
+      "register": "casual",
+      "explain": "供应商担心被踢出供应商名单时常用。",
+      "alt": "drop us"
+    },
+    {
+      "chunk": "take full responsibility for",
+      "surface": "take full responsibility for fixing this",
+      "line_id": 14,
+      "zh": "对……负全责",
+      "function": "跟进收尾",
+      "register": "neutral",
+      "explain": "for 后接名词或动名词；表态承担责任。",
+      "alt": "own the fix"
+    },
+    {
+      "chunk": "bells and whistles",
+      "surface": "the bells and whistles",
+      "line_id": 15,
+      "zh": "花哨的附加功能",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "指不必要的附加功能或包装，常用于砍掉溢价。",
+      "alt": "extras"
+    },
+    {
+      "chunk": "cap your margin",
+      "surface": "cap your margin",
+      "line_id": 15,
+      "zh": "给你们的利润率设上限",
+      "function": "施压谈判",
+      "register": "neutral",
+      "explain": "开卷定价或成本加成模式中常见，cap 作动词。",
+      "alt": "put a ceiling on your margin"
+    },
+    {
+      "chunk": "hold up",
+      "surface": "the TCO actually holds up",
+      "line_id": 16,
+      "zh": "站得住脚、经得起检验",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "形容模型、论据、数字经得起推敲。",
+      "alt": "stand up to scrutiny"
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "the annualized support run-rate is double what we budgeted",
+      "zh": "按年化算的运维费用是预算的两倍",
+      "scenario": "揭示低买价高运维的 TCO 陷阱"
+    },
+    {
+      "en": "every dollar and pound has to tie back to our fiscal baseline and the general ledger",
+      "zh": "每一美元、每一英镑都得能对回财年基线和总账",
+      "scenario": "要求成本可对账"
+    },
+    {
+      "en": "Our AP team can't match your invoices",
+      "zh": "我们应付团队对不上你们的发票",
+      "scenario": "指出供应商开票问题"
+    },
+    {
+      "en": "Drop the bells and whistles, benchmark the SLA, and cap your margin.",
+      "zh": "去掉花哨的附加功能，SLA 按行业基准来，再给利润率设上限。",
+      "scenario": "给供应商整改要求"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "在买卖双方之间，关于 AP 和 AR，哪种说法正确？",
+      "options": [
+        "A. 买方的发票记在买方的 AR",
+        "B. AP 是应付账款，属于买方；供应商对应的是 AR 应收账款",
+        "C. 供应商同时管理双方的 AP 和 AR",
+        "D. AP 和 AR 都是总账科目代码"
+      ],
+      "answer": 1,
+      "explain": "买方付款记 AP（应付），供应商收款记 AR（应收），所以 Alex 说 our AP team 和 your AR team。"
+    },
+    {
+      "q": "“annualized run-rate”最接近哪种意思？",
+      "options": [
+        "A. 按当前月/季度水平折算成全年的费用",
+        "B. 去年全年的实际费用",
+        "C. 一次性采购价",
+        "D. 合同总价"
+      ],
+      "answer": 0,
+      "explain": "run-rate 指按当前水平推算的持续费用，annualized 表示折算为全年。"
+    },
+    {
+      "q": "你想跟供应商开门见山谈问题，下面最自然的开场是？",
+      "options": [
+        "A. Let us have an honest conversation.",
+        "B. Kenji, let's be straight with each other.",
+        "C. I will speak with honest words now.",
+        "D. Please accept my honest talk."
+      ],
+      "answer": 1,
+      "explain": "let's be straight with each other 口语自然，Let us 开头是翻译腔。"
+    },
+    {
+      "q": "你想说“我们这件事不会超预算”，最地道的是？",
+      "options": [
+        "A. We will not cross our budget line.",
+        "B. We do not dance over budget.",
+        "C. Our budget will not be passed by us.",
+        "D. We're not going over budget."
+      ],
+      "answer": 3,
+      "explain": "go over budget 是最常用的“超预算”说法。"
+    },
+    {
+      "q": "本集结尾 Kenji 承诺在中午前提交什么？",
+      "options": [
+        "A. 经外部审计的财务报告",
+        "B. 新的服务器报价单",
+        "C. 对过账的账目明细",
+        "D. punchout 目录"
+      ],
+      "answer": 2,
+      "explain": "Kenji 说 A reconciled ledger, by noon——对过账的明细，而不是外部审计报告。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "AP": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "应付账款（Accounts Payable）",
+      "is_domain": true,
+      "explain": "本集《TCO 全生命周期建模：识破低买价高运维的隐形陷阱》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "AP and AR billing is messy"
+      ]
+    },
+    "AR": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "应收账款（Accounts Receivable）",
+      "is_domain": true,
+      "explain": "本集《TCO 全生命周期建模：识破低买价高运维的隐形陷阱》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "AP and AR billing reconciliation"
+      ]
+    },
+    "ledger": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "分类账 / 账簿",
+      "is_domain": true,
+      "explain": "本集《TCO 全生命周期建模：识破低买价高运维的隐形陷阱》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "match our baseline in the general ledger"
+      ]
+    },
+    "GL": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "总账科目（General Ledger）",
+      "is_domain": true,
+      "explain": "本集《TCO 全生命周期建模：识破低买价高运维的隐形陷阱》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Look at this GL code."
+      ]
+    },
+    "fiscal": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "财年的 / 财政的",
+      "is_domain": true,
+      "explain": "本集《TCO 全生命周期建模：识破低买价高运维的隐形陷阱》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "match our fiscal baseline"
+      ]
+    },
+    "quarterly": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "季度的",
+      "is_domain": true,
+      "explain": "本集《TCO 全生命周期建模：识破低买价高运维的隐形陷阱》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "quarterly burn-rate climbing"
+      ]
+    },
+    "annualized": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "年化的",
+      "is_domain": true,
+      "explain": "本集《TCO 全生命周期建模：识破低买价高运维的隐形陷阱》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "the annualized run-rate doubles"
+      ]
+    },
+    "run-rate": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "常态运营成本率 / 年化运行速率",
+      "is_domain": true,
+      "explain": "本集《TCO 全生命周期建模：识破低买价高运维的隐形陷阱》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "annualized run-rate doubles"
+      ]
+    },
+    "burn-rate": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "资金消耗率 / 烧钱速率",
+      "is_domain": true,
+      "explain": "本集《TCO 全生命周期建模：识破低买价高运维的隐形陷阱》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "quarterly burn-rate climbing"
+      ]
+    },
+    "baseline": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "基准线 / 成本基线",
+      "is_domain": true,
+      "explain": "本集《TCO 全生命周期建模：识破低买价高运维的隐形陷阱》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "lock our fiscal baseline"
+      ]
+    },
+    "go on": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "你说、继续说",
+      "explain": "示意对方继续讲下去，简短自然。（语体：随意）",
+      "extensions": [
+        "I'm listening."
+      ],
+      "function": "控场推进",
+      "register": "casual",
+      "surface": "Go on.",
+      "line_id": 2
+    },
+    "double what we budgeted": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "是预算的两倍",
+      "explain": "double/triple + what 从句，用于和预算或去年数对比，比 doubles 更清楚。（语体：中性）",
+      "extensions": [
+        "twice the budget"
+      ],
+      "function": "汇报总结",
+      "register": "neutral",
+      "surface": "double what we budgeted",
+      "line_id": 3
+    },
+    "tie back to": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "能对回、勾稽到",
+      "explain": "财务对账常用：数字要能对回总账、预算或合同。（语体：中性）",
+      "extensions": [
+        "reconcile to"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "tie back to our fiscal baseline",
+      "line_id": 4
+    },
+    "come with": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "自带、附带",
+      "explain": "描述产品包含的功能或服务；听到时要问是否另收费。（语体：中性）",
+      "extensions": [
+        "include"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "comes with a whole range of",
+      "line_id": 5
+    },
+    "be straight with": {
+      "ipa": "",
+      "pos": "地道搭配 · 开场寒暄",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "坦诚相待、有话直说",
+      "explain": "进入尖锐话题前的铺垫，比 honest conversation 更口语。（语体：随意）",
+      "extensions": [
+        "let's be upfront"
+      ],
+      "function": "开场寒暄",
+      "register": "casual",
+      "surface": "let's be straight with each other",
+      "line_id": 6
+    },
+    "chase sb": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "向某人催款",
+      "explain": "chase 指催款、催进度，财务和采购中极常用。（语体：随意）",
+      "extensions": [
+        "follow up on payment"
+      ],
+      "function": "专业搭配",
+      "register": "casual",
+      "surface": "your AR team keeps chasing us",
+      "line_id": 6
+    },
+    "code to a GL account": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "记入某总账科目",
+      "explain": "code 作动词表示把费用归入某个科目或成本中心。（语体：中性）",
+      "extensions": [
+        "book to"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "codes them to a different GL account",
+      "line_id": 9
+    },
+    "classic trap": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "典型陷阱",
+      "explain": "点出常见坑，后接冒号或解释。（语体：随意）",
+      "extensions": [
+        "the usual trap"
+      ],
+      "function": "风险提示",
+      "register": "casual",
+      "surface": "Classic trap",
+      "line_id": 10
+    },
+    "I get it": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "我明白",
+      "explain": "表示理解对方立场，不一定代表同意。（语体：随意）",
+      "extensions": [
+        "I understand."
+      ],
+      "function": "同意让步",
+      "register": "casual",
+      "surface": "I get it.",
+      "line_id": 11
+    },
+    "tiptoe around": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "小心回避、绕着走",
+      "explain": "表示不会回避问题，要正面处理。（语体：随意）",
+      "extensions": [
+        "dance around"
+      ],
+      "function": "异议拒绝",
+      "register": "casual",
+      "surface": "We're not tiptoeing around this",
+      "line_id": 12
+    },
+    "go over budget": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "超预算",
+      "explain": "最常用的超支说法；不要说 cross the budget line。（语体：中性）",
+      "extensions": [
+        "exceed the budget"
+      ],
+      "function": "风险提示",
+      "register": "neutral",
+      "surface": "we're not going over budget",
+      "line_id": 12
+    },
+    "cut sb out": {
+      "ipa": "",
+      "pos": "地道搭配 · 施压谈判",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "把某人排除在外",
+      "explain": "供应商担心被踢出供应商名单时常用。（语体：随意）",
+      "extensions": [
+        "drop us"
+      ],
+      "function": "施压谈判",
+      "register": "casual",
+      "surface": "don't cut us out",
+      "line_id": 14
+    },
+    "take full responsibility for": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "对……负全责",
+      "explain": "for 后接名词或动名词；表态承担责任。（语体：中性）",
+      "extensions": [
+        "own the fix"
+      ],
+      "function": "跟进收尾",
+      "register": "neutral",
+      "surface": "take full responsibility for fixing this",
+      "line_id": 14
+    },
+    "bells and whistles": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "花哨的附加功能",
+      "explain": "指不必要的附加功能或包装，常用于砍掉溢价。（语体：随意）",
+      "extensions": [
+        "extras"
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "the bells and whistles",
+      "line_id": 15
+    },
+    "cap your margin": {
+      "ipa": "",
+      "pos": "地道搭配 · 施压谈判",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "给你们的利润率设上限",
+      "explain": "开卷定价或成本加成模式中常见，cap 作动词。（语体：中性）",
+      "extensions": [
+        "put a ceiling on your margin"
+      ],
+      "function": "施压谈判",
+      "register": "neutral",
+      "surface": "cap your margin",
+      "line_id": 15
+    },
+    "hold up": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "站得住脚、经得起检验",
+      "explain": "形容模型、论据、数字经得起推敲。（语体：随意）",
+      "extensions": [
+        "stand up to scrutiny"
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "the TCO actually holds up",
+      "line_id": 16
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "AP",
+      "AR",
+      "ledger",
+      "GL",
+      "fiscal",
+      "quarterly",
+      "annualized",
+      "run-rate",
+      "burn-rate",
+      "baseline"
+    ],
+    "chunk_count": 16,
+    "general_words": []
+  }
+}

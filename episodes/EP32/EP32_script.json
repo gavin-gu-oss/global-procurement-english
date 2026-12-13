@@ -1,0 +1,969 @@
+{
+  "episode_id": "EP32",
+  "title_en": "Pushing Back on a SaaS Renewal Hike",
+  "title_zh": "SaaS 续约反涨价：砍掉僵尸账号与锁定续约涨幅上限",
+  "summary_zh": "SaaS 供应商 Marcus 续约时要涨价 15%，Alex 拿出 300 个闲置账号的数据，Priya 翻出防火墙漏洞与补丁迟缓的审计记录，以发 RFP 做筹码，要求砍掉闲置账号并把续约涨幅封顶每年 3%，Marcus 同意报总部审批。",
+  "title_en_v2": "Fighting the SaaS Renewal Hike",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Marcus",
+      "en": "Alex, good to see you. Let's get this renewal wrapped up today.",
+      "zh": "Alex，很高兴见到你。咱们今天把续约敲定吧。",
+      "en_orig": "Alex, it is a pleasure to settle your SaaS renewal today.",
+      "zh_orig": "Alex，很高兴今天能敲定贵司的 SaaS 续约。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "wrap up"
+      ],
+      "explained_words": [
+        "wrap up"
+      ]
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Marcus",
+      "en": "Given where the market's heading, our renewal price is going up fifteen percent.",
+      "zh": "考虑到市场走势，我们的续约价格要上调百分之十五。",
+      "en_orig": "Our initial price rises fifteen percent due to a powerful market trend.",
+      "zh_orig": "受强劲的市场趋势影响，我们首轮续约报价上调百分之十五。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Hang on, Marcus. You already raised prices once this year. We're not taking a second hit.",
+      "zh": "等一下，Marcus。你们今年已经涨过一次价了，我们不会再挨第二刀。",
+      "en_orig": "Hold on, Marcus. You cannot burn our budget reserve twice in one year.",
+      "zh_orig": "慢着，Marcus。你不能一年之内两次透支我们的预算准备金。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "take a hit"
+      ],
+      "explained_words": [
+        "take a hit"
+      ]
+    },
+    {
+      "line_id": 4,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "And we're paying for three hundred idle seats nobody's logged into in months.",
+      "zh": "而且我们还在为三百个几个月都没人登录的闲置账号付费。",
+      "en_orig": "Apparently, we currently pay for three hundred idle seats nobody uses.",
+      "zh_orig": "很明显，我们目前还在为三百个根本没人用的僵尸账号付费。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "idle seats"
+      ],
+      "explained_words": [
+        "idle seats"
+      ]
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Priya",
+      "en": "There's also a cybersecurity issue I need to raise.",
+      "zh": "另外，我还有一个网络安全问题要提。",
+      "en_orig": "Also, I want to raise a critical cybersecurity topic right now.",
+      "zh_orig": "另外，我现在要提一个非常关键的网络安全议题。",
+      "domain_words_in_line": [
+        "cybersecurity"
+      ],
+      "chunks_in_line": [
+        "raise an issue"
+      ],
+      "explained_words": [
+        "cybersecurity",
+        "raise an issue"
+      ]
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Priya",
+      "en": "Last month our engineers found a major vulnerability in your firewall configuration.",
+      "zh": "上个月我们的工程师在你们的防火墙配置里发现了一个重大漏洞。",
+      "en_orig": "Our engineer found a major vulnerability in your firewall last month.",
+      "zh_orig": "我们的工程师上个月在你们防火墙里发现了一个重大漏洞。",
+      "domain_words_in_line": [
+        "vulnerability",
+        "firewall"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "vulnerability",
+        "firewall"
+      ]
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Priya",
+      "en": "And your patching was slow. It took far too long to get a patch out.",
+      "zh": "而且你们打补丁太慢了，拖了很久才把补丁发出来。",
+      "en_orig": "Your slow patching caused a delay before the final patch arrived.",
+      "zh_orig": "你们的补丁更新太慢，导致最终修复补丁严重延期。",
+      "domain_words_in_line": [
+        "patch",
+        "patching"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "patch",
+        "patching"
+      ]
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Marcus",
+      "en": "That was a minor blip in the logs. It was never a real security incident.",
+      "zh": "那只是日志里的一个小波动，从来算不上真正的安全事件。",
+      "en_orig": "That was a minor pop in logs, not a real safety crisis.",
+      "zh_orig": "那只是日志里冒出的一个小波动，算不上真正的安全危机。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "a minor blip"
+      ],
+      "explained_words": [
+        "a minor blip"
+      ]
+    },
+    {
+      "line_id": 9,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Come on. The audit says otherwise.",
+      "zh": "得了吧。审计报告可不是这么说的。",
+      "en_orig": "Do not promote a novel story, Marcus. Look at the fresh audit.",
+      "zh_orig": "别编什么新故事了，Marcus。看看这份刚出炉的审计报告。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "says otherwise"
+      ],
+      "explained_words": [
+        "says otherwise"
+      ]
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Priya",
+      "en": "We run a zero-trust architecture. Every record has to be encrypted, at rest and in transit.",
+      "zh": "我们采用零信任架构，每条记录都必须加密，无论是存储时还是传输中。",
+      "en_orig": "We employ strict zero-trust architecture and must encrypt every record.",
+      "zh_orig": "我们采用严格的零信任架构，必须对每一条记录进行加密。",
+      "domain_words_in_line": [
+        "encrypt",
+        "zero-trust",
+        "architecture"
+      ],
+      "chunks_in_line": [
+        "at rest and in transit"
+      ],
+      "explained_words": [
+        "encrypt",
+        "zero-trust",
+        "architecture",
+        "at rest and in transit"
+      ]
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Priya",
+      "en": "Strong encryption and proven scalability are non-negotiable as we move more workloads to the cloud.",
+      "zh": "随着更多业务上云，强加密和经过验证的可扩展性是没得商量的。",
+      "en_orig": "Strong encryption and true scalability are essential for our cloud path.",
+      "zh_orig": "强加密和真正的可扩展性，对我们的云端演进路径至关重要。",
+      "domain_words_in_line": [
+        "encryption",
+        "scalability"
+      ],
+      "chunks_in_line": [
+        "non-negotiable"
+      ],
+      "explained_words": [
+        "encryption",
+        "scalability",
+        "non-negotiable"
+      ]
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "So before we go out to market with a full RFP and benchmark you against other vendors, here's what I'd suggest.",
+      "zh": "所以在我们正式发 RFP、拿你们和其他厂商做对标之前，我先提个建议。",
+      "en_orig": "So here is my suggestion before we run an RFP benchmark on earth.",
+      "zh_orig": "所以在我面向全球发 RFP 做价格对标之前，给你提个建议。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "go out to market"
+      ],
+      "explained_words": [
+        "go out to market"
+      ]
+    },
+    {
+      "line_id": 13,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "We can get competing quotes anytime, and we'll use that leverage.",
+      "zh": "我们随时能拿到竞争对手的报价，而且我们会用好这个筹码。",
+      "en_orig": "We can gather rival quotes and use our leverage for a fair discount.",
+      "zh_orig": "我们随时能收集竞争对手报价，用议价筹码拿下合理折扣。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "use leverage"
+      ],
+      "explained_words": [
+        "use leverage"
+      ]
+    },
+    {
+      "line_id": 14,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Remove every unused seat, and cap renewal increases at three percent a year.",
+      "zh": "把所有没用的账号砍掉，续约涨幅每年封顶百分之三。",
+      "en_orig": "Cut all unused seats and cap renewal hikes at three percent.",
+      "zh_orig": "砍掉所有闲置账号，并把续约涨幅上限锁死在百分之三。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "cap ... at"
+      ],
+      "explained_words": [
+        "cap ... at"
+      ]
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Marcus",
+      "en": "Look, I'm all for a fair deal. I don't want to rock the boat.",
+      "zh": "听我说，我完全赞成公平交易，我也不想把关系搞僵。",
+      "en_orig": "Wait, I am a fan of fair deals, not rocking the boat.",
+      "zh_orig": "等等，我一向支持公平交易，可不想把船弄翻了。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "I'm all for",
+        "rock the boat"
+      ],
+      "explained_words": [
+        "I'm all for",
+        "rock the boat"
+      ]
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Marcus",
+      "en": "But a data migration would put your RTO and RPO at risk, wouldn't it?",
+      "zh": "不过真做数据迁移，你们的 RTO 和 RPO 也会有风险吧？",
+      "en_orig": "A data migration would hurt your RTO and RPO metrics, right?",
+      "zh_orig": "真要搞数据迁移，你们的 RTO 和 RPO 指标也会受影响吧？",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "put ... at risk"
+      ],
+      "explained_words": [
+        "put ... at risk"
+      ]
+    },
+    {
+      "line_id": 17,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Our team's already mapped out a clean exit plan. I'd think twice, Marcus.",
+      "zh": "我们团队已经规划好了干净的退出方案。我劝你再想想，Marcus。",
+      "en_orig": "Our tech union already mapped a clean exit, man, so think twice.",
+      "zh_orig": "老兄，我们技术团队已经画好平滑退场路线了，你再掂量掂量。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "think twice"
+      ],
+      "explained_words": [
+        "think twice"
+      ]
+    },
+    {
+      "line_id": 18,
+      "scene_id": 4,
+      "speaker": "Priya",
+      "en": "We need reliable support, not pretty slides.",
+      "zh": "我们要的是靠谱的支持，不是好看的 PPT。",
+      "en_orig": "Mostly, we desire reliable aid, not pretty flower slides in the kitchen.",
+      "zh_orig": "说到底我们要的是靠谱的技术支持，不是茶水间里花哨的 PPT。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 19,
+      "scene_id": 4,
+      "speaker": "Marcus",
+      "en": "Fine, you drive a hard bargain. I'll take the cap to HQ for approval.",
+      "zh": "行，你们真会砍价。我把这个涨幅上限报给总部审批。",
+      "en_orig": "Fine, you engage tough. I will attract HQ approval for that cap.",
+      "zh_orig": "行，你们谈得真硬。我去向总部申请批准这个涨幅上限。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "drive a hard bargain"
+      ],
+      "explained_words": [
+        "drive a hard bargain"
+      ]
+    },
+    {
+      "line_id": 20,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Great. Send the revised order form by Friday so Finance can sign off on the savings.",
+      "zh": "很好。周五前把修改后的订单表发过来，财务好对这笔降本做确认。",
+      "en_orig": "Great. Send the revised contract by week end for savings sign-off before the beach.",
+      "zh_orig": "很好。周末我去海边度假前，把修改后的合同发来做降本确权吧。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "sign off on"
+      ],
+      "explained_words": [
+        "sign off on"
+      ],
+      "note_zh": "原句“去海边度假前”与业务无关，已删去；“降本确权”用 sign off on the savings 表达。"
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "wrap up",
+      "surface": "wrapped up",
+      "line_id": 1,
+      "zh": "敲定、收尾",
+      "function": "控场推进",
+      "register": "casual",
+      "explain": "表示把谈判、会议或项目了结，常用 get something wrapped up。供应商常用来制造成交紧迫感。",
+      "alt": "close out"
+    },
+    {
+      "chunk": "take a hit",
+      "surface": "taking a second hit",
+      "line_id": 3,
+      "zh": "承受损失/打击",
+      "function": "异议拒绝",
+      "register": "casual",
+      "explain": "表示预算或利润被削一块，拒绝再次涨价时很有力：We're not taking another hit。",
+      "alt": "absorb another increase"
+    },
+    {
+      "chunk": "idle seats",
+      "surface": "idle seats",
+      "line_id": 4,
+      "zh": "闲置账号/席位",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "SaaS 按席位（seat）计费，长期无人登录的叫 idle/unused seats，也叫 shelfware，续约前做 true-down 的依据。",
+      "alt": "unused licenses"
+    },
+    {
+      "chunk": "raise an issue",
+      "surface": "issue I need to raise",
+      "line_id": 5,
+      "zh": "提出一个问题",
+      "function": "控场推进",
+      "register": "neutral",
+      "explain": "会议中引出新议题的常用说法，比 say a problem 地道。注意 raise 是及物动词，不要和 rise 混用。",
+      "alt": "flag a concern"
+    },
+    {
+      "chunk": "a minor blip",
+      "surface": "a minor blip",
+      "line_id": 8,
+      "zh": "小插曲、小波动",
+      "function": "异议拒绝",
+      "register": "casual",
+      "explain": "供应商淡化问题的典型说法，听到时要追问证据。",
+      "alt": "a one-off glitch"
+    },
+    {
+      "chunk": "says otherwise",
+      "surface": "The audit says otherwise.",
+      "line_id": 9,
+      "zh": "（证据）显示的并非如此",
+      "function": "异议拒绝",
+      "register": "neutral",
+      "explain": "用数据或文件反驳对方，不必直接说 You're wrong，更有专业感。",
+      "alt": "The data tells a different story."
+    },
+    {
+      "chunk": "at rest and in transit",
+      "surface": "at rest and in transit",
+      "line_id": 10,
+      "zh": "存储时和传输中",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "数据加密要求的标准表述，安全问卷和 DPA 里必见。顺序一般是 at rest and in transit。",
+      "alt": "both stored and in motion"
+    },
+    {
+      "chunk": "non-negotiable",
+      "surface": "non-negotiable",
+      "line_id": 11,
+      "zh": "没得商量的硬性要求",
+      "function": "施压谈判",
+      "register": "neutral",
+      "explain": "明确划底线时用，比 very important 强烈得多。",
+      "alt": "a hard requirement"
+    },
+    {
+      "chunk": "go out to market",
+      "surface": "go out to market",
+      "line_id": 12,
+      "zh": "公开寻源、向市场询价",
+      "function": "施压谈判",
+      "register": "neutral",
+      "explain": "采购术语，表示启动 RFP/RFQ 向多家供应商询价，常作为对在位供应商的施压信号。",
+      "alt": "run a competitive tender"
+    },
+    {
+      "chunk": "use leverage",
+      "surface": "use that leverage",
+      "line_id": 13,
+      "zh": "利用议价筹码",
+      "function": "施压谈判",
+      "register": "neutral",
+      "explain": "leverage 作名词指谈判筹码；use/have leverage。不要说 use our power。",
+      "alt": "play that card"
+    },
+    {
+      "chunk": "cap ... at",
+      "surface": "cap renewal increases at three percent",
+      "line_id": 14,
+      "zh": "把……上限定为",
+      "function": "条件交换",
+      "register": "neutral",
+      "explain": "合同里锁价常用：cap the uplift at 3% per year。注意介词用 at。",
+      "alt": "limit increases to"
+    },
+    {
+      "chunk": "I'm all for",
+      "surface": "I'm all for",
+      "line_id": 15,
+      "zh": "我完全赞成",
+      "function": "同意让步",
+      "register": "casual",
+      "explain": "先表态支持原则，后面通常跟 but 转折提出自己的条件。",
+      "alt": "I fully support"
+    },
+    {
+      "chunk": "rock the boat",
+      "surface": "rock the boat",
+      "line_id": 15,
+      "zh": "惹麻烦、破坏现状",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "表示不想打破现有关系或平衡，口语常用 don't want to rock the boat。",
+      "alt": "upset the apple cart"
+    },
+    {
+      "chunk": "put ... at risk",
+      "surface": "put your RTO and RPO at risk",
+      "line_id": 16,
+      "zh": "使……面临风险",
+      "function": "风险提示",
+      "register": "neutral",
+      "explain": "提示后果的常用结构，宾语放中间：put the project at risk。",
+      "alt": "jeopardize"
+    },
+    {
+      "chunk": "think twice",
+      "surface": "I'd think twice",
+      "line_id": 17,
+      "zh": "三思、再掂量掂量",
+      "function": "施压谈判",
+      "register": "casual",
+      "explain": "委婉警告对方别轻举妄动，I'd think twice 比 You should think 更有分寸。",
+      "alt": "I'd reconsider"
+    },
+    {
+      "chunk": "drive a hard bargain",
+      "surface": "you drive a hard bargain",
+      "line_id": 19,
+      "zh": "很会讨价还价",
+      "function": "同意让步",
+      "register": "casual",
+      "explain": "谈判中让步时的半调侃说法，承认对方强硬。",
+      "alt": "you negotiate hard"
+    },
+    {
+      "chunk": "sign off on",
+      "surface": "sign off on the savings",
+      "line_id": 20,
+      "zh": "批准、签字确认",
+      "function": "跟进收尾",
+      "register": "neutral",
+      "explain": "表示正式审批确认，财务确认降本常说 sign off on the savings。别漏掉 on。",
+      "alt": "approve"
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "we're paying for three hundred idle seats",
+      "zh": "我们还在为三百个闲置账号付费",
+      "scenario": "续约前用账号审计数据压价"
+    },
+    {
+      "en": "Every record has to be encrypted, at rest and in transit.",
+      "zh": "每条记录都必须加密，无论存储时还是传输中。",
+      "scenario": "向供应商提出数据安全硬性要求"
+    },
+    {
+      "en": "cap renewal increases at three percent a year",
+      "zh": "续约涨幅每年封顶百分之三",
+      "scenario": "锁定续约涨价上限"
+    },
+    {
+      "en": "you drive a hard bargain",
+      "zh": "你们真会砍价",
+      "scenario": "供应商让步时的回应（反过来也能听懂对方在让步）"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "“零信任架构（zero-trust architecture）”的核心原则是？",
+      "options": [
+        "A. 内网流量默认可信，只防外部",
+        "B. 只要装了防火墙就无需加密",
+        "C. 默认不信任任何用户或设备，每次访问都要验证",
+        "D. 只信任供应商提供的设备"
+      ],
+      "answer": 2,
+      "explain": "零信任即 never trust, always verify：无论内外网，每次访问都需身份验证和授权。"
+    },
+    {
+      "q": "续约谈判里 idle seats 指什么？",
+      "options": [
+        "A. 长期无人使用、仍在计费的账号席位",
+        "B. 预留给新员工的免费账号",
+        "C. 供应商赠送的测试账号",
+        "D. 已经注销的账号"
+      ],
+      "answer": 0,
+      "explain": "idle/unused seats 是在计费却没人用的席位，续约时应 true-down 砍掉。"
+    },
+    {
+      "q": "你想告诉供应商“我们随时能拿到别家报价，会用这个筹码”，最地道的是？",
+      "options": [
+        "A. We can collect enemy prices and use our power.",
+        "B. We can get competing quotes anytime, and we'll use that leverage.",
+        "C. We are able to gather rivals' price at any time.",
+        "D. Other suppliers price is our weapon."
+      ],
+      "answer": 1,
+      "explain": "competing quotes 和 leverage 是采购谈判的标准用词。"
+    },
+    {
+      "q": "想把续约涨幅限制在每年 3%，合同里最常见的表达是？",
+      "options": [
+        "A. Increase must be small, 3%.",
+        "B. We limit the rising to 3 percent.",
+        "C. Price goes up 3% maximum maybe.",
+        "D. Renewal increases are capped at 3% per year."
+      ],
+      "answer": 3,
+      "explain": "be capped at 是锁定涨幅上限的标准写法。"
+    },
+    {
+      "q": "Marcus 最后对 3% 涨幅上限的态度是？",
+      "options": [
+        "A. 当场拒绝",
+        "B. 同意砍账号但不接受上限",
+        "C. 把上限报给总部审批",
+        "D. 要求客户先签三年合同"
+      ],
+      "answer": 2,
+      "explain": "Marcus 说 I'll take the cap to HQ for approval，即报总部审批。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "encryption": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "加密技术 / 加密机制",
+      "is_domain": true,
+      "explain": "本集《SaaS 续约反涨价：砍掉僵尸账号与锁定续约涨幅上限》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Strong encryption is essential for our data."
+      ]
+    },
+    "encrypt": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "加密（动词）",
+      "is_domain": true,
+      "explain": "本集《SaaS 续约反涨价：砍掉僵尸账号与锁定续约涨幅上限》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "We must encrypt every customer record."
+      ]
+    },
+    "cybersecurity": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "网络安全",
+      "is_domain": true,
+      "explain": "本集《SaaS 续约反涨价：砍掉僵尸账号与锁定续约涨幅上限》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Raise a critical cybersecurity topic now."
+      ]
+    },
+    "vulnerability": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "安全漏洞",
+      "is_domain": true,
+      "explain": "本集《SaaS 续约反涨价：砍掉僵尸账号与锁定续约涨幅上限》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Our engineer found a major vulnerability."
+      ]
+    },
+    "patch": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "安全补丁",
+      "is_domain": true,
+      "explain": "本集《SaaS 续约反涨价：砍掉僵尸账号与锁定续约涨幅上限》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "The final security patch arrived late."
+      ]
+    },
+    "patching": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "打补丁 / 补丁维护",
+      "is_domain": true,
+      "explain": "本集《SaaS 续约反涨价：砍掉僵尸账号与锁定续约涨幅上限》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Slow patching caused a compliance delay."
+      ]
+    },
+    "firewall": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "防火墙",
+      "is_domain": true,
+      "explain": "本集《SaaS 续约反涨价：砍掉僵尸账号与锁定续约涨幅上限》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Check the firewall rules before renewal."
+      ]
+    },
+    "zero-trust": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "零信任（安全架构）",
+      "is_domain": true,
+      "explain": "本集《SaaS 续约反涨价：砍掉僵尸账号与锁定续约涨幅上限》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "We employ strict zero-trust architecture."
+      ]
+    },
+    "architecture": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "系统架构",
+      "is_domain": true,
+      "explain": "本集《SaaS 续约反涨价：砍掉僵尸账号与锁定续约涨幅上限》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Review the vendor's cloud architecture."
+      ]
+    },
+    "scalability": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "可扩展性",
+      "is_domain": true,
+      "explain": "本集《SaaS 续约反涨价：砍掉僵尸账号与锁定续约涨幅上限》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "True scalability matters as teams grow."
+      ]
+    },
+    "wrap up": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "敲定、收尾",
+      "explain": "表示把谈判、会议或项目了结，常用 get something wrapped up。供应商常用来制造成交紧迫感。（语体：随意）",
+      "extensions": [
+        "close out"
+      ],
+      "function": "控场推进",
+      "register": "casual",
+      "surface": "wrapped up",
+      "line_id": 1
+    },
+    "take a hit": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "承受损失/打击",
+      "explain": "表示预算或利润被削一块，拒绝再次涨价时很有力：We're not taking another hit。（语体：随意）",
+      "extensions": [
+        "absorb another increase"
+      ],
+      "function": "异议拒绝",
+      "register": "casual",
+      "surface": "taking a second hit",
+      "line_id": 3
+    },
+    "idle seats": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "闲置账号/席位",
+      "explain": "SaaS 按席位（seat）计费，长期无人登录的叫 idle/unused seats，也叫 shelfware，续约前做 true-down 的依据。（语体：中性）",
+      "extensions": [
+        "unused licenses"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "idle seats",
+      "line_id": 4
+    },
+    "raise an issue": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "提出一个问题",
+      "explain": "会议中引出新议题的常用说法，比 say a problem 地道。注意 raise 是及物动词，不要和 rise 混用。（语体：中性）",
+      "extensions": [
+        "flag a concern"
+      ],
+      "function": "控场推进",
+      "register": "neutral",
+      "surface": "issue I need to raise",
+      "line_id": 5
+    },
+    "a minor blip": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "小插曲、小波动",
+      "explain": "供应商淡化问题的典型说法，听到时要追问证据。（语体：随意）",
+      "extensions": [
+        "a one-off glitch"
+      ],
+      "function": "异议拒绝",
+      "register": "casual",
+      "surface": "a minor blip",
+      "line_id": 8
+    },
+    "says otherwise": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "（证据）显示的并非如此",
+      "explain": "用数据或文件反驳对方，不必直接说 You're wrong，更有专业感。（语体：中性）",
+      "extensions": [
+        "The data tells a different story."
+      ],
+      "function": "异议拒绝",
+      "register": "neutral",
+      "surface": "The audit says otherwise.",
+      "line_id": 9
+    },
+    "at rest and in transit": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "存储时和传输中",
+      "explain": "数据加密要求的标准表述，安全问卷和 DPA 里必见。顺序一般是 at rest and in transit。（语体：中性）",
+      "extensions": [
+        "both stored and in motion"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "at rest and in transit",
+      "line_id": 10
+    },
+    "non-negotiable": {
+      "ipa": "",
+      "pos": "地道搭配 · 施压谈判",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "没得商量的硬性要求",
+      "explain": "明确划底线时用，比 very important 强烈得多。（语体：中性）",
+      "extensions": [
+        "a hard requirement"
+      ],
+      "function": "施压谈判",
+      "register": "neutral",
+      "surface": "non-negotiable",
+      "line_id": 11
+    },
+    "go out to market": {
+      "ipa": "",
+      "pos": "地道搭配 · 施压谈判",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "公开寻源、向市场询价",
+      "explain": "采购术语，表示启动 RFP/RFQ 向多家供应商询价，常作为对在位供应商的施压信号。（语体：中性）",
+      "extensions": [
+        "run a competitive tender"
+      ],
+      "function": "施压谈判",
+      "register": "neutral",
+      "surface": "go out to market",
+      "line_id": 12
+    },
+    "use leverage": {
+      "ipa": "",
+      "pos": "地道搭配 · 施压谈判",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "利用议价筹码",
+      "explain": "leverage 作名词指谈判筹码；use/have leverage。不要说 use our power。（语体：中性）",
+      "extensions": [
+        "play that card"
+      ],
+      "function": "施压谈判",
+      "register": "neutral",
+      "surface": "use that leverage",
+      "line_id": 13
+    },
+    "cap ... at": {
+      "ipa": "",
+      "pos": "地道搭配 · 条件交换",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "把……上限定为",
+      "explain": "合同里锁价常用：cap the uplift at 3% per year。注意介词用 at。（语体：中性）",
+      "extensions": [
+        "limit increases to"
+      ],
+      "function": "条件交换",
+      "register": "neutral",
+      "surface": "cap renewal increases at three percent",
+      "line_id": 14
+    },
+    "I'm all for": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "我完全赞成",
+      "explain": "先表态支持原则，后面通常跟 but 转折提出自己的条件。（语体：随意）",
+      "extensions": [
+        "I fully support"
+      ],
+      "function": "同意让步",
+      "register": "casual",
+      "surface": "I'm all for",
+      "line_id": 15
+    },
+    "rock the boat": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "惹麻烦、破坏现状",
+      "explain": "表示不想打破现有关系或平衡，口语常用 don't want to rock the boat。（语体：随意）",
+      "extensions": [
+        "upset the apple cart"
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "rock the boat",
+      "line_id": 15
+    },
+    "put ... at risk": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "使……面临风险",
+      "explain": "提示后果的常用结构，宾语放中间：put the project at risk。（语体：中性）",
+      "extensions": [
+        "jeopardize"
+      ],
+      "function": "风险提示",
+      "register": "neutral",
+      "surface": "put your RTO and RPO at risk",
+      "line_id": 16
+    },
+    "think twice": {
+      "ipa": "",
+      "pos": "地道搭配 · 施压谈判",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "三思、再掂量掂量",
+      "explain": "委婉警告对方别轻举妄动，I'd think twice 比 You should think 更有分寸。（语体：随意）",
+      "extensions": [
+        "I'd reconsider"
+      ],
+      "function": "施压谈判",
+      "register": "casual",
+      "surface": "I'd think twice",
+      "line_id": 17
+    },
+    "drive a hard bargain": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "很会讨价还价",
+      "explain": "谈判中让步时的半调侃说法，承认对方强硬。（语体：随意）",
+      "extensions": [
+        "you negotiate hard"
+      ],
+      "function": "同意让步",
+      "register": "casual",
+      "surface": "you drive a hard bargain",
+      "line_id": 19
+    },
+    "sign off on": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "批准、签字确认",
+      "explain": "表示正式审批确认，财务确认降本常说 sign off on the savings。别漏掉 on。（语体：中性）",
+      "extensions": [
+        "approve"
+      ],
+      "function": "跟进收尾",
+      "register": "neutral",
+      "surface": "sign off on the savings",
+      "line_id": 20
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "encryption",
+      "encrypt",
+      "cybersecurity",
+      "vulnerability",
+      "patch",
+      "patching",
+      "firewall",
+      "zero-trust",
+      "architecture",
+      "scalability"
+    ],
+    "chunk_count": 17,
+    "general_words": []
+  }
+}

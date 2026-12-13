@@ -1,0 +1,896 @@
+{
+  "episode_id": "EP39",
+  "title_en": "Breaking Vendor Lock-In: The Exit Clause",
+  "title_zh": "供应商锁定防控：数据可迁移与平滑交接的退出条款",
+  "summary_zh": "老系统退役代价高昂，Alex 和 Sarah 不想再被供应商锁定。他们在商务酒廊与 Elena 谈退出条款：质疑高额数据出口费，要求互操作性、数据可迁移、开放格式和 90 天交接期，并以 RFP 评比排名换取免除退出出口费和更优付款条件。",
+  "title_en_v2": "Breaking Vendor Lock-In: The Exit Clause",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Elena, thanks for meeting us in the west lounge. Today's all about the exit clause.",
+      "zh": "Elena，谢谢你来西区酒廊跟我们碰头。今天专门谈退出条款。",
+      "en_orig": "Elena, thanks for meeting in our west lounge for this exit session.",
+      "zh_orig": "Elena，谢谢你来西区商务酒廊参加今天的退出条款专项沟通。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "be all about"
+      ],
+      "explained_words": [
+        "be all about"
+      ]
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Elena",
+      "en": "Always a pleasure. What's on the agenda?",
+      "zh": "乐意之至。今天要谈哪些？",
+      "en_orig": "Always friendly here, Alex. Which new provision might we discuss today?",
+      "zh_orig": "这边氛围一向很友好，Alex。今天我们要谈哪项新条款呢？",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "What's on the agenda?"
+      ],
+      "explained_words": [
+        "What's on the agenda?"
+      ]
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Sarah",
+      "en": "Decommissioning our legacy factory software is still costing us a fortune.",
+      "zh": "我们那套老旧工厂软件，光是下线退役到现在还在花大钱。",
+      "en_orig": "We still pay a huge TCO expense to decommission our legacy factory software.",
+      "zh_orig": "我们为了退役老旧工厂软件，至今还在承担高昂的 TCO 费用。",
+      "domain_words_in_line": [
+        "decommission",
+        "legacy"
+      ],
+      "chunks_in_line": [
+        "cost a fortune"
+      ],
+      "explained_words": [
+        "decommission",
+        "legacy",
+        "cost a fortune"
+      ],
+      "note_zh": "原句“为退役老系统支付巨额 TCO 费用”用法不对：TCO（总拥有成本）是评估口径，不是一笔费用，故改为退役成本本身很高。"
+    },
+    {
+      "line_id": 4,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Under our old contracts, we were stuck in vendor lock-in for years.",
+      "zh": "按以前的合同，我们被供应商锁定了好多年。",
+      "en_orig": "Previously, typical contracts trapped us in brutal vendor lock for years.",
+      "zh_orig": "以前那些常规合同，把我们死死困在残酷的供应商锁定里好多年。",
+      "domain_words_in_line": [
+        "vendor-lock"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "vendor-lock"
+      ]
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Our modernization roadmap requires full interoperability and data portability.",
+      "zh": "我们的现代化改造路线图要求完全的互操作性和数据可迁移性。",
+      "en_orig": "Our modernization plan strongly requires full interoperability and data portability.",
+      "zh_orig": "我们的现代化改造计划强硬要求具备完整的互操作性和数据可迁移性。",
+      "domain_words_in_line": [
+        "modernization",
+        "interoperability",
+        "portability"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "modernization",
+        "interoperability",
+        "portability"
+      ]
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Sarah",
+      "en": "Looking at your storage pricing, why are egress charges so high?",
+      "zh": "看你们的存储报价，数据出口流量费为什么这么高？",
+      "en_orig": "Look at your storage tiers. Why charge so much for data egress?",
+      "zh_orig": "看看你们的存储分层报价。为什么数据出口迁移费收得这么高？",
+      "domain_words_in_line": [
+        "egress",
+        "storage"
+      ],
+      "chunks_in_line": [
+        "egress charges"
+      ],
+      "explained_words": [
+        "egress",
+        "storage",
+        "egress charges"
+      ]
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Sarah",
+      "en": "Ingress is free, but you charge a premium the moment a client tries to leave.",
+      "zh": "数据导入免费，可客户一想走，你们就收高价。",
+      "en_orig": "Ingress is free, yet export fees punish any client leaving your channel.",
+      "zh_orig": "数据导入免费，可导出费却狠狠惩罚每一个想离开贵司渠道的客户。",
+      "domain_words_in_line": [
+        "ingress"
+      ],
+      "chunks_in_line": [
+        "charge a premium"
+      ],
+      "explained_words": [
+        "ingress",
+        "charge a premium"
+      ]
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Elena",
+      "en": "To be fair, our multi-tier storage includes high-grade cold backups. It's not a fee grab.",
+      "zh": "说句公道话，我们的多层级存储包含高等级冷备份，不是变着法子收钱。",
+      "en_orig": "Wait, our tier storage consists of high-grade cold backups, not fee abuse.",
+      "zh_orig": "等等，我们的分层存储包含高等级冷备份，绝不是滥收费用。",
+      "domain_words_in_line": [
+        "storage",
+        "tier-storage"
+      ],
+      "chunks_in_line": [
+        "to be fair",
+        "a fee grab"
+      ],
+      "explained_words": [
+        "storage",
+        "tier-storage",
+        "to be fair",
+        "a fee grab"
+      ],
+      "note_zh": "原句的 tier storage 不地道，标准说法是 tiered / multi-tier storage（热、温、冷分层存储），这里用 multi-tier storage。"
+    },
+    {
+      "line_id": 9,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Even so, we need a clean migration path for our SRM data.",
+      "zh": "即便如此，我们的 SRM 数据也必须有一条清晰的迁移路径。",
+      "en_orig": "Nevertheless, I strongly insist on a clean bridge to move SRM data.",
+      "zh_orig": "尽管如此，我依然坚持要有一条干净的过渡桥来迁移 SRM 数据。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "even so",
+        "migration path"
+      ],
+      "explained_words": [
+        "even so",
+        "migration path"
+      ]
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "You'll also need to support CRM, helpdesk and GDPR data exports without stalling.",
+      "zh": "你们还得配合 CRM、服务台数据以及 GDPR 要求的数据导出，不能拖。",
+      "en_orig": "You must also support CRM, helpdesk, and GDPR exports without ice-cold delays.",
+      "zh_orig": "你们还必须支持 CRM、服务台和 GDPR 数据导出，不能冷冰冰地拖延。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": [],
+      "note_zh": "原句 GDPR exports 含义不清，改为 GDPR data exports，即按 GDPR 数据可携权（第 20 条）要求导出个人数据。"
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Sarah",
+      "en": "First rule of finance: never give up leverage by depending on a single vendor.",
+      "zh": "财务第一条规矩：别因为依赖单一供应商而丢掉议价筹码。",
+      "en_orig": "A principal rule of finance: never lose leverage by relying entirely on one brand.",
+      "zh_orig": "财务的一条铁律：永远不要把筹码全押在单一品牌上。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "give up leverage",
+        "depend on a single vendor"
+      ],
+      "explained_words": [
+        "give up leverage",
+        "depend on a single vendor"
+      ],
+      "note_zh": "原句“依赖单一品牌”不准确，采购语境下风险是依赖单一供应商（single vendor），故改。"
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Elena",
+      "en": "You've clearly thought through every risk, Sarah. Let's look at the options.",
+      "zh": "Sarah，你显然把每个风险都想透了。我们来看看有哪些方案。",
+      "en_orig": "You predict every risk like a master graduate, Sarah. Let us investigate options.",
+      "zh_orig": "Sarah，你预判起风险来简直像资深高材生。我们来一起研究可行方案吧。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "think through"
+      ],
+      "explained_words": [
+        "think through"
+      ]
+    },
+    {
+      "line_id": 13,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Here's what I'd propose: open data formats and a 90-day handover period.",
+      "zh": "我的提议是：采用开放数据格式，外加 90 天的交接过渡期。",
+      "en_orig": "Here is my recommendation: concentrate on open formats and ninety-day handover protection.",
+      "zh_orig": "我的建议很明确：锁定开放数据格式，外加九十天平滑交接保护期。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "Here's what I'd propose",
+        "handover period"
+      ],
+      "explained_words": [
+        "Here's what I'd propose",
+        "handover period"
+      ]
+    },
+    {
+      "line_id": 14,
+      "scene_id": 4,
+      "speaker": "Elena",
+      "en": "That's broadly fair. We want to keep your trust over the long term.",
+      "zh": "这基本公平。我们也想长期保住你们的信任。",
+      "en_orig": "That combination is largely fair. Our moral duty is keeping resident trust.",
+      "zh_orig": "这个组合条件大体公平。我们的职业操守就是守住本地客户的长期信任。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "broadly fair"
+      ],
+      "explained_words": [
+        "broadly fair"
+      ]
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Sarah",
+      "en": "Good. Waive the exit egress fees, improve the payment terms, and your proposal goes to the top of our RFP ranking.",
+      "zh": "很好。免掉退出时的数据出口费，再改善付款条件，你们的方案就在这次 RFP 评比里排第一。",
+      "en_orig": "Good. Waive exit egress fees and improve payment terms so we rank your RFP first.",
+      "zh_orig": "很好。免除退场数据出口费并优化付款条件，我们就把贵司的 RFP 报价排第一。",
+      "domain_words_in_line": [
+        "egress"
+      ],
+      "chunks_in_line": [
+        "go to the top of"
+      ],
+      "explained_words": [
+        "egress",
+        "go to the top of"
+      ],
+      "note_zh": "原句 rank your RFP first 用法错误：RFP 由买方发出，供应商提交的是方案/投标（proposal），故改为把对方方案在 RFP 评比中排第一。"
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Elena",
+      "en": "Done. We can deliver real savings.",
+      "zh": "成交。我们能带来实打实的降本。",
+      "en_orig": "Definitely. We have plenty of confidence to deliver real savings at the root.",
+      "zh_orig": "没问题。我们有十足底气从根本上为贵司交付真金白银的降本。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "be all about",
+      "surface": "Today's all about",
+      "line_id": 1,
+      "zh": "专门谈……、核心就是……",
+      "function": "控场推进",
+      "register": "casual",
+      "explain": "开会点明主题：Today's all about the exit clause。比 The topic today is 更口语。",
+      "alt": "Today's focus is"
+    },
+    {
+      "chunk": "What's on the agenda?",
+      "surface": "What's on the agenda?",
+      "line_id": 2,
+      "zh": "今天要谈什么？",
+      "function": "开场寒暄",
+      "register": "neutral",
+      "explain": "会议开场询问议题，自然礼貌；也可说 What are we covering today?",
+      "alt": "What are we covering today?"
+    },
+    {
+      "chunk": "cost a fortune",
+      "surface": "costing us a fortune",
+      "line_id": 3,
+      "zh": "花一大笔钱",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "口语夸张表达成本很高；正式报告里改用 significant cost。",
+      "alt": "cost us a lot"
+    },
+    {
+      "chunk": "egress charges",
+      "surface": "egress charges",
+      "line_id": 6,
+      "zh": "数据出口流量费",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "云服务把数据迁出时收的费用，是供应商锁定的主要手段之一；也说 egress fees。",
+      "alt": "data transfer-out fees"
+    },
+    {
+      "chunk": "charge a premium",
+      "surface": "charge a premium",
+      "line_id": 7,
+      "zh": "收取溢价/额外高价",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "指在某种情况下收更高价格：charge a premium for expedited delivery。",
+      "alt": "charge extra"
+    },
+    {
+      "chunk": "to be fair",
+      "surface": "To be fair",
+      "line_id": 8,
+      "zh": "说句公道话",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "为自己或他人辩护前的缓冲语，语气温和，不显得针锋相对。",
+      "alt": "In fairness,"
+    },
+    {
+      "chunk": "a fee grab",
+      "surface": "a fee grab",
+      "line_id": 8,
+      "zh": "变着法子收钱",
+      "function": "异议拒绝",
+      "register": "casual",
+      "explain": "指为收钱而收钱的不合理收费；常见否认句 It's not a fee grab。",
+      "alt": "a cash grab"
+    },
+    {
+      "chunk": "even so",
+      "surface": "Even so",
+      "line_id": 9,
+      "zh": "即便如此",
+      "function": "异议拒绝",
+      "register": "neutral",
+      "explain": "承认对方说法，但坚持自己立场；比 But 更有分寸。",
+      "alt": "That said,"
+    },
+    {
+      "chunk": "migration path",
+      "surface": "migration path",
+      "line_id": 9,
+      "zh": "迁移路径",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "系统替换、退出条款中常用：a clean migration path for the data。",
+      "alt": "exit path"
+    },
+    {
+      "chunk": "give up leverage",
+      "surface": "give up leverage",
+      "line_id": 11,
+      "zh": "放弃议价筹码",
+      "function": "施压谈判",
+      "register": "neutral",
+      "explain": "leverage 指谈判筹码；常见 keep / lose / give up leverage。",
+      "alt": "lose our bargaining power"
+    },
+    {
+      "chunk": "depend on a single vendor",
+      "surface": "depending on a single vendor",
+      "line_id": 11,
+      "zh": "依赖单一供应商",
+      "function": "风险提示",
+      "register": "neutral",
+      "explain": "采购风险经典表述；相关词 single-source / sole-source。",
+      "alt": "rely on one supplier"
+    },
+    {
+      "chunk": "think through",
+      "surface": "thought through",
+      "line_id": 12,
+      "zh": "仔细想透",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "肯定对方考虑周全：You've thought this through。",
+      "alt": "considered"
+    },
+    {
+      "chunk": "Here's what I'd propose",
+      "surface": "Here's what I'd propose",
+      "line_id": 13,
+      "zh": "我的提议是",
+      "function": "条件交换",
+      "register": "neutral",
+      "explain": "抛出方案前的过渡句，比 I suggest 更自然，便于后面列条件。",
+      "alt": "My suggestion is"
+    },
+    {
+      "chunk": "handover period",
+      "surface": "handover period",
+      "line_id": 13,
+      "zh": "交接过渡期",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "外包/系统退出时新旧供应商的交接期，合同里通常写明天数和配合义务。",
+      "alt": "transition period"
+    },
+    {
+      "chunk": "broadly fair",
+      "surface": "broadly fair",
+      "line_id": 14,
+      "zh": "基本公平",
+      "function": "同意让步",
+      "register": "neutral",
+      "explain": "表示大体接受、保留细节空间；broadly 意为“总体上”。",
+      "alt": "fair overall"
+    },
+    {
+      "chunk": "go to the top of",
+      "surface": "goes to the top of",
+      "line_id": 15,
+      "zh": "排到……第一位",
+      "function": "条件交换",
+      "register": "neutral",
+      "explain": "用排名换让步：your bid goes to the top of the list。",
+      "alt": "rank first in"
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "why are egress charges so high?",
+      "zh": "数据出口流量费为什么这么高？",
+      "scenario": "质疑云/外包供应商的退出成本"
+    },
+    {
+      "en": "never give up leverage by depending on a single vendor",
+      "zh": "别因为依赖单一供应商而丢掉议价筹码",
+      "scenario": "解释为什么要防供应商锁定"
+    },
+    {
+      "en": "Here's what I'd propose: open data formats and a 90-day handover period.",
+      "zh": "我的提议是：开放数据格式加 90 天交接期。",
+      "scenario": "提出退出条款方案"
+    },
+    {
+      "en": "your proposal goes to the top of our RFP ranking",
+      "zh": "你们的方案就在 RFP 评比里排第一",
+      "scenario": "用排名换取供应商让步"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "云服务里的 egress 费用指的是？",
+      "options": [
+        "A. 数据导入云端的费用",
+        "B. 数据从云端迁出/传出的流量费用",
+        "C. 存储空间的月租",
+        "D. 账号注册费"
+      ],
+      "answer": 1,
+      "explain": "egress 是数据流出；供应商通常对 ingress（流入）免费、对 egress 收费，这会抬高退出成本，形成锁定。"
+    },
+    {
+      "q": "下列哪项最能防止 vendor lock-in？",
+      "options": [
+        "A. 签更长的独家合同",
+        "B. 只用供应商私有数据格式",
+        "C. 写入数据可迁移、开放格式和交接期的退出条款",
+        "D. 取消所有付款条件"
+      ],
+      "answer": 2,
+      "explain": "开放格式、数据可迁移性（portability）和交接期条款能降低换供应商的成本，是防锁定的核心手段。"
+    },
+    {
+      "q": "承认对方有道理但仍坚持自己要求，最地道的转折是？",
+      "options": [
+        "A. Even so,",
+        "B. Even though so,",
+        "C. Although that,",
+        "D. Also so,"
+      ],
+      "answer": 0,
+      "explain": "Even so 意为“即便如此”，用于承认对方观点后坚持立场。"
+    },
+    {
+      "q": "会议开场想问“今天要谈哪些事项”，最自然的是？",
+      "options": [
+        "A. Which provision might we discuss?",
+        "B. What's your topic thing?",
+        "C. Tell me the meeting content.",
+        "D. What's on the agenda?"
+      ],
+      "answer": 3,
+      "explain": "What's on the agenda? 是会议开场的地道问法。"
+    },
+    {
+      "q": "Sarah 用什么换取 Elena 免除退出时的数据出口费？",
+      "options": [
+        "A. 预付全年费用",
+        "B. 让对方方案在 RFP 评比中排第一",
+        "C. 签十年独家合同",
+        "D. 放弃数据可迁移要求"
+      ],
+      "answer": 1,
+      "explain": "Sarah 提出：免除退出出口费并改善付款条件，对方方案就在 RFP 评比中排第一。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "decommission": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "下线、退役（旧系统/设备）",
+      "is_domain": true,
+      "explain": "本集《供应商锁定防控：确保数据可迁移与平滑交接条款》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Plan the budget to decommission legacy apps."
+      ]
+    },
+    "legacy": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "遗留的、老旧的（系统）",
+      "is_domain": true,
+      "explain": "本集《供应商锁定防控：确保数据可迁移与平滑交接条款》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Replace our legacy factory software safely."
+      ]
+    },
+    "modernization": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "系统现代化改造",
+      "is_domain": true,
+      "explain": "本集《供应商锁定防控：确保数据可迁移与平滑交接条款》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Our modernization plan demands open APIs."
+      ]
+    },
+    "interoperability": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "系统互操作性",
+      "is_domain": true,
+      "explain": "本集《供应商锁定防控：确保数据可迁移与平滑交接条款》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Require full interoperability across vendors."
+      ]
+    },
+    "vendor-lock": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "供应商锁定 / 绑定风险",
+      "is_domain": true,
+      "explain": "本集《供应商锁定防控：确保数据可迁移与平滑交接条款》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Avoid brutal vendor lock with exit clauses."
+      ]
+    },
+    "portability": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "数据/系统可迁移性",
+      "is_domain": true,
+      "explain": "本集《供应商锁定防控：确保数据可迁移与平滑交接条款》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Lock data portability into the master contract."
+      ]
+    },
+    "egress": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "数据流出 / 出口流量（常收高费）",
+      "is_domain": true,
+      "explain": "本集《供应商锁定防控：确保数据可迁移与平滑交接条款》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Waive exit egress fees during migration."
+      ]
+    },
+    "ingress": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "数据流入 / 入口流量",
+      "is_domain": true,
+      "explain": "本集《供应商锁定防控：确保数据可迁移与平滑交接条款》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Cloud ingress is usually free of charge."
+      ]
+    },
+    "storage": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "数据存储",
+      "is_domain": true,
+      "explain": "本集《供应商锁定防控：确保数据可迁移与平滑交接条款》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Audit your cold storage pricing tiers."
+      ]
+    },
+    "tier-storage": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "分层存储（热/温/冷存储）",
+      "is_domain": true,
+      "explain": "本集《供应商锁定防控：确保数据可迁移与平滑交接条款》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Use tier storage to lower archive bills."
+      ]
+    },
+    "be all about": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "专门谈……、核心就是……",
+      "explain": "开会点明主题：Today's all about the exit clause。比 The topic today is 更口语。（语体：随意）",
+      "extensions": [
+        "Today's focus is"
+      ],
+      "function": "控场推进",
+      "register": "casual",
+      "surface": "Today's all about",
+      "line_id": 1
+    },
+    "What's on the agenda?": {
+      "ipa": "",
+      "pos": "地道搭配 · 开场寒暄",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "今天要谈什么？",
+      "explain": "会议开场询问议题，自然礼貌；也可说 What are we covering today?（语体：中性）",
+      "extensions": [
+        "What are we covering today?"
+      ],
+      "function": "开场寒暄",
+      "register": "neutral",
+      "surface": "What's on the agenda?",
+      "line_id": 2
+    },
+    "cost a fortune": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "花一大笔钱",
+      "explain": "口语夸张表达成本很高；正式报告里改用 significant cost。（语体：随意）",
+      "extensions": [
+        "cost us a lot"
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "costing us a fortune",
+      "line_id": 3
+    },
+    "egress charges": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "数据出口流量费",
+      "explain": "云服务把数据迁出时收的费用，是供应商锁定的主要手段之一；也说 egress fees。（语体：中性）",
+      "extensions": [
+        "data transfer-out fees"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "egress charges",
+      "line_id": 6
+    },
+    "charge a premium": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "收取溢价/额外高价",
+      "explain": "指在某种情况下收更高价格：charge a premium for expedited delivery。（语体：中性）",
+      "extensions": [
+        "charge extra"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "charge a premium",
+      "line_id": 7
+    },
+    "to be fair": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "说句公道话",
+      "explain": "为自己或他人辩护前的缓冲语，语气温和，不显得针锋相对。（语体：中性）",
+      "extensions": [
+        "In fairness,"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "To be fair",
+      "line_id": 8
+    },
+    "a fee grab": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "变着法子收钱",
+      "explain": "指为收钱而收钱的不合理收费；常见否认句 It's not a fee grab。（语体：随意）",
+      "extensions": [
+        "a cash grab"
+      ],
+      "function": "异议拒绝",
+      "register": "casual",
+      "surface": "a fee grab",
+      "line_id": 8
+    },
+    "even so": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "即便如此",
+      "explain": "承认对方说法，但坚持自己立场；比 But 更有分寸。（语体：中性）",
+      "extensions": [
+        "That said,"
+      ],
+      "function": "异议拒绝",
+      "register": "neutral",
+      "surface": "Even so",
+      "line_id": 9
+    },
+    "migration path": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "迁移路径",
+      "explain": "系统替换、退出条款中常用：a clean migration path for the data。（语体：中性）",
+      "extensions": [
+        "exit path"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "migration path",
+      "line_id": 9
+    },
+    "give up leverage": {
+      "ipa": "",
+      "pos": "地道搭配 · 施压谈判",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "放弃议价筹码",
+      "explain": "leverage 指谈判筹码；常见 keep / lose / give up leverage。（语体：中性）",
+      "extensions": [
+        "lose our bargaining power"
+      ],
+      "function": "施压谈判",
+      "register": "neutral",
+      "surface": "give up leverage",
+      "line_id": 11
+    },
+    "depend on a single vendor": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "依赖单一供应商",
+      "explain": "采购风险经典表述；相关词 single-source / sole-source。（语体：中性）",
+      "extensions": [
+        "rely on one supplier"
+      ],
+      "function": "风险提示",
+      "register": "neutral",
+      "surface": "depending on a single vendor",
+      "line_id": 11
+    },
+    "think through": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "仔细想透",
+      "explain": "肯定对方考虑周全：You've thought this through。（语体：中性）",
+      "extensions": [
+        "considered"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "thought through",
+      "line_id": 12
+    },
+    "Here's what I'd propose": {
+      "ipa": "",
+      "pos": "地道搭配 · 条件交换",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "我的提议是",
+      "explain": "抛出方案前的过渡句，比 I suggest 更自然，便于后面列条件。（语体：中性）",
+      "extensions": [
+        "My suggestion is"
+      ],
+      "function": "条件交换",
+      "register": "neutral",
+      "surface": "Here's what I'd propose",
+      "line_id": 13
+    },
+    "handover period": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "交接过渡期",
+      "explain": "外包/系统退出时新旧供应商的交接期，合同里通常写明天数和配合义务。（语体：中性）",
+      "extensions": [
+        "transition period"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "handover period",
+      "line_id": 13
+    },
+    "broadly fair": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "基本公平",
+      "explain": "表示大体接受、保留细节空间；broadly 意为“总体上”。（语体：中性）",
+      "extensions": [
+        "fair overall"
+      ],
+      "function": "同意让步",
+      "register": "neutral",
+      "surface": "broadly fair",
+      "line_id": 14
+    },
+    "go to the top of": {
+      "ipa": "",
+      "pos": "地道搭配 · 条件交换",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "排到……第一位",
+      "explain": "用排名换让步：your bid goes to the top of the list。（语体：中性）",
+      "extensions": [
+        "rank first in"
+      ],
+      "function": "条件交换",
+      "register": "neutral",
+      "surface": "goes to the top of",
+      "line_id": 15
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "decommission",
+      "legacy",
+      "modernization",
+      "interoperability",
+      "vendor-lock",
+      "portability",
+      "egress",
+      "ingress",
+      "storage",
+      "tier-storage"
+    ],
+    "chunk_count": 16,
+    "general_words": []
+  }
+}

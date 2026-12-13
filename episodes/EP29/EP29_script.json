@@ -1,0 +1,869 @@
+{
+  "episode_id": "EP29",
+  "title_en": "Audit Day: Closing an Unhedged Exposure",
+  "title_zh": "廉洁反腐与审计迎检：补上未对冲敞口与准备金漏洞",
+  "summary_zh": "集团审计突然要求说明年末估值与风险准备金。Alex、CFO Sarah 和 IT 架构师 Priya 排查出美元云合同的未对冲外汇敞口、高保费高免赔额的保单和缺失的独立评估，逐项整改后从容迎检。",
+  "title_en_v2": "Audit Day: Covering Unhedged Risk and Reserves",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Sarah",
+      "en": "Alex, drop what you're doing and read this urgent email from group audit.",
+      "zh": "Alex，先放下手头的事，看看集团审计发来的这封急件。",
+      "en_orig": "Alex, read this urgent email from our global audit secretary right now.",
+      "zh_orig": "Alex，马上看这封来自集团全球审计秘书处的紧急邮件。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "drop what you're doing"
+      ],
+      "explained_words": [
+        "drop what you're doing"
+      ]
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "They want a quick walkthrough of our year-end valuation and the risk reserve.",
+      "zh": "他们要我们快速讲一遍年末估值和风险准备金的情况。",
+      "en_orig": "They want a quick introduction to our annual vendor valuation and risk reserve.",
+      "zh_orig": "他们要求快速说明我们的年度供应商资产估值和风险准备金情况。",
+      "domain_words_in_line": [
+        "reserve",
+        "valuation"
+      ],
+      "chunks_in_line": [
+        "a quick walkthrough of"
+      ],
+      "explained_words": [
+        "reserve",
+        "valuation",
+        "a quick walkthrough of"
+      ],
+      "note_zh": "原句“annual vendor valuation”含义不清（供应商本身不需要估值），改为年末估值与风险准备金。"
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Priya",
+      "en": "The old procurement system left us with an unhedged FX exposure on our USD cloud contracts.",
+      "zh": "旧采购系统在美元计价的云服务合同上给我们留下了一块未对冲的外汇敞口。",
+      "en_orig": "Our old procurement system left an unhedged exposure in the cloud category.",
+      "zh_orig": "我们旧的采购系统在云服务品类里留下了一块未对冲的风险敞口。",
+      "domain_words_in_line": [
+        "exposure",
+        "unhedged"
+      ],
+      "chunks_in_line": [
+        "leave someone with"
+      ],
+      "explained_words": [
+        "exposure",
+        "unhedged",
+        "leave someone with"
+      ],
+      "note_zh": "原句只说“云品类未对冲敞口”，未说明是什么风险；补充为美元合同的汇率敞口，这才是需要对冲的对象。"
+    },
+    {
+      "line_id": 4,
+      "scene_id": 1,
+      "speaker": "Sarah",
+      "en": "That's in direct conflict with our risk policy. How big is it?",
+      "zh": "这和我们的风险政策直接冲突。敞口有多大？",
+      "en_orig": "That is a real conflict with our defense requirement. How big is the scale?",
+      "zh_orig": "这和我们的风控防线要求直接冲突。风险敞口的规模有多大？",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "in direct conflict with"
+      ],
+      "explained_words": [
+        "in direct conflict with"
+      ]
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Better to face it than cook the books. Even one write-off could take a bite out of the budget.",
+      "zh": "与其粉饰账目，不如直面问题。哪怕一笔核销都会啃掉一块预算。",
+      "en_orig": "Better to face reality than cook the books! One accrual write-off could hurt net budget.",
+      "zh_orig": "与其粉饰账目，不如直面现实！哪怕一笔预提坏账核销都会伤及净预算。",
+      "domain_words_in_line": [
+        "write-off"
+      ],
+      "chunks_in_line": [
+        "cook the books",
+        "take a bite out of"
+      ],
+      "explained_words": [
+        "write-off",
+        "cook the books",
+        "take a bite out of"
+      ]
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Priya",
+      "en": "Compare our hedged contracts with this one unhedged deal.",
+      "zh": "把我们已对冲的合同和这一份未对冲的比一比。",
+      "en_orig": "Look at the contrast between our hedged deals and that one unhedged contract.",
+      "zh_orig": "看看我们已对冲的合同和那份未对冲合同之间的鲜明对比。",
+      "domain_words_in_line": [
+        "hedged",
+        "unhedged"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "hedged",
+        "unhedged"
+      ]
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Sarah",
+      "en": "And why are we paying such a high premium with a deductible limit that steep?",
+      "zh": "还有，我们为什么付这么高的保费，免赔额还设得这么高？",
+      "en_orig": "Why did we pay a high insurance premium with such a steep deductible-limit?",
+      "zh_orig": "我们为什么付了那么高的保费，免赔额上限还设得这么离谱？",
+      "domain_words_in_line": [
+        "premium",
+        "deductible-limit"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "premium",
+        "deductible-limit"
+      ],
+      "note_zh": "常规逻辑是免赔额越高、保费越低；高保费加高免赔额说明当初条件谈得很差，这正是 Sarah 质疑的点。"
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "The old team never got an independent appraisal before they signed.",
+      "zh": "旧团队签约前根本没做独立评估。",
+      "en_orig": "The old team failed to select an independent appraisal before they signed.",
+      "zh_orig": "旧团队在签约前压根没选独立第三方做资产评估。",
+      "domain_words_in_line": [
+        "appraisal"
+      ],
+      "chunks_in_line": [
+        "get an independent appraisal"
+      ],
+      "explained_words": [
+        "appraisal",
+        "get an independent appraisal"
+      ]
+    },
+    {
+      "line_id": 9,
+      "scene_id": 3,
+      "speaker": "Priya",
+      "en": "Let's keep it off the rumor mill.",
+      "zh": "这事别在公司里传开。",
+      "en_orig": "We cannot let bad rumors spread across the office crowd like gas or nuclear news.",
+      "zh_orig": "我们不能让负面风声像瓦斯或核危机新闻一样在全公司人群里扩散。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "keep it off the rumor mill"
+      ],
+      "explained_words": [
+        "keep it off the rumor mill"
+      ],
+      "note_zh": "删去原句“像瓦斯或核危机新闻一样扩散”这类硬塞基础词的比喻。"
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Sarah",
+      "en": "Agreed. No crying over spilled milk, and nobody fixes this alone.",
+      "zh": "同意。木已成舟就别懊恼了，也别一个人闷头扛。",
+      "en_orig": "Agreed. Do not cry over spilled milk or struggle down in a dark corner.",
+      "zh_orig": "同意。别为打翻的牛奶哭泣，也别躲在暗角里硬扛。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "cry over spilled milk"
+      ],
+      "explained_words": [
+        "cry over spilled milk"
+      ]
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Our key supplier commitments are now backed by escrow or collateral, and the savings we report are hard savings.",
+      "zh": "我们关键供应商的承诺现在都有托管或担保托底，报出去的降本也都是硬降本。",
+      "en_orig": "Every key driver of our P&L is now backed by escrow collateral and hard-savings.",
+      "zh_orig": "我们损益表的每个核心驱动项，现在都有托管担保和硬降本托底。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "be backed by"
+      ],
+      "explained_words": [
+        "be backed by"
+      ],
+      "note_zh": "原句“P&L 的每个驱动项都由托管担保托底”逻辑不通，改为关键供应商承诺有托管/担保保障、所报降本为硬降本。"
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Priya",
+      "en": "Before the auditors start sampling, I'll have every cloud contract mapped to the hedging policy in the system.",
+      "zh": "审计开始抽样之前，我会在系统里把每份云合同都对应到对冲政策下。",
+      "en_orig": "I will shift the entire database to a clean hedged framework before the audit roll.",
+      "zh_orig": "在审计抽查轮次开始前，我会把整个数据库切换到合规的已对冲框架下。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "map something to"
+      ],
+      "explained_words": [
+        "map something to"
+      ],
+      "note_zh": "原句“把整个数据库切换到已对冲框架”不符合实际，对冲是财务安排；改为在系统中把合同映射到对冲政策。"
+    },
+    {
+      "line_id": 13,
+      "scene_id": 3,
+      "speaker": "Sarah",
+      "en": "Also, ask our insurer to underwrite a separate policy with full cyber cover.",
+      "zh": "另外，让保险公司单独承保一份保单，把网络安全险全覆盖。",
+      "en_orig": "Also ask our insurer to underwrite a different policy with full cyber presence.",
+      "zh_orig": "同时也让保险公司承保一份不同的保单，把网络安全险完整覆盖进去。",
+      "domain_words_in_line": [
+        "underwrite"
+      ],
+      "chunks_in_line": [
+        "underwrite a policy",
+        "full cyber cover"
+      ],
+      "explained_words": [
+        "underwrite",
+        "underwrite a policy",
+        "full cyber cover"
+      ]
+    },
+    {
+      "line_id": 14,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Good. Let's check every detail first.",
+      "zh": "好。我们先把每个细节都核一遍。",
+      "en_orig": "Good. Even an artist painting a quiet river photograph checks every tiny detail.",
+      "zh_orig": "很好。就像画家对着宁静河流的照片作画一样，每个微小细节都要核准。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": [],
+      "note_zh": "删去原句“画家对着河流照片作画”的硬塞比喻。"
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Priya",
+      "en": "We won't advertise these internal fixes, but our controls will cover every risk.",
+      "zh": "这些内部整改不必对外张扬，但我们的内控会把每个风险都覆盖到。",
+      "en_orig": "We will not advertise our internal fixes, yet our compliance wall will surround every risk.",
+      "zh_orig": "我们不必对外大肆宣扬内部整改，但合规防线会把每处风险彻底围堵住。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Sarah",
+      "en": "The ball's in our court now. If anything, this audit shows how strong our controls are.",
+      "zh": "现在主动权在我们手里。说起来，这次审计反倒证明了我们的内控有多扎实。",
+      "en_orig": "The ball is fully in our court now. To a great extent, this audit proves our strength.",
+      "zh_orig": "主动权现在完全掌握在我们手里。很大程度上，这次审计正好证明我们的实力。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "the ball's in our court",
+        "if anything"
+      ],
+      "explained_words": [
+        "the ball's in our court",
+        "if anything"
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "drop what you're doing",
+      "surface": "drop what you're doing",
+      "line_id": 1,
+      "zh": "先放下手头的事",
+      "function": "控场推进",
+      "register": "casual",
+      "explain": "紧急情况下请同事立刻处理某事，熟人之间用，语气急但不失礼。",
+      "alt": "this needs your attention right now"
+    },
+    {
+      "chunk": "a quick walkthrough of",
+      "surface": "a quick walkthrough of",
+      "line_id": 2,
+      "zh": "快速讲解一遍",
+      "function": "汇报总结",
+      "register": "neutral",
+      "explain": "审计、汇报场景常用；动词形式是 walk someone through something。",
+      "alt": "a quick overview of"
+    },
+    {
+      "chunk": "leave someone with",
+      "surface": "left us with",
+      "line_id": 3,
+      "zh": "给某人留下（问题/负担）",
+      "function": "风险提示",
+      "register": "neutral",
+      "explain": "描述历史遗留问题的自然说法，后接 an exposure / a gap / a backlog。",
+      "alt": "saddled us with"
+    },
+    {
+      "chunk": "in direct conflict with",
+      "surface": "in direct conflict with",
+      "line_id": 4,
+      "zh": "与……直接冲突",
+      "function": "风险提示",
+      "register": "formal",
+      "explain": "指出某做法违反政策或条款时用，比 a real conflict with 更准确。",
+      "alt": "a clear breach of"
+    },
+    {
+      "chunk": "cook the books",
+      "surface": "cook the books",
+      "line_id": 5,
+      "zh": "做假账、粉饰账目",
+      "function": "专业搭配",
+      "register": "casual",
+      "explain": "口语说法，带强烈否定色彩；正式场合说 manipulate the accounts。",
+      "alt": "massage the numbers"
+    },
+    {
+      "chunk": "take a bite out of",
+      "surface": "take a bite out of",
+      "line_id": 5,
+      "zh": "啃掉一块、侵蚀",
+      "function": "风险提示",
+      "register": "casual",
+      "explain": "形容成本或损失吃掉预算、利润的一部分。",
+      "alt": "eat into"
+    },
+    {
+      "chunk": "get an independent appraisal",
+      "surface": "got an independent appraisal",
+      "line_id": 8,
+      "zh": "做独立评估",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "资产、抵押物、保险标的估价常用；也可说 commission an independent appraisal。",
+      "alt": "commission an independent valuation"
+    },
+    {
+      "chunk": "keep it off the rumor mill",
+      "surface": "keep it off the rumor mill",
+      "line_id": 9,
+      "zh": "别让它在公司里传开",
+      "function": "控场推进",
+      "register": "casual",
+      "explain": "敏感事项内部保密时的口语提醒；rumor mill 指公司里的小道消息。",
+      "alt": "keep this confidential for now"
+    },
+    {
+      "chunk": "cry over spilled milk",
+      "surface": "crying over spilled milk",
+      "line_id": 10,
+      "zh": "为已无法挽回的事懊恼",
+      "function": "控场推进",
+      "register": "casual",
+      "explain": "常用否定 No use / No point crying over spilled milk，表示往前看。",
+      "alt": "What's done is done."
+    },
+    {
+      "chunk": "be backed by",
+      "surface": "backed by escrow or collateral",
+      "line_id": 11,
+      "zh": "由……提供保障/支撑",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "说承诺、贷款、付款有担保或托管支撑；也可用于“有数据支撑”。",
+      "alt": "secured by"
+    },
+    {
+      "chunk": "map something to",
+      "surface": "mapped to the hedging policy",
+      "line_id": 12,
+      "zh": "把……对应到",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "系统、流程、合同映射到某规则或科目时用；have something mapped 表示安排人完成。",
+      "alt": "aligned with"
+    },
+    {
+      "chunk": "underwrite a policy",
+      "surface": "underwrite a separate policy",
+      "line_id": 13,
+      "zh": "承保一份保单",
+      "function": "专业搭配",
+      "register": "formal",
+      "explain": "underwrite 的主语是保险公司；投保人是 take out a policy。",
+      "alt": "issue a policy"
+    },
+    {
+      "chunk": "full cyber cover",
+      "surface": "full cyber cover",
+      "line_id": 13,
+      "zh": "网络安全险全额保障",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "英式常说 cover，美式更常说 coverage。",
+      "alt": "full cyber coverage"
+    },
+    {
+      "chunk": "the ball's in our court",
+      "surface": "The ball's in our court",
+      "line_id": 16,
+      "zh": "主动权在我们这边",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "表示接下来由我们决定或行动；也可用来提醒对方“该你们表态了”。",
+      "alt": "It's our move"
+    },
+    {
+      "chunk": "if anything",
+      "surface": "If anything",
+      "line_id": 16,
+      "zh": "要说有什么的话；反倒",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "用来修正或反转对方预期，引出相反方向的观点。",
+      "alt": "Actually"
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "The old team never got an independent appraisal before they signed.",
+      "zh": "旧团队签约前根本没做独立评估。",
+      "scenario": "复盘历史合同的风险漏洞"
+    },
+    {
+      "en": "ask our insurer to underwrite a separate policy with full cyber cover",
+      "zh": "让保险公司单独承保一份全覆盖的网络安全险保单",
+      "scenario": "补齐保险保障"
+    },
+    {
+      "en": "Better to face it than cook the books.",
+      "zh": "与其粉饰账目，不如直面问题。",
+      "scenario": "审计前统一团队态度"
+    },
+    {
+      "en": "The ball's in our court now.",
+      "zh": "现在主动权在我们手里。",
+      "scenario": "形势好转后的总结表态"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "本集中“unhedged FX exposure”指的是什么？",
+      "options": [
+        "A. 已经通过远期合约锁定汇率的合同",
+        "B. 以美元计价、未做汇率对冲、会受汇率波动影响的合同敞口",
+        "C. 保险公司拒保的项目",
+        "D. 已经核销的坏账"
+      ],
+      "answer": 1,
+      "explain": "exposure 是风险敞口，unhedged 指没有对冲安排；美元计价的云合同在汇率波动时会直接影响成本。"
+    },
+    {
+      "q": "关于 premium 和 deductible，下列说法最准确的是？",
+      "options": [
+        "A. 免赔额越高，保费通常越高",
+        "B. 两者没有关系",
+        "C. premium 是理赔金额，deductible 是保单期限",
+        "D. 免赔额越高，保费通常越低；高保费加高免赔额说明条件不利"
+      ],
+      "answer": 3,
+      "explain": "保费（premium）与免赔额（deductible）通常反向变动；Sarah 质疑的正是“既付高保费又承担高免赔额”。"
+    },
+    {
+      "q": "你想表达“这事别在公司里传开”，最地道的是？",
+      "options": [
+        "A. Let's keep it off the rumor mill.",
+        "B. Do not let news spread like gas.",
+        "C. Let us hide it in a dark corner.",
+        "D. Please stop every rumor every hour."
+      ],
+      "answer": 0,
+      "explain": "keep it off the rumor mill 是自然口语；B、C、D 是翻译腔或硬凑。"
+    },
+    {
+      "q": "审计进展顺利，你想说“现在主动权在我们手里”，最合适的是？",
+      "options": [
+        "A. The ball is fully in our hands.",
+        "B. We hold the court ball.",
+        "C. The ball's in our court now.",
+        "D. Our ball is strong."
+      ],
+      "answer": 2,
+      "explain": "固定习语是 the ball's in our court。"
+    },
+    {
+      "q": "本集团队采取了哪些整改动作？",
+      "options": [
+        "A. 删除旧合同数据，避免审计发现",
+        "B. 把未对冲合同直接核销",
+        "C. 取消所有保险",
+        "D. 把云合同映射到对冲政策、让保险公司单独承保网络安全险、关键承诺有托管或担保支撑"
+      ],
+      "answer": 3,
+      "explain": "Priya 负责把合同对应到对冲政策，Sarah 要求单独承保网络安全险，Alex 说明关键承诺已有托管或担保。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "write-off": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "坏账核销 / 资产减记",
+      "is_domain": true,
+      "explain": "本集《廉洁反腐与审计迎检：化解未对冲风险敞口与坏账准备金隐患》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "One write-off could hurt net profit."
+      ]
+    },
+    "reserve": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "准备金 / 风险拨备",
+      "is_domain": true,
+      "explain": "本集《廉洁反腐与审计迎检：化解未对冲风险敞口与坏账准备金隐患》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "vendor valuation and risk reserve"
+      ]
+    },
+    "valuation": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "估值 / 资产作价",
+      "is_domain": true,
+      "explain": "本集《廉洁反腐与审计迎检：化解未对冲风险敞口与坏账准备金隐患》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "annual vendor valuation review"
+      ]
+    },
+    "appraisal": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "第三方评估 / 鉴价",
+      "is_domain": true,
+      "explain": "本集《廉洁反腐与审计迎检：化解未对冲风险敞口与坏账准备金隐患》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "select an independent appraisal"
+      ]
+    },
+    "underwrite": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "承保 / 包销担保",
+      "is_domain": true,
+      "explain": "本集《廉洁反腐与审计迎检：化解未对冲风险敞口与坏账准备金隐患》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "underwrite a different cyber policy"
+      ]
+    },
+    "premium": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "保险费 / 溢价",
+      "is_domain": true,
+      "explain": "本集《廉洁反腐与审计迎检：化解未对冲风险敞口与坏账准备金隐患》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "pay a high insurance premium"
+      ]
+    },
+    "deductible-limit": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "免赔额上限",
+      "is_domain": true,
+      "explain": "本集《廉洁反腐与审计迎检：化解未对冲风险敞口与坏账准备金隐患》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "such a steep deductible-limit"
+      ]
+    },
+    "exposure": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "风险敞口",
+      "is_domain": true,
+      "explain": "本集《廉洁反腐与审计迎检：化解未对冲风险敞口与坏账准备金隐患》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "left an unhedged exposure"
+      ]
+    },
+    "hedged": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "已对冲的",
+      "is_domain": true,
+      "explain": "本集《廉洁反腐与审计迎检：化解未对冲风险敞口与坏账准备金隐患》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "contrast between our hedged deals"
+      ]
+    },
+    "unhedged": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "未对冲的（裸奔风险）",
+      "is_domain": true,
+      "explain": "本集《廉洁反腐与审计迎检：化解未对冲风险敞口与坏账准备金隐患》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "that one unhedged contract"
+      ]
+    },
+    "drop what you're doing": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "先放下手头的事",
+      "explain": "紧急情况下请同事立刻处理某事，熟人之间用，语气急但不失礼。（语体：随意）",
+      "extensions": [
+        "this needs your attention right now"
+      ],
+      "function": "控场推进",
+      "register": "casual",
+      "surface": "drop what you're doing",
+      "line_id": 1
+    },
+    "a quick walkthrough of": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "快速讲解一遍",
+      "explain": "审计、汇报场景常用；动词形式是 walk someone through something。（语体：中性）",
+      "extensions": [
+        "a quick overview of"
+      ],
+      "function": "汇报总结",
+      "register": "neutral",
+      "surface": "a quick walkthrough of",
+      "line_id": 2
+    },
+    "leave someone with": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "给某人留下（问题/负担）",
+      "explain": "描述历史遗留问题的自然说法，后接 an exposure / a gap / a backlog。（语体：中性）",
+      "extensions": [
+        "saddled us with"
+      ],
+      "function": "风险提示",
+      "register": "neutral",
+      "surface": "left us with",
+      "line_id": 3
+    },
+    "in direct conflict with": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "与……直接冲突",
+      "explain": "指出某做法违反政策或条款时用，比 a real conflict with 更准确。（语体：正式）",
+      "extensions": [
+        "a clear breach of"
+      ],
+      "function": "风险提示",
+      "register": "formal",
+      "surface": "in direct conflict with",
+      "line_id": 4
+    },
+    "cook the books": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "做假账、粉饰账目",
+      "explain": "口语说法，带强烈否定色彩；正式场合说 manipulate the accounts。（语体：随意）",
+      "extensions": [
+        "massage the numbers"
+      ],
+      "function": "专业搭配",
+      "register": "casual",
+      "surface": "cook the books",
+      "line_id": 5
+    },
+    "take a bite out of": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "啃掉一块、侵蚀",
+      "explain": "形容成本或损失吃掉预算、利润的一部分。（语体：随意）",
+      "extensions": [
+        "eat into"
+      ],
+      "function": "风险提示",
+      "register": "casual",
+      "surface": "take a bite out of",
+      "line_id": 5
+    },
+    "get an independent appraisal": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "做独立评估",
+      "explain": "资产、抵押物、保险标的估价常用；也可说 commission an independent appraisal。（语体：中性）",
+      "extensions": [
+        "commission an independent valuation"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "got an independent appraisal",
+      "line_id": 8
+    },
+    "keep it off the rumor mill": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "别让它在公司里传开",
+      "explain": "敏感事项内部保密时的口语提醒；rumor mill 指公司里的小道消息。（语体：随意）",
+      "extensions": [
+        "keep this confidential for now"
+      ],
+      "function": "控场推进",
+      "register": "casual",
+      "surface": "keep it off the rumor mill",
+      "line_id": 9
+    },
+    "cry over spilled milk": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "为已无法挽回的事懊恼",
+      "explain": "常用否定 No use / No point crying over spilled milk，表示往前看。（语体：随意）",
+      "extensions": [
+        "What's done is done."
+      ],
+      "function": "控场推进",
+      "register": "casual",
+      "surface": "crying over spilled milk",
+      "line_id": 10
+    },
+    "be backed by": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "由……提供保障/支撑",
+      "explain": "说承诺、贷款、付款有担保或托管支撑；也可用于“有数据支撑”。（语体：中性）",
+      "extensions": [
+        "secured by"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "backed by escrow or collateral",
+      "line_id": 11
+    },
+    "map something to": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "把……对应到",
+      "explain": "系统、流程、合同映射到某规则或科目时用；have something mapped 表示安排人完成。（语体：中性）",
+      "extensions": [
+        "aligned with"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "mapped to the hedging policy",
+      "line_id": 12
+    },
+    "underwrite a policy": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "承保一份保单",
+      "explain": "underwrite 的主语是保险公司；投保人是 take out a policy。（语体：正式）",
+      "extensions": [
+        "issue a policy"
+      ],
+      "function": "专业搭配",
+      "register": "formal",
+      "surface": "underwrite a separate policy",
+      "line_id": 13
+    },
+    "full cyber cover": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "网络安全险全额保障",
+      "explain": "英式常说 cover，美式更常说 coverage。（语体：中性）",
+      "extensions": [
+        "full cyber coverage"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "full cyber cover",
+      "line_id": 13
+    },
+    "the ball's in our court": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "主动权在我们这边",
+      "explain": "表示接下来由我们决定或行动；也可用来提醒对方“该你们表态了”。（语体：随意）",
+      "extensions": [
+        "It's our move"
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "The ball's in our court",
+      "line_id": 16
+    },
+    "if anything": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "要说有什么的话；反倒",
+      "explain": "用来修正或反转对方预期，引出相反方向的观点。（语体：中性）",
+      "extensions": [
+        "Actually"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "If anything",
+      "line_id": 16
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "write-off",
+      "reserve",
+      "valuation",
+      "appraisal",
+      "underwrite",
+      "premium",
+      "deductible-limit",
+      "exposure",
+      "hedged",
+      "unhedged"
+    ],
+    "chunk_count": 15,
+    "general_words": []
+  }
+}

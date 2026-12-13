@@ -1,0 +1,944 @@
+{
+  "episode_id": "EP35",
+  "title_en": "Rate Card Audit: Stopping Scope Creep",
+  "title_zh": "外包实施与人天核价：审查费率表与防止范围蔓延",
+  "summary_zh": "欧洲外包商 Elena 提交 ERP 实施报价，Alex 逐行核查费率表质疑多出的 40 个人天，Priya 指出 ETL、数据管道和 Kubernetes 容器编排都是常规工作；Alex 拒绝不封顶的按工时计费，要求里程碑挂钩签字交付物、变更走正式流程，Elena 同意降价 15%。",
+  "title_en_v2": "Rate Card Audit: Stopping Scope Creep",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Elena",
+      "en": "Alex, grab a coffee and let's look at our ERP implementation bid.",
+      "zh": "Alex，端杯咖啡，我们来看看这份 ERP 实施报价。",
+      "en_orig": "Alex, grab a coffee while we look at our ERP rollout bid.",
+      "zh_orig": "Alex，端杯咖啡吧，我们来看看这份 ERP 实施报价。",
+      "domain_words_in_line": [
+        "ERP"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "ERP"
+      ]
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Thanks, Elena. I went through your rate card line by line last night.",
+      "zh": "谢谢，Elena。我昨晚把你们的费率表逐行看了一遍。",
+      "en_orig": "Thanks, Elena. I read your long rate card very carefully tonight.",
+      "zh_orig": "谢谢 Elena。今晚我把你那份很长的费率表逐行仔细看了一遍。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "line by line"
+      ],
+      "explained_words": [
+        "line by line"
+      ]
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Quick question: what are these forty extra days for?",
+      "zh": "问个问题：多出来的这四十个人天是做什么的？",
+      "en_orig": "One objective question: why do you pack forty extra days here?",
+      "zh_orig": "提一个客观问题：你为什么在这里塞了整整四十个额外人天？",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "quick question"
+      ],
+      "explained_words": [
+        "quick question"
+      ]
+    },
+    {
+      "line_id": 4,
+      "scene_id": 1,
+      "speaker": "Elena",
+      "en": "Well, building a new database and middleware layer takes real engineering effort.",
+      "zh": "嗯，新建数据库和中间件层确实需要不少工程投入。",
+      "en_orig": "Well, building a new database and middleware layer takes real construction.",
+      "zh_orig": "嗯，搭建全新的数据库和中间件层，本来就需要扎实的工程建设。",
+      "domain_words_in_line": [
+        "database",
+        "middleware"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "database",
+        "middleware"
+      ]
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Priya",
+      "en": "Hang on. Our ETL jobs are already in place, and the pipeline data is clean.",
+      "zh": "等一下。我们的 ETL 作业早就在跑了，数据管道里的数据也是干净的。",
+      "en_orig": "Hold on. We already run standard ETL and pipeline data tools.",
+      "zh_orig": "等一下。我们内部已经在跑标准的 ETL 和数据管道工具了。",
+      "domain_words_in_line": [
+        "pipeline-data",
+        "ETL"
+      ],
+      "chunks_in_line": [
+        "in place"
+      ],
+      "explained_words": [
+        "pipeline-data",
+        "ETL",
+        "in place"
+      ]
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Priya",
+      "en": "Your team just needs to connect our warehouse data to the services running on Kubernetes.",
+      "zh": "你们团队只需要把我们数据仓库的数据接到跑在 Kubernetes 上的服务就行。",
+      "en_orig": "Your team only needs to link our warehouse data onto Kubernetes.",
+      "zh_orig": "你们团队只需要把我们的数据仓库接到 Kubernetes 上就行了。",
+      "domain_words_in_line": [
+        "Kubernetes",
+        "warehouse-data"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "Kubernetes",
+        "warehouse-data"
+      ]
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Priya",
+      "en": "Container orchestration for microservices is bread-and-butter work for any decent DevOps engineer.",
+      "zh": "微服务的容器编排对任何一个合格的 DevOps 工程师来说都是基本功。",
+      "en_orig": "Container orchestration for microservices is usual work for any data scientist.",
+      "zh_orig": "微服务的容器编排对任何数据工程师和科学家来说都是常规操作。",
+      "domain_words_in_line": [
+        "orchestration",
+        "container",
+        "microservices"
+      ],
+      "chunks_in_line": [
+        "bread-and-butter"
+      ],
+      "explained_words": [
+        "orchestration",
+        "container",
+        "microservices",
+        "bread-and-butter"
+      ],
+      "note_zh": "原句说容器编排是“数据科学家”的常规工作，专业上不对：容器编排属于 DevOps/平台工程师的职责，已改正。"
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Elena",
+      "en": "As I recall, your legacy system had serious defects in every module.",
+      "zh": "我记得你们的老系统每个模块都有严重缺陷。",
+      "en_orig": "I recall your historical system had dangerous bugs in every branch.",
+      "zh_orig": "我记得你们的历史遗留系统在每个分支里都有危险的漏洞。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "as I recall"
+      ],
+      "explained_words": [
+        "as I recall"
+      ]
+    },
+    {
+      "line_id": 9,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "And we don't need a bench of junior consultants padding the hours.",
+      "zh": "而且我们不需要一堆初级顾问来凑工时。",
+      "en_orig": "Moreover, we do not need an army of junior headcount to swim around.",
+      "zh_orig": "而且，我们不需要一大群初级外包人头在项目里摸鱼划水。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "pad the hours"
+      ],
+      "explained_words": [
+        "pad the hours"
+      ]
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Open-ended time-and-materials billing is a budget time bomb waiting to go off.",
+      "zh": "不封顶的按工时计费，就是一颗随时会炸的预算定时炸弹。",
+      "en_orig": "Open-ended hourly billing is a budget bomb waiting in total silence.",
+      "zh_orig": "不封顶的按小时计费就像一颗随时会引爆的预算定时炸弹。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "time and materials"
+      ],
+      "explained_words": [
+        "time and materials"
+      ]
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Elena",
+      "en": "With respect, Alex, we don't invent hours.",
+      "zh": "恕我直言，Alex，我们不会虚报工时。",
+      "en_orig": "My dear Alex, we do not manufacture fake hours like a theater show.",
+      "zh_orig": "亲爱的 Alex，我们可不会像剧场演戏那样凭空造假工时。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "with respect"
+      ],
+      "explained_words": [
+        "with respect"
+      ]
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Priya",
+      "en": "Then show us clear deliverables and performance benchmarks every sprint.",
+      "zh": "那就每个冲刺都给我们看清晰的交付成果和性能基准测试结果。",
+      "en_orig": "Then give us clear endpoint encryption and compute benchmarks every cycle.",
+      "zh_orig": "那就请每个迭代周期都交付清晰的端点加密和算力基准测试。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": [],
+      "note_zh": "原句要求每个周期交付“端点加密和算力基准”，与 ERP 实施人天核价无关；改为按冲刺交付成果与性能基准，才能用来核对工时是否物有所值。"
+    },
+    {
+      "line_id": 13,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "We won't accept scope creep. Every milestone gets tied to a signed-off deliverable, and any change goes through a formal change request.",
+      "zh": "我们不接受范围蔓延。每个里程碑都要对应一个经签字确认的交付物，任何变更都得走正式的变更申请。",
+      "en_orig": "We totally oppose scope creep. Let us bind every stakeholder milestone by route.",
+      "zh_orig": "我们坚决反对范围蔓延。我们按路线图把每个业务干系人的里程碑锁死。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "scope creep",
+        "tie ... to",
+        "change request"
+      ],
+      "explained_words": [
+        "scope creep",
+        "tie ... to",
+        "change request"
+      ]
+    },
+    {
+      "line_id": 14,
+      "scene_id": 4,
+      "speaker": "Elena",
+      "en": "You don't miss a thing, do you?",
+      "zh": "你可真是一点细节都不放过啊。",
+      "en_orig": "You check every detail like a museum visitor with a sharp camera.",
+      "zh_orig": "你查起细节来简直像拿高清相机逛博物馆的游客一样仔细。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "don't miss a thing"
+      ],
+      "explained_words": [
+        "don't miss a thing"
+      ]
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "That's just how we run governance here. Clear cybersecurity terms belong in the contract too.",
+      "zh": "我们这儿的治理就是这么做的。清晰的网络安全条款也必须写进合同。",
+      "en_orig": "That is our governance fashion here. Clear cybersecurity rules belong in the contract.",
+      "zh_orig": "这就是我们的采购治理风格。清晰的网络安全条款必须写进合同。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "belong in the contract"
+      ],
+      "explained_words": [
+        "belong in the contract"
+      ]
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Elena",
+      "en": "Fine. I'll take fifteen percent off our fees to keep things moving.",
+      "zh": "好吧。我把费用降百分之十五，让项目先推进起来。",
+      "en_orig": "Fine. I will decrease our margin fifteen percent and keep our vehicle moving.",
+      "zh_orig": "行。我把我们的利润空间下调百分之十五，让项目这辆车先稳稳开起来。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "take ... off",
+        "keep things moving"
+      ],
+      "explained_words": [
+        "take ... off",
+        "keep things moving"
+      ],
+      "note_zh": "原句“把利润率下调 15%”在谈判里含糊：供应商利润率买方无法核实，可落地的是报价本身降 15%，已改为对费用直接降价。"
+    },
+    {
+      "line_id": 17,
+      "scene_id": 4,
+      "speaker": "Priya",
+      "en": "Great. That takes the cost risk off the table and gives IT more room to work.",
+      "zh": "太好了。这样成本风险就排除了，IT 团队也有了更多施展空间。",
+      "en_orig": "Great. That removes the cost danger and gives our IT team freedom.",
+      "zh_orig": "太好了。这消除了成本失控的危险，也给了我们 IT 团队很大自由度。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "off the table"
+      ],
+      "explained_words": [
+        "off the table"
+      ]
+    },
+    {
+      "line_id": 18,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Smart move, Elena. Let's save the champagne for go-live.",
+      "zh": "明智的决定，Elena。香槟留到上线那天再开吧。",
+      "en_orig": "Smart move, Elena. Save the celebration wine until we taste go-live.",
+      "zh_orig": "明智之举，Elena。庆功红酒先留着，等顺利上线咱们再尝。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "save the champagne for"
+      ],
+      "explained_words": [
+        "save the champagne for"
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "line by line",
+      "surface": "line by line",
+      "line_id": 2,
+      "zh": "逐行、逐项",
+      "function": "汇报总结",
+      "register": "neutral",
+      "explain": "说明审核很细致，核查报价、合同时常用，暗示对方别想蒙混。",
+      "alt": "item by item"
+    },
+    {
+      "chunk": "quick question",
+      "surface": "Quick question:",
+      "line_id": 3,
+      "zh": "问个问题",
+      "function": "提问摸底",
+      "register": "casual",
+      "explain": "引出一个直接问题，语气轻但常常是关键追问。",
+      "alt": "Can I just ask"
+    },
+    {
+      "chunk": "in place",
+      "surface": "already in place",
+      "line_id": 5,
+      "zh": "已经到位、已部署",
+      "function": "澄清确认",
+      "register": "neutral",
+      "explain": "说明系统、流程或合同已存在，用来砍掉重复工作量。",
+      "alt": "already set up"
+    },
+    {
+      "chunk": "bread-and-butter",
+      "surface": "bread-and-butter work",
+      "line_id": 7,
+      "zh": "基本功、日常本职",
+      "function": "异议拒绝",
+      "register": "casual",
+      "explain": "指某工作再常规不过，用来质疑对方把简单工作报成高难度。作定语时要加连字符。",
+      "alt": "routine work"
+    },
+    {
+      "chunk": "as I recall",
+      "surface": "As I recall",
+      "line_id": 8,
+      "zh": "我记得",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "引出对过往的回忆，语气比 I remember 稍保留，供应商常用来暗示客户系统问题。",
+      "alt": "If I remember correctly"
+    },
+    {
+      "chunk": "pad the hours",
+      "surface": "padding the hours",
+      "line_id": 9,
+      "zh": "虚增工时",
+      "function": "异议拒绝",
+      "register": "casual",
+      "explain": "pad 指注水、虚增，用于质疑外包或咨询报价：pad the invoice。",
+      "alt": "inflate the hours"
+    },
+    {
+      "chunk": "time and materials",
+      "surface": "time-and-materials billing",
+      "line_id": 10,
+      "zh": "按工时和材料计费（T&M）",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "外包计费模式，与 fixed price 相对；买方通常要求 capped T&M（封顶）。作定语时加连字符。",
+      "alt": "T&M"
+    },
+    {
+      "chunk": "with respect",
+      "surface": "With respect",
+      "line_id": 11,
+      "zh": "恕我直言",
+      "function": "异议拒绝",
+      "register": "formal",
+      "explain": "准备反驳前的礼貌缓冲，语气其实较强；不要说 with my respect。",
+      "alt": "With all due respect"
+    },
+    {
+      "chunk": "scope creep",
+      "surface": "scope creep",
+      "line_id": 13,
+      "zh": "范围蔓延",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "项目范围在未正式变更的情况下不断扩大，是外包超支的主要原因。",
+      "alt": "scope drift"
+    },
+    {
+      "chunk": "tie ... to",
+      "surface": "gets tied to",
+      "line_id": 13,
+      "zh": "把……与……挂钩",
+      "function": "条件交换",
+      "register": "neutral",
+      "explain": "里程碑付款常用：tie payments to milestones。",
+      "alt": "link ... to"
+    },
+    {
+      "chunk": "change request",
+      "surface": "change request",
+      "line_id": 13,
+      "zh": "变更申请",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "合同外新增需求必须走的正式流程，常写作 CR，需双方书面批准后才计费。",
+      "alt": "change order"
+    },
+    {
+      "chunk": "don't miss a thing",
+      "surface": "You don't miss a thing",
+      "line_id": 14,
+      "zh": "一点都不放过",
+      "function": "同意让步",
+      "register": "casual",
+      "explain": "半调侃地承认对方审得细，常是让步的前奏。",
+      "alt": "You've got a sharp eye."
+    },
+    {
+      "chunk": "belong in the contract",
+      "surface": "belong in the contract",
+      "line_id": 15,
+      "zh": "应该写进合同",
+      "function": "施压谈判",
+      "register": "neutral",
+      "explain": "坚持某条款必须进合同，比 must be written in contract 更地道。",
+      "alt": "need to be in the contract"
+    },
+    {
+      "chunk": "take ... off",
+      "surface": "take fifteen percent off",
+      "line_id": 16,
+      "zh": "降价……",
+      "function": "同意让步",
+      "register": "casual",
+      "explain": "报价直接打折的说法：take 10% off the fees。",
+      "alt": "reduce by"
+    },
+    {
+      "chunk": "keep things moving",
+      "surface": "keep things moving",
+      "line_id": 16,
+      "zh": "让事情继续推进",
+      "function": "跟进收尾",
+      "register": "casual",
+      "explain": "让步时说明目的是不让项目卡住。",
+      "alt": "keep the project on track"
+    },
+    {
+      "chunk": "off the table",
+      "surface": "takes the cost risk off the table",
+      "line_id": 17,
+      "zh": "排除、不再讨论",
+      "function": "汇报总结",
+      "register": "neutral",
+      "explain": "take something off the table 表示风险或选项被移除；注意语境，也可指撤回某个提议。",
+      "alt": "eliminates the cost risk"
+    },
+    {
+      "chunk": "save the champagne for",
+      "surface": "save the champagne for",
+      "line_id": 18,
+      "zh": "庆功留到……",
+      "function": "跟进收尾",
+      "register": "casual",
+      "explain": "提醒先别庆祝，要等真正达成目标，如 go-live。",
+      "alt": "hold the celebration until"
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "I went through your rate card line by line last night.",
+      "zh": "我昨晚把你们的费率表逐行看了一遍。",
+      "scenario": "开场表明已细查外包报价"
+    },
+    {
+      "en": "Open-ended time-and-materials billing is a budget time bomb",
+      "zh": "不封顶的按工时计费就是预算定时炸弹",
+      "scenario": "拒绝不封顶的 T&M 计费"
+    },
+    {
+      "en": "any change goes through a formal change request",
+      "zh": "任何变更都得走正式的变更申请",
+      "scenario": "防止范围蔓延"
+    },
+    {
+      "en": "Clear cybersecurity terms belong in the contract too.",
+      "zh": "清晰的网络安全条款也必须写进合同。",
+      "scenario": "合同谈判中坚持安全条款"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "ETL 的三个字母分别代表什么？",
+      "options": [
+        "A. Encrypt, Transfer, Lock",
+        "B. Evaluate, Test, Launch",
+        "C. Extract, Transform, Load",
+        "D. Export, Track, Log"
+      ],
+      "answer": 2,
+      "explain": "ETL = 抽取、转换、加载，是把数据从源系统送入数据仓库的标准流程。"
+    },
+    {
+      "q": "Kubernetes 主要用来做什么？",
+      "options": [
+        "A. 容器编排：自动部署、扩缩和管理容器化应用",
+        "B. 编写 ERP 财务报表",
+        "C. 替代数据库",
+        "D. 做数据加密"
+      ],
+      "answer": 0,
+      "explain": "Kubernetes 是容器编排平台，常用于运行微服务。"
+    },
+    {
+      "q": "你怀疑外包商在报价里虚增工时，最地道的说法是？",
+      "options": [
+        "A. You make fake time.",
+        "B. We don't need consultants padding the hours.",
+        "C. Your hours are very very many.",
+        "D. Please don't add more time number."
+      ],
+      "answer": 1,
+      "explain": "pad the hours 是“虚增工时”的地道说法。"
+    },
+    {
+      "q": "你想说明“合同外的新需求必须走正式流程”，最合适的是？",
+      "options": [
+        "A. New things need to ask us.",
+        "B. Any change must tell me first maybe.",
+        "C. Change is not allowed forever.",
+        "D. Any change goes through a formal change request."
+      ],
+      "answer": 3,
+      "explain": "change request 是项目合同里的标准变更流程用语。"
+    },
+    {
+      "q": "Elena 最终做出的让步是？",
+      "options": [
+        "A. 报价降 15%，让项目推进",
+        "B. 删掉全部 40 个额外人天",
+        "C. 改为固定总价合同",
+        "D. 免费提供网络安全审计"
+      ],
+      "answer": 0,
+      "explain": "Elena 说 I'll take fifteen percent off our fees to keep things moving。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "orchestration": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "容器编排 / 自动化调度",
+      "is_domain": true,
+      "explain": "本集《外包实施与人天核价：审查费率表与防止范围蔓延》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Container orchestration automates scaling."
+      ]
+    },
+    "container": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "容器（如 Docker）",
+      "is_domain": true,
+      "explain": "本集《外包实施与人天核价：审查费率表与防止范围蔓延》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Deploy the service inside a container."
+      ]
+    },
+    "Kubernetes": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "K8s 容器编排平台",
+      "is_domain": true,
+      "explain": "本集《外包实施与人天核价：审查费率表与防止范围蔓延》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Link our warehouse data onto Kubernetes."
+      ]
+    },
+    "microservices": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "微服务架构",
+      "is_domain": true,
+      "explain": "本集《外包实施与人天核价：审查费率表与防止范围蔓延》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Break the monolith into microservices."
+      ]
+    },
+    "database": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "数据库",
+      "is_domain": true,
+      "explain": "本集《外包实施与人天核价：审查费率表与防止范围蔓延》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Migrating the legacy database takes care."
+      ]
+    },
+    "warehouse-data": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "数据仓库 / 数仓数据",
+      "is_domain": true,
+      "explain": "本集《外包实施与人天核价：审查费率表与防止范围蔓延》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Sync warehouse data nightly."
+      ]
+    },
+    "pipeline-data": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "数据管道",
+      "is_domain": true,
+      "explain": "本集《外包实施与人天核价：审查费率表与防止范围蔓延》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "We run standard pipeline data tools."
+      ]
+    },
+    "ETL": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "数据抽取、转换与加载",
+      "is_domain": true,
+      "explain": "本集《外包实施与人天核价：审查费率表与防止范围蔓延》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Our ETL jobs run every midnight."
+      ]
+    },
+    "middleware": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "中间件",
+      "is_domain": true,
+      "explain": "本集《外包实施与人天核价：审查费率表与防止范围蔓延》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "The middleware layer connects both apps."
+      ]
+    },
+    "ERP": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "企业资源计划系统",
+      "is_domain": true,
+      "explain": "本集《外包实施与人天核价：审查费率表与防止范围蔓延》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Review our global ERP rollout bid."
+      ]
+    },
+    "line by line": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "逐行、逐项",
+      "explain": "说明审核很细致，核查报价、合同时常用，暗示对方别想蒙混。（语体：中性）",
+      "extensions": [
+        "item by item"
+      ],
+      "function": "汇报总结",
+      "register": "neutral",
+      "surface": "line by line",
+      "line_id": 2
+    },
+    "quick question": {
+      "ipa": "",
+      "pos": "地道搭配 · 提问摸底",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "问个问题",
+      "explain": "引出一个直接问题，语气轻但常常是关键追问。（语体：随意）",
+      "extensions": [
+        "Can I just ask"
+      ],
+      "function": "提问摸底",
+      "register": "casual",
+      "surface": "Quick question:",
+      "line_id": 3
+    },
+    "in place": {
+      "ipa": "",
+      "pos": "地道搭配 · 澄清确认",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "已经到位、已部署",
+      "explain": "说明系统、流程或合同已存在，用来砍掉重复工作量。（语体：中性）",
+      "extensions": [
+        "already set up"
+      ],
+      "function": "澄清确认",
+      "register": "neutral",
+      "surface": "already in place",
+      "line_id": 5
+    },
+    "bread-and-butter": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "基本功、日常本职",
+      "explain": "指某工作再常规不过，用来质疑对方把简单工作报成高难度。作定语时要加连字符。（语体：随意）",
+      "extensions": [
+        "routine work"
+      ],
+      "function": "异议拒绝",
+      "register": "casual",
+      "surface": "bread-and-butter work",
+      "line_id": 7
+    },
+    "as I recall": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "我记得",
+      "explain": "引出对过往的回忆，语气比 I remember 稍保留，供应商常用来暗示客户系统问题。（语体：中性）",
+      "extensions": [
+        "If I remember correctly"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "As I recall",
+      "line_id": 8
+    },
+    "pad the hours": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "虚增工时",
+      "explain": "pad 指注水、虚增，用于质疑外包或咨询报价：pad the invoice。（语体：随意）",
+      "extensions": [
+        "inflate the hours"
+      ],
+      "function": "异议拒绝",
+      "register": "casual",
+      "surface": "padding the hours",
+      "line_id": 9
+    },
+    "time and materials": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "按工时和材料计费（T&M）",
+      "explain": "外包计费模式，与 fixed price 相对；买方通常要求 capped T&M（封顶）。作定语时加连字符。（语体：中性）",
+      "extensions": [
+        "T&M"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "time-and-materials billing",
+      "line_id": 10
+    },
+    "with respect": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "恕我直言",
+      "explain": "准备反驳前的礼貌缓冲，语气其实较强；不要说 with my respect。（语体：正式）",
+      "extensions": [
+        "With all due respect"
+      ],
+      "function": "异议拒绝",
+      "register": "formal",
+      "surface": "With respect",
+      "line_id": 11
+    },
+    "scope creep": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "范围蔓延",
+      "explain": "项目范围在未正式变更的情况下不断扩大，是外包超支的主要原因。（语体：中性）",
+      "extensions": [
+        "scope drift"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "scope creep",
+      "line_id": 13
+    },
+    "tie ... to": {
+      "ipa": "",
+      "pos": "地道搭配 · 条件交换",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "把……与……挂钩",
+      "explain": "里程碑付款常用：tie payments to milestones。（语体：中性）",
+      "extensions": [
+        "link ... to"
+      ],
+      "function": "条件交换",
+      "register": "neutral",
+      "surface": "gets tied to",
+      "line_id": 13
+    },
+    "change request": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "变更申请",
+      "explain": "合同外新增需求必须走的正式流程，常写作 CR，需双方书面批准后才计费。（语体：中性）",
+      "extensions": [
+        "change order"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "change request",
+      "line_id": 13
+    },
+    "don't miss a thing": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "一点都不放过",
+      "explain": "半调侃地承认对方审得细，常是让步的前奏。（语体：随意）",
+      "extensions": [
+        "You've got a sharp eye."
+      ],
+      "function": "同意让步",
+      "register": "casual",
+      "surface": "You don't miss a thing",
+      "line_id": 14
+    },
+    "belong in the contract": {
+      "ipa": "",
+      "pos": "地道搭配 · 施压谈判",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "应该写进合同",
+      "explain": "坚持某条款必须进合同，比 must be written in contract 更地道。（语体：中性）",
+      "extensions": [
+        "need to be in the contract"
+      ],
+      "function": "施压谈判",
+      "register": "neutral",
+      "surface": "belong in the contract",
+      "line_id": 15
+    },
+    "take ... off": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "降价……",
+      "explain": "报价直接打折的说法：take 10% off the fees。（语体：随意）",
+      "extensions": [
+        "reduce by"
+      ],
+      "function": "同意让步",
+      "register": "casual",
+      "surface": "take fifteen percent off",
+      "line_id": 16
+    },
+    "keep things moving": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "让事情继续推进",
+      "explain": "让步时说明目的是不让项目卡住。（语体：随意）",
+      "extensions": [
+        "keep the project on track"
+      ],
+      "function": "跟进收尾",
+      "register": "casual",
+      "surface": "keep things moving",
+      "line_id": 16
+    },
+    "off the table": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "排除、不再讨论",
+      "explain": "take something off the table 表示风险或选项被移除；注意语境，也可指撤回某个提议。（语体：中性）",
+      "extensions": [
+        "eliminates the cost risk"
+      ],
+      "function": "汇报总结",
+      "register": "neutral",
+      "surface": "takes the cost risk off the table",
+      "line_id": 17
+    },
+    "save the champagne for": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "庆功留到……",
+      "explain": "提醒先别庆祝，要等真正达成目标，如 go-live。（语体：随意）",
+      "extensions": [
+        "hold the celebration until"
+      ],
+      "function": "跟进收尾",
+      "register": "casual",
+      "surface": "save the champagne for",
+      "line_id": 18
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "orchestration",
+      "container",
+      "Kubernetes",
+      "microservices",
+      "database",
+      "warehouse-data",
+      "pipeline-data",
+      "ETL",
+      "middleware",
+      "ERP"
+    ],
+    "chunk_count": 17,
+    "general_words": []
+  }
+}

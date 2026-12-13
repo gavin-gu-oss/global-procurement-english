@@ -1,0 +1,910 @@
+{
+  "episode_id": "EP02",
+  "title_en": "Landing in APAC: The Office Fit-Out Deal",
+  "title_zh": "海外办落地：办公室 IT 配置报价谈判",
+  "summary_zh": "Alex 抵达亚太筹建新办公室，用 RFI 对标数据指出 Kenji 的每工位 IT 配置报价偏高；在 CFO Sarah 支持下，他以第二家供应商为 BATNA 还价 12%，并以付款条件上的小让步换来成交和 Sarah 的批准。",
+  "title_en_v2": "Landing Overseas: The Local Office Deal",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Hi Kenji. I got in at the start of the month to get our local office up and running.",
+      "zh": "你好 Kenji。我月初刚到，负责把我们这边的办公室建起来、跑起来。",
+      "en_orig": "Hi Kenji, I landed early this month to open our local office.",
+      "zh_orig": "你好 Kenji，我这个月初刚落地，负责筹开我们的海外办事处。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "get ... up and running"
+      ],
+      "explained_words": [
+        "get ... up and running"
+      ]
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Kenji",
+      "en": "Welcome! A mutual friend mentioned you.",
+      "zh": "欢迎！一位共同的朋友跟我提起过你。",
+      "en_orig": "Welcome to the area, Alex. A friend in business gave your name.",
+      "zh_orig": "欢迎来到这边，Alex。一位商界朋友向我提起过你的名字。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Loving the city so far, though the budget for this setup is tight.",
+      "zh": "目前很喜欢这座城市，不过这次办公室筹建的预算很紧。",
+      "en_orig": "I love this city, though our procurement plan is under tight control.",
+      "zh_orig": "我很喜欢这座城市，不过我们的采购计划预算卡得很紧。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "the budget is tight"
+      ],
+      "explained_words": [
+        "the budget is tight"
+      ]
+    },
+    {
+      "line_id": 4,
+      "scene_id": 1,
+      "speaker": "Kenji",
+      "en": "We can handle the full office IT setup — laptops, network, the lot — and deliver fast, even for big teams.",
+      "zh": "整个办公室的 IT 配置我们都能包——电脑、网络，全套——而且交付快，大团队也没问题。",
+      "en_orig": "We provide full office service and fast delivery for large teams.",
+      "zh_orig": "我们为大型团队提供全套办公服务和极速交付。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": [],
+      "note_zh": "Kenji 是 IT 硬件与云交付供应商，原句“全套办公服务”改成与其角色相符的办公室 IT 配置。"
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Thanks for the quotation. I'll be blunt.",
+      "zh": "谢谢你的报价单。我就直说了。",
+      "en_orig": "I read your quotation carefully, and I must state one clear fact.",
+      "zh_orig": "我仔细看了你的报价单，必须先摆明一个事实。",
+      "domain_words_in_line": [
+        "quotation"
+      ],
+      "chunks_in_line": [
+        "I'll be blunt"
+      ],
+      "explained_words": [
+        "quotation",
+        "I'll be blunt"
+      ]
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Your per-seat rates for the fit-out are well above our market benchmark.",
+      "zh": "你们这次办公室配置的每工位单价明显高于我们的市场基准。",
+      "en_orig": "Your hotel and desk rates are over our market benchmark.",
+      "zh_orig": "你们的差旅酒店和工位报价高于我们的市场基准价。",
+      "domain_words_in_line": [
+        "benchmark"
+      ],
+      "chunks_in_line": [
+        "well above market benchmark"
+      ],
+      "explained_words": [
+        "benchmark",
+        "well above market benchmark"
+      ],
+      "note_zh": "原句“酒店和工位价格”与 IT 硬件供应商的角色不符，改为每工位 IT 配置单价（per-seat rate），基准对比的事实不变。"
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Kenji",
+      "en": "Sure, but local regulations push our costs up quarter after quarter.",
+      "zh": "话是没错，但本地法规每个季度都在推高我们的成本。",
+      "en_orig": "However, government rules here increase local costs every single quarter.",
+      "zh_orig": "不过，当地政府法规每个季度都在推高本地运营成本。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "push costs up"
+      ],
+      "explained_words": [
+        "push costs up"
+      ]
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Our sourcing team just ran a fresh RFI, so our benchmarking is solid.",
+      "zh": "我们寻源团队刚做了一轮新的 RFI，所以我们的对标数据是扎实的。",
+      "en_orig": "Our sourcing team ran a fresh RFI for honest benchmarking.",
+      "zh_orig": "我们寻源团队刚做了一轮新的信息征询（RFI）来做真实对标。",
+      "domain_words_in_line": [
+        "RFI",
+        "benchmark",
+        "benchmarking"
+      ],
+      "chunks_in_line": [
+        "run an RFI"
+      ],
+      "explained_words": [
+        "RFI",
+        "benchmark",
+        "benchmarking",
+        "run an RFI"
+      ]
+    },
+    {
+      "line_id": 9,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Unless you can break down where the extra cost comes from, I can't pay more for the same scope.",
+      "zh": "除非你能拆解清楚多出来的成本来自哪里，否则同样的范围我没法多付钱。",
+      "en_orig": "Without clean information, I cannot pay more money for the same job.",
+      "zh_orig": "没有透明数据支撑，我不能为同样的活多付冤枉钱。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "break down"
+      ],
+      "explained_words": [
+        "break down"
+      ]
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Sarah",
+      "en": "Alex, hold firm in this negotiation. We've got real leverage right now.",
+      "zh": "Alex，这场谈判要守住立场。我们现在手里筹码很足。",
+      "en_orig": "Alex, hold firm in this negotiation. We have strong leverage right now.",
+      "zh_orig": "Alex，这场谈判一定要咬住底线，我们现在手里筹码很足。",
+      "domain_words_in_line": [
+        "leverage",
+        "negotiation"
+      ],
+      "chunks_in_line": [
+        "hold firm",
+        "have leverage"
+      ],
+      "explained_words": [
+        "leverage",
+        "negotiation",
+        "hold firm",
+        "have leverage"
+      ]
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Understood. A second vendor's ready to go, so our BATNA's solid.",
+      "zh": "明白。第二家供应商已经准备好了，所以我们的谈判底牌（BATNA）很稳。",
+      "en_orig": "Yes, Sarah. A second vendor is ready as our clear BATNA.",
+      "zh_orig": "明白，Sarah。第二家备选供应商已经就位，这就是我们清晰的备选底牌（BATNA）。",
+      "domain_words_in_line": [
+        "BATNA"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "BATNA"
+      ]
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Sarah",
+      "en": "Good. Move fast on pricing — we need to protect the budget and keep our FX exposure in check.",
+      "zh": "很好。价格上要快点推进——我们得守住预算，也要把汇率敞口控制住。",
+      "en_orig": "Good. Move fast against that cost issue to protect our budget and FX.",
+      "zh_orig": "很好。迅速把成本偏高的问题压下来，守住我们的预算和汇率敞口。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "move fast on"
+      ],
+      "explained_words": [
+        "move fast on"
+      ]
+    },
+    {
+      "line_id": 13,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Kenji, I'm confident we can negotiate a deal that works for both sides.",
+      "zh": "Kenji，我相信我们能谈出一个对双方都合适的方案。",
+      "en_orig": "Kenji, I believe we can negotiate a fair deal on both sides.",
+      "zh_orig": "Kenji，我相信我们双方能谈出一个双赢的合理方案。",
+      "domain_words_in_line": [
+        "negotiate"
+      ],
+      "chunks_in_line": [
+        "a deal that works for both sides"
+      ],
+      "explained_words": [
+        "negotiate",
+        "a deal that works for both sides"
+      ]
+    },
+    {
+      "line_id": 14,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Here's my counteroffer: twelve percent off, and we commit to a long-term partnership.",
+      "zh": "这是我的还价：降价 12%，我们承诺长期合作。",
+      "en_orig": "Here is my counteroffer: cut twelve percent, and we build a long partnership.",
+      "zh_orig": "这是我的还价方案：降价 12%，我们建立长期合作。",
+      "domain_words_in_line": [
+        "counteroffer"
+      ],
+      "chunks_in_line": [
+        "Here's my counteroffer"
+      ],
+      "explained_words": [
+        "counteroffer",
+        "Here's my counteroffer"
+      ]
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Kenji",
+      "en": "That's steep, Alex. I'll need a concession on payment terms.",
+      "zh": "这个降幅很狠啊，Alex。那付款条件上你得让我一步。",
+      "en_orig": "That discount is tough, Alex. Give me one concession on payment terms.",
+      "zh_orig": "这个折扣条件很硬，Alex。在付款账期上给我一点让步吧。",
+      "domain_words_in_line": [
+        "concession"
+      ],
+      "chunks_in_line": [
+        "That's steep",
+        "a concession on payment terms"
+      ],
+      "explained_words": [
+        "concession",
+        "That's steep",
+        "a concession on payment terms"
+      ]
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Deal. We can give a little on payment terms if the twelve percent holds. Let's lock it in.",
+      "zh": "成交。只要 12% 不变，付款条件上我们可以松一点。就这么定了。",
+      "en_orig": "You have my word. Shake my hand, and let us lock this order.",
+      "zh_orig": "我说话算话。握手成交，咱们把这份订单锁下来。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "give a little on",
+        "lock it in"
+      ],
+      "explained_words": [
+        "give a little on",
+        "lock it in"
+      ],
+      "note_zh": "原句只说握手锁单，未交代让步内容；补全为“以付款条件的小让步换取 12% 降价”，符合条件交换的谈判逻辑，未新增具体数字。"
+    },
+    {
+      "line_id": 17,
+      "scene_id": 4,
+      "speaker": "Sarah",
+      "en": "Nice savings, Alex. You've got my approval — the contract should be ready shortly.",
+      "zh": "降本做得漂亮，Alex。我批准了——合同很快就能准备好。",
+      "en_orig": "Smart savings, Alex. You have my approval; the contract will be ready soon.",
+      "zh_orig": "降本很漂亮，Alex。我批准了，这份合同很快就能签好。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "get ... up and running",
+      "surface": "get our local office up and running",
+      "line_id": 1,
+      "zh": "把……建起来并运转起来",
+      "function": "汇报总结",
+      "register": "neutral",
+      "explain": "常用于新办公室、新系统、新流程落地。",
+      "alt": "get ... off the ground"
+    },
+    {
+      "chunk": "the budget is tight",
+      "surface": "the budget for this setup is tight",
+      "line_id": 3,
+      "zh": "预算很紧",
+      "function": "风险提示",
+      "register": "neutral",
+      "explain": "谈判前先铺垫预算约束，为压价做准备。",
+      "alt": "we're working with a tight budget"
+    },
+    {
+      "chunk": "I'll be blunt",
+      "surface": "I'll be blunt",
+      "line_id": 5,
+      "zh": "我就直说了",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "准备说不好听的话之前的缓冲语，比 I must state a fact 自然。",
+      "alt": "Let me be frank."
+    },
+    {
+      "chunk": "well above market benchmark",
+      "surface": "well above our market benchmark",
+      "line_id": 6,
+      "zh": "明显高于市场基准",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "用数据指出报价偏高；well above / slightly above 表示程度。",
+      "alt": "significantly over benchmark"
+    },
+    {
+      "chunk": "push costs up",
+      "surface": "push our costs up",
+      "line_id": 7,
+      "zh": "推高成本",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "供应商解释涨价常用；名词说法 cost pressure。",
+      "alt": "drive up costs"
+    },
+    {
+      "chunk": "run an RFI",
+      "surface": "ran a fresh RFI",
+      "line_id": 8,
+      "zh": "做一轮信息征询（RFI）",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "RFI 用于摸底市场和供应商能力，动词用 run / issue。",
+      "alt": "issue an RFI"
+    },
+    {
+      "chunk": "break down",
+      "surface": "break down where the extra cost comes from",
+      "line_id": 9,
+      "zh": "拆解、细分（成本）",
+      "function": "提问摸底",
+      "register": "neutral",
+      "explain": "要求对方拆解报价时用；名词是 cost breakdown。",
+      "alt": "give me a cost breakdown"
+    },
+    {
+      "chunk": "hold firm",
+      "surface": "hold firm",
+      "line_id": 10,
+      "zh": "坚持立场、不松口",
+      "function": "施压谈判",
+      "register": "neutral",
+      "explain": "内部给谈判者打气时常用。",
+      "alt": "stand your ground"
+    },
+    {
+      "chunk": "have leverage",
+      "surface": "We've got real leverage",
+      "line_id": 10,
+      "zh": "手里有筹码",
+      "function": "施压谈判",
+      "register": "neutral",
+      "explain": "leverage 作名词表示谈判筹码，口语常说 we've got leverage。",
+      "alt": "we're in a strong position"
+    },
+    {
+      "chunk": "move fast on",
+      "surface": "Move fast on pricing",
+      "line_id": 12,
+      "zh": "在……上快速推进",
+      "function": "控场推进",
+      "register": "neutral",
+      "explain": "领导催进度时用，后接具体事项。",
+      "alt": "push ahead on"
+    },
+    {
+      "chunk": "a deal that works for both sides",
+      "surface": "a deal that works for both sides",
+      "line_id": 13,
+      "zh": "对双方都合适的方案",
+      "function": "同意让步",
+      "register": "neutral",
+      "explain": "比 win-win 更自然，谈判转向合作时用。",
+      "alt": "a mutually acceptable deal"
+    },
+    {
+      "chunk": "Here's my counteroffer",
+      "surface": "Here's my counteroffer",
+      "line_id": 14,
+      "zh": "这是我的还价",
+      "function": "条件交换",
+      "register": "neutral",
+      "explain": "正式提出还价时的开头，后面最好紧跟条件。",
+      "alt": "Here's what I can do"
+    },
+    {
+      "chunk": "That's steep",
+      "surface": "That's steep",
+      "line_id": 15,
+      "zh": "这（价格/要求）太狠了",
+      "function": "异议拒绝",
+      "register": "casual",
+      "explain": "嫌价格太高或要求太苛刻时的口语反应。",
+      "alt": "That's a big ask."
+    },
+    {
+      "chunk": "a concession on payment terms",
+      "surface": "a concession on payment terms",
+      "line_id": 15,
+      "zh": "在付款条件上的让步",
+      "function": "条件交换",
+      "register": "neutral",
+      "explain": "concession on + 条款，常见 on price / on payment terms / on volume。",
+      "alt": "some flexibility on payment terms"
+    },
+    {
+      "chunk": "give a little on",
+      "surface": "give a little on payment terms",
+      "line_id": 16,
+      "zh": "在……上稍作让步",
+      "function": "同意让步",
+      "register": "casual",
+      "explain": "小幅让步，暗示有限度；常配 if 条件句。",
+      "alt": "show some flexibility on"
+    },
+    {
+      "chunk": "lock it in",
+      "surface": "Let's lock it in",
+      "line_id": 16,
+      "zh": "就这么定了",
+      "function": "跟进收尾",
+      "register": "casual",
+      "explain": "谈判达成一致后收尾，防止对方反悔。",
+      "alt": "Let's shake on it."
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "Your per-seat rates for the fit-out are well above our market benchmark.",
+      "zh": "你们的每工位单价明显高于我们的市场基准。",
+      "scenario": "用基准数据指出报价偏高"
+    },
+    {
+      "en": "Unless you can break down where the extra cost comes from",
+      "zh": "除非你能拆解清楚多出来的成本来自哪里",
+      "scenario": "要求供应商拆解报价"
+    },
+    {
+      "en": "Here's my counteroffer: twelve percent off",
+      "zh": "这是我的还价：降价 12%",
+      "scenario": "正式提出还价条件"
+    },
+    {
+      "en": "We can give a little on payment terms if the twelve percent holds.",
+      "zh": "只要 12% 不变，付款条件上我们可以松一点。",
+      "scenario": "用小让步换取核心条件"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "谈判中 BATNA 指什么？",
+      "options": [
+        "A. 双方最终签署的合同价格",
+        "B. 谈不成时你的最佳替代方案，例如另一家可用的供应商",
+        "C. 供应商给出的最低报价",
+        "D. 付款条件的天数"
+      ],
+      "answer": 1,
+      "explain": "BATNA = Best Alternative to a Negotiated Agreement，是谈判破裂时的最佳备选，决定你的底气。本集里第二家供应商就是 Alex 的 BATNA。"
+    },
+    {
+      "q": "采购用 RFI 的主要目的是？",
+      "options": [
+        "A. 直接签合同下单",
+        "B. 要求供应商给出最终报价",
+        "C. 摸底市场和供应商能力，收集信息做对标",
+        "D. 通知供应商中标"
+      ],
+      "answer": 2,
+      "explain": "RFI（Request for Information）用于前期信息收集和市场摸底，不要求最终报价，常为后续 RFP/RFQ 做准备。"
+    },
+    {
+      "q": "对方让你在付款条件上让步，你想有条件地答应，最地道的是？",
+      "options": [
+        "A. I give you payment terms, you give me money.",
+        "B. We can give a little on payment terms if the twelve percent holds.",
+        "C. Payment terms concession is accepted by me.",
+        "D. Let us make payment terms happy."
+      ],
+      "answer": 1,
+      "explain": "give a little on + 条件句，是“有限度、有条件让步”的地道说法。"
+    },
+    {
+      "q": "想先打招呼再说重话，最自然的是？",
+      "options": [
+        "A. I'll be blunt.",
+        "B. I must state one clear fact.",
+        "C. Prepare yourself for my words.",
+        "D. I speak very directly now."
+      ],
+      "answer": 0,
+      "explain": "I'll be blunt / Let me be frank 是职场常用的直说铺垫。"
+    },
+    {
+      "q": "Alex 最终用什么换来了 12% 的降价？",
+      "options": [
+        "A. 立即付清全款",
+        "B. 承诺长期合作，并在付款条件上做小幅让步",
+        "C. 把订单全部给第二家供应商",
+        "D. 同意排他条款"
+      ],
+      "answer": 1,
+      "explain": "Alex 的还价是降价 12% 加长期合作；Kenji 要求付款条件上让步，Alex 以 12% 不变为前提同意。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "RFI": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "信息征询书（前期摸底市场与供应商能力）",
+      "is_domain": true,
+      "explain": "本集《跨国差旅与海外办：落地谈判与报价摸底》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "ran a fresh RFI for honest benchmarking"
+      ]
+    },
+    "quotation": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "报价单 / 正式报价",
+      "is_domain": true,
+      "explain": "本集《跨国差旅与海外办：落地谈判与报价摸底》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "I read your quotation carefully."
+      ]
+    },
+    "benchmark": {
+      "ipa": "/ˈbentʃmɑːrk/",
+      "pos": "n./v.",
+      "zh": "对标基准 / 市场比价",
+      "is_domain": true,
+      "explain": "砍价最有力的武器之一：用行业第三方均价或竞争对手报价作为谈判锚点。",
+      "extensions": [
+        "price benchmark (价格对标)",
+        "market benchmark (市场基准价)",
+        "benchmark against peers (与同行对标)"
+      ]
+    },
+    "benchmarking": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "对标分析 / 市场基准比价",
+      "is_domain": true,
+      "explain": "本集《跨国差旅与海外办：落地谈判与报价摸底》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "ran a fresh RFI for honest benchmarking"
+      ]
+    },
+    "leverage": {
+      "ipa": "/ˈlevərɪdʒ/",
+      "pos": "n./v.",
+      "zh": "谈判筹码 / 撬动优势",
+      "is_domain": true,
+      "explain": "采购谈判的核心艺术：通过整合全球用量或引入挑战者供应商来放大议价筹码。",
+      "extensions": [
+        "negotiating leverage (谈判筹码)",
+        "volume leverage (集采规模优势)",
+        "lose leverage (丧失议价权)"
+      ]
+    },
+    "concession": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "让步 / 妥协条件",
+      "is_domain": true,
+      "explain": "本集《跨国差旅与海外办：落地谈判与报价摸底》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Give me one concession on payment speed."
+      ]
+    },
+    "negotiation": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "商务谈判",
+      "is_domain": true,
+      "explain": "本集《跨国差旅与海外办：落地谈判与报价摸底》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "hold firm in this negotiation"
+      ]
+    },
+    "negotiate": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "谈判 / 协商",
+      "is_domain": true,
+      "explain": "本集《跨国差旅与海外办：落地谈判与报价摸底》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "we can negotiate a fair deal"
+      ]
+    },
+    "BATNA": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "最佳替代方案（谈判底牌）",
+      "is_domain": true,
+      "explain": "本集《跨国差旅与海外办：落地谈判与报价摸底》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "A second vendor is ready as our clear BATNA."
+      ]
+    },
+    "counteroffer": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "还价 / 反报价",
+      "is_domain": true,
+      "explain": "本集《跨国差旅与海外办：落地谈判与报价摸底》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Here is my counteroffer: cut twelve percent."
+      ]
+    },
+    "get ... up and running": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "把……建起来并运转起来",
+      "explain": "常用于新办公室、新系统、新流程落地。（语体：中性）",
+      "extensions": [
+        "get ... off the ground"
+      ],
+      "function": "汇报总结",
+      "register": "neutral",
+      "surface": "get our local office up and running",
+      "line_id": 1
+    },
+    "the budget is tight": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "预算很紧",
+      "explain": "谈判前先铺垫预算约束，为压价做准备。（语体：中性）",
+      "extensions": [
+        "we're working with a tight budget"
+      ],
+      "function": "风险提示",
+      "register": "neutral",
+      "surface": "the budget for this setup is tight",
+      "line_id": 3
+    },
+    "I'll be blunt": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "我就直说了",
+      "explain": "准备说不好听的话之前的缓冲语，比 I must state a fact 自然。（语体：中性）",
+      "extensions": [
+        "Let me be frank."
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "I'll be blunt",
+      "line_id": 5
+    },
+    "well above market benchmark": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "明显高于市场基准",
+      "explain": "用数据指出报价偏高；well above / slightly above 表示程度。（语体：中性）",
+      "extensions": [
+        "significantly over benchmark"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "well above our market benchmark",
+      "line_id": 6
+    },
+    "push costs up": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "推高成本",
+      "explain": "供应商解释涨价常用；名词说法 cost pressure。（语体：中性）",
+      "extensions": [
+        "drive up costs"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "push our costs up",
+      "line_id": 7
+    },
+    "run an RFI": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "做一轮信息征询（RFI）",
+      "explain": "RFI 用于摸底市场和供应商能力，动词用 run / issue。（语体：中性）",
+      "extensions": [
+        "issue an RFI"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "ran a fresh RFI",
+      "line_id": 8
+    },
+    "break down": {
+      "ipa": "",
+      "pos": "地道搭配 · 提问摸底",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "拆解、细分（成本）",
+      "explain": "要求对方拆解报价时用；名词是 cost breakdown。（语体：中性）",
+      "extensions": [
+        "give me a cost breakdown"
+      ],
+      "function": "提问摸底",
+      "register": "neutral",
+      "surface": "break down where the extra cost comes from",
+      "line_id": 9
+    },
+    "hold firm": {
+      "ipa": "",
+      "pos": "地道搭配 · 施压谈判",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "坚持立场、不松口",
+      "explain": "内部给谈判者打气时常用。（语体：中性）",
+      "extensions": [
+        "stand your ground"
+      ],
+      "function": "施压谈判",
+      "register": "neutral",
+      "surface": "hold firm",
+      "line_id": 10
+    },
+    "have leverage": {
+      "ipa": "",
+      "pos": "地道搭配 · 施压谈判",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "手里有筹码",
+      "explain": "leverage 作名词表示谈判筹码，口语常说 we've got leverage。（语体：中性）",
+      "extensions": [
+        "we're in a strong position"
+      ],
+      "function": "施压谈判",
+      "register": "neutral",
+      "surface": "We've got real leverage",
+      "line_id": 10
+    },
+    "move fast on": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "在……上快速推进",
+      "explain": "领导催进度时用，后接具体事项。（语体：中性）",
+      "extensions": [
+        "push ahead on"
+      ],
+      "function": "控场推进",
+      "register": "neutral",
+      "surface": "Move fast on pricing",
+      "line_id": 12
+    },
+    "a deal that works for both sides": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "对双方都合适的方案",
+      "explain": "比 win-win 更自然，谈判转向合作时用。（语体：中性）",
+      "extensions": [
+        "a mutually acceptable deal"
+      ],
+      "function": "同意让步",
+      "register": "neutral",
+      "surface": "a deal that works for both sides",
+      "line_id": 13
+    },
+    "Here's my counteroffer": {
+      "ipa": "",
+      "pos": "地道搭配 · 条件交换",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "这是我的还价",
+      "explain": "正式提出还价时的开头，后面最好紧跟条件。（语体：中性）",
+      "extensions": [
+        "Here's what I can do"
+      ],
+      "function": "条件交换",
+      "register": "neutral",
+      "surface": "Here's my counteroffer",
+      "line_id": 14
+    },
+    "That's steep": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "这（价格/要求）太狠了",
+      "explain": "嫌价格太高或要求太苛刻时的口语反应。（语体：随意）",
+      "extensions": [
+        "That's a big ask."
+      ],
+      "function": "异议拒绝",
+      "register": "casual",
+      "surface": "That's steep",
+      "line_id": 15
+    },
+    "a concession on payment terms": {
+      "ipa": "",
+      "pos": "地道搭配 · 条件交换",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "在付款条件上的让步",
+      "explain": "concession on + 条款，常见 on price / on payment terms / on volume。（语体：中性）",
+      "extensions": [
+        "some flexibility on payment terms"
+      ],
+      "function": "条件交换",
+      "register": "neutral",
+      "surface": "a concession on payment terms",
+      "line_id": 15
+    },
+    "give a little on": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "在……上稍作让步",
+      "explain": "小幅让步，暗示有限度；常配 if 条件句。（语体：随意）",
+      "extensions": [
+        "show some flexibility on"
+      ],
+      "function": "同意让步",
+      "register": "casual",
+      "surface": "give a little on payment terms",
+      "line_id": 16
+    },
+    "lock it in": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "就这么定了",
+      "explain": "谈判达成一致后收尾，防止对方反悔。（语体：随意）",
+      "extensions": [
+        "Let's shake on it."
+      ],
+      "function": "跟进收尾",
+      "register": "casual",
+      "surface": "Let's lock it in",
+      "line_id": 16
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "RFI",
+      "quotation",
+      "benchmark",
+      "benchmarking",
+      "leverage",
+      "concession",
+      "negotiation",
+      "negotiate",
+      "BATNA",
+      "counteroffer"
+    ],
+    "chunk_count": 16,
+    "general_words": []
+  }
+}

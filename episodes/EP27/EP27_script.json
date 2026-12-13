@@ -1,0 +1,906 @@
+{
+  "episode_id": "EP27",
+  "title_en": "Contract Review: Capping the CPI Escalation Clause",
+  "title_zh": "法务协同审合同（上）：封堵 CPI 调价陷阱，守住审批链",
+  "summary_zh": "续约合同第九页被 SaaS 销售总监 Marcus 塞进一条不封顶的 CPI 调价条款。Alex 和 CFO Sarah 援引审批制度、用换供应商作筹码，逼 Marcus 接受 CPI 挂钩但封顶 3%，并签补充协议，守住采购降本。",
+  "title_en_v2": "Contract Defense: Blocking the CPI Escalation Trap",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Sarah, before Marcus joins us for dinner, take a look at this line in the fine print.",
+      "zh": "Sarah，Marcus 来吃饭之前，你先看看合同小字里的这一句。",
+      "en_orig": "Sarah, observe this tiny print contract sentence by Marcus before our late dinner launch.",
+      "zh_orig": "Sarah，趁晚宴启动前，看看 Marcus 藏在合同小字里的这一句。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "the fine print"
+      ],
+      "explained_words": [
+        "the fine print"
+      ]
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Sarah",
+      "en": "Let me see. He's slipped in an uncapped CPI escalation clause on page nine!",
+      "zh": "我看看。他在第九页偷偷塞了一条不封顶的 CPI 调价条款！",
+      "en_orig": "Let me examine it. He slipped an uncapped CPI escalation-clause into page nine!",
+      "zh_orig": "我来审一下。他居然在第九页悄悄塞了条无上限的 CPI 自动涨价条款！",
+      "domain_words_in_line": [
+        "escalation-clause",
+        "CPI"
+      ],
+      "chunks_in_line": [
+        "slip in"
+      ],
+      "explained_words": [
+        "escalation-clause",
+        "CPI",
+        "slip in"
+      ]
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Exactly. If inflation spikes, automatic indexation wipes out our procurement savings.",
+      "zh": "没错。一旦通胀飙升，自动指数调价会把我们的采购降本全部吃掉。",
+      "en_orig": "Right. If inflation spikes, automatic indexation will wipe out our procurement-savings.",
+      "zh_orig": "没错。一旦通胀飙升，自动指数调价会把我们的采购降本彻底清零。",
+      "domain_words_in_line": [
+        "inflation",
+        "indexation",
+        "procurement-savings"
+      ],
+      "chunks_in_line": [
+        "wipe out"
+      ],
+      "explained_words": [
+        "inflation",
+        "indexation",
+        "procurement-savings",
+        "wipe out"
+      ]
+    },
+    {
+      "line_id": 4,
+      "scene_id": 1,
+      "speaker": "Sarah",
+      "en": "Nobody's signing that. As CFO, I'm flagging it to our controller and treasury tonight.",
+      "zh": "这种条款谁都不会签。作为 CFO，我今晚就提醒财务总监和资金部。",
+      "en_orig": "Nobody signs that. As CFO, I will warn our controller and treasury right away.",
+      "zh_orig": "没人会签这种条款。作为 CFO，我马上提醒财务总监和资金部。",
+      "domain_words_in_line": [
+        "CFO",
+        "controller",
+        "treasury"
+      ],
+      "chunks_in_line": [
+        "flag something to someone"
+      ],
+      "explained_words": [
+        "CFO",
+        "controller",
+        "treasury",
+        "flag something to someone"
+      ]
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Marcus",
+      "en": "Good evening! I dressed up for the occasion. It's been a great year for both of us.",
+      "zh": "晚上好！我今天特意打扮了一下。这一年对我们双方都很不错。",
+      "en_orig": "Good evening! I wore my best suit to celebrate our steady company progress.",
+      "zh_orig": "晚上好！我特意穿上最好的西装，来庆祝两家公司稳健的合作进展。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Hold on, Marcus. Be straight with us: why bury a seven percent annual increase on page nine?",
+      "zh": "等一下，Marcus。跟我们说实话：为什么把每年 7% 的涨幅藏在第九页？",
+      "en_orig": "Hold on, Marcus. Tell the truth: why hide a seven percentage annual jump?",
+      "zh_orig": "先等一下，Marcus。说实话：为什么要藏一个每年百分之七的涨幅？",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "be straight with someone"
+      ],
+      "explained_words": [
+        "be straight with someone"
+      ],
+      "note_zh": "原句“seven percentage”用法错误，应为 seven percent。"
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Marcus",
+      "en": "Every SaaS customer is seeing renewal prices go up. It's not exactly a crime!",
+      "zh": "每个 SaaS 客户的续约价都在涨。这也算不上犯法吧！",
+      "en_orig": "Every regular SaaS user faces rising renewal costs this decade. It is not a crime!",
+      "zh_orig": "这十年里每个常规 SaaS 客户都要面对续约涨价。这又不犯法！",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "not exactly"
+      ],
+      "explained_words": [
+        "not exactly"
+      ]
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Sarah",
+      "en": "This isn't about politics, Marcus. Under group and local policy, no approver can sign off on open-ended indexation.",
+      "zh": "这跟办公室政治没关系，Marcus。按集团和当地的制度，没有哪个审批人能签不封顶的指数调价。",
+      "en_orig": "No office politics, Marcus. Our federal and local approver rules forbid open indexation.",
+      "zh_orig": "别扯职场政治，Marcus。我们的集团及当地审批制度严禁无封顶指数调价。",
+      "domain_words_in_line": [
+        "indexation",
+        "approver"
+      ],
+      "chunks_in_line": [
+        "sign off on",
+        "open-ended"
+      ],
+      "explained_words": [
+        "indexation",
+        "approver",
+        "sign off on",
+        "open-ended"
+      ],
+      "note_zh": "原句“federal and local approver rules”中 federal 用词不当（公司制度不是联邦法），改为集团与当地制度。"
+    },
+    {
+      "line_id": 9,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Look at the overall model. Even a slightly higher CPI blows up our cost reduction plan.",
+      "zh": "看整体测算模型。CPI 哪怕只高一点，我们的降本计划就全乱了。",
+      "en_orig": "Look at this overall display. Even a slightly higher CPI breaks our cost-reduction plan.",
+      "zh_orig": "看这份总览图。哪怕 CPI 只涨一点点，都会击穿我们的硬降本计划。",
+      "domain_words_in_line": [
+        "CPI"
+      ],
+      "chunks_in_line": [
+        "blow up"
+      ],
+      "explained_words": [
+        "CPI",
+        "blow up"
+      ]
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Marcus",
+      "en": "Whoa, don't tear up the deal!",
+      "zh": "哎，别把这单谈崩了！",
+      "en_orig": "Wait, do not tear our deal apart! We never intend to slow your work speed.",
+      "zh_orig": "别急着把合作拆散呀！我们绝没打算拖慢你们的工作进度。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Sarah",
+      "en": "Then give us a straight answer. Will you accept a hard three percent cap?",
+      "zh": "那就给个痛快话。你们接不接受 3% 的硬上限？",
+      "en_orig": "Then respond clearly. Will you lay down a hard three percent cap for peace?",
+      "zh_orig": "那就痛快回复。为了双方省心，你们愿意把涨幅硬封顶在百分之三吗？",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "give someone a straight answer"
+      ],
+      "explained_words": [
+        "give someone a straight answer"
+      ]
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "If not, budget approval won't go through, and we'll use our leverage to switch vendors.",
+      "zh": "不接受的话，预算审批过不了，我们会用手里的筹码换供应商。",
+      "en_orig": "Otherwise our budget approval status will decline, and we use leverage to transfer vendors.",
+      "zh_orig": "否则我们的预算审批状态就会直接驳回，我们会动用议价筹码切换供应商。",
+      "domain_words_in_line": [
+        "approval"
+      ],
+      "chunks_in_line": [
+        "go through"
+      ],
+      "explained_words": [
+        "approval",
+        "go through"
+      ],
+      "note_zh": "原句“approval status will decline”用法不当（decline 指拒绝/下降，不说审批状态 decline），改为审批通不过。"
+    },
+    {
+      "line_id": 13,
+      "scene_id": 3,
+      "speaker": "Marcus",
+      "en": "You two drive a hard bargain! Fine, here's a cleaner option: CPI-linked, capped at three percent.",
+      "zh": "你们俩可真会砍价！好吧，给个更干脆的方案：跟 CPI 挂钩，但封顶 3%。",
+      "en_orig": "You two pull my leg hard! Let me reveal a cleaner milestone-payment reply.",
+      "zh_orig": "你们俩这招逼得太狠了！我亮一个更干脆的里程碑付款回复方案吧。",
+      "domain_words_in_line": [
+        "CPI"
+      ],
+      "chunks_in_line": [
+        "drive a hard bargain",
+        "capped at"
+      ],
+      "explained_words": [
+        "CPI",
+        "drive a hard bargain",
+        "capped at"
+      ],
+      "note_zh": "原句“pull my leg”是“开玩笑/捉弄”的意思，用错；改为 drive a hard bargain。原句提出“里程碑付款方案”与 CPI 调价问题无关，改为 CPI 挂钩加 3% 封顶，与后文锁定上限一致。"
+    },
+    {
+      "line_id": 14,
+      "scene_id": 4,
+      "speaker": "Sarah",
+      "en": "Send the signed addendum to legal and copy our controller. An email promise won't cut it.",
+      "zh": "把签好字的补充协议发给法务，抄送财务总监。光邮件里承诺可不够。",
+      "en_orig": "Send the physical signed addendum to treasury, not just a casual email promise.",
+      "zh_orig": "把纸质签署的补充协议寄给资金部，别只发一封口头承诺邮件。",
+      "domain_words_in_line": [
+        "controller"
+      ],
+      "chunks_in_line": [
+        "copy someone",
+        "won't cut it"
+      ],
+      "explained_words": [
+        "controller",
+        "copy someone",
+        "won't cut it"
+      ],
+      "note_zh": "原句让把合同补充协议寄给资金部（treasury）不符合常规分工：合同文本归法务/合同管理，预算与核算归财务总监（controller），已调整。"
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Perfect. With the CPI cap locked in, the cost avoidance is real and our savings are safe.",
+      "zh": "太好了。CPI 上限锁定了，成本规避就落实了，我们的降本成果也保住了。",
+      "en_orig": "Perfect. With cost-avoidance and a strict CPI cap locked, our savings stay safe.",
+      "zh_orig": "完美。把成本规避和严格的 CPI 上限双双锁死，我们的降本成果就稳了。",
+      "domain_words_in_line": [
+        "CPI"
+      ],
+      "chunks_in_line": [
+        "lock in"
+      ],
+      "explained_words": [
+        "CPI",
+        "lock in"
+      ]
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Marcus",
+      "en": "Fair deal. You earned that one, Alex.",
+      "zh": "公平。这一局是你赢的，Alex。",
+      "en_orig": "Fair deal. You earned every cent of that approval tonight, Alex.",
+      "zh_orig": "公平交易。Alex，今晚这份审批签字，每一分都是你凭实力赢来的。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "the fine print",
+      "surface": "the fine print",
+      "line_id": 1,
+      "zh": "合同小字条款",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "指合同里容易被忽略的细则；说 in the fine print，不说 tiny print sentence。",
+      "alt": "the small print"
+    },
+    {
+      "chunk": "slip in",
+      "surface": "slipped in",
+      "line_id": 2,
+      "zh": "偷偷塞进（条款）",
+      "function": "风险提示",
+      "register": "casual",
+      "explain": "描述对方悄悄加了不利条款，带指责意味；也可说 slip something into the contract。",
+      "alt": "snuck in"
+    },
+    {
+      "chunk": "wipe out",
+      "surface": "wipes out",
+      "line_id": 3,
+      "zh": "完全抵消、清零",
+      "function": "风险提示",
+      "register": "neutral",
+      "explain": "强调某因素会把收益/节约全部吃掉；比 destroy 更常用于财务语境。",
+      "alt": "erase"
+    },
+    {
+      "chunk": "flag something to someone",
+      "surface": "flagging it to",
+      "line_id": 4,
+      "zh": "向某人提示（风险/问题）",
+      "function": "风险提示",
+      "register": "neutral",
+      "explain": "内部升级风险时很常用，语气中性不夸张；flag something up 是英式说法。",
+      "alt": "raising it with"
+    },
+    {
+      "chunk": "be straight with someone",
+      "surface": "Be straight with us",
+      "line_id": 6,
+      "zh": "跟某人说实话、别绕弯",
+      "function": "施压谈判",
+      "register": "casual",
+      "explain": "要求对方坦白时用，比 Tell the truth 少一些指控感。",
+      "alt": "Level with us"
+    },
+    {
+      "chunk": "not exactly",
+      "surface": "It's not exactly",
+      "line_id": 7,
+      "zh": "算不上、并不是",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "带点反讽地弱化对方说法，口语里很常见。",
+      "alt": "It's hardly"
+    },
+    {
+      "chunk": "sign off on",
+      "surface": "sign off on",
+      "line_id": 8,
+      "zh": "签批、批准",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "审批语境的核心动词短语，后接被批准的事项；不要漏掉 on。",
+      "alt": "approve"
+    },
+    {
+      "chunk": "open-ended",
+      "surface": "open-ended indexation",
+      "line_id": 8,
+      "zh": "无上限的、敞口的",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "形容没有封顶或终止条件的条款、承诺或敞口。",
+      "alt": "uncapped"
+    },
+    {
+      "chunk": "blow up",
+      "surface": "blows up",
+      "line_id": 9,
+      "zh": "打乱、搞砸（计划/预算）",
+      "function": "风险提示",
+      "register": "casual",
+      "explain": "口语里表示把计划或预算彻底打乱，比 break 更生动。",
+      "alt": "derails"
+    },
+    {
+      "chunk": "give someone a straight answer",
+      "surface": "give us a straight answer",
+      "line_id": 11,
+      "zh": "给个明确答复",
+      "function": "施压谈判",
+      "register": "neutral",
+      "explain": "对方含糊其辞时逼出 yes/no；比 respond clearly 地道。",
+      "alt": "a clear yes or no"
+    },
+    {
+      "chunk": "go through",
+      "surface": "won't go through",
+      "line_id": 12,
+      "zh": "（审批/交易）通过、办成",
+      "function": "风险提示",
+      "register": "neutral",
+      "explain": "审批、付款、交易“通过”都可用 go through；不说 approval status declines。",
+      "alt": "won't be approved"
+    },
+    {
+      "chunk": "drive a hard bargain",
+      "surface": "drive a hard bargain",
+      "line_id": 13,
+      "zh": "很会讨价还价、压价狠",
+      "function": "同意让步",
+      "register": "neutral",
+      "explain": "常在让步时半开玩笑地说；pull my leg 是“开玩笑”，意思完全不同。",
+      "alt": "You're tough negotiators"
+    },
+    {
+      "chunk": "capped at",
+      "surface": "capped at three percent",
+      "line_id": 13,
+      "zh": "封顶在……",
+      "function": "条件交换",
+      "register": "neutral",
+      "explain": "调价、赔偿、费用上限都用 capped at + 数字。",
+      "alt": "with a ceiling of"
+    },
+    {
+      "chunk": "copy someone",
+      "surface": "copy our controller",
+      "line_id": 14,
+      "zh": "抄送某人",
+      "function": "跟进收尾",
+      "register": "neutral",
+      "explain": "邮件“抄送”直接用 copy 或 cc；不要说 copy to someone。",
+      "alt": "cc our controller"
+    },
+    {
+      "chunk": "won't cut it",
+      "surface": "won't cut it",
+      "line_id": 14,
+      "zh": "不够、不行",
+      "function": "异议拒绝",
+      "register": "casual",
+      "explain": "表示某做法达不到要求，语气直接但不粗鲁。",
+      "alt": "isn't enough"
+    },
+    {
+      "chunk": "lock in",
+      "surface": "locked in",
+      "line_id": 15,
+      "zh": "锁定（价格/条款）",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "锁定价格、费率、上限都用 lock in；被动 locked in 很常见。",
+      "alt": "secured"
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "no approver can sign off on open-ended indexation",
+      "zh": "没有哪个审批人能签不封顶的指数调价",
+      "scenario": "拒绝无上限调价条款时援引内部审批制度"
+    },
+    {
+      "en": "Will you accept a hard three percent cap?",
+      "zh": "你们接不接受 3% 的硬上限？",
+      "scenario": "续约谈判中要求价格封顶"
+    },
+    {
+      "en": "An email promise won't cut it.",
+      "zh": "光邮件里承诺可不够。",
+      "scenario": "要求对方签署正式补充协议"
+    },
+    {
+      "en": "Be straight with us",
+      "zh": "跟我们说实话",
+      "scenario": "发现对方隐藏条款时施压"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "本集中 escalation clause 与 indexation 的关系，哪项最准确？",
+      "options": [
+        "A. escalation clause 是固定降价条款，与指数无关",
+        "B. indexation 是一次性涨价，escalation clause 是付款节点",
+        "C. escalation clause 是调价条款，可约定按 CPI 等指数自动调价（indexation）",
+        "D. 两者都是汇率对冲工具"
+      ],
+      "answer": 2,
+      "explain": "调价条款（escalation clause）可约定按 CPI 指数调整价格；不封顶的指数调价会吃掉采购降本，所以要加 cap。"
+    },
+    {
+      "q": "按常规分工，下列哪项最符合 controller 与 treasury 的职责？",
+      "options": [
+        "A. controller 负责核算、预算与报表，treasury 负责资金、现金与支付",
+        "B. controller 负责签合同，treasury 负责采购",
+        "C. 两者都是法务岗位",
+        "D. treasury 负责审计，controller 负责招聘"
+      ],
+      "answer": 0,
+      "explain": "controller（财务总监/主计长）管会计核算与预算，treasury（资金部）管现金、融资与付款；合同文本则归法务。"
+    },
+    {
+      "q": "对方让步时说你们“压价真狠”，最地道的是？",
+      "options": [
+        "A. You two pull my leg hard!",
+        "B. You two are very hard negotiation.",
+        "C. You two make the price die!",
+        "D. You two drive a hard bargain!"
+      ],
+      "answer": 3,
+      "explain": "drive a hard bargain 是固定说法；pull my leg 是“开玩笑/捉弄”，用在这里是误用。"
+    },
+    {
+      "q": "你想表达“光在邮件里承诺不够，要正式签字”，最自然的是？",
+      "options": [
+        "A. An email promise won't cut it.",
+        "B. Email promise is not cutting.",
+        "C. Do not casual email us.",
+        "D. An email promise is very very weak."
+      ],
+      "answer": 0,
+      "explain": "won't cut it 表示“不够/不行”，口语商务都常用。"
+    },
+    {
+      "q": "本集最后 Marcus 接受的方案是？",
+      "options": [
+        "A. 维持每年 7% 自动涨价",
+        "B. 价格跟 CPI 挂钩但封顶 3%，并签补充协议",
+        "C. 改为里程碑付款，不再调价",
+        "D. 合同终止，换供应商"
+      ],
+      "answer": 1,
+      "explain": "Sarah 要求 3% 硬上限，Marcus 提出“CPI 挂钩、封顶 3%”，并按要求签署补充协议。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "escalation-clause": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "价格调整条款 / 自动涨价条款",
+      "is_domain": true,
+      "explain": "本集《法务协同审合同（上）：封堵通胀调价陷阱与锁定 CFO 审批链》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "slipped an uncapped escalation-clause"
+      ]
+    },
+    "inflation": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "通货膨胀",
+      "is_domain": true,
+      "explain": "本集《法务协同审合同（上）：封堵通胀调价陷阱与锁定 CFO 审批链》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "If inflation spikes, costs jump."
+      ]
+    },
+    "indexation": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "指数化调价（挂钩CPI等）",
+      "is_domain": true,
+      "explain": "本集《法务协同审合同（上）：封堵通胀调价陷阱与锁定 CFO 审批链》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "automatic indexation wipes out savings"
+      ]
+    },
+    "CPI": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "消费者物价指数（Consumer Price Index）",
+      "is_domain": true,
+      "explain": "本集《法务协同审合同（上）：封堵通胀调价陷阱与锁定 CFO 审批链》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "a strict CPI cap locked"
+      ]
+    },
+    "approval": {
+      "ipa": "/əˈpruːvəl/",
+      "pos": "n.",
+      "zh": "审批 / 批准",
+      "is_domain": true,
+      "explain": "大额采购、预算超支或单一来源豁免必须拿到 CFO 或审批矩阵签字放行。",
+      "extensions": [
+        "CFO approval (CFO 审批)",
+        "approval matrix (审批权限矩阵)",
+        "pending approval (待审批)"
+      ]
+    },
+    "approver": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "审批人",
+      "is_domain": true,
+      "explain": "本集《法务协同审合同（上）：封堵通胀调价陷阱与锁定 CFO 审批链》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "local approver rules forbid open indexation"
+      ]
+    },
+    "CFO": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "首席财务官（Chief Financial Officer）",
+      "is_domain": true,
+      "explain": "本集《法务协同审合同（上）：封堵通胀调价陷阱与锁定 CFO 审批链》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "As CFO, I will warn treasury."
+      ]
+    },
+    "controller": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "财务总监 / 主计长",
+      "is_domain": true,
+      "explain": "本集《法务协同审合同（上）：封堵通胀调价陷阱与锁定 CFO 审批链》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "warn our controller and treasury"
+      ]
+    },
+    "treasury": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "资金部 / 司库",
+      "is_domain": true,
+      "explain": "本集《法务协同审合同（上）：封堵通胀调价陷阱与锁定 CFO 审批链》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Send the signed addendum to treasury."
+      ]
+    },
+    "procurement-savings": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "采购降本额",
+      "is_domain": true,
+      "explain": "本集《法务协同审合同（上）：封堵通胀调价陷阱与锁定 CFO 审批链》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "wipe out our procurement-savings"
+      ]
+    },
+    "the fine print": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "合同小字条款",
+      "explain": "指合同里容易被忽略的细则；说 in the fine print，不说 tiny print sentence。（语体：中性）",
+      "extensions": [
+        "the small print"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "the fine print",
+      "line_id": 1
+    },
+    "slip in": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "偷偷塞进（条款）",
+      "explain": "描述对方悄悄加了不利条款，带指责意味；也可说 slip something into the contract。（语体：随意）",
+      "extensions": [
+        "snuck in"
+      ],
+      "function": "风险提示",
+      "register": "casual",
+      "surface": "slipped in",
+      "line_id": 2
+    },
+    "wipe out": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "完全抵消、清零",
+      "explain": "强调某因素会把收益/节约全部吃掉；比 destroy 更常用于财务语境。（语体：中性）",
+      "extensions": [
+        "erase"
+      ],
+      "function": "风险提示",
+      "register": "neutral",
+      "surface": "wipes out",
+      "line_id": 3
+    },
+    "flag something to someone": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "向某人提示（风险/问题）",
+      "explain": "内部升级风险时很常用，语气中性不夸张；flag something up 是英式说法。（语体：中性）",
+      "extensions": [
+        "raising it with"
+      ],
+      "function": "风险提示",
+      "register": "neutral",
+      "surface": "flagging it to",
+      "line_id": 4
+    },
+    "be straight with someone": {
+      "ipa": "",
+      "pos": "地道搭配 · 施压谈判",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "跟某人说实话、别绕弯",
+      "explain": "要求对方坦白时用，比 Tell the truth 少一些指控感。（语体：随意）",
+      "extensions": [
+        "Level with us"
+      ],
+      "function": "施压谈判",
+      "register": "casual",
+      "surface": "Be straight with us",
+      "line_id": 6
+    },
+    "not exactly": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "算不上、并不是",
+      "explain": "带点反讽地弱化对方说法，口语里很常见。（语体：随意）",
+      "extensions": [
+        "It's hardly"
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "It's not exactly",
+      "line_id": 7
+    },
+    "sign off on": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "签批、批准",
+      "explain": "审批语境的核心动词短语，后接被批准的事项；不要漏掉 on。（语体：中性）",
+      "extensions": [
+        "approve"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "sign off on",
+      "line_id": 8
+    },
+    "open-ended": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "无上限的、敞口的",
+      "explain": "形容没有封顶或终止条件的条款、承诺或敞口。（语体：中性）",
+      "extensions": [
+        "uncapped"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "open-ended indexation",
+      "line_id": 8
+    },
+    "blow up": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "打乱、搞砸（计划/预算）",
+      "explain": "口语里表示把计划或预算彻底打乱，比 break 更生动。（语体：随意）",
+      "extensions": [
+        "derails"
+      ],
+      "function": "风险提示",
+      "register": "casual",
+      "surface": "blows up",
+      "line_id": 9
+    },
+    "give someone a straight answer": {
+      "ipa": "",
+      "pos": "地道搭配 · 施压谈判",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "给个明确答复",
+      "explain": "对方含糊其辞时逼出 yes/no；比 respond clearly 地道。（语体：中性）",
+      "extensions": [
+        "a clear yes or no"
+      ],
+      "function": "施压谈判",
+      "register": "neutral",
+      "surface": "give us a straight answer",
+      "line_id": 11
+    },
+    "go through": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "（审批/交易）通过、办成",
+      "explain": "审批、付款、交易“通过”都可用 go through；不说 approval status declines。（语体：中性）",
+      "extensions": [
+        "won't be approved"
+      ],
+      "function": "风险提示",
+      "register": "neutral",
+      "surface": "won't go through",
+      "line_id": 12
+    },
+    "drive a hard bargain": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "很会讨价还价、压价狠",
+      "explain": "常在让步时半开玩笑地说；pull my leg 是“开玩笑”，意思完全不同。（语体：中性）",
+      "extensions": [
+        "You're tough negotiators"
+      ],
+      "function": "同意让步",
+      "register": "neutral",
+      "surface": "drive a hard bargain",
+      "line_id": 13
+    },
+    "capped at": {
+      "ipa": "",
+      "pos": "地道搭配 · 条件交换",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "封顶在……",
+      "explain": "调价、赔偿、费用上限都用 capped at + 数字。（语体：中性）",
+      "extensions": [
+        "with a ceiling of"
+      ],
+      "function": "条件交换",
+      "register": "neutral",
+      "surface": "capped at three percent",
+      "line_id": 13
+    },
+    "copy someone": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "抄送某人",
+      "explain": "邮件“抄送”直接用 copy 或 cc；不要说 copy to someone。（语体：中性）",
+      "extensions": [
+        "cc our controller"
+      ],
+      "function": "跟进收尾",
+      "register": "neutral",
+      "surface": "copy our controller",
+      "line_id": 14
+    },
+    "won't cut it": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "不够、不行",
+      "explain": "表示某做法达不到要求，语气直接但不粗鲁。（语体：随意）",
+      "extensions": [
+        "isn't enough"
+      ],
+      "function": "异议拒绝",
+      "register": "casual",
+      "surface": "won't cut it",
+      "line_id": 14
+    },
+    "lock in": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "锁定（价格/条款）",
+      "explain": "锁定价格、费率、上限都用 lock in；被动 locked in 很常见。（语体：中性）",
+      "extensions": [
+        "secured"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "locked in",
+      "line_id": 15
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "escalation-clause",
+      "inflation",
+      "indexation",
+      "CPI",
+      "approval",
+      "approver",
+      "CFO",
+      "controller",
+      "treasury",
+      "procurement-savings"
+    ],
+    "chunk_count": 16,
+    "general_words": []
+  }
+}

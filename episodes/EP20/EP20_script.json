@@ -1,0 +1,930 @@
+{
+  "episode_id": "EP20",
+  "title_en": "Breaking the Sole-Source Trap: Unbundle and Win",
+  "title_zh": "单一来源博弈：破解独家供应商的涨价与锁定",
+  "summary_zh": "面对 SaaS 供应商 Marcus 以打包续约为由涨价 20%，Alex 联合 Sarah 用支出细分、拆包、电子竞价/反向竞拍和目录化采购（Punchout）组合施压，逼出带 10% 数量折扣的透明价目表，达成本季度预算目标，第二季收官。",
+  "title_en_v2": "Breaking the Sole-Source Trap: Unbundle & Win",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Marcus",
+      "en": "Alex, I assume you've seen the renewal notice. Our bundle pricing has gone up this year.",
+      "zh": "Alex，你应该看到续约通知了吧。我们今年的打包价上调了。",
+      "en_orig": "Alex, I assume you saw our renewal notice. Our normal bundling rate rose.",
+      "zh_orig": "Alex，我想你已经看到续约通知了，我们的常规打包价今年上调了。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "I assume you've seen"
+      ],
+      "explained_words": [
+        "I assume you've seen"
+      ]
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "A twenty-percent uplift? That won't fly, Marcus.",
+      "zh": "涨百分之二十？这可说不过去，Marcus。",
+      "en_orig": "Such a huge twenty-percent markup? No way, Marcus. That argument will not fly.",
+      "zh_orig": "这么离谱的百分之二十加价？绝对不行，Marcus，这个理由根本站不住脚。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "that won't fly"
+      ],
+      "explained_words": [
+        "that won't fly"
+      ],
+      "note_zh": "原句把涨价称为 markup 不够准确：markup 指在成本上的加价幅度，续约涨价一般说 uplift / price increase。markup 改在第 5 行按正确含义使用。"
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Marcus",
+      "en": "Come on. We run your core network.",
+      "zh": "别这样，你们的核心网络可是我们在撑着。",
+      "en_orig": "Come on, our star software runs your core network operation every quarter.",
+      "zh_orig": "别这样，我们的明星软件每个季度都在支撑你们的核心网络运营呢。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 4,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Don't play the monopoly card with me. Let's have a grown-up conversation.",
+      "zh": "别跟我打垄断牌。我们理性地谈。",
+      "en_orig": "Do not push a cold monopoly message. Let us talk like adult professionals.",
+      "zh_orig": "别拿那套冰冷的垄断腔调压人，咱们像成熟的职业经理人一样谈。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "play the ... card"
+      ],
+      "explained_words": [
+        "play the ... card"
+      ]
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Sarah",
+      "en": "Marcus, our spend segmentation shows heavy bundling: basic add-ons packed into one package, with a markup on top.",
+      "zh": "Marcus，我们的支出细分显示打包很严重：基础插件都塞进一个套餐，上面还加了一层价。",
+      "en_orig": "Marcus, our spend segmentation shows you bundle basic add-ons inside one box.",
+      "zh_orig": "Marcus，我们的支出细分显示，你们把一堆基础插件硬塞进了一个大包里。",
+      "domain_words_in_line": [
+        "segmentation",
+        "bundling",
+        "markup"
+      ],
+      "chunks_in_line": [
+        "with a markup on top"
+      ],
+      "explained_words": [
+        "segmentation",
+        "bundling",
+        "markup",
+        "with a markup on top"
+      ]
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Right. We want full unbundling now, so we stop paying for shelfware.",
+      "zh": "对。我们要求现在就全面拆包，不再为闲置软件买单。",
+      "en_orig": "Right. We propose complete unbundling right now so we avoid paying for shelfware.",
+      "zh_orig": "没错。我们提议立刻全面拆包，绝不再为闲置模块买单。",
+      "domain_words_in_line": [
+        "unbundling"
+      ],
+      "chunks_in_line": [
+        "pay for shelfware"
+      ],
+      "explained_words": [
+        "unbundling",
+        "pay for shelfware"
+      ]
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Marcus",
+      "en": "Unbundling sounds neat in theory, but no one else can match our integration.",
+      "zh": "拆包理论上听着不错，但没人能做到我们这样的集成度。",
+      "en_orig": "In theory, unbundling sounds neat, yet another option cannot match our style.",
+      "zh_orig": "理论上拆包听起来挺美，但其他备选方案根本匹配不了我们的水准。",
+      "domain_words_in_line": [
+        "unbundling"
+      ],
+      "chunks_in_line": [
+        "in theory"
+      ],
+      "explained_words": [
+        "unbundling",
+        "in theory"
+      ]
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Your support add-ons, for instance, could go out to e-auction tomorrow.",
+      "zh": "比如说，你们的支持服务附加包明天就可以拿去做电子竞价。",
+      "en_orig": "For instance, your support add-ons can go straight into an e-auction tomorrow.",
+      "zh_orig": "举个例子，你们的运维附加模块明天就能直接拉去线上电子竞价。",
+      "domain_words_in_line": [
+        "e-auction"
+      ],
+      "chunks_in_line": [
+        "go out to e-auction"
+      ],
+      "explained_words": [
+        "e-auction",
+        "go out to e-auction"
+      ]
+    },
+    {
+      "line_id": 9,
+      "scene_id": 2,
+      "speaker": "Sarah",
+      "en": "And we've already got three qualified bidders lined up on our reverse-auction platform.",
+      "zh": "而且我们的反向竞拍平台上已经有三家合格投标方在排队了。",
+      "en_orig": "And our reverse-auction platform already has three qualified rivals ready to bid.",
+      "zh_orig": "而且我们的反向竞拍平台里，已经有三家合格竞争对手随时准备出价。",
+      "domain_words_in_line": [
+        "reverse-auction"
+      ],
+      "chunks_in_line": [
+        "lined up"
+      ],
+      "explained_words": [
+        "reverse-auction",
+        "lined up"
+      ]
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Marcus",
+      "en": "Hold on. You'd put our ancillary services into live bidding?",
+      "zh": "等等，你们要把我们的配套服务拿去实时竞价？",
+      "en_orig": "Wait. You want to throw our associate services into live competition?",
+      "zh_orig": "等等，你们要把我们的配套服务直接扔进实时竞价池里拼杀？",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Not if you give us a transparent rate card with proper volume-discount tiers.",
+      "zh": "只要你们给出透明的价目表和像样的数量折扣阶梯，就不用。",
+      "en_orig": "Only if you refuse to show a clean rate-card and volume-discount tier.",
+      "zh_orig": "除非你拒绝亮出透明的标准价目表和阶梯大单折扣。",
+      "domain_words_in_line": [
+        "volume-discount",
+        "rate-card"
+      ],
+      "chunks_in_line": [
+        "not if"
+      ],
+      "explained_words": [
+        "volume-discount",
+        "rate-card",
+        "not if"
+      ],
+      "note_zh": "原句 Only if you refuse to show... 逻辑绕，改为条件交换的正向表达。"
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "We also want standard items in our e-procurement catalogue, or available via punchout.",
+      "zh": "我们还要求标准品放进我们的电子采购目录，或者通过 Punchout 直连下单。",
+      "en_orig": "Also, we want standard items loaded into a digital catalogue with punchout.",
+      "zh_orig": "另外，我们要把标准品接入电子采购目录，并开通 Punchout 直连下单。",
+      "domain_words_in_line": [
+        "catalogue",
+        "punchout"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "catalogue",
+        "punchout"
+      ],
+      "note_zh": "原句把 catalogue 与 punchout 混为一谈：托管目录（hosted catalogue）是把商品数据导入买方系统，Punchout 是从买方系统跳转到供应商网站选购后回传购物车，是两种方式。"
+    },
+    {
+      "line_id": 13,
+      "scene_id": 3,
+      "speaker": "Sarah",
+      "en": "Punchout cuts manual ordering and keeps people buying on contract.",
+      "zh": "Punchout 能减少手工下单，让大家都按合同价采购。",
+      "en_orig": "Generally, punchout cuts manual order tasks and keeps governance alignment tight.",
+      "zh_orig": "通常来说，Punchout 直连能大幅减少手工下单，同时守紧采购治理对齐。",
+      "domain_words_in_line": [
+        "punchout"
+      ],
+      "chunks_in_line": [
+        "buy on contract"
+      ],
+      "explained_words": [
+        "punchout",
+        "buy on contract"
+      ],
+      "note_zh": "原句 keeps governance alignment tight 空泛，改为 Punchout 的实际价值：减少合同外采购。"
+    },
+    {
+      "line_id": 14,
+      "scene_id": 3,
+      "speaker": "Marcus",
+      "en": "Alright. You've made your point.",
+      "zh": "好吧，你们的意思我明白了。",
+      "en_orig": "Okay, take a seat! I will not sing the same old renewal tune.",
+      "zh_orig": "好吧，请坐！我不再唱那套老掉牙的涨价戏码了。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "you've made your point"
+      ],
+      "explained_words": [
+        "you've made your point"
+      ]
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Marcus",
+      "en": "Let me put together a new rate card with a ten-percent volume discount.",
+      "zh": "我来重新做一份价目表，给到百分之十的数量折扣。",
+      "en_orig": "Let me fill out a fresh blue-chip rate-card with a ten-percent volume-discount.",
+      "zh_orig": "我马上给你们填一份全新的大客户价目表，直接给到十个点的大单折扣。",
+      "domain_words_in_line": [
+        "volume-discount",
+        "rate-card"
+      ],
+      "chunks_in_line": [
+        "put together"
+      ],
+      "explained_words": [
+        "volume-discount",
+        "rate-card",
+        "put together"
+      ]
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Now that's a step in the right direction. We'll benchmark against it every year.",
+      "zh": "这才是正确的方向。以后每年我们都拿它做基准对标。",
+      "en_orig": "Now that is a positive step. We will refer to this reference benchmark yearly.",
+      "zh_orig": "这才是积极的一步。今后我们每年续约都会拿这份基准价目表做参照。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "a step in the right direction",
+        "benchmark against"
+      ],
+      "explained_words": [
+        "a step in the right direction",
+        "benchmark against"
+      ]
+    },
+    {
+      "line_id": 17,
+      "scene_id": 4,
+      "speaker": "Sarah",
+      "en": "We've hit our budget target for the quarter. Stakeholders love clean OpEx savings.",
+      "zh": "这个季度的预算目标达成了。业务方最喜欢这种干净的 OpEx 节省。",
+      "en_orig": "No doubt this was a successful budget goal. Stakeholders love clean OPEX savings.",
+      "zh_orig": "毫无疑问，这一季预算目标圆满达成，业务方最喜欢这种干净的 OPEX 节支。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "hit a budget target"
+      ],
+      "explained_words": [
+        "hit a budget target"
+      ]
+    },
+    {
+      "line_id": 18,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Small wins built this leverage. Next quarter, we roll the TCO approach out to logistics and inventory.",
+      "zh": "一次次小胜攒下了今天的筹码。下季度，我们把 TCO 方法推广到物流和库存。",
+      "en_orig": "Baby steps built this leverage. Next quarter, we scale TCO across logistics and inventory.",
+      "zh_orig": "积跬步才筑起今天的筹码。下个季度，我们把这套 TCO 打法推广到物流和库存。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "roll ... out to"
+      ],
+      "explained_words": [
+        "roll ... out to"
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "I assume you've seen",
+      "surface": "I assume you've seen",
+      "line_id": 1,
+      "zh": "我想你已经看到……了",
+      "function": "开场寒暄",
+      "register": "neutral",
+      "explain": "开门见山提起对方应已知晓的信息，常用于抛出坏消息前铺垫。",
+      "alt": "I take it you've seen"
+    },
+    {
+      "chunk": "that won't fly",
+      "surface": "That won't fly",
+      "line_id": 2,
+      "zh": "这行不通/说不过去",
+      "function": "异议拒绝",
+      "register": "casual",
+      "explain": "直接否定对方提议或理由，语气坚定但不粗鲁。比 That argument will not fly 更口语。",
+      "alt": "that's a non-starter"
+    },
+    {
+      "chunk": "play the ... card",
+      "surface": "play the monopoly card",
+      "line_id": 4,
+      "zh": "打……牌",
+      "function": "异议拒绝",
+      "register": "casual",
+      "explain": "指对方拿某种优势压人：play the monopoly / urgency / relationship card。",
+      "alt": "use ... as leverage"
+    },
+    {
+      "chunk": "with a markup on top",
+      "surface": "with a markup on top",
+      "line_id": 5,
+      "zh": "在上面再加价",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "markup 指在成本或基础价上的加价，on top 强调额外加上去。",
+      "alt": "with extra margin added"
+    },
+    {
+      "chunk": "pay for shelfware",
+      "surface": "paying for shelfware",
+      "line_id": 6,
+      "zh": "为闲置软件付费",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "shelfware 指买了却没人用的软件许可，SaaS 降本常用说法。",
+      "alt": "pay for unused licences"
+    },
+    {
+      "chunk": "in theory",
+      "surface": "in theory",
+      "line_id": 7,
+      "zh": "理论上",
+      "function": "异议拒绝",
+      "register": "neutral",
+      "explain": "常用于先承认再否定：sounds good in theory, but...",
+      "alt": "on paper"
+    },
+    {
+      "chunk": "go out to e-auction",
+      "surface": "go out to e-auction",
+      "line_id": 8,
+      "zh": "拿去电子竞价",
+      "function": "施压谈判",
+      "register": "neutral",
+      "explain": "go out to tender / bid / e-auction 指把需求放到市场上竞争，是有力的施压信号。",
+      "alt": "be put out to bid"
+    },
+    {
+      "chunk": "lined up",
+      "surface": "lined up",
+      "line_id": 9,
+      "zh": "已安排好、排队待命",
+      "function": "施压谈判",
+      "register": "casual",
+      "explain": "have bidders lined up 表示备选方已就位，暗示对方可被替代。",
+      "alt": "ready to go"
+    },
+    {
+      "chunk": "not if",
+      "surface": "Not if",
+      "line_id": 11,
+      "zh": "只要……就不会",
+      "function": "条件交换",
+      "register": "neutral",
+      "explain": "Not if you... 把威胁转化为条件：给我们 X，就不会发生 Y。",
+      "alt": "only if you don't"
+    },
+    {
+      "chunk": "buy on contract",
+      "surface": "buying on contract",
+      "line_id": 13,
+      "zh": "按合同（价/渠道）采购",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "对应 maverick spend（合同外采购）。keep people buying on contract 是目录化采购的核心价值。",
+      "alt": "stay on contract"
+    },
+    {
+      "chunk": "you've made your point",
+      "surface": "You've made your point",
+      "line_id": 14,
+      "zh": "你的意思我明白了",
+      "function": "同意让步",
+      "register": "neutral",
+      "explain": "在对方施压后表示让步，不必再争。",
+      "alt": "point taken"
+    },
+    {
+      "chunk": "put together",
+      "surface": "put together",
+      "line_id": 15,
+      "zh": "做出、整理出（方案/报价）",
+      "function": "跟进收尾",
+      "register": "neutral",
+      "explain": "put together a proposal / rate card，指准备一份新材料。",
+      "alt": "prepare"
+    },
+    {
+      "chunk": "a step in the right direction",
+      "surface": "a step in the right direction",
+      "line_id": 16,
+      "zh": "方向对了的一步",
+      "function": "同意让步",
+      "register": "neutral",
+      "explain": "肯定对方让步，同时暗示还可以更好。",
+      "alt": "progress"
+    },
+    {
+      "chunk": "benchmark against",
+      "surface": "benchmark against",
+      "line_id": 16,
+      "zh": "以……为基准对比",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "benchmark against market rates / last year's prices，注意介词用 against。",
+      "alt": "compare against"
+    },
+    {
+      "chunk": "hit a budget target",
+      "surface": "hit our budget target",
+      "line_id": 17,
+      "zh": "达成预算目标",
+      "function": "汇报总结",
+      "register": "neutral",
+      "explain": "hit / meet / miss a target 是汇报常用搭配。",
+      "alt": "meet our budget goal"
+    },
+    {
+      "chunk": "roll ... out to",
+      "surface": "roll the TCO approach out to",
+      "line_id": 18,
+      "zh": "把……推广到",
+      "function": "汇报总结",
+      "register": "neutral",
+      "explain": "roll out a process to other categories / regions，用于描述推广计划。",
+      "alt": "extend ... to"
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "A twenty-percent uplift? That won't fly, Marcus.",
+      "zh": "涨百分之二十？这说不过去，Marcus。",
+      "scenario": "直接拒绝不合理的续约涨价"
+    },
+    {
+      "en": "We want full unbundling now, so we stop paying for shelfware.",
+      "zh": "我们要求现在就全面拆包，不再为闲置软件买单。",
+      "scenario": "要求供应商拆分打包销售"
+    },
+    {
+      "en": "Not if you give us a transparent rate card with proper volume-discount tiers.",
+      "zh": "只要你们给出透明价目表和数量折扣阶梯，就不用。",
+      "scenario": "把竞价威胁转化为交换条件"
+    },
+    {
+      "en": "Now that's a step in the right direction.",
+      "zh": "这才是正确的方向。",
+      "scenario": "肯定对方让步并留有余地"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "SaaS 采购中要求 \"unbundling\"，主要目的是？",
+      "options": [
+        "A. 延长合同期限",
+        "B. 增加更多附加模块",
+        "C. 改用海运降低运费",
+        "D. 拆开打包产品，单独定价，避免为闲置模块（shelfware）付费"
+      ],
+      "answer": 3,
+      "explain": "打包销售常把用不上的模块捆绑进去，拆包后可按需采购，并把部分模块拿去竞价。"
+    },
+    {
+      "q": "关于 Punchout，下列说法最准确的是？",
+      "options": [
+        "A. 把供应商商品数据导入买方系统的内部目录",
+        "B. 从买方采购系统跳转到供应商网站选购，再把购物车回传到买方系统",
+        "C. 一种反向竞拍方式",
+        "D. 一种付款条款"
+      ],
+      "answer": 1,
+      "explain": "Punchout 是跳转式目录，与托管目录（hosted catalogue）不同；两者都能减少手工下单和合同外采购。"
+    },
+    {
+      "q": "供应商提出 20% 续约涨价，你想坚定地拒绝，最地道的是？",
+      "options": [
+        "A. That won't fly.",
+        "B. Such a huge markup is no way.",
+        "C. Please not do this price.",
+        "D. This argument will not fly with extreme care."
+      ],
+      "answer": 0,
+      "explain": "That won't fly 表示行不通、说不过去。B、C 语法不对，D 是翻译腔。"
+    },
+    {
+      "q": "对方让步但还不够理想，你想肯定并保留空间，最合适的是？",
+      "options": [
+        "A. Perfect, we accept everything.",
+        "B. That is a positive step yes.",
+        "C. Now that's a step in the right direction.",
+        "D. Good, no more requests forever."
+      ],
+      "answer": 2,
+      "explain": "a step in the right direction 肯定进展，同时暗示还可以更好。A、D 把话说死，B 不自然。"
+    },
+    {
+      "q": "本集结尾 Marcus 拿出了什么？",
+      "options": [
+        "A. 维持 20% 涨价但延长合同",
+        "B. 一份带 10% 数量折扣的新价目表",
+        "C. 退出续约",
+        "D. 免费附加模块"
+      ],
+      "answer": 1,
+      "explain": "在拆包、电子竞价和 Punchout 的组合压力下，Marcus 放弃涨价说辞，给出带 10% 数量折扣的新价目表。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "segmentation": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "品类/支出细分",
+      "is_domain": true,
+      "explain": "本集《单一来源博弈：破解独家供应商涨价与锁定困局》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Spend segmentation reveals hidden bundling waste."
+      ]
+    },
+    "catalogue": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "电子采购目录",
+      "is_domain": true,
+      "explain": "本集《单一来源博弈：破解独家供应商涨价与锁定困局》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Standard IT accessories live in our catalogue."
+      ]
+    },
+    "punchout": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "外部商城直连下单（Punchout 目录）",
+      "is_domain": true,
+      "explain": "本集《单一来源博弈：破解独家供应商涨价与锁定困局》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Punchout links our P2P system to vendor shops."
+      ]
+    },
+    "e-auction": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "线上电子竞价",
+      "is_domain": true,
+      "explain": "本集《单一来源博弈：破解独家供应商涨价与锁定困局》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "We moved standardized add-ons into an e-auction."
+      ]
+    },
+    "reverse-auction": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "反向竞拍（供应商向下竞价）",
+      "is_domain": true,
+      "explain": "本集《单一来源博弈：破解独家供应商涨价与锁定困局》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "A reverse-auction drove unit rates down fast."
+      ]
+    },
+    "bundling": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "捆绑销售 / 打包报价",
+      "is_domain": true,
+      "explain": "本集《单一来源博弈：破解独家供应商涨价与锁定困局》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Vendors use bundling to hide weak modules."
+      ]
+    },
+    "unbundling": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "拆包 / 分项剥离报价",
+      "is_domain": true,
+      "explain": "本集《单一来源博弈：破解独家供应商涨价与锁定困局》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Unbundling exposes overpriced support fees."
+      ]
+    },
+    "volume-discount": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "阶梯大单折扣",
+      "is_domain": true,
+      "explain": "本集《单一来源博弈：破解独家供应商涨价与锁定困局》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "We locked in a ten-percent volume-discount."
+      ]
+    },
+    "rate-card": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "标准价目表 / 费率卡",
+      "is_domain": true,
+      "explain": "本集《单一来源博弈：破解独家供应商涨价与锁定困局》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Every service tier must follow the signed rate-card."
+      ]
+    },
+    "markup": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "加价幅度 / 溢价",
+      "is_domain": true,
+      "explain": "本集《单一来源博弈：破解独家供应商涨价与锁定困局》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "We rejected their twenty-percent renewal markup."
+      ]
+    },
+    "I assume you've seen": {
+      "ipa": "",
+      "pos": "地道搭配 · 开场寒暄",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "我想你已经看到……了",
+      "explain": "开门见山提起对方应已知晓的信息，常用于抛出坏消息前铺垫。（语体：中性）",
+      "extensions": [
+        "I take it you've seen"
+      ],
+      "function": "开场寒暄",
+      "register": "neutral",
+      "surface": "I assume you've seen",
+      "line_id": 1
+    },
+    "that won't fly": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "这行不通/说不过去",
+      "explain": "直接否定对方提议或理由，语气坚定但不粗鲁。比 That argument will not fly 更口语。（语体：随意）",
+      "extensions": [
+        "that's a non-starter"
+      ],
+      "function": "异议拒绝",
+      "register": "casual",
+      "surface": "That won't fly",
+      "line_id": 2
+    },
+    "play the ... card": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "打……牌",
+      "explain": "指对方拿某种优势压人：play the monopoly / urgency / relationship card。（语体：随意）",
+      "extensions": [
+        "use ... as leverage"
+      ],
+      "function": "异议拒绝",
+      "register": "casual",
+      "surface": "play the monopoly card",
+      "line_id": 4
+    },
+    "with a markup on top": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "在上面再加价",
+      "explain": "markup 指在成本或基础价上的加价，on top 强调额外加上去。（语体：中性）",
+      "extensions": [
+        "with extra margin added"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "with a markup on top",
+      "line_id": 5
+    },
+    "pay for shelfware": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "为闲置软件付费",
+      "explain": "shelfware 指买了却没人用的软件许可，SaaS 降本常用说法。（语体：中性）",
+      "extensions": [
+        "pay for unused licences"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "paying for shelfware",
+      "line_id": 6
+    },
+    "in theory": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "理论上",
+      "explain": "常用于先承认再否定：sounds good in theory, but...（语体：中性）",
+      "extensions": [
+        "on paper"
+      ],
+      "function": "异议拒绝",
+      "register": "neutral",
+      "surface": "in theory",
+      "line_id": 7
+    },
+    "go out to e-auction": {
+      "ipa": "",
+      "pos": "地道搭配 · 施压谈判",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "拿去电子竞价",
+      "explain": "go out to tender / bid / e-auction 指把需求放到市场上竞争，是有力的施压信号。（语体：中性）",
+      "extensions": [
+        "be put out to bid"
+      ],
+      "function": "施压谈判",
+      "register": "neutral",
+      "surface": "go out to e-auction",
+      "line_id": 8
+    },
+    "lined up": {
+      "ipa": "",
+      "pos": "地道搭配 · 施压谈判",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "已安排好、排队待命",
+      "explain": "have bidders lined up 表示备选方已就位，暗示对方可被替代。（语体：随意）",
+      "extensions": [
+        "ready to go"
+      ],
+      "function": "施压谈判",
+      "register": "casual",
+      "surface": "lined up",
+      "line_id": 9
+    },
+    "not if": {
+      "ipa": "",
+      "pos": "地道搭配 · 条件交换",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "只要……就不会",
+      "explain": "Not if you... 把威胁转化为条件：给我们 X，就不会发生 Y。（语体：中性）",
+      "extensions": [
+        "only if you don't"
+      ],
+      "function": "条件交换",
+      "register": "neutral",
+      "surface": "Not if",
+      "line_id": 11
+    },
+    "buy on contract": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "按合同（价/渠道）采购",
+      "explain": "对应 maverick spend（合同外采购）。keep people buying on contract 是目录化采购的核心价值。（语体：中性）",
+      "extensions": [
+        "stay on contract"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "buying on contract",
+      "line_id": 13
+    },
+    "you've made your point": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "你的意思我明白了",
+      "explain": "在对方施压后表示让步，不必再争。（语体：中性）",
+      "extensions": [
+        "point taken"
+      ],
+      "function": "同意让步",
+      "register": "neutral",
+      "surface": "You've made your point",
+      "line_id": 14
+    },
+    "put together": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "做出、整理出（方案/报价）",
+      "explain": "put together a proposal / rate card，指准备一份新材料。（语体：中性）",
+      "extensions": [
+        "prepare"
+      ],
+      "function": "跟进收尾",
+      "register": "neutral",
+      "surface": "put together",
+      "line_id": 15
+    },
+    "a step in the right direction": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "方向对了的一步",
+      "explain": "肯定对方让步，同时暗示还可以更好。（语体：中性）",
+      "extensions": [
+        "progress"
+      ],
+      "function": "同意让步",
+      "register": "neutral",
+      "surface": "a step in the right direction",
+      "line_id": 16
+    },
+    "benchmark against": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "以……为基准对比",
+      "explain": "benchmark against market rates / last year's prices，注意介词用 against。（语体：中性）",
+      "extensions": [
+        "compare against"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "benchmark against",
+      "line_id": 16
+    },
+    "hit a budget target": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "达成预算目标",
+      "explain": "hit / meet / miss a target 是汇报常用搭配。（语体：中性）",
+      "extensions": [
+        "meet our budget goal"
+      ],
+      "function": "汇报总结",
+      "register": "neutral",
+      "surface": "hit our budget target",
+      "line_id": 17
+    },
+    "roll ... out to": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "把……推广到",
+      "explain": "roll out a process to other categories / regions，用于描述推广计划。（语体：中性）",
+      "extensions": [
+        "extend ... to"
+      ],
+      "function": "汇报总结",
+      "register": "neutral",
+      "surface": "roll the TCO approach out to",
+      "line_id": 18
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "segmentation",
+      "catalogue",
+      "punchout",
+      "e-auction",
+      "reverse-auction",
+      "bundling",
+      "unbundling",
+      "volume-discount",
+      "rate-card",
+      "markup"
+    ],
+    "chunk_count": 16,
+    "general_words": []
+  }
+}

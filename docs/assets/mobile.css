@@ -1,0 +1,162 @@
+/* ==========================================================================
+   Mobile shell (iOS style) — only loaded by the phone page (docs/m/ and web/mobile.html).
+   Dark mode palette follows Apple's iOS system colours: systemBackground #000,
+   secondarySystemBackground #1C1C1E, tertiary #2C2C2E, systemBlue #0A84FF,
+   separator rgba(84,84,88,.6), secondaryLabel rgba(235,235,245,.6).
+   The desktop layout and all learning features stay the same; this file only
+   re-arranges them into a large-title header, segmented controls and a bottom tab bar.
+   ========================================================================== */
+body.ios {
+  --bg: #000000;
+  --panel: #1C1C1E;
+  --panel-2: #2C2C2E;
+  --border: rgba(84, 84, 88, 0.55);
+  --muted: rgba(235, 235, 245, 0.6);
+  --ios-blue: #0A84FF;
+  --ios-bar: rgba(22, 22, 24, 0.78);
+  --tabbar-h: 54px;
+  background: #000;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-text-size-adjust: 100%;
+  padding-bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom) + 12px);
+  overscroll-behavior-y: none;
+}
+body.ios * { -webkit-tap-highlight-color: transparent; }
+
+/* ---------- Navigation bar + large title ---------- */
+body.ios .topbar {
+  padding: calc(6px + env(safe-area-inset-top)) 16px 6px;
+  background: var(--ios-bar);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  backdrop-filter: saturate(180%) blur(20px);
+  border-bottom: 0.5px solid var(--border);
+  flex-wrap: nowrap; gap: 8px;
+}
+body.ios .brand h1 { font-size: 15px; font-weight: 600; letter-spacing: -0.2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+body.ios .brand-badge { font-size: 10px; padding: 2px 6px; border-radius: 5px; }
+body.ios #btnJumpReview { display: none; }
+body.ios #btnOpenSyncModal {
+  background: transparent; border: none; color: var(--ios-blue); font-size: 15px; font-weight: 400; padding: 6px 2px;
+}
+body.ios #btnOpenSyncModal::before { content: "⚙︎ "; }
+body.ios .top-actions { flex-wrap: nowrap; gap: 6px; }
+body.ios .progress-pill { padding: 3px 8px; font-size: 11px; }
+body.ios .progress-bar-wrap { width: 44px; }
+
+.ios-large-title {
+  display: none;
+}
+body.ios .ios-large-title {
+  display: flex; align-items: flex-end; justify-content: space-between;
+  padding: 10px 16px 4px; font-size: 34px; font-weight: 700; letter-spacing: 0.37px; line-height: 41px; color: #fff;
+}
+body.ios .ios-large-title small { font-size: 13px; font-weight: 400; color: var(--muted); letter-spacing: 0; line-height: 18px; padding-bottom: 6px; }
+
+/* ---------- Layout ---------- */
+body.ios .layout { display: block; padding: 0 0 8px; max-width: 720px; }
+body.ios .player-card {
+  position: static; max-width: none; margin: 8px 16px 12px; width: auto; border-radius: 14px;
+  border: none; box-shadow: none; background: var(--panel);
+}
+body.ios[data-group]:not([data-group="learn"]) .player-card { display: none; }
+body.ios .stage-viewport { aspect-ratio: 4 / 3; max-height: 46vh; }
+body.ios .controls-box { padding: 10px 12px 12px; gap: 8px; }
+body.ios .ctrl-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+body.ios .ctrl-row .btn { padding: 9px 4px; font-size: 13px; border-radius: 10px; }
+body.ios #btnPlay { background: var(--ios-blue); border-color: var(--ios-blue); color: #fff; }
+
+/* iOS segmented control look for the existing seg-groups */
+body.ios .seg-group {
+  background: rgba(118, 118, 128, 0.24); border-radius: 9px; padding: 2px; gap: 2px;
+}
+body.ios .seg-btn {
+  border: none; background: transparent; color: #fff; font-size: 13px; font-weight: 500; border-radius: 7px; padding: 6px 2px;
+}
+body.ios .seg-btn.active { background: #636366; color: #fff; box-shadow: 0 3px 8px rgba(0,0,0,.12), 0 3px 1px rgba(0,0,0,.04); }
+
+body.ios .workspace {
+  border: none; border-radius: 0; background: transparent; min-height: 0; overflow: visible;
+}
+body.ios .tabs-bar { display: none; }
+body.ios .tab-panel { padding: 8px 16px 16px; }
+body.ios .tab-panel table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+
+/* Sub-section segmented control under the large title */
+.ios-seg { display: none; }
+body.ios .ios-seg {
+  display: flex; margin: 4px 16px 6px; background: rgba(118, 118, 128, 0.24); border-radius: 9px; padding: 2px; gap: 2px;
+  position: sticky; top: calc(48px + env(safe-area-inset-top)); z-index: 30;
+  -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px);
+}
+body.ios .ios-seg button {
+  flex: 1; border: none; background: transparent; color: #fff; font: 500 13px/18px -apple-system, "PingFang SC", sans-serif;
+  padding: 6px 4px; border-radius: 7px; white-space: nowrap; position: relative;
+}
+body.ios .ios-seg button.on { background: #636366; box-shadow: 0 3px 8px rgba(0,0,0,.12); font-weight: 600; }
+body.ios .ios-seg .tab-badge { margin-left: 3px; font-size: 10px; padding: 0 5px; }
+body.ios .ios-seg.single { display: none; }
+
+/* Cards and buttons feel native */
+body.ios .btn { border-radius: 10px; min-height: 36px; }
+body.ios .btn:active, body.ios .ios-seg button:active, .ios-tab:active { opacity: .55; }
+body.ios input, body.ios textarea, body.ios select { font-size: 16px; } /* stop iOS zooming into fields */
+body.ios .v3-set { grid-template-columns: 1fr; }
+body.ios .v3-srow { grid-template-columns: 1fr 90px 40px; }
+body.ios .az-grid { grid-template-columns: repeat(3, 1fr); }
+body.ios .feed-header { flex-direction: column; align-items: flex-start; }
+
+/* Sheet-style modal (slides up from the bottom like an iOS sheet) */
+body.ios .modal-backdrop { align-items: flex-end; padding: 0; background: rgba(0,0,0,.45); }
+body.ios .modal-panel {
+  max-width: none; border-radius: 12px 12px 0 0; border: none; background: #1C1C1E;
+  max-height: 92vh; overflow-y: auto; -webkit-overflow-scrolling: touch;
+  padding: 8px 16px calc(20px + env(safe-area-inset-bottom));
+  animation: iosSheet .28s cubic-bezier(.2,.8,.2,1);
+}
+body.ios .modal-panel::before {
+  content: ""; display: block; width: 36px; height: 5px; border-radius: 3px; background: #48484A; margin: 0 auto 10px;
+}
+@keyframes iosSheet { from { transform: translateY(100%); } to { transform: translateY(0); } }
+body.ios #v3DictPop { left: 12px !important; right: 12px; width: auto; bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom) + 10px); top: auto !important; border-radius: 14px; }
+body.ios #v3Toast { bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom) + 16px); }
+
+/* ---------- Bottom tab bar ---------- */
+.ios-tabbar { display: none; }
+body.ios .ios-tabbar {
+  display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 9000;
+  height: calc(var(--tabbar-h) + env(safe-area-inset-bottom));
+  padding: 4px 4px env(safe-area-inset-bottom);
+  background: var(--ios-bar);
+  -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px);
+  border-top: 0.5px solid var(--border);
+}
+.ios-tab {
+  flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 2px;
+  background: none; border: none; color: #8E8E93; font: 500 10px/12px -apple-system, "PingFang SC", sans-serif;
+  padding-top: 3px; position: relative; cursor: pointer;
+}
+.ios-tab svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.ios-tab.on { color: var(--ios-blue); }
+.ios-tab.on svg { fill: currentColor; fill-opacity: .18; }
+.ios-tab .ios-badge {
+  position: absolute; top: 0; left: calc(50% + 6px); min-width: 18px; height: 18px; padding: 0 5px;
+  border-radius: 9px; background: #FF453A; color: #fff; font: 600 12px/18px -apple-system, sans-serif; text-align: center;
+}
+.ios-tab .ios-badge:empty, .ios-tab .ios-badge[data-zero="1"] { display: none; }
+
+/* "我的" page: grouped inset list */
+.ios-list { display: none; }
+body.ios .ios-list { display: block; margin: 6px 16px 14px; background: #1C1C1E; border-radius: 10px; overflow: hidden; }
+body.ios[data-group]:not([data-group="me"]) .ios-list { display: none; }
+.ios-list a, .ios-list button {
+  display: flex; justify-content: space-between; align-items: center; width: 100%; padding: 12px 16px; min-height: 44px;
+  color: #fff; background: none; border: none; border-bottom: 0.5px solid var(--border); font: 400 16px/20px -apple-system, "PingFang SC", sans-serif; text-decoration: none; text-align: left;
+}
+.ios-list a:last-child, .ios-list button:last-child { border-bottom: none; }
+.ios-list .chev { color: #5A5A5E; font-size: 18px; }
+.ios-list .ios-hint { padding: 8px 16px 12px; color: var(--muted); font-size: 13px; line-height: 18px; }
+
+/* Standalone (added to home screen) */
+@media (display-mode: standalone) {
+  body.ios .topbar { padding-top: calc(10px + env(safe-area-inset-top)); }
+}

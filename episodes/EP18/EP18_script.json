@@ -1,0 +1,949 @@
+{
+  "episode_id": "EP18",
+  "title_en": "Award Board: Winning Approval for Dual-Sourcing",
+  "title_zh": "定标评审与审批汇报：说服评审会支持双源方案",
+  "summary_zh": "定标评审会上，Alex 与 Priya 向 CFO Sarah 汇报 70/30 双源供应方案（Kenji 七成、Elena 三成），用退出条款、九十天过渡与数据交接、QBR 机制打破单一来源锁定，并测算可节省 12% 物流与库存预算，Sarah 批准提交董事会签批。",
+  "title_en_v2": "Award Board: Winning Approval for Dual-Sourcing",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Sarah",
+      "en": "Welcome, everyone. This is the award review. Are we ready to make a call today?",
+      "zh": "欢迎各位。今天是定标评审会，我们今天能拍板吗？",
+      "en_orig": "Welcome, team. Here is our serious award review. Are we ready for approval?",
+      "zh_orig": "欢迎各位。今天是关键的定标评审会，我们准备好拍板审批了吗？",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "make a call"
+      ],
+      "explained_words": [
+        "make a call"
+      ]
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Yes, Sarah. The goal's clear: stop treating this as sole-source. Kenji's had a monopoly on this spend for too long.",
+      "zh": "可以，Sarah。目标很明确：不再把这块当成独家来源。Kenji 垄断这部分支出太久了。",
+      "en_orig": "Yes, Sarah. Our target is clear: end this expensive sole-source monopoly.",
+      "zh_orig": "准备好了，Sarah。我们的目标很明确：终结这种昂贵的独家垄断。",
+      "domain_words_in_line": [
+        "sole-source",
+        "monopoly"
+      ],
+      "chunks_in_line": [
+        "have a monopoly on"
+      ],
+      "explained_words": [
+        "sole-source",
+        "monopoly",
+        "have a monopoly on"
+      ],
+      "note_zh": "原句把 sole-source 与 single-source 混用。sole source 指市场上只有一家能供货；single source 指有多家可选但只用一家。本案有 Elena 可替代，实际是 single source，因此改为'不再把它当作 sole source 对待'。"
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Priya",
+      "en": "A single-source IT setup creates vendor lock-in and high switching costs.",
+      "zh": "IT 架构只用单一来源，会造成供应商锁定和高昂的切换成本。",
+      "en_orig": "A single-source IT setup creates dangerous vendor lock-in and high switching-cost.",
+      "zh_orig": "单一来源的 IT 架构会造成极高风险的供应商锁定和高昂切换成本。",
+      "domain_words_in_line": [
+        "single-source",
+        "lock-in",
+        "switching-cost"
+      ],
+      "chunks_in_line": [
+        "create vendor lock-in"
+      ],
+      "explained_words": [
+        "single-source",
+        "lock-in",
+        "switching-cost",
+        "create vendor lock-in"
+      ]
+    },
+    {
+      "line_id": 4,
+      "scene_id": 1,
+      "speaker": "Sarah",
+      "en": "Agreed. No vendor should hold us hostage.",
+      "zh": "同意。不能让任何一家供应商拿捏我们。",
+      "en_orig": "I agree. We cannot marry one vendor forever and fear every price hike.",
+      "zh_orig": "我同意。我们不能跟一家供应商绑死一辈子，天天提心吊胆怕涨价。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "hold ... hostage"
+      ],
+      "explained_words": [
+        "hold ... hostage"
+      ]
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "So we're recommending a dual-sourcing split: seventy percent to Kenji, thirty to Elena.",
+      "zh": "所以我们建议双源供应切分：Kenji 七成，Elena 三成。",
+      "en_orig": "Therefore, we recommend a modern dual-sourcing split: seventy percent Kenji, thirty Elena.",
+      "zh_orig": "因此，我们建议采用现代双源供应切分：Kenji 占七成，Elena 占三成。",
+      "domain_words_in_line": [
+        "dual-sourcing"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "dual-sourcing"
+      ]
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Sarah",
+      "en": "Interesting. What does that do to ROI, capital outlay, FX exposure and landed cost?",
+      "zh": "有意思。这对投资回报、资本支出、汇率敞口和到岸成本有什么影响？",
+      "en_orig": "Interesting. Does that specific solution improve ROI, capital, FX, and unit tax?",
+      "zh_orig": "有意思。这个具体方案能同时优化投资回报（ROI）、资金、汇率和单位税负吗？",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "what does that do to"
+      ],
+      "explained_words": [
+        "what does that do to"
+      ],
+      "note_zh": "原句 unit tax 不是常用说法，改为 landed cost（含关税、运费的到岸成本）。"
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "It works on all of them. Over twelve months, we take twelve percent out of the logistics and inventory budget.",
+      "zh": "各项都成立。十二个月下来，我们能从物流和库存预算里砍掉百分之十二。",
+      "en_orig": "Yes. Over one year, we strike twelve percent savings off logistics and inventory budget.",
+      "zh_orig": "能。一年下来，我们能从物流和库存预算里直接打掉十二个百分点的节支。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "take ... out of"
+      ],
+      "explained_words": [
+        "take ... out of"
+      ]
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Priya",
+      "en": "Better yet, both vendors can technically support a fast regional switchover.",
+      "zh": "更好的是，两家供应商在技术上都能支持快速的区域切换。",
+      "en_orig": "Better yet, both vendors have the technical ability to support rapid regional movement.",
+      "zh_orig": "更棒的是，两家供应商都具备支持区域快速切换的技术能力。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "better yet"
+      ],
+      "explained_words": [
+        "better yet"
+      ]
+    },
+    {
+      "line_id": 9,
+      "scene_id": 2,
+      "speaker": "Sarah",
+      "en": "And if one of them fails to deliver? How fast can we pull the plug without taking a hit?",
+      "zh": "那要是其中一家交付不了呢？我们能多快止损切走而不吃亏？",
+      "en_orig": "What if one partner fails? How quickly can we pull the plug without loss?",
+      "zh_orig": "万一其中一家履约出问题，我们能多快止损切出而不受损失？",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "pull the plug",
+        "take a hit"
+      ],
+      "explained_words": [
+        "pull the plug",
+        "take a hit"
+      ]
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "We built a tight exit clause into the master agreement.",
+      "zh": "我们在主协议里写进了严密的退出条款。",
+      "en_orig": "We built a tight exit-clause right inside the master agreement.",
+      "zh_orig": "我们在主协议里直接嵌入了严密的退出条款。",
+      "domain_words_in_line": [
+        "exit-clause"
+      ],
+      "chunks_in_line": [
+        "build ... into"
+      ],
+      "explained_words": [
+        "exit-clause",
+        "build ... into"
+      ]
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Priya",
+      "en": "Each vendor has to guarantee a ninety-day transition and a clean data handover.",
+      "zh": "每家供应商都必须保证九十天的过渡期和干净的数据交接。",
+      "en_orig": "Every vendor shall guarantee a ninety-day transition and clean data handover.",
+      "zh_orig": "每家供应商都必须保证九十天平滑过渡期和干净的数据交接。",
+      "domain_words_in_line": [
+        "transition",
+        "handover"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "transition",
+        "handover"
+      ]
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Plus, the QBRs will track warehouse SLAs and flag governance risks early.",
+      "zh": "另外，每季度的业务回顾（QBR）会跟踪仓储 SLA，提前预警治理风险。",
+      "en_orig": "Plus, our quarterly QBR tracks warehouse SLA and flags red governance risks early.",
+      "zh_orig": "此外，我们的季度业务复盘（QBR）会紧盯仓储 SLA，提前预警治理红灯风险。",
+      "domain_words_in_line": [
+        "QBR"
+      ],
+      "chunks_in_line": [
+        "flag risks early"
+      ],
+      "explained_words": [
+        "QBR",
+        "flag risks early"
+      ],
+      "note_zh": "原句 quarterly QBR 重复：QBR 本身就是 Quarterly Business Review。"
+    },
+    {
+      "line_id": 13,
+      "scene_id": 3,
+      "speaker": "Sarah",
+      "en": "That gives us real leverage. And data access gets zero tolerance.",
+      "zh": "这让我们真正握有主动权。数据访问权限必须零容忍。",
+      "en_orig": "That gives us a real strategic advantage. We treat data access like a hospital emergency.",
+      "zh_orig": "这给了我们真正的战略主动权。对待数据权限就该像医院急诊一样零容错。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "zero tolerance"
+      ],
+      "explained_words": [
+        "zero tolerance"
+      ],
+      "note_zh": "删去'像医院急诊一样'的生硬比喻。"
+    },
+    {
+      "line_id": 14,
+      "scene_id": 3,
+      "speaker": "Priya",
+      "en": "Exactly. The board will ask that first.",
+      "zh": "没错，董事会第一个就会问这个。",
+      "en_orig": "Exactly. Even my husband saw our brand on television and asked how we stay secure.",
+      "zh_orig": "没错。连我先生在电视上看到咱们品牌新闻，都问我们怎么做到这么稳的。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": [],
+      "note_zh": "原句'我先生在电视上看到品牌'与评审会无关，改为切题表达。"
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "The idea is to see risks coming a mile away, before anything turns into a breach.",
+      "zh": "我们的思路是老远就看到风险，在它变成违约之前处理掉。",
+      "en_orig": "Our aim is simple: identify risks a mile away before a breach hits.",
+      "zh_orig": "我们的目标很简单：在违约发生前就提前预判并化解风险。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "see ... coming a mile away"
+      ],
+      "explained_words": [
+        "see ... coming a mile away"
+      ]
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Sarah",
+      "en": "Hang on, one more check. Will this model get through the final executive review?",
+      "zh": "等等，再确认一点。这个方案能通过最终的高管审批吗？",
+      "en_orig": "Wait, let us check something else. Will this popular model pass our final interview?",
+      "zh_orig": "等等，再确认一点，这套备受看好的模式能顺利通过高层终审吗？",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "get through"
+      ],
+      "explained_words": [
+        "get through"
+      ],
+      "note_zh": "原句 final interview（面试）用词错误，改为 executive review。"
+    },
+    {
+      "line_id": 17,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "I'm confident it will. We've laid out governing law, compliance and exit terms in full.",
+      "zh": "我有把握。适用法律、合规和退出条款我们都已完整列明。",
+      "en_orig": "With a high degree of confidence, yes. Every governing-law card is on the table.",
+      "zh_orig": "我有十足把握，所有适用法律和合规底牌都已经摆在桌面上了。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "lay out"
+      ],
+      "explained_words": [
+        "lay out"
+      ]
+    },
+    {
+      "line_id": 18,
+      "scene_id": 4,
+      "speaker": "Sarah",
+      "en": "Great work, both of you. Get board sign-off and issue the award notice.",
+      "zh": "两位干得漂亮。去拿董事会签批，然后发中标通知。",
+      "en_orig": "Beautiful work, both of you. Seek board sign-off and release the award notice.",
+      "zh_orig": "干得漂亮，两位。提交评审会签批，正式发布中标通知吧。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "get sign-off",
+        "issue the award notice"
+      ],
+      "explained_words": [
+        "get sign-off",
+        "issue the award notice"
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "make a call",
+      "surface": "make a call",
+      "line_id": 1,
+      "zh": "做决定、拍板",
+      "function": "控场推进",
+      "register": "casual",
+      "explain": "会议上推动决策：Are we ready to make a call? 注意不是打电话。",
+      "alt": "make a decision"
+    },
+    {
+      "chunk": "have a monopoly on",
+      "surface": "had a monopoly on",
+      "line_id": 2,
+      "zh": "垄断（某块业务/支出）",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "have a monopoly on this spend 指供应商独占某类支出，没有竞争。",
+      "alt": "have this spend locked up"
+    },
+    {
+      "chunk": "create vendor lock-in",
+      "surface": "creates vendor lock-in",
+      "line_id": 3,
+      "zh": "造成供应商锁定",
+      "function": "风险提示",
+      "register": "neutral",
+      "explain": "IT 采购常用风险表述，常与 switching costs 一起出现。",
+      "alt": "tie us to one vendor"
+    },
+    {
+      "chunk": "hold ... hostage",
+      "surface": "hold us hostage",
+      "line_id": 4,
+      "zh": "拿捏、要挟",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "形容被供应商卡脖子、被迫接受涨价，语气强烈，内部会议用。",
+      "alt": "have us over a barrel"
+    },
+    {
+      "chunk": "what does that do to",
+      "surface": "What does that do to",
+      "line_id": 6,
+      "zh": "这对……有什么影响",
+      "function": "提问摸底",
+      "register": "neutral",
+      "explain": "CFO 常用追问，后接 margin / cash flow / ROI 等指标。",
+      "alt": "how does that affect"
+    },
+    {
+      "chunk": "take ... out of",
+      "surface": "take twelve percent out of",
+      "line_id": 7,
+      "zh": "从……中砍掉（成本）",
+      "function": "汇报总结",
+      "register": "neutral",
+      "explain": "汇报降本：take 12% out of the budget，比 strike savings off 自然。",
+      "alt": "cut ... from"
+    },
+    {
+      "chunk": "better yet",
+      "surface": "Better yet",
+      "line_id": 8,
+      "zh": "更好的是",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "在已有好处上再加一条，用于补充论据。",
+      "alt": "even better"
+    },
+    {
+      "chunk": "pull the plug",
+      "surface": "pull the plug",
+      "line_id": 9,
+      "zh": "叫停、终止",
+      "function": "风险提示",
+      "register": "casual",
+      "explain": "指终止项目或合作，常用于讨论退出机制。",
+      "alt": "terminate"
+    },
+    {
+      "chunk": "take a hit",
+      "surface": "taking a hit",
+      "line_id": 9,
+      "zh": "蒙受损失",
+      "function": "风险提示",
+      "register": "casual",
+      "explain": "take a hit on margin / cash flow，指受到财务冲击。",
+      "alt": "absorb a loss"
+    },
+    {
+      "chunk": "build ... into",
+      "surface": "built a tight exit clause into",
+      "line_id": 10,
+      "zh": "把（条款）写进（合同）",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "build a clause into the agreement，强调条款是合同的一部分。",
+      "alt": "write ... into"
+    },
+    {
+      "chunk": "flag risks early",
+      "surface": "flag governance risks early",
+      "line_id": 12,
+      "zh": "及早预警风险",
+      "function": "风险提示",
+      "register": "neutral",
+      "explain": "flag 作动词表示标记、提醒注意，常说 flag an issue / flag it to Finance。",
+      "alt": "raise risks early"
+    },
+    {
+      "chunk": "zero tolerance",
+      "surface": "zero tolerance",
+      "line_id": 13,
+      "zh": "零容忍",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "X gets zero tolerance / a zero-tolerance policy on X，表明红线。",
+      "alt": "no exceptions"
+    },
+    {
+      "chunk": "see ... coming a mile away",
+      "surface": "see risks coming a mile away",
+      "line_id": 15,
+      "zh": "老远就看到（问题）要来",
+      "function": "风险提示",
+      "register": "casual",
+      "explain": "形容提前预判，比 identify risks a mile away 地道。",
+      "alt": "spot ... early"
+    },
+    {
+      "chunk": "get through",
+      "surface": "get through",
+      "line_id": 16,
+      "zh": "通过（审批/评审）",
+      "function": "提问摸底",
+      "register": "neutral",
+      "explain": "Will it get through legal / the board? 问能否过审。",
+      "alt": "be approved by"
+    },
+    {
+      "chunk": "lay out",
+      "surface": "laid out",
+      "line_id": 17,
+      "zh": "完整列明、摆清楚",
+      "function": "汇报总结",
+      "register": "neutral",
+      "explain": "We've laid out the options 指已清楚呈现，不要直译成 put every card on the table。",
+      "alt": "set out"
+    },
+    {
+      "chunk": "get sign-off",
+      "surface": "Get board sign-off",
+      "line_id": 18,
+      "zh": "取得签批",
+      "function": "跟进收尾",
+      "register": "neutral",
+      "explain": "sign-off 名词指正式批准：get sign-off from Finance。动词形式 sign off on。",
+      "alt": "get approval"
+    },
+    {
+      "chunk": "issue the award notice",
+      "surface": "issue the award notice",
+      "line_id": 18,
+      "zh": "发布中标通知",
+      "function": "专业搭配",
+      "register": "formal",
+      "explain": "招标定标后正式通知中标方，也说 notice of award。",
+      "alt": "send the notice of award"
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "A single-source IT setup creates vendor lock-in and high switching costs.",
+      "zh": "IT 只用单一来源会造成供应商锁定和高昂切换成本。",
+      "scenario": "向管理层解释单一来源风险"
+    },
+    {
+      "en": "How fast can we pull the plug without taking a hit?",
+      "zh": "我们能多快止损切走而不吃亏？",
+      "scenario": "评估退出机制"
+    },
+    {
+      "en": "Each vendor has to guarantee a ninety-day transition and a clean data handover.",
+      "zh": "每家供应商都必须保证九十天过渡期和干净的数据交接。",
+      "scenario": "定义退出条款中的过渡与交接要求"
+    },
+    {
+      "en": "Get board sign-off and issue the award notice.",
+      "zh": "拿到董事会签批，然后发中标通知。",
+      "scenario": "定标会结束时布置下一步"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "关于 sole source 和 single source，下列说法正确的是？",
+      "options": [
+        "A. 两者完全相同",
+        "B. single source 指市场上只有一家能供货",
+        "C. sole source 指市场上只有一家能供货；single source 指有多家可选但只选一家",
+        "D. sole source 指两家供应商分摊份额"
+      ],
+      "answer": 2,
+      "explain": "sole source 是客观上唯一来源；single source 是主动选择只用一家。本案有 Elena 可替代，所以是 single source。"
+    },
+    {
+      "q": "合同里约定 \"ninety-day transition and clean data handover\"，主要降低哪种风险？",
+      "options": [
+        "A. 切换供应商时的业务中断和数据丢失",
+        "B. 汇率风险",
+        "C. 专利侵权",
+        "D. 单价上涨"
+      ],
+      "answer": 0,
+      "explain": "退出条款中的过渡期与数据交接，保证终止合作时能平稳切换，降低锁定和切换成本。"
+    },
+    {
+      "q": "CFO 想问'如果供应商出问题，我们多快能叫停'，最地道的是？",
+      "options": [
+        "A. How fast can we stop the plug?",
+        "B. How quickly can we cut the cooperation relation?",
+        "C. When can we end with extreme care?",
+        "D. How fast can we pull the plug?"
+      ],
+      "answer": 3,
+      "explain": "pull the plug 是固定说法，表示叫停、终止。A 搭配错误，B、C 是翻译腔。"
+    },
+    {
+      "q": "你想在会上推动大家现在拍板，最自然的是？",
+      "options": [
+        "A. Are we ready to make a call?",
+        "B. Are we ready for approval behavior?",
+        "C. Shall we determine the decision?",
+        "D. Do we finish the decide?"
+      ],
+      "answer": 0,
+      "explain": "make a call 表示做决定，口语常用。B、C 不地道，D 语法错误。"
+    },
+    {
+      "q": "本集评审会最终批准的方案是？",
+      "options": [
+        "A. 继续由 Kenji 独家供货",
+        "B. Kenji 70%、Elena 30% 的双源供应，并配套退出条款和 QBR",
+        "C. 全部转给 Elena",
+        "D. 推迟定标"
+      ],
+      "answer": 1,
+      "explain": "Alex 和 Priya 提出 70/30 双源方案，配套九十天过渡、数据交接和 QBR，Sarah 批准提交董事会签批。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "dual-sourcing": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "双源供应（主备供应商切分）",
+      "is_domain": true,
+      "explain": "本集《定标评审与审批汇报：说服评审会支持性价比最优方案》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "We adopted a 70/30 dual-sourcing model."
+      ]
+    },
+    "single-source": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "单一来源采购（人为只选一家）",
+      "is_domain": true,
+      "explain": "本集《定标评审与审批汇报：说服评审会支持性价比最优方案》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "A single-source setup weakens buyer leverage."
+      ]
+    },
+    "sole-source": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "独家来源采购（市场唯一可选）",
+      "is_domain": true,
+      "explain": "本集《定标评审与审批汇报：说服评审会支持性价比最优方案》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "We aim to end this costly sole-source monopoly."
+      ]
+    },
+    "monopoly": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "垄断",
+      "is_domain": true,
+      "explain": "本集《定标评审与审批汇报：说服评审会支持性价比最优方案》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Dual-sourcing breaks vendor monopoly power."
+      ]
+    },
+    "lock-in": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "供应商锁定（难以切换）",
+      "is_domain": true,
+      "explain": "本集《定标评审与审批汇报：说服评审会支持性价比最优方案》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Proprietary formats create dangerous vendor lock-in."
+      ]
+    },
+    "switching-cost": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "切换成本（更换供应商代价）",
+      "is_domain": true,
+      "explain": "本集《定标评审与审批汇报：说服评审会支持性价比最优方案》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Standard APIs reduce future switching-cost."
+      ]
+    },
+    "exit-clause": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "退出条款（解约与脱身机制）",
+      "is_domain": true,
+      "explain": "本集《定标评审与审批汇报：说服评审会支持性价比最优方案》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "We built a clean exit-clause into the MSA."
+      ]
+    },
+    "transition": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "过渡期 / 切换衔接",
+      "is_domain": true,
+      "explain": "本集《定标评审与审批汇报：说服评审会支持性价比最优方案》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "The contract guarantees a ninety-day transition."
+      ]
+    },
+    "handover": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "交接（数据/资产/文档移交）",
+      "is_domain": true,
+      "explain": "本集《定标评审与审批汇报：说服评审会支持性价比最优方案》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Smooth data handover prevents service loss."
+      ]
+    },
+    "QBR": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "季度业务复盘会（Quarterly Business Review）",
+      "is_domain": true,
+      "explain": "本集《定标评审与审批汇报：说服评审会支持性价比最优方案》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "We review SLA scorecards at every QBR."
+      ]
+    },
+    "make a call": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "做决定、拍板",
+      "explain": "会议上推动决策：Are we ready to make a call? 注意不是打电话。（语体：随意）",
+      "extensions": [
+        "make a decision"
+      ],
+      "function": "控场推进",
+      "register": "casual",
+      "surface": "make a call",
+      "line_id": 1
+    },
+    "have a monopoly on": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "垄断（某块业务/支出）",
+      "explain": "have a monopoly on this spend 指供应商独占某类支出，没有竞争。（语体：中性）",
+      "extensions": [
+        "have this spend locked up"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "had a monopoly on",
+      "line_id": 2
+    },
+    "create vendor lock-in": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "造成供应商锁定",
+      "explain": "IT 采购常用风险表述，常与 switching costs 一起出现。（语体：中性）",
+      "extensions": [
+        "tie us to one vendor"
+      ],
+      "function": "风险提示",
+      "register": "neutral",
+      "surface": "creates vendor lock-in",
+      "line_id": 3
+    },
+    "hold ... hostage": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "拿捏、要挟",
+      "explain": "形容被供应商卡脖子、被迫接受涨价，语气强烈，内部会议用。（语体：随意）",
+      "extensions": [
+        "have us over a barrel"
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "hold us hostage",
+      "line_id": 4
+    },
+    "what does that do to": {
+      "ipa": "",
+      "pos": "地道搭配 · 提问摸底",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "这对……有什么影响",
+      "explain": "CFO 常用追问，后接 margin / cash flow / ROI 等指标。（语体：中性）",
+      "extensions": [
+        "how does that affect"
+      ],
+      "function": "提问摸底",
+      "register": "neutral",
+      "surface": "What does that do to",
+      "line_id": 6
+    },
+    "take ... out of": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "从……中砍掉（成本）",
+      "explain": "汇报降本：take 12% out of the budget，比 strike savings off 自然。（语体：中性）",
+      "extensions": [
+        "cut ... from"
+      ],
+      "function": "汇报总结",
+      "register": "neutral",
+      "surface": "take twelve percent out of",
+      "line_id": 7
+    },
+    "better yet": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "更好的是",
+      "explain": "在已有好处上再加一条，用于补充论据。（语体：随意）",
+      "extensions": [
+        "even better"
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "Better yet",
+      "line_id": 8
+    },
+    "pull the plug": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "叫停、终止",
+      "explain": "指终止项目或合作，常用于讨论退出机制。（语体：随意）",
+      "extensions": [
+        "terminate"
+      ],
+      "function": "风险提示",
+      "register": "casual",
+      "surface": "pull the plug",
+      "line_id": 9
+    },
+    "take a hit": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "蒙受损失",
+      "explain": "take a hit on margin / cash flow，指受到财务冲击。（语体：随意）",
+      "extensions": [
+        "absorb a loss"
+      ],
+      "function": "风险提示",
+      "register": "casual",
+      "surface": "taking a hit",
+      "line_id": 9
+    },
+    "build ... into": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "把（条款）写进（合同）",
+      "explain": "build a clause into the agreement，强调条款是合同的一部分。（语体：中性）",
+      "extensions": [
+        "write ... into"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "built a tight exit clause into",
+      "line_id": 10
+    },
+    "flag risks early": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "及早预警风险",
+      "explain": "flag 作动词表示标记、提醒注意，常说 flag an issue / flag it to Finance。（语体：中性）",
+      "extensions": [
+        "raise risks early"
+      ],
+      "function": "风险提示",
+      "register": "neutral",
+      "surface": "flag governance risks early",
+      "line_id": 12
+    },
+    "zero tolerance": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "零容忍",
+      "explain": "X gets zero tolerance / a zero-tolerance policy on X，表明红线。（语体：中性）",
+      "extensions": [
+        "no exceptions"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "zero tolerance",
+      "line_id": 13
+    },
+    "see ... coming a mile away": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "老远就看到（问题）要来",
+      "explain": "形容提前预判，比 identify risks a mile away 地道。（语体：随意）",
+      "extensions": [
+        "spot ... early"
+      ],
+      "function": "风险提示",
+      "register": "casual",
+      "surface": "see risks coming a mile away",
+      "line_id": 15
+    },
+    "get through": {
+      "ipa": "",
+      "pos": "地道搭配 · 提问摸底",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "通过（审批/评审）",
+      "explain": "Will it get through legal / the board? 问能否过审。（语体：中性）",
+      "extensions": [
+        "be approved by"
+      ],
+      "function": "提问摸底",
+      "register": "neutral",
+      "surface": "get through",
+      "line_id": 16
+    },
+    "lay out": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "完整列明、摆清楚",
+      "explain": "We've laid out the options 指已清楚呈现，不要直译成 put every card on the table。（语体：中性）",
+      "extensions": [
+        "set out"
+      ],
+      "function": "汇报总结",
+      "register": "neutral",
+      "surface": "laid out",
+      "line_id": 17
+    },
+    "get sign-off": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "取得签批",
+      "explain": "sign-off 名词指正式批准：get sign-off from Finance。动词形式 sign off on。（语体：中性）",
+      "extensions": [
+        "get approval"
+      ],
+      "function": "跟进收尾",
+      "register": "neutral",
+      "surface": "Get board sign-off",
+      "line_id": 18
+    },
+    "issue the award notice": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "发布中标通知",
+      "explain": "招标定标后正式通知中标方，也说 notice of award。（语体：正式）",
+      "extensions": [
+        "send the notice of award"
+      ],
+      "function": "专业搭配",
+      "register": "formal",
+      "surface": "issue the award notice",
+      "line_id": 18
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "dual-sourcing",
+      "single-source",
+      "sole-source",
+      "monopoly",
+      "lock-in",
+      "switching-cost",
+      "exit-clause",
+      "transition",
+      "handover",
+      "QBR"
+    ],
+    "chunk_count": 17,
+    "general_words": []
+  }
+}

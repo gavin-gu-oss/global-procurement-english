@@ -1,0 +1,938 @@
+{
+  "episode_id": "EP25",
+  "title_en": "Net 60 vs. Prepayment: The Settlement Showdown",
+  "title_zh": "跨境结算与账期攻防：拒绝全额预付，锁定 Net 60 与分期付款",
+  "summary_zh": "SaaS 供应商 Marcus 在续约时要求全额预付、一年一次电汇。Alex 和 CFO Sarah 坚持 60 天账期，只在有提前付款折扣时才考虑 30 天，同时要求删除无上限的差旅报销条款、代垫费用凭票据和项目编号结算，并提示未对冲汇款的汇率风险。Marcus 最终同意发出 60 天账期、分期付款并锁定汇率的草案。",
+  "title_en_v2": "Net-60 vs. Prepayment: Settlement Showdown",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Marcus",
+      "en": "Thanks for jumping on the call, Alex. Should we bring Sarah in on the settlement terms?",
+      "zh": "Alex，谢谢你抽空上线。结算条款这块要不要把 Sarah 也拉进来？",
+      "en_orig": "Alex, thanks for the call. Let us invite Sarah into this settlement chat.",
+      "zh_orig": "Alex，感谢来电。我们把 Sarah 也拉进这场结算沟通会吧。",
+      "domain_words_in_line": [
+        "settlement"
+      ],
+      "chunks_in_line": [
+        "jump on the call",
+        "bring sb in on"
+      ],
+      "explained_words": [
+        "settlement",
+        "jump on the call",
+        "bring sb in on"
+      ]
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "She's right here. Marcus, your renewal asks for full prepayment.",
+      "zh": "她就在旁边。Marcus，你们的续约合同要求全额预付。",
+      "en_orig": "She is right here. Marcus, your renewal contract asks for full upfront prepayment.",
+      "zh_orig": "她就在旁边。Marcus，你们这份续约合同居然要求全额预付。",
+      "domain_words_in_line": [
+        "prepayment"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "prepayment"
+      ]
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Marcus",
+      "en": "Hear me out. One wire transfer a year means less admin for both finance teams.",
+      "zh": "先听我说完。一年只汇一笔款，双方财务都省事。",
+      "en_orig": "Wait, hear the context first. A single wire-transfer cuts bank administration stress.",
+      "zh_orig": "先别急，听听背景。单笔电汇能省去不少银行行政对账的麻烦。",
+      "domain_words_in_line": [
+        "wire-transfer"
+      ],
+      "chunks_in_line": [
+        "hear me out"
+      ],
+      "explained_words": [
+        "wire-transfer",
+        "hear me out"
+      ]
+    },
+    {
+      "line_id": 4,
+      "scene_id": 1,
+      "speaker": "Sarah",
+      "en": "Nice try. Our executive committee won't approve full prepayment on a software subscription.",
+      "zh": "想得挺好。但我们高管委员会不会批准软件订阅全额预付。",
+      "en_orig": "Nice try, but our executive committee will never approve full prepayment on equipment.",
+      "zh_orig": "想得挺美，但我们高管委员会绝不会批准设备或软件全额预付。",
+      "domain_words_in_line": [
+        "prepayment"
+      ],
+      "chunks_in_line": [
+        "nice try"
+      ],
+      "explained_words": [
+        "prepayment",
+        "nice try"
+      ],
+      "note_zh": "原句说“设备全额预付”，但本集是 SaaS 续约，标的是软件订阅而不是设备，已更正。"
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "We're staying on net 60. We'd only look at net 30 in exchange for an early-payment discount.",
+      "zh": "我们坚持 60 天账期。只有你们给提前付款折扣，我们才会考虑 30 天。",
+      "en_orig": "We stick to net-60 payment terms, or net-30 only when you offer extra savings.",
+      "zh_orig": "我们坚持 60 天付款账期，除非你们给额外硬降本，否则最多谈到 30 天。",
+      "domain_words_in_line": [
+        "net-30",
+        "net-60"
+      ],
+      "chunks_in_line": [
+        "in exchange for",
+        "early-payment discount"
+      ],
+      "explained_words": [
+        "net-30",
+        "net-60",
+        "in exchange for",
+        "early-payment discount"
+      ],
+      "note_zh": "原句“extra savings”含义笼统，改为国际通行的提前付款折扣（early-payment discount，例如 2/10 net 30）。"
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Marcus",
+      "en": "Come on, Alex. Meet me halfway: quarterly installments, and you commit to prompt remittance.",
+      "zh": "别这样，Alex。各让一步：按季度分期付款，你们承诺按时汇款。",
+      "en_orig": "Come on, Alex. Let us mix a fair quarterly installment with fast remittance.",
+      "zh_orig": "拜托，Alex。我们折中一下，按季度分期付款加上快速汇款怎么样？",
+      "domain_words_in_line": [
+        "remittance",
+        "installment"
+      ],
+      "chunks_in_line": [
+        "meet sb halfway"
+      ],
+      "explained_words": [
+        "remittance",
+        "installment",
+        "meet sb halfway"
+      ]
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Sarah",
+      "en": "First, take out that travel reimbursement clause. Why would we reimburse open-ended dinners?",
+      "zh": "先把那条差旅报销条款删掉。凭什么我们要报销没有上限的饭局？",
+      "en_orig": "First remove that heavy travel reimbursement clause. Why should we reimburse random dinners?",
+      "zh_orig": "先把那条离谱的差旅报销条款删掉。凭什么我们要报销随意的晚宴？",
+      "domain_words_in_line": [
+        "reimbursement",
+        "reimburse"
+      ],
+      "chunks_in_line": [
+        "take out a clause",
+        "open-ended"
+      ],
+      "explained_words": [
+        "reimbursement",
+        "reimburse",
+        "take out a clause",
+        "open-ended"
+      ]
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Alex",
+      "en": "Any disbursement you pass through needs an itemised receipt and a project code, in writing.",
+      "zh": "你们转嫁过来的任何代垫费用，都要有逐项列明的票据和项目编号，书面提交。",
+      "en_orig": "Each disbursement needs a correct receipt copy and clear project title in writing.",
+      "zh_orig": "每一笔款项拨付都必须有准确的票据复印件和清晰的项目名称。",
+      "domain_words_in_line": [
+        "disbursement"
+      ],
+      "chunks_in_line": [
+        "pass through",
+        "in writing"
+      ],
+      "explained_words": [
+        "disbursement",
+        "pass through",
+        "in writing"
+      ],
+      "note_zh": "disbursement 在服务合同里指供应商代垫、再向客户收取的实际开支，用法准确；原句“project title”改为更规范的 project code。"
+    },
+    {
+      "line_id": 9,
+      "scene_id": 3,
+      "speaker": "Marcus",
+      "en": "Granted, our legal wording's a maze.",
+      "zh": "我承认，我们的法律措辞绕得像迷宫。",
+      "en_orig": "I admit our legal text looks complex, like a glass maze during a trial.",
+      "zh_orig": "我承认我们的法务条文写得太复杂，像庭审时的玻璃迷宫。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Sarah",
+      "en": "My advice? Keep every payment term simple, specific and easy to administer.",
+      "zh": "我的建议是：每一条付款条款都要简单、具体、好执行。",
+      "en_orig": "Take my advice: keep every payment element safe, direct, and easy to handle.",
+      "zh_orig": "听我一句劝：把每项付款要素写得安全、直接、好执行。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "my advice?"
+      ],
+      "explained_words": [
+        "my advice?"
+      ]
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "And are you aware that one unhedged remittance could wipe out our entire cost reduction?",
+      "zh": "还有，你知道吗？一笔没做汇率对冲的汇款，就可能把我们全部降本吃掉。",
+      "en_orig": "Are you aware that unhedged remittance can beat our whole cost-reduction margin?",
+      "zh_orig": "你知不知道，不做汇率对冲的跨境汇款能直接吞掉我们全部降本空间？",
+      "domain_words_in_line": [
+        "remittance"
+      ],
+      "chunks_in_line": [
+        "are you aware that"
+      ],
+      "explained_words": [
+        "remittance",
+        "are you aware that"
+      ],
+      "note_zh": "原句“beat our margin”用词不当，改为 wipe out（吞掉）。"
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Marcus",
+      "en": "Whoa, hold on. Not over one clause!",
+      "zh": "哎，等一下。别因为一条条款就这样嘛！",
+      "en_orig": "Hold the telephone! Do not go radio silent on me over one clause.",
+      "zh_orig": "先别挂电话！别因为这一条就对我彻底沉默不理呀。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "hold on"
+      ],
+      "explained_words": [
+        "hold on"
+      ]
+    },
+    {
+      "line_id": 13,
+      "scene_id": 3,
+      "speaker": "Sarah",
+      "en": "We're just direct. Otherwise, we can always take this to another vendor.",
+      "zh": "我们只是说话直接。不然的话，我们随时可以找别的供应商。",
+      "en_orig": "We conduct business directly. Otherwise, we can ride with another vendor chair.",
+      "zh_orig": "我们做生意向来直来直去。否则我们大可以换一家供应商合作。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "take this to another vendor"
+      ],
+      "explained_words": [
+        "take this to another vendor"
+      ]
+    },
+    {
+      "line_id": 14,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Look, this is prevention, not cure. We fix payment risk before we sign, not after.",
+      "zh": "你看，这是预防，而不是事后补救。付款风险我们要在签约前解决，而不是签完再说。",
+      "en_orig": "Look, we prevent risk just like medical teams prevent infection before surgery.",
+      "zh_orig": "你看，我们防控付款风险，就像医疗团队在术前预防感染一样。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "prevention, not cure"
+      ],
+      "explained_words": [
+        "prevention, not cure"
+      ],
+      "note_zh": "原句用手术前防感染做比喻，较牵强，改为通用说法 prevention, not cure。"
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Marcus",
+      "en": "Fair enough. I'll send over a net-60 installment draft with a locked exchange rate.",
+      "zh": "说得在理。我把按 60 天账期分期付款、锁定汇率的草案发给你们。",
+      "en_orig": "Fair enough. I will send an effective net-60 installment draft with locked exchange-rate.",
+      "zh_orig": "说得在理。我马上发一份锁定汇率的 Net-60 分期付款正式草案。",
+      "domain_words_in_line": [
+        "net-60",
+        "installment"
+      ],
+      "chunks_in_line": [
+        "fair enough"
+      ],
+      "explained_words": [
+        "net-60",
+        "installment",
+        "fair enough"
+      ]
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Sarah",
+      "en": "Good. Once it's approved, treasury will pay each installment on time, and settlement won't be an issue.",
+      "zh": "很好。只要审批通过，资金部会按时支付每一期款项，结算不会有问题。",
+      "en_orig": "Good. Once the content gets approval, treasury will release cash flow settlement on time.",
+      "zh_orig": "很好。只要条款拿到审批，资金部就会按时放行现金流结算款。",
+      "domain_words_in_line": [
+        "settlement",
+        "installment"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "settlement",
+        "installment"
+      ],
+      "note_zh": "原句“release cash flow settlement”搭配不当，改为资金部按时支付每期款项。"
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "jump on the call",
+      "surface": "jumping on the call",
+      "line_id": 1,
+      "zh": "抽空上线开会",
+      "function": "开场寒暄",
+      "register": "casual",
+      "explain": "感谢对方参加电话或线上会议，口语常用。",
+      "alt": "join the call"
+    },
+    {
+      "chunk": "bring sb in on",
+      "surface": "bring Sarah in on the settlement terms",
+      "line_id": 1,
+      "zh": "把某人拉进来参与某事",
+      "function": "控场推进",
+      "register": "neutral",
+      "explain": "邀请相关人参与某个议题，in on 后接具体事项。",
+      "alt": "loop sb in on"
+    },
+    {
+      "chunk": "hear me out",
+      "surface": "Hear me out.",
+      "line_id": 3,
+      "zh": "先听我说完",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "对方想打断或否定时，请求先听完自己的理由。",
+      "alt": "let me finish"
+    },
+    {
+      "chunk": "nice try",
+      "surface": "Nice try.",
+      "line_id": 4,
+      "zh": "想得挺好（但不行）",
+      "function": "异议拒绝",
+      "register": "casual",
+      "explain": "带点幽默地拒绝对方的提议；对上级慎用。",
+      "alt": "good try, but no"
+    },
+    {
+      "chunk": "in exchange for",
+      "surface": "in exchange for an early-payment discount",
+      "line_id": 5,
+      "zh": "作为……的交换",
+      "function": "条件交换",
+      "register": "neutral",
+      "explain": "谈判核心句式：让步必须换回对价。",
+      "alt": "only if you give us"
+    },
+    {
+      "chunk": "early-payment discount",
+      "surface": "early-payment discount",
+      "line_id": 5,
+      "zh": "提前付款折扣",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "买方提前付款换取价格折扣，如 2/10 net 30。",
+      "alt": "prompt-payment discount"
+    },
+    {
+      "chunk": "meet sb halfway",
+      "surface": "Meet me halfway",
+      "line_id": 6,
+      "zh": "各让一步",
+      "function": "条件交换",
+      "register": "casual",
+      "explain": "提出折中方案时用，常接冒号说明具体方案。",
+      "alt": "split the difference"
+    },
+    {
+      "chunk": "take out a clause",
+      "surface": "take out that travel reimbursement clause",
+      "line_id": 7,
+      "zh": "删掉某条款",
+      "function": "异议拒绝",
+      "register": "neutral",
+      "explain": "合同谈判中要求删条款的直接说法。",
+      "alt": "strike that clause"
+    },
+    {
+      "chunk": "open-ended",
+      "surface": "open-ended dinners",
+      "line_id": 7,
+      "zh": "没有上限的、无限期的",
+      "function": "风险提示",
+      "register": "neutral",
+      "explain": "形容费用、承诺没有上限或边界，是采购要警惕的条款。",
+      "alt": "uncapped"
+    },
+    {
+      "chunk": "pass through",
+      "surface": "disbursement you pass through",
+      "line_id": 8,
+      "zh": "转嫁、代收代付",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "指供应商把实际发生的费用按原价转给客户，pass-through cost 也很常见。",
+      "alt": "recharge"
+    },
+    {
+      "chunk": "in writing",
+      "surface": "in writing",
+      "line_id": 8,
+      "zh": "书面形式",
+      "function": "跟进收尾",
+      "register": "neutral",
+      "explain": "强调必须书面确认；不要说 in written。",
+      "alt": "documented"
+    },
+    {
+      "chunk": "my advice?",
+      "surface": "My advice?",
+      "line_id": 10,
+      "zh": "我的建议是",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "先抛问句再给建议，口语自然，比 Take my advice 更柔和。",
+      "alt": "If I were you,"
+    },
+    {
+      "chunk": "are you aware that",
+      "surface": "are you aware that",
+      "line_id": 11,
+      "zh": "你是否意识到",
+      "function": "风险提示",
+      "register": "neutral",
+      "explain": "提醒对方注意风险，语气稍正式、有压迫感。",
+      "alt": "do you realize"
+    },
+    {
+      "chunk": "hold on",
+      "surface": "hold on",
+      "line_id": 12,
+      "zh": "等一下",
+      "function": "控场推进",
+      "register": "casual",
+      "explain": "打断或请对方暂停，电话里很常用。",
+      "alt": "wait a second"
+    },
+    {
+      "chunk": "take this to another vendor",
+      "surface": "take this to another vendor",
+      "line_id": 13,
+      "zh": "把生意交给别的供应商",
+      "function": "施压谈判",
+      "register": "neutral",
+      "explain": "展示替代方案（BATNA）施压，注意语气不要威胁过头。",
+      "alt": "go elsewhere"
+    },
+    {
+      "chunk": "prevention, not cure",
+      "surface": "prevention, not cure",
+      "line_id": 14,
+      "zh": "预防而非补救",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "强调事前控制风险，来自 prevention is better than cure。",
+      "alt": "better safe than sorry"
+    },
+    {
+      "chunk": "fair enough",
+      "surface": "Fair enough.",
+      "line_id": 15,
+      "zh": "说得在理、行吧",
+      "function": "同意让步",
+      "register": "casual",
+      "explain": "接受对方观点或条件时的简短回应。",
+      "alt": "That's reasonable."
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "We'd only look at net 30 in exchange for an early-payment discount.",
+      "zh": "只有你们给提前付款折扣，我们才会考虑 30 天。",
+      "scenario": "用账期换折扣"
+    },
+    {
+      "en": "Meet me halfway: quarterly installments",
+      "zh": "各让一步：按季度分期付款",
+      "scenario": "供应商提出折中付款方案"
+    },
+    {
+      "en": "Any disbursement you pass through needs an itemised receipt and a project code, in writing.",
+      "zh": "你们转嫁过来的任何代垫费用，都要有逐项票据和项目编号，书面提交。",
+      "scenario": "规范供应商代垫费用报销"
+    },
+    {
+      "en": "this is prevention, not cure",
+      "zh": "这是预防，而不是事后补救",
+      "scenario": "解释为何坚持付款条款"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "“net 60”在付款条款里是什么意思？",
+      "options": [
+        "A. 发票日后 60 天内付清全款",
+        "B. 预付 60%",
+        "C. 分 60 期付款",
+        "D. 60 天后才开发票"
+      ],
+      "answer": 0,
+      "explain": "net 60 指从发票日（或约定起算日）起 60 天内付清全额。"
+    },
+    {
+      "q": "在服务合同中，“disbursement”最准确的含义是？",
+      "options": [
+        "A. 供应商的利润",
+        "B. 供应商代垫、再按实际金额向客户收取的开支",
+        "C. 预付款",
+        "D. 汇率损失"
+      ],
+      "answer": 1,
+      "explain": "disbursements 指代垫费用（如差旅、快递），通常要求凭票据按实结算。"
+    },
+    {
+      "q": "你愿意缩短账期，但要对方给折扣作为交换，最地道的说法是？",
+      "options": [
+        "A. We'd only look at net 30 in exchange for an early-payment discount.",
+        "B. Net 30 only when you offer extra savings maybe.",
+        "C. We exchange net 30 to your discount.",
+        "D. Give discount, get net 30."
+      ],
+      "answer": 0,
+      "explain": "in exchange for 是谈判中表达条件交换的标准说法。"
+    },
+    {
+      "q": "对方想打断你，你想请他先听完，最自然的是？",
+      "options": [
+        "A. Please listen my words.",
+        "B. Hold the telephone!",
+        "C. Wait, hear the context first.",
+        "D. Hear me out."
+      ],
+      "answer": 3,
+      "explain": "Hear me out 是请对方先听完的地道说法。"
+    },
+    {
+      "q": "本集最终 Marcus 同意发送什么样的方案？",
+      "options": [
+        "A. 全额预付 + 年度电汇",
+        "B. 30 天账期 + 浮动汇率",
+        "C. 60 天账期的分期付款草案，并锁定汇率",
+        "D. 删除所有付款条款"
+      ],
+      "answer": 2,
+      "explain": "Marcus 说 I'll send over a net-60 installment draft with a locked exchange rate。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "reimbursement": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "费用报销 / 偿付",
+      "is_domain": true,
+      "explain": "本集《跨境结算与账期攻防：拒绝全额预付，锁定 Net-60 与分期付款》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "remove that heavy travel reimbursement clause"
+      ]
+    },
+    "reimburse": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "报销 / 偿还",
+      "is_domain": true,
+      "explain": "本集《跨境结算与账期攻防：拒绝全额预付，锁定 Net-60 与分期付款》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Why should we reimburse random dinners?"
+      ]
+    },
+    "disbursement": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "款项拨付 / 支付出账",
+      "is_domain": true,
+      "explain": "本集《跨境结算与账期攻防：拒绝全额预付，锁定 Net-60 与分期付款》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Each disbursement needs a correct receipt."
+      ]
+    },
+    "remittance": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "跨境汇款 / 汇付",
+      "is_domain": true,
+      "explain": "本集《跨境结算与账期攻防：拒绝全额预付，锁定 Net-60 与分期付款》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "unhedged remittance can hurt margin"
+      ]
+    },
+    "wire-transfer": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "电汇",
+      "is_domain": true,
+      "explain": "本集《跨境结算与账期攻防：拒绝全额预付，锁定 Net-60 与分期付款》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "A single wire-transfer cuts bank stress."
+      ]
+    },
+    "settlement": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "结算 / 清算",
+      "is_domain": true,
+      "explain": "本集《跨境结算与账期攻防：拒绝全额预付，锁定 Net-60 与分期付款》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "release the first settlement on time"
+      ]
+    },
+    "net-30": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "发票后30天付款（账期）",
+      "is_domain": true,
+      "explain": "本集《跨境结算与账期攻防：拒绝全额预付，锁定 Net-60 与分期付款》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "net-30 only with extra savings"
+      ]
+    },
+    "net-60": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "发票后60天付款（账期）",
+      "is_domain": true,
+      "explain": "本集《跨境结算与账期攻防：拒绝全额预付，锁定 Net-60 与分期付款》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "We stick to net-60 terms."
+      ]
+    },
+    "prepayment": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "预付款",
+      "is_domain": true,
+      "explain": "本集《跨境结算与账期攻防：拒绝全额预付，锁定 Net-60 与分期付款》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "never approve full upfront prepayment"
+      ]
+    },
+    "installment": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "分期付款",
+      "is_domain": true,
+      "explain": "本集《跨境结算与账期攻防：拒绝全额预付，锁定 Net-60 与分期付款》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "a fair quarterly installment plan"
+      ]
+    },
+    "jump on the call": {
+      "ipa": "",
+      "pos": "地道搭配 · 开场寒暄",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "抽空上线开会",
+      "explain": "感谢对方参加电话或线上会议，口语常用。（语体：随意）",
+      "extensions": [
+        "join the call"
+      ],
+      "function": "开场寒暄",
+      "register": "casual",
+      "surface": "jumping on the call",
+      "line_id": 1
+    },
+    "bring sb in on": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "把某人拉进来参与某事",
+      "explain": "邀请相关人参与某个议题，in on 后接具体事项。（语体：中性）",
+      "extensions": [
+        "loop sb in on"
+      ],
+      "function": "控场推进",
+      "register": "neutral",
+      "surface": "bring Sarah in on the settlement terms",
+      "line_id": 1
+    },
+    "hear me out": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "先听我说完",
+      "explain": "对方想打断或否定时，请求先听完自己的理由。（语体：随意）",
+      "extensions": [
+        "let me finish"
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "Hear me out.",
+      "line_id": 3
+    },
+    "nice try": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "想得挺好（但不行）",
+      "explain": "带点幽默地拒绝对方的提议；对上级慎用。（语体：随意）",
+      "extensions": [
+        "good try, but no"
+      ],
+      "function": "异议拒绝",
+      "register": "casual",
+      "surface": "Nice try.",
+      "line_id": 4
+    },
+    "in exchange for": {
+      "ipa": "",
+      "pos": "地道搭配 · 条件交换",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "作为……的交换",
+      "explain": "谈判核心句式：让步必须换回对价。（语体：中性）",
+      "extensions": [
+        "only if you give us"
+      ],
+      "function": "条件交换",
+      "register": "neutral",
+      "surface": "in exchange for an early-payment discount",
+      "line_id": 5
+    },
+    "early-payment discount": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "提前付款折扣",
+      "explain": "买方提前付款换取价格折扣，如 2/10 net 30。（语体：中性）",
+      "extensions": [
+        "prompt-payment discount"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "early-payment discount",
+      "line_id": 5
+    },
+    "meet sb halfway": {
+      "ipa": "",
+      "pos": "地道搭配 · 条件交换",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "各让一步",
+      "explain": "提出折中方案时用，常接冒号说明具体方案。（语体：随意）",
+      "extensions": [
+        "split the difference"
+      ],
+      "function": "条件交换",
+      "register": "casual",
+      "surface": "Meet me halfway",
+      "line_id": 6
+    },
+    "take out a clause": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "删掉某条款",
+      "explain": "合同谈判中要求删条款的直接说法。（语体：中性）",
+      "extensions": [
+        "strike that clause"
+      ],
+      "function": "异议拒绝",
+      "register": "neutral",
+      "surface": "take out that travel reimbursement clause",
+      "line_id": 7
+    },
+    "open-ended": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "没有上限的、无限期的",
+      "explain": "形容费用、承诺没有上限或边界，是采购要警惕的条款。（语体：中性）",
+      "extensions": [
+        "uncapped"
+      ],
+      "function": "风险提示",
+      "register": "neutral",
+      "surface": "open-ended dinners",
+      "line_id": 7
+    },
+    "pass through": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "转嫁、代收代付",
+      "explain": "指供应商把实际发生的费用按原价转给客户，pass-through cost 也很常见。（语体：中性）",
+      "extensions": [
+        "recharge"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "disbursement you pass through",
+      "line_id": 8
+    },
+    "in writing": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "书面形式",
+      "explain": "强调必须书面确认；不要说 in written。（语体：中性）",
+      "extensions": [
+        "documented"
+      ],
+      "function": "跟进收尾",
+      "register": "neutral",
+      "surface": "in writing",
+      "line_id": 8
+    },
+    "my advice?": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "我的建议是",
+      "explain": "先抛问句再给建议，口语自然，比 Take my advice 更柔和。（语体：随意）",
+      "extensions": [
+        "If I were you,"
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "My advice?",
+      "line_id": 10
+    },
+    "are you aware that": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "你是否意识到",
+      "explain": "提醒对方注意风险，语气稍正式、有压迫感。（语体：中性）",
+      "extensions": [
+        "do you realize"
+      ],
+      "function": "风险提示",
+      "register": "neutral",
+      "surface": "are you aware that",
+      "line_id": 11
+    },
+    "hold on": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "等一下",
+      "explain": "打断或请对方暂停，电话里很常用。（语体：随意）",
+      "extensions": [
+        "wait a second"
+      ],
+      "function": "控场推进",
+      "register": "casual",
+      "surface": "hold on",
+      "line_id": 12
+    },
+    "take this to another vendor": {
+      "ipa": "",
+      "pos": "地道搭配 · 施压谈判",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "把生意交给别的供应商",
+      "explain": "展示替代方案（BATNA）施压，注意语气不要威胁过头。（语体：中性）",
+      "extensions": [
+        "go elsewhere"
+      ],
+      "function": "施压谈判",
+      "register": "neutral",
+      "surface": "take this to another vendor",
+      "line_id": 13
+    },
+    "prevention, not cure": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "预防而非补救",
+      "explain": "强调事前控制风险，来自 prevention is better than cure。（语体：中性）",
+      "extensions": [
+        "better safe than sorry"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "prevention, not cure",
+      "line_id": 14
+    },
+    "fair enough": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "说得在理、行吧",
+      "explain": "接受对方观点或条件时的简短回应。（语体：随意）",
+      "extensions": [
+        "That's reasonable."
+      ],
+      "function": "同意让步",
+      "register": "casual",
+      "surface": "Fair enough.",
+      "line_id": 15
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "reimbursement",
+      "reimburse",
+      "disbursement",
+      "remittance",
+      "wire-transfer",
+      "settlement",
+      "net-30",
+      "net-60",
+      "prepayment",
+      "installment"
+    ],
+    "chunk_count": 17,
+    "general_words": []
+  }
+}

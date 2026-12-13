@@ -1,0 +1,956 @@
+{
+  "episode_id": "EP33",
+  "title_en": "Cloud & AI Compute: Locking In Reserved Discounts",
+  "title_zh": "云服务与大模型算力采购：谈定预留折扣与流量出口成本",
+  "summary_zh": "AI 流量远超预测、按需计费失控，Alex 和 Priya 与云交付总监 Kenji 谈判：硬件与固件升级须先过预发和沙箱测试；以三年期承诺换预留实例折扣，但要求跨区域调配灵活性、出口流量费砍半和价格保护，Kenji 承诺争取 40% 折扣。",
+  "title_en_v2": "Cloud & AI Compute: Locking Reserved Discounts",
+  "dialogue": [
+    {
+      "line_id": 1,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Kenji, thanks for coming over to the regional office.",
+      "zh": "Kenji，谢谢你专程来我们区域办公室。",
+      "en_orig": "Kenji, thanks for coming to our district hub before winter hits.",
+      "zh_orig": "Kenji，谢谢你在入冬前专程赶到我们区域中心。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [],
+      "explained_words": []
+    },
+    {
+      "line_id": 2,
+      "scene_id": 1,
+      "speaker": "Kenji",
+      "en": "Always a pleasure, Alex. Shall we walk through your cloud package?",
+      "zh": "一直都很乐意来，Alex。我们来过一下你们的云资源包？",
+      "en_orig": "Always a good spirit here, Alex. Let us review your cloud package.",
+      "zh_orig": "这边氛围一向很棒，Alex。我们来过一下贵司的云资源包吧。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "walk through"
+      ],
+      "explained_words": [
+        "walk through"
+      ]
+    },
+    {
+      "line_id": 3,
+      "scene_id": 1,
+      "speaker": "Alex",
+      "en": "Our AI traffic has blown way past what we forecast back in the spring.",
+      "zh": "我们的 AI 流量已经远远超出了春天时的预测。",
+      "en_orig": "Our AI traffic jumped into a broad new scale beyond our spring forecast.",
+      "zh_orig": "从今年春天起，我们的 AI 算力流量跃升到远超预算预测的全新量级。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "blow past"
+      ],
+      "explained_words": [
+        "blow past"
+      ]
+    },
+    {
+      "line_id": 4,
+      "scene_id": 1,
+      "speaker": "Priya",
+      "en": "We need scalable server capacity across every host we run today.",
+      "zh": "我们现有的每台主机都需要可扩展的服务器容量。",
+      "en_orig": "We need scalable server capacity across every host we currently run.",
+      "zh_orig": "我们目前运行的每台主机都需要具备可扩展的服务器容量。",
+      "domain_words_in_line": [
+        "scalable",
+        "server"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "scalable",
+        "server"
+      ]
+    },
+    {
+      "line_id": 5,
+      "scene_id": 2,
+      "speaker": "Kenji",
+      "en": "Our new hardware, plus a firmware upgrade, gives you about twenty percent better performance.",
+      "zh": "我们的新硬件加上固件升级，性能能提升大约百分之二十。",
+      "en_orig": "Our new hardware and firmware upgrade gives you twenty percent more speed.",
+      "zh_orig": "我们全新的硬件和固件升级能为贵司提速百分之二十。",
+      "domain_words_in_line": [
+        "hardware",
+        "firmware",
+        "upgrade"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "hardware",
+        "firmware",
+        "upgrade"
+      ]
+    },
+    {
+      "line_id": 6,
+      "scene_id": 2,
+      "speaker": "Priya",
+      "en": "Wait. Nothing goes into a live rollout until it's been tested in staging.",
+      "zh": "等一下。任何东西都得先在预发环境测过，才能正式上线。",
+      "en_orig": "Wait. Before any live rollout, we must test code in staging first.",
+      "zh_orig": "等等。在正式上线发布前，我们必须先在预发环境测试代码。",
+      "domain_words_in_line": [
+        "rollout",
+        "staging"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "rollout",
+        "staging"
+      ]
+    },
+    {
+      "line_id": 7,
+      "scene_id": 2,
+      "speaker": "Priya",
+      "en": "And we need an isolated sandbox, with all test data handled under our encryption protocol.",
+      "zh": "我们还需要一个隔离的沙箱，所有测试数据都按我们的加密规范处理。",
+      "en_orig": "We also need a quiet sandbox experiment with strict encryption protocol.",
+      "zh_orig": "我们还需要一个独立的沙盒实验环境，并执行严格的加密协议。",
+      "domain_words_in_line": [
+        "sandbox",
+        "protocol"
+      ],
+      "chunks_in_line": [],
+      "explained_words": [
+        "sandbox",
+        "protocol"
+      ]
+    },
+    {
+      "line_id": 8,
+      "scene_id": 2,
+      "speaker": "Kenji",
+      "en": "Of course. Our maintenance windows cover security patching and threat monitoring.",
+      "zh": "当然。我们的维护窗口包含安全补丁和威胁监控。",
+      "en_orig": "Of course. Our cybersecurity maintenance covers every strange network threat.",
+      "zh_orig": "当然。我们的网络安全运维会覆盖各种异常网络威胁。",
+      "domain_words_in_line": [
+        "maintenance"
+      ],
+      "chunks_in_line": [
+        "maintenance window"
+      ],
+      "explained_words": [
+        "maintenance",
+        "maintenance window"
+      ]
+    },
+    {
+      "line_id": 9,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Right. Now let's talk money.",
+      "zh": "好。现在谈谈钱。",
+      "en_orig": "Now let us talk cash. On-demand billing is an obvious price weapon.",
+      "zh_orig": "现在谈钱。按需计费简直是一把明晃晃的涨价利器。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "let's talk money"
+      ],
+      "explained_words": [
+        "let's talk money"
+      ]
+    },
+    {
+      "line_id": 10,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "On-demand pricing is killing us. With traffic this volatile, our spend swings all over the place, and we can't budget around that.",
+      "zh": "按需计费让我们吃不消。流量这么不稳定，花费忽高忽低，我们根本没法做预算。",
+      "en_orig": "Traffic volatility creates huge variance and can hardly keep our actual budget safe.",
+      "zh_orig": "流量剧烈波动造成巨大预算偏差，我们的实际预算根本扛不住。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "all over the place",
+        "budget around"
+      ],
+      "explained_words": [
+        "all over the place",
+        "budget around"
+      ]
+    },
+    {
+      "line_id": 11,
+      "scene_id": 3,
+      "speaker": "Kenji",
+      "en": "If you commit to a three-year term, we can bring the unit rates down with a reserved-instance discount.",
+      "zh": "如果你们承诺三年期，我们可以通过预留实例折扣把单价降下来。",
+      "en_orig": "If you commit to a three-year length, we can divide rates with a discount.",
+      "zh_orig": "如果贵司承诺三年期合约，我们可以拆低单价并给出预留折扣。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "commit to a term",
+        "bring ... down"
+      ],
+      "explained_words": [
+        "commit to a term",
+        "bring ... down"
+      ]
+    },
+    {
+      "line_id": 12,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "We will not lock all our spend into one region without the flexibility to move reservations around.",
+      "zh": "如果不能灵活调配预留资源，我们绝不会把全部支出锁死在一个区域。",
+      "en_orig": "We will not lock all spend somewhere without flexible pool rights.",
+      "zh_orig": "如果没有灵活的资源池调配权，我们不会把全部预算锁死在单一区域。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "lock ... into"
+      ],
+      "explained_words": [
+        "lock ... into"
+      ]
+    },
+    {
+      "line_id": 13,
+      "scene_id": 3,
+      "speaker": "Alex",
+      "en": "Also, we want our data egress fees cut in half.",
+      "zh": "另外，我们要求数据出口流量费砍半。",
+      "en_orig": "Also, cut our data exit fee by half as a fair consideration.",
+      "zh_orig": "另外，作为对等考量，把我们的数据出口流量费砍掉一半。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "cut in half"
+      ],
+      "explained_words": [
+        "cut in half"
+      ],
+      "note_zh": "原句 data exit fee 不是行业用语，云计费里叫 egress fee（数据出口/外传流量费），已改正。"
+    },
+    {
+      "line_id": 14,
+      "scene_id": 4,
+      "speaker": "Kenji",
+      "en": "You don't give an inch, Alex.",
+      "zh": "Alex，你真是寸步不让啊。",
+      "en_orig": "You negotiate like a tough coach in a real price battle, Alex.",
+      "zh_orig": "Alex，你谈判就像价格战里的铁血教练一样强硬啊。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "not give an inch"
+      ],
+      "explained_words": [
+        "not give an inch"
+      ]
+    },
+    {
+      "line_id": 15,
+      "scene_id": 4,
+      "speaker": "Priya",
+      "en": "Our benchmarking shows your egress rate is on the high side compared with the market.",
+      "zh": "我们的对标结果显示，你们的出口流量费率比市场水平偏高。",
+      "en_orig": "Our procurement investigation showed your exit rate is relatively high against any benchmark.",
+      "zh_orig": "我们的采购调研显示，你们的出口流量费率对标市场基准相对偏高。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "on the high side"
+      ],
+      "explained_words": [
+        "on the high side"
+      ]
+    },
+    {
+      "line_id": 16,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Let's not drag this out. We also want price protection against any list-price increases.",
+      "zh": "别拖了。我们还要价格保护条款，防止目录价上涨。",
+      "en_orig": "Do not tire us out. Give us insurance against price fluctuation too.",
+      "zh_orig": "别打消耗战了。顺便给我们加上防范价格波动的保护条款。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "drag ... out",
+        "price protection"
+      ],
+      "explained_words": [
+        "drag ... out",
+        "price protection"
+      ]
+    },
+    {
+      "line_id": 17,
+      "scene_id": 4,
+      "speaker": "Kenji",
+      "en": "We're in this for the long haul, not for a quick win.",
+      "zh": "我们看重的是长期合作，不是赚一笔快钱。",
+      "en_orig": "Our company tradition is to expand long partnerships, not nurse short gains.",
+      "zh_orig": "我们公司的传统是做大长期合作，而不是抱着短期利润不放。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "in it for the long haul"
+      ],
+      "explained_words": [
+        "in it for the long haul"
+      ]
+    },
+    {
+      "line_id": 18,
+      "scene_id": 4,
+      "speaker": "Kenji",
+      "en": "I can probably get forty percent approved on the reservation, with your SLA terms intact. Give me until after lunch.",
+      "zh": "预留部分我大概能批到百分之四十的折扣，SLA 条款照你们的要求保留。给我到午饭后。",
+      "en_orig": "I can possibly award a forty percent discount under strict SLA terms after lunch.",
+      "zh_orig": "午饭后我大概率能按严格 SLA 条款批下预留节点四折优惠。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "give me until"
+      ],
+      "explained_words": [
+        "give me until"
+      ],
+      "note_zh": "原句把四成折扣说成“在严格 SLA 条款下”才给，逻辑反了：SLA 是买方要求的服务保障，不是折扣条件。改为“折扣批下来、SLA 条款保持不变”。"
+    },
+    {
+      "line_id": 19,
+      "scene_id": 4,
+      "speaker": "Alex",
+      "en": "Update the draft and send it over. Put that in writing and the annual award's yours.",
+      "zh": "改好草案发过来。把这些写进合同，年度合同就是你们的。",
+      "en_orig": "Change the draft and send it over. That wins our annual award.",
+      "zh_orig": "改完草案发给我。这个条件能拿下我们的年度大单。",
+      "domain_words_in_line": [],
+      "chunks_in_line": [
+        "put ... in writing"
+      ],
+      "explained_words": [
+        "put ... in writing"
+      ]
+    }
+  ],
+  "chunks": [
+    {
+      "chunk": "walk through",
+      "surface": "walk through",
+      "line_id": 2,
+      "zh": "逐项讲解、过一遍",
+      "function": "控场推进",
+      "register": "neutral",
+      "explain": "请对方或自己逐步讲解材料：walk me through the numbers。比 explain 更有“带着看”的感觉。",
+      "alt": "go through"
+    },
+    {
+      "chunk": "blow past",
+      "surface": "blown way past",
+      "line_id": 3,
+      "zh": "远远超出",
+      "function": "汇报总结",
+      "register": "casual",
+      "explain": "描述实际值大幅超出预测或预算，way 用来加强语气。",
+      "alt": "far exceed"
+    },
+    {
+      "chunk": "maintenance window",
+      "surface": "maintenance windows",
+      "line_id": 8,
+      "zh": "维护窗口期",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "IT 服务里约定的计划停机维护时段，合同和 SLA 中常要求提前通知。",
+      "alt": "scheduled downtime"
+    },
+    {
+      "chunk": "let's talk money",
+      "surface": "let's talk money",
+      "line_id": 9,
+      "zh": "我们来谈钱/价格",
+      "function": "控场推进",
+      "register": "casual",
+      "explain": "从技术话题切到商务条款的直接说法，内部或熟悉的供应商之间常用。",
+      "alt": "Let's get to the commercials."
+    },
+    {
+      "chunk": "all over the place",
+      "surface": "all over the place",
+      "line_id": 10,
+      "zh": "忽高忽低、杂乱无章",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "形容数据波动大或缺乏规律，口语高频。",
+      "alt": "highly erratic"
+    },
+    {
+      "chunk": "budget around",
+      "surface": "budget around that",
+      "line_id": 10,
+      "zh": "围绕……做预算",
+      "function": "风险提示",
+      "register": "neutral",
+      "explain": "can't budget around something 表示不确定性太大，无法纳入预算规划。",
+      "alt": "plan for that"
+    },
+    {
+      "chunk": "commit to a term",
+      "surface": "commit to a three-year term",
+      "line_id": 11,
+      "zh": "承诺签约期限",
+      "function": "条件交换",
+      "register": "neutral",
+      "explain": "云预留、SaaS 多年约常见条件交换：承诺期限换折扣。term 指合同期。",
+      "alt": "sign up for a multi-year term"
+    },
+    {
+      "chunk": "bring ... down",
+      "surface": "bring the unit rates down",
+      "line_id": 11,
+      "zh": "把……降下来",
+      "function": "条件交换",
+      "register": "neutral",
+      "explain": "谈价格下降的常用短语动词，宾语可放中间。",
+      "alt": "reduce"
+    },
+    {
+      "chunk": "lock ... into",
+      "surface": "lock all our spend into one region",
+      "line_id": 12,
+      "zh": "把……锁定在",
+      "function": "异议拒绝",
+      "register": "formal",
+      "explain": "表示被合同或技术绑定，常用来拒绝过度承诺；名词形式 lock-in。",
+      "alt": "tie ... to"
+    },
+    {
+      "chunk": "cut in half",
+      "surface": "cut in half",
+      "line_id": 13,
+      "zh": "砍掉一半",
+      "function": "施压谈判",
+      "register": "neutral",
+      "explain": "提出降价一半的直接说法，比 reduce 50% 更口语有力。",
+      "alt": "halve"
+    },
+    {
+      "chunk": "not give an inch",
+      "surface": "don't give an inch",
+      "line_id": 14,
+      "zh": "寸步不让",
+      "function": "同意让步",
+      "register": "casual",
+      "explain": "形容对方谈判毫不退让，常带半调侃的认可语气。",
+      "alt": "drive a hard bargain"
+    },
+    {
+      "chunk": "on the high side",
+      "surface": "on the high side",
+      "line_id": 15,
+      "zh": "偏高",
+      "function": "表达观点",
+      "register": "neutral",
+      "explain": "委婉表达价格或数字偏高，比 too expensive 更客观克制。",
+      "alt": "above market"
+    },
+    {
+      "chunk": "drag ... out",
+      "surface": "drag this out",
+      "line_id": 16,
+      "zh": "拖延",
+      "function": "控场推进",
+      "register": "casual",
+      "explain": "Let's not drag this out 推动对方尽快收口，带一点施压。",
+      "alt": "Let's keep this moving."
+    },
+    {
+      "chunk": "price protection",
+      "surface": "price protection",
+      "line_id": 16,
+      "zh": "价格保护（条款）",
+      "function": "专业搭配",
+      "register": "neutral",
+      "explain": "合同中约定期内不涨价或涨幅封顶，防范目录价上调。",
+      "alt": "a price hold"
+    },
+    {
+      "chunk": "in it for the long haul",
+      "surface": "in this for the long haul",
+      "line_id": 17,
+      "zh": "着眼长期",
+      "function": "表达观点",
+      "register": "casual",
+      "explain": "强调长期合作意愿，供应商常用来换取承诺期；也可用 in it。",
+      "alt": "committed long-term"
+    },
+    {
+      "chunk": "give me until",
+      "surface": "Give me until after lunch.",
+      "line_id": 18,
+      "zh": "给我时间到……",
+      "function": "跟进收尾",
+      "register": "casual",
+      "explain": "争取内部审批时间，后接时间点：Give me until Friday。",
+      "alt": "I'll come back to you by"
+    },
+    {
+      "chunk": "put ... in writing",
+      "surface": "Put that in writing",
+      "line_id": 19,
+      "zh": "落实到书面",
+      "function": "跟进收尾",
+      "register": "neutral",
+      "explain": "口头让步后要求写进合同或邮件，采购必备。注意是 in writing，不是 on writing。",
+      "alt": "Get that into the contract"
+    }
+  ],
+  "cheatsheet_phrases": [
+    {
+      "en": "Nothing goes into a live rollout until it's been tested in staging.",
+      "zh": "任何东西都得先在预发环境测过，才能正式上线。",
+      "scenario": "对供应商的升级方案提出测试门槛"
+    },
+    {
+      "en": "we can't budget around that",
+      "zh": "我们根本没法做预算",
+      "scenario": "向供应商说明按需计费的预算风险"
+    },
+    {
+      "en": "we want our data egress fees cut in half",
+      "zh": "我们要求数据出口流量费砍半",
+      "scenario": "谈云服务隐性成本"
+    },
+    {
+      "en": "Put that in writing and the annual award's yours.",
+      "zh": "把这些写进合同，年度合同就是你们的。",
+      "scenario": "谈判收尾时以授标换书面承诺"
+    }
+  ],
+  "quiz": [
+    {
+      "q": "云计费中的 egress fee 指什么？",
+      "options": [
+        "A. 数据从云端传出时收取的流量费",
+        "B. 数据上传到云端的费用",
+        "C. 账号注册费",
+        "D. 提前解约的违约金"
+      ],
+      "answer": 0,
+      "explain": "egress 指数据流出云平台；大多数云厂商对出口流量收费，入站通常免费。"
+    },
+    {
+      "q": "为什么上线前要先在 staging 环境测试？",
+      "options": [
+        "A. staging 是正式生产环境",
+        "B. staging 用于存放备份数据",
+        "C. staging 是尽量模拟生产的预发环境，用来在上线前验证变更",
+        "D. staging 只用于财务对账"
+      ],
+      "answer": 2,
+      "explain": "staging 是预发/准生产环境；sandbox 则更偏隔离实验。"
+    },
+    {
+      "q": "你想委婉表达“你们的价格比市场偏高”，最合适的是？",
+      "options": [
+        "A. Your price is crazy.",
+        "B. Your rate is on the high side compared with the market.",
+        "C. Your price is very very high.",
+        "D. You are too expensive for us forever."
+      ],
+      "answer": 1,
+      "explain": "on the high side 客观克制，又点明了对标依据。"
+    },
+    {
+      "q": "供应商口头答应了折扣，你想要求落到书面，最地道的是？",
+      "options": [
+        "A. Please write it on paper.",
+        "B. Make it in writing form.",
+        "C. Write down your words to me.",
+        "D. Put that in writing."
+      ],
+      "answer": 3,
+      "explain": "put something in writing 是固定搭配。"
+    },
+    {
+      "q": "Kenji 最后能给出的条件是？",
+      "options": [
+        "A. 免除全部出口流量费",
+        "B. 预留部分约 40% 折扣，SLA 条款不变，午饭后确认",
+        "C. 只给按需计费 10% 折扣",
+        "D. 要求五年期合同才给折扣"
+      ],
+      "answer": 1,
+      "explain": "Kenji 说可以争取预留部分 40% 折扣，SLA 不变，午饭后答复。"
+    }
+  ],
+  "flow_silent_prompts": [],
+  "static_keyframe_prompts": [],
+  "vocab_details": {
+    "scalable": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "可扩展的、弹性的",
+      "is_domain": true,
+      "explain": "本集《云服务与大模型算力采购：谈定预留折扣与流量出口成本》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "We need scalable server capacity."
+      ]
+    },
+    "server": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "服务器",
+      "is_domain": true,
+      "explain": "本集《云服务与大模型算力采购：谈定预留折扣与流量出口成本》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Add more GPU servers for peak traffic."
+      ]
+    },
+    "hardware": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "硬件设备",
+      "is_domain": true,
+      "explain": "本集《云服务与大模型算力采购：谈定预留折扣与流量出口成本》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "New hardware gives twenty percent more speed."
+      ]
+    },
+    "firmware": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "固件（底层驱动程序）",
+      "is_domain": true,
+      "explain": "本集《云服务与大模型算力采购：谈定预留折扣与流量出口成本》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Schedule the firmware upgrade off-peak."
+      ]
+    },
+    "maintenance": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "运维、维护保养",
+      "is_domain": true,
+      "explain": "本集《云服务与大模型算力采购：谈定预留折扣与流量出口成本》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Maintenance covers security updates."
+      ]
+    },
+    "upgrade": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "升级、换代",
+      "is_domain": true,
+      "explain": "本集《云服务与大模型算力采购：谈定预留折扣与流量出口成本》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "The firmware upgrade runs automatically."
+      ]
+    },
+    "rollout": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "全面上线、推广部署",
+      "is_domain": true,
+      "explain": "本集《云服务与大模型算力采购：谈定预留折扣与流量出口成本》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Test code before any live rollout."
+      ]
+    },
+    "sandbox": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "沙盒（隔离测试环境）",
+      "is_domain": true,
+      "explain": "本集《云服务与大模型算力采购：谈定预留折扣与流量出口成本》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Run the model in a quiet sandbox first."
+      ]
+    },
+    "staging": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "预发布环境",
+      "is_domain": true,
+      "explain": "本集《云服务与大模型算力采购：谈定预留折扣与流量出口成本》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Verify every patch in staging."
+      ]
+    },
+    "protocol": {
+      "ipa": "",
+      "pos": "核心术语",
+      "zh": "通信协议 / 安全规范",
+      "is_domain": true,
+      "explain": "本集《云服务与大模型算力采购：谈定预留折扣与流量出口成本》核心岗位词，用于跨国间接采购、财务或 IT 实战沟通场景。",
+      "extensions": [
+        "Follow strict encryption protocol."
+      ]
+    },
+    "walk through": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "逐项讲解、过一遍",
+      "explain": "请对方或自己逐步讲解材料：walk me through the numbers。比 explain 更有“带着看”的感觉。（语体：中性）",
+      "extensions": [
+        "go through"
+      ],
+      "function": "控场推进",
+      "register": "neutral",
+      "surface": "walk through",
+      "line_id": 2
+    },
+    "blow past": {
+      "ipa": "",
+      "pos": "地道搭配 · 汇报总结",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "远远超出",
+      "explain": "描述实际值大幅超出预测或预算，way 用来加强语气。（语体：随意）",
+      "extensions": [
+        "far exceed"
+      ],
+      "function": "汇报总结",
+      "register": "casual",
+      "surface": "blown way past",
+      "line_id": 3
+    },
+    "maintenance window": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "维护窗口期",
+      "explain": "IT 服务里约定的计划停机维护时段，合同和 SLA 中常要求提前通知。（语体：中性）",
+      "extensions": [
+        "scheduled downtime"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "maintenance windows",
+      "line_id": 8
+    },
+    "let's talk money": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "我们来谈钱/价格",
+      "explain": "从技术话题切到商务条款的直接说法，内部或熟悉的供应商之间常用。（语体：随意）",
+      "extensions": [
+        "Let's get to the commercials."
+      ],
+      "function": "控场推进",
+      "register": "casual",
+      "surface": "let's talk money",
+      "line_id": 9
+    },
+    "all over the place": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "忽高忽低、杂乱无章",
+      "explain": "形容数据波动大或缺乏规律，口语高频。（语体：随意）",
+      "extensions": [
+        "highly erratic"
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "all over the place",
+      "line_id": 10
+    },
+    "budget around": {
+      "ipa": "",
+      "pos": "地道搭配 · 风险提示",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "围绕……做预算",
+      "explain": "can't budget around something 表示不确定性太大，无法纳入预算规划。（语体：中性）",
+      "extensions": [
+        "plan for that"
+      ],
+      "function": "风险提示",
+      "register": "neutral",
+      "surface": "budget around that",
+      "line_id": 10
+    },
+    "commit to a term": {
+      "ipa": "",
+      "pos": "地道搭配 · 条件交换",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "承诺签约期限",
+      "explain": "云预留、SaaS 多年约常见条件交换：承诺期限换折扣。term 指合同期。（语体：中性）",
+      "extensions": [
+        "sign up for a multi-year term"
+      ],
+      "function": "条件交换",
+      "register": "neutral",
+      "surface": "commit to a three-year term",
+      "line_id": 11
+    },
+    "bring ... down": {
+      "ipa": "",
+      "pos": "地道搭配 · 条件交换",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "把……降下来",
+      "explain": "谈价格下降的常用短语动词，宾语可放中间。（语体：中性）",
+      "extensions": [
+        "reduce"
+      ],
+      "function": "条件交换",
+      "register": "neutral",
+      "surface": "bring the unit rates down",
+      "line_id": 11
+    },
+    "lock ... into": {
+      "ipa": "",
+      "pos": "地道搭配 · 异议拒绝",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "把……锁定在",
+      "explain": "表示被合同或技术绑定，常用来拒绝过度承诺；名词形式 lock-in。（语体：正式）",
+      "extensions": [
+        "tie ... to"
+      ],
+      "function": "异议拒绝",
+      "register": "formal",
+      "surface": "lock all our spend into one region",
+      "line_id": 12
+    },
+    "cut in half": {
+      "ipa": "",
+      "pos": "地道搭配 · 施压谈判",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "砍掉一半",
+      "explain": "提出降价一半的直接说法，比 reduce 50% 更口语有力。（语体：中性）",
+      "extensions": [
+        "halve"
+      ],
+      "function": "施压谈判",
+      "register": "neutral",
+      "surface": "cut in half",
+      "line_id": 13
+    },
+    "not give an inch": {
+      "ipa": "",
+      "pos": "地道搭配 · 同意让步",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "寸步不让",
+      "explain": "形容对方谈判毫不退让，常带半调侃的认可语气。（语体：随意）",
+      "extensions": [
+        "drive a hard bargain"
+      ],
+      "function": "同意让步",
+      "register": "casual",
+      "surface": "don't give an inch",
+      "line_id": 14
+    },
+    "on the high side": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "偏高",
+      "explain": "委婉表达价格或数字偏高，比 too expensive 更客观克制。（语体：中性）",
+      "extensions": [
+        "above market"
+      ],
+      "function": "表达观点",
+      "register": "neutral",
+      "surface": "on the high side",
+      "line_id": 15
+    },
+    "drag ... out": {
+      "ipa": "",
+      "pos": "地道搭配 · 控场推进",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "拖延",
+      "explain": "Let's not drag this out 推动对方尽快收口，带一点施压。（语体：随意）",
+      "extensions": [
+        "Let's keep this moving."
+      ],
+      "function": "控场推进",
+      "register": "casual",
+      "surface": "drag this out",
+      "line_id": 16
+    },
+    "price protection": {
+      "ipa": "",
+      "pos": "地道搭配 · 专业搭配",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "价格保护（条款）",
+      "explain": "合同中约定期内不涨价或涨幅封顶，防范目录价上调。（语体：中性）",
+      "extensions": [
+        "a price hold"
+      ],
+      "function": "专业搭配",
+      "register": "neutral",
+      "surface": "price protection",
+      "line_id": 16
+    },
+    "in it for the long haul": {
+      "ipa": "",
+      "pos": "地道搭配 · 表达观点",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "着眼长期",
+      "explain": "强调长期合作意愿，供应商常用来换取承诺期；也可用 in it。（语体：随意）",
+      "extensions": [
+        "committed long-term"
+      ],
+      "function": "表达观点",
+      "register": "casual",
+      "surface": "in this for the long haul",
+      "line_id": 17
+    },
+    "give me until": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "给我时间到……",
+      "explain": "争取内部审批时间，后接时间点：Give me until Friday。（语体：随意）",
+      "extensions": [
+        "I'll come back to you by"
+      ],
+      "function": "跟进收尾",
+      "register": "casual",
+      "surface": "Give me until after lunch.",
+      "line_id": 18
+    },
+    "put ... in writing": {
+      "ipa": "",
+      "pos": "地道搭配 · 跟进收尾",
+      "is_domain": false,
+      "is_chunk": true,
+      "zh": "落实到书面",
+      "explain": "口头让步后要求写进合同或邮件，采购必备。注意是 in writing，不是 on writing。（语体：中性）",
+      "extensions": [
+        "Get that into the contract"
+      ],
+      "function": "跟进收尾",
+      "register": "neutral",
+      "surface": "Put that in writing",
+      "line_id": 19
+    }
+  },
+  "vocab_meta": {
+    "domain_words": [
+      "scalable",
+      "server",
+      "hardware",
+      "firmware",
+      "maintenance",
+      "upgrade",
+      "rollout",
+      "sandbox",
+      "staging",
+      "protocol"
+    ],
+    "chunk_count": 17,
+    "general_words": []
+  }
+}
