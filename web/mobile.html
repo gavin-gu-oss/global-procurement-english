@@ -491,10 +491,14 @@ body.ios #btnJumpReview { display: none; }
 body.ios #btnOpenSyncModal {
   background: transparent; border: none; color: var(--ios-blue); font-size: 15px; font-weight: 400; padding: 6px 2px;
 }
-body.ios #btnOpenSyncModal::before { content: "⚙︎ "; }
 body.ios .top-actions { flex-wrap: nowrap; gap: 6px; }
-body.ios .progress-pill { padding: 3px 8px; font-size: 11px; }
-body.ios .progress-bar-wrap { width: 44px; }
+/* the large title below already shows progress, so the nav bar keeps only the brand and a short settings button */
+body.ios .progress-pill { display: none; }
+body.ios .brand { min-width: 0; flex: 1 1 auto; }
+body.ios .top-actions { flex: 0 0 auto; }
+body.ios #btnOpenSyncModal { font-size: 0; white-space: nowrap; }
+body.ios #btnOpenSyncModal::before { content: "\2699\FE0E  设置"; font-size: 15px; }
+html:has(body.ios), body.ios { overflow-x: hidden; max-width: 100%; }
 
 .ios-large-title {
   display: none;
@@ -503,7 +507,7 @@ body.ios .ios-large-title {
   display: flex; align-items: flex-end; justify-content: space-between;
   padding: 10px 16px 4px; font-size: 34px; font-weight: 700; letter-spacing: 0.37px; line-height: 41px; color: #fff;
 }
-body.ios .ios-large-title small { font-size: 13px; font-weight: 400; color: var(--muted); letter-spacing: 0; line-height: 18px; padding-bottom: 6px; }
+body.ios .ios-large-title small { text-align: right; max-width: 62%; margin-left: 12px; font-size: 13px; font-weight: 400; color: var(--muted); letter-spacing: 0; line-height: 18px; padding-bottom: 6px; }
 
 /* ---------- Layout ---------- */
 body.ios .layout { display: block; padding: 0 0 8px; max-width: 720px; }

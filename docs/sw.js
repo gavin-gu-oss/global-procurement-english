@@ -1,6 +1,6 @@
 /* Service worker v3.1.0: keeps the app usable offline after the first visit.
    Only same-origin files are cached. Requests to Gemini / Azure / any other site go straight to the network. */
-const CACHE = "gpe-3.1.0-2cae02edcd";
+const CACHE = "gpe-3.1.0-c1f75713bd";
 const PRECACHE = [
   "./",
   "./index.html",
