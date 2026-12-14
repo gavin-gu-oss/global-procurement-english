@@ -9,7 +9,7 @@
   - 电脑版：https://gavin-gu-oss.github.io/global-procurement-english/
   - 手机版：https://gavin-gu-oss.github.io/global-procurement-english/m/
 
-## 本次变更摘要
+## 更新内容（本次变更摘要）
 1. 桌面端三栏定屏（100vh）：左两栏固定在一屏内，仅最右主工作区上下滚动，剧场低频项收进「更多设置」折叠栏。
 2. 词卡页去噪：7 个卡组、Anki CSV 导出与 FSRS-6 统计收进顶部抽屉，词卡与 4 个评分键首屏居中呈现。
 3. 全桌面端隐藏 8 个页面重复的子标签切换栏，跟读页可选 AI 角色扮演默认折叠。

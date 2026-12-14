@@ -3,4 +3,6 @@ __pycache__/
 *.pyc
 commute_audio/
 line_audio/
+node_modules/
+tests/node_modules/
 .DS_Store
