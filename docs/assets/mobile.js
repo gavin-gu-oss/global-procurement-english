@@ -1,6 +1,6 @@
 /* Mobile shell (iOS style): bottom tab bar with 5 groups, a segmented control for the
-   sections inside each group, and a large title. It reuses every panel and every
-   function of the desktop app; nothing is removed, only re-arranged. */
+   sections inside each group, native dropdowns for multi-option switchers, and
+   collapsible drawers for secondary controls so every primary task fits in the first screen. */
 (function iosShell() {
   "use strict";
   const ICON = {
@@ -25,7 +25,7 @@
 
   document.body.classList.add("ios");
 
-  // Large title under the nav bar
+  // Large title under the nav bar (shown compactly on 今日/我的, hidden on action tabs)
   const topbar = document.querySelector(".topbar");
   const title = document.createElement("div");
   title.className = "ios-large-title";
@@ -61,6 +61,174 @@
     '<span>' + g.label + '</span>' + (g.badgeFrom ? '<i class="ios-badge" id="iosBadge-' + g.id + '"></i>' : "") + '</button>'
   ).join("");
   document.body.appendChild(bar);
+
+  /* ------------------------------------------------------------------------
+     v4.7.1 Mobile First-Screen Ergonomics:
+     1) SRS deck buttons -> 1-row native dropdown + compact stat pill;
+        Anki export & full stats -> collapsible drawer below the flashcard.
+     2) Player secondary options (speed/sub/commute/MP4) -> collapsible drawer
+        with live summary inside .controls-box.
+     3) Mindmap 6-button wall -> 1-row native dropdown next to toggle button.
+     4) Speaking AI Roleplay box -> collapsible drawer below shadowing stage.
+     ------------------------------------------------------------------------ */
+  function setupMobileSrs() {
+    const panel = document.querySelector("#tab-srs .panel-card");
+    const scopeGroup = document.getElementById("srsScopeGroup");
+    const statsBar = document.getElementById("srsStatsBar");
+    const stage = panel && panel.querySelector(".srs-card-stage");
+    const rateBar = document.getElementById("srsRateBar");
+    if (!panel || !scopeGroup || !stage) return;
+
+    // 1-row compact bar: dropdown + live due/total pill
+    const barEl = document.createElement("div");
+    barEl.className = "ios-compact-bar";
+    barEl.innerHTML =
+      '<select id="iosSrsScopeSelect" class="ios-select" aria-label="切换词卡卡组"></select>' +
+      '<span id="iosSrsQuickStat" class="ios-quick-stat">词卡就绪</span>';
+    panel.insertBefore(barEl, stage);
+
+    const sel = barEl.querySelector("#iosSrsScopeSelect");
+    const quickStat = barEl.querySelector("#iosSrsQuickStat");
+
+    const syncOptions = () => {
+      const btns = [...scopeGroup.querySelectorAll("button[data-srs-scope]")];
+      if (!btns.length) return;
+      if (sel.options.length !== btns.length) {
+        sel.innerHTML = btns.map(b =>
+          '<option value="' + b.dataset.srsScope + '">' + b.textContent.trim() + '</option>'
+        ).join("");
+      }
+      const active = btns.find(b => b.classList.contains("active")) || btns[0];
+      if (active) sel.value = active.dataset.srsScope;
+    };
+    syncOptions();
+
+    sel.addEventListener("change", () => {
+      const targetBtn = scopeGroup.querySelector('button[data-srs-scope="' + sel.value + '"]');
+      if (targetBtn) targetBtn.click();
+    });
+    new MutationObserver(syncOptions).observe(scopeGroup, {
+      attributes: true, attributeFilter: ["class"], subtree: true, childList: true
+    });
+
+    // Collapsible drawer below the flashcard for stats & Anki CSV export
+    const fold = document.createElement("details");
+    fold.className = "ios-fold";
+    fold.id = "iosSrsMoreFold";
+    fold.innerHTML =
+      '<summary><span>统计详情与 Anki 导出</span><span class="ios-fold-chev">▾</span></summary>' +
+      '<div class="ios-fold-body"></div>';
+    const body = fold.querySelector(".ios-fold-body");
+    if (statsBar) body.appendChild(statsBar);
+    const ankiEp = document.getElementById("btnExportAnkiEp");
+    const ankiAll = document.getElementById("btnExportAnkiAll");
+    if (ankiEp || ankiAll) {
+      const ankiRow = document.createElement("div");
+      ankiRow.className = "ios-anki-row";
+      if (ankiEp) ankiRow.appendChild(ankiEp);
+      if (ankiAll) ankiRow.appendChild(ankiAll);
+      body.appendChild(ankiRow);
+    }
+    if (rateBar && rateBar.parentNode === panel) {
+      rateBar.insertAdjacentElement("afterend", fold);
+    } else {
+      panel.appendChild(fold);
+    }
+
+    // Mirror concise due/count stat into the 1-row bar
+    if (statsBar) {
+      const syncQuick = () => {
+        const pills = [...statsBar.querySelectorAll(".srs-stat-pill")];
+        const totalTxt = pills[0] ? (pills[0].querySelector("b")?.textContent || "").trim() : "";
+        const dueTxt = pills[1] ? (pills[1].querySelector("b")?.textContent || "").trim() : "";
+        if (totalTxt || dueTxt) {
+          quickStat.textContent = "到期 " + (dueTxt || "0") + " · " + (totalTxt || "0") + "张";
+        }
+      };
+      syncQuick();
+      new MutationObserver(syncQuick).observe(statsBar, { childList: true, subtree: true, characterData: true });
+    }
+  }
+
+  function setupMobilePlayerFold() {
+    const box = document.querySelector(".player-card .controls-box");
+    const audioGrp = document.getElementById("audioModeGroup");
+    const subGrp = document.getElementById("subModeGroup");
+    const commuteBar = document.getElementById("commuteBar");
+    const hintBar = box && box.querySelector(".hint-bar");
+    if (!box || !audioGrp) return;
+
+    const fold = document.createElement("details");
+    fold.className = "ios-fold ios-player-fold";
+    fold.id = "iosPlayerOptsFold";
+    fold.innerHTML =
+      '<summary><span id="iosPlayerOptsSummary">倍速 · 字幕 · 通勤连播</span><span class="ios-fold-chev">▾</span></summary>' +
+      '<div class="ios-fold-body"></div>';
+    const body = fold.querySelector(".ios-fold-body");
+    [audioGrp, subGrp, commuteBar, hintBar].forEach(el => { if (el) body.appendChild(el); });
+    box.appendChild(fold);
+
+    const summaryEl = fold.querySelector("#iosPlayerOptsSummary");
+    const syncSummary = () => {
+      const a = audioGrp.querySelector(".seg-btn.active")?.textContent.trim() || "1.0x";
+      const s = subGrp?.querySelector(".seg-btn.active")?.textContent.trim() || "双语";
+      const cBtn = document.getElementById("btnCommuteMode");
+      const cOn = cBtn && cBtn.classList.contains("active");
+      const cSeason = document.querySelector("#commuteSeasonGroup .commute-s-btn.active")?.dataset.season || "";
+      summaryEl.textContent = a + " · " + s + (cOn ? (" · 通勤" + (cSeason || "开")) : " · 更多设置");
+    };
+    syncSummary();
+    new MutationObserver(syncSummary).observe(body, {
+      attributes: true, attributeFilter: ["class"], subtree: true, characterData: true, childList: true
+    });
+  }
+
+  function setupMobileMindmapSelect() {
+    const toolbar = document.querySelector("#tab-mindmap .mm-toolbar");
+    const mmSel = document.getElementById("mmMapSelector");
+    if (!toolbar || !mmSel) return;
+
+    const sel = document.createElement("select");
+    sel.id = "iosMmSelect";
+    sel.className = "ios-select";
+    sel.setAttribute("aria-label", "切换场景语块导图");
+    toolbar.insertBefore(sel, mmSel);
+
+    const syncMm = () => {
+      const btns = [...mmSel.querySelectorAll("button")];
+      if (!btns.length) return;
+      sel.innerHTML = btns.map((b, i) =>
+        '<option value="' + i + '"' + (b.classList.contains("active") ? " selected" : "") + '>' + b.textContent.trim() + '</option>'
+      ).join("");
+    };
+    syncMm();
+    sel.addEventListener("change", () => {
+      const btns = [...mmSel.querySelectorAll("button")];
+      const idx = parseInt(sel.value, 10);
+      if (btns[idx]) btns[idx].click();
+    });
+    new MutationObserver(syncMm).observe(mmSel, { childList: true, subtree: true, attributes: true });
+  }
+
+  function setupMobileSpeakingFold() {
+    const rpBox = document.querySelector("#tab-speaking .ai-byok-box");
+    if (!rpBox || !rpBox.parentNode) return;
+    const fold = document.createElement("details");
+    fold.className = "ios-fold ios-rp-fold";
+    fold.id = "iosAiRpFold";
+    fold.innerHTML =
+      '<summary><span>AI 语音角色扮演（点此展开对话）</span><span class="ios-fold-chev">▾</span></summary>' +
+      '<div class="ios-fold-body"></div>';
+    rpBox.parentNode.insertBefore(fold, rpBox);
+    fold.querySelector(".ios-fold-body").appendChild(rpBox);
+    const startBtn = document.getElementById("btnStartAiDrill");
+    if (startBtn) startBtn.addEventListener("click", () => { fold.open = true; });
+  }
+
+  setupMobileSrs();
+  setupMobilePlayerFold();
+  setupMobileMindmapSelect();
+  setupMobileSpeakingFold();
 
   function subtitle() {
     const p = document.getElementById("progressText");

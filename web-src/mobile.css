@@ -1,78 +1,139 @@
 /* ==========================================================================
-   Global Procurement English · v4.3.0 Mobile Shell (Swiss Editorial Light)
-   Clean iOS-inspired navigation with zero overlap & 1.5px stroke icons
+   Global Procurement English · v4.7.1 Mobile Shell (Swiss Editorial Light)
+   First-screen actionable iOS layout: compact header, dropdown selectors,
+   collapsible secondary controls, zero-scroll primary tasks
    ========================================================================== */
 
 body.ios {
-  --tabbar-h: 58px;
+  --tabbar-h: 56px;
   --safe-b: env(safe-area-inset-bottom, 0px);
   --safe-t: env(safe-area-inset-top, 0px);
   background: var(--bg);
-  padding-bottom: calc(var(--tabbar-h) + var(--safe-b) + 18px);
+  padding-bottom: calc(var(--tabbar-h) + var(--safe-b) + 14px);
 }
 
 body.ios .app-shell { display: block; min-height: 100vh; }
 body.ios .desk-sidebar { display: none !important; }
 body.ios .desk-main { padding: 0; max-width: none; }
 
-/* Compact Sticky Topbar */
+/* Ultra-Compact Single-Row Sticky Topbar */
 body.ios .topbar {
   position: sticky;
   top: 0;
   z-index: 40;
   flex-direction: row;
+  flex-wrap: nowrap;
   align-items: center;
   justify-content: space-between;
   gap: 8px;
+  min-height: 44px;
   margin-bottom: 0;
-  padding: calc(10px + var(--safe-t)) 16px 10px;
-  background: rgba(255, 255, 255, 0.92);
+  padding: calc(7px + var(--safe-t)) 12px 7px;
+  background: rgba(255, 255, 255, 0.94);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
   border-bottom: 1px solid var(--divider);
 }
 body.ios.theme-dark .topbar {
-  background: rgba(22, 25, 32, 0.92);
+  background: rgba(22, 25, 32, 0.94);
 }
-body.ios .mobile-only-logo { display: inline-flex; width: 24px; height: 24px; border-radius: 7px; }
-body.ios .mobile-only-badge { display: inline-flex; font-size: 11px; color: var(--muted-2); }
-body.ios .brand h1 { font-size: 15px; font-weight: 700; }
-body.ios .status-pills-row { gap: 6px; }
+body.ios .topbar .brand {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+  flex: 1 1 auto;
+}
+body.ios .mobile-only-logo {
+  display: inline-flex;
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+}
+body.ios .mobile-only-badge { display: none; }
+body.ios .brand h1 {
+  font-size: 14.5px;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin: 0;
+}
+body.ios .status-pills-row {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 5px;
+  flex-shrink: 0;
+}
 body.ios #deskEpPill,
 body.ios #btnHeaderTheater,
 body.ios .progress-pill { display: none; }
-body.ios .status-pill { padding: 3px 9px; font-size: 11px; }
+body.ios .status-pill {
+  padding: 3px 8px;
+  font-size: 11px;
+  white-space: nowrap;
+  line-height: 1.3;
+}
+body.ios #deskAudioStatusPill {
+  max-width: 72px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  display: inline-block;
+  vertical-align: bottom;
+}
 
-/* Large Editorial Title (injected by mobile.js after .topbar) */
+/* Large Editorial Title: Shown compactly ONLY on overview tabs (今日 / 我的),
+   hidden on action tabs (学习 / 复习 / 口语) so primary controls sit at the top */
 .ios-large-title {
-  display: flex;
-  align-items: baseline;
+  display: none;
+  align-items: center;
   justify-content: space-between;
-  padding: 16px 16px 8px;
+  gap: 8px;
+  padding: 10px 14px 4px;
+}
+body.ios[data-group="today"] .ios-large-title,
+body.ios[data-group="me"] .ios-large-title {
+  display: flex;
 }
 .ios-large-title span {
-  font-size: 26px;
+  font-size: 20px;
   font-weight: 700;
   color: var(--ink-strong);
   letter-spacing: -0.02em;
+  white-space: nowrap;
 }
 .ios-large-title small {
-  font-size: 12px;
+  font-size: 11px;
   font-weight: 600;
   color: var(--muted);
   background: var(--surface-sub);
   border: 1px solid var(--border-subtle);
-  padding: 3px 10px;
+  padding: 2px 9px;
   border-radius: var(--r-pill);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 68%;
 }
+
+/* Hide redundant desktop subview bars & verbose helper paragraphs on mobile */
+body.ios .subview-bar { display: none !important; }
+body.ios #tab-live .theater-inline-bar .tab-btn { display: none !important; }
+body.ios #tab-live .feed-sub,
+body.ios #tab-dictation .dict-toolbar .feed-sub,
+body.ios #tab-speaking .dict-toolbar .feed-sub,
+body.ios #tab-email > .panel-card > .feed-sub { display: none !important; }
 
 /* Main Content Padding */
 body.ios .layout {
   display: flex;
   flex-direction: column;
   align-items: stretch;
-  gap: 14px;
-  padding: 6px 14px 16px;
+  gap: 10px;
+  padding: 8px 12px 14px;
 }
 body.ios .player-card,
 body.ios .workspace {
@@ -84,33 +145,45 @@ body.ios[data-theater="closed"] .player-card { display: none; }
 body.ios[data-group="learn"] .player-card { display: flex; }
 body.ios[data-group="today"] .player-card,
 body.ios[data-group="review"] .player-card,
-body.ios[data-group="me"] .player-card { display: none; }
+body.ios[data-group="speak"] .player-card,
+body.ios[data-group="me"] .player-card { display: none !important; }
 
-/* Mobile Theater Card: Crisp 215px Portrait + External Light Subtitle Dock */
+/* Mobile Theater Card: Crisp 168px Portrait + Compact Subtitle + Collapsible Extras */
 body.ios .player-card {
   position: static;
-  padding: 12px;
-  border-radius: 16px;
-  gap: 10px;
+  padding: 10px;
+  border-radius: 14px;
+  gap: 8px;
 }
 body.ios .stage-viewport {
   aspect-ratio: auto;
-  height: 215px;
-  max-height: 215px;
+  height: 168px;
+  max-height: 168px;
 }
 body.ios .stage-subs-dock {
-  padding: 11px 13px;
+  padding: 9px 11px;
+  min-height: auto;
 }
-body.ios .sub-en { font-size: 14.5px; }
-body.ios .sub-zh { font-size: 12px; }
-body.ios .ctrl-row { grid-template-columns: repeat(2, 1fr); }
+body.ios .subs-dock-head { margin-bottom: 4px; }
+body.ios .sub-en { font-size: 14px; line-height: 1.4; }
+body.ios .sub-zh { font-size: 12px; margin-top: 3px; }
+body.ios .scrubber-wrap { gap: 8px; }
+body.ios .controls-box { gap: 8px; }
+body.ios .ctrl-row {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 6px;
+}
+body.ios .ctrl-row .btn {
+  padding: 8px 10px;
+  font-size: 13px;
+}
 
 /* Segmented Control (Matches Charcoal Active Pill Grammar) */
 .ios-seg {
   display: flex;
   gap: 4px;
-  padding: 4px;
-  margin-bottom: 12px;
+  padding: 3px;
+  margin-bottom: 10px;
   background: var(--surface-sub);
   border: 1px solid var(--border-subtle);
   border-radius: var(--r-card);
@@ -121,13 +194,13 @@ body.ios .ctrl-row { grid-template-columns: repeat(2, 1fr); }
 .ios-seg.single { display: none; }
 .ios-seg button {
   flex: 1;
-  min-width: 72px;
-  padding: 8px 10px;
+  min-width: 66px;
+  padding: 7px 8px;
   border: none;
-  border-radius: 9px;
+  border-radius: 8px;
   background: transparent;
   color: var(--muted);
-  font-size: 13px;
+  font-size: 12.5px;
   font-weight: 500;
   cursor: pointer;
   white-space: nowrap;
@@ -147,6 +220,232 @@ body.ios .ctrl-row { grid-template-columns: repeat(2, 1fr); }
   border-color: transparent;
 }
 
+/* Reusable Mobile Compact Dropdown Bar & Collapsible Fold */
+.ios-compact-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+.ios-select {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 36px;
+  padding: 0 28px 0 11px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background-color: var(--surface-sub);
+  background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%), linear-gradient(135deg, var(--muted) 50%, transparent 50%);
+  background-position: calc(100% - 15px) 15px, calc(100% - 10px) 15px;
+  background-size: 5px 5px, 5px 5px;
+  background-repeat: no-repeat;
+  color: var(--ink-strong);
+  font-size: 13px;
+  font-weight: 600;
+  appearance: none;
+  -webkit-appearance: none;
+  text-overflow: ellipsis;
+}
+.ios-quick-stat {
+  flex-shrink: 0;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--muted);
+  background: var(--surface-sub);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--r-pill);
+  padding: 5px 10px;
+  white-space: nowrap;
+}
+.ios-fold {
+  margin-top: 10px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 11px;
+  background: var(--surface-sub);
+  overflow: hidden;
+}
+.ios-player-fold { margin-top: 2px; }
+.ios-fold > summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 9px 12px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-strong);
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.ios-fold > summary::-webkit-details-marker { display: none; }
+.ios-fold-chev {
+  color: var(--muted);
+  font-size: 12px;
+  transition: transform 0.18s ease;
+  flex-shrink: 0;
+}
+.ios-fold[open] > summary .ios-fold-chev { transform: rotate(180deg); }
+.ios-fold-body {
+  padding: 8px 10px 10px;
+  border-top: 1px solid var(--divider);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: var(--surface);
+}
+
+/* SRS Flashcard First-Screen Optimization */
+body.ios #srsScopeGroup { display: none !important; }
+body.ios #tab-srs .srs-toolbar { display: none !important; }
+body.ios .srs-card-stage { margin: 0; }
+body.ios .srs-card {
+  min-height: 220px;
+  padding: 16px 14px;
+}
+body.ios .srs-front-zh { font-size: 20px; line-height: 1.35; }
+body.ios .srs-front-hint { font-size: 13px; margin-top: 8px; }
+body.ios .srs-rate-bar {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+  margin-top: 10px;
+}
+body.ios .srs-rate-btn { padding: 10px 8px; }
+body.ios #iosSrsMoreFold .srs-stats {
+  margin: 0;
+  gap: 6px;
+}
+body.ios #iosSrsMoreFold .srs-stat-pill {
+  font-size: 11.5px;
+  padding: 4px 9px;
+}
+body.ios #iosSrsMoreFold .ios-anki-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+body.ios #iosSrsMoreFold .ios-anki-row .btn {
+  padding: 8px 6px;
+  font-size: 12px;
+}
+
+/* Mindmap First-Screen Optimization */
+body.ios #mmMapSelector { display: none !important; }
+body.ios #tab-mindmap .mm-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+body.ios #tab-mindmap #btnMmToggleAll {
+  flex-shrink: 0;
+  padding: 8px 10px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+/* Dictation First-Screen Optimization (Question + A/B/C/D + Next in 1 screen) */
+body.ios #tab-dictation .dict-toolbar {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+body.ios #tab-dictation .dict-toolbar > div:first-child {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+body.ios #tab-dictation #dictHeaderTitle {
+  font-size: 13.5px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+body.ios #tab-dictation .dict-toolbar .btn-group-inline {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 5px;
+  flex-shrink: 0;
+}
+body.ios #tab-dictation .dict-toolbar .srs-stat-pill,
+body.ios #tab-dictation .dict-toolbar .btn {
+  padding: 5px 8px;
+  font-size: 11.5px;
+  white-space: nowrap;
+}
+body.ios #dictStage.dict-card {
+  padding: 12px;
+}
+body.ios #dictStage > div:first-child {
+  flex-direction: column;
+  align-items: stretch !important;
+  gap: 7px !important;
+}
+body.ios #dictStage > div:first-child > .speaker-pill {
+  align-self: flex-start;
+  font-size: 11.5px;
+  padding: 3px 9px;
+}
+body.ios #dictStage > div:first-child > div {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 6px !important;
+  width: 100%;
+}
+body.ios #dictStage > div:first-child > div .btn {
+  padding: 7px 6px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+body.ios .dict-cloze {
+  font-size: 16.5px;
+  line-height: 1.45;
+  margin: 10px 0 10px;
+}
+body.ios .dict-options {
+  gap: 7px;
+}
+body.ios .dict-opt {
+  padding: 10px 12px;
+  font-size: 13.5px;
+}
+body.ios #dictStage > div:last-child {
+  margin-top: 10px !important;
+}
+
+/* Speaking & Episodes Compact Adjustments */
+body.ios #tab-speaking .dict-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+body.ios #tab-speaking #spkHeaderTitle {
+  font-size: 14px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+body.ios #tab-speaking .ai-byok-box {
+  margin-top: 0;
+  padding: 0;
+  border: none;
+  background: transparent;
+}
+body.ios #seasonFilter {
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding-bottom: 2px;
+}
+body.ios #seasonFilter::-webkit-scrollbar { display: none; }
+body.ios #seasonFilter .btn { white-space: nowrap; flex-shrink: 0; }
+
 /* "我的" Grouped List */
 .ios-list {
   display: none;
@@ -155,7 +454,7 @@ body.ios .ctrl-row { grid-template-columns: repeat(2, 1fr); }
   border: 1px solid var(--border);
   border-radius: 16px;
   overflow: hidden;
-  margin-bottom: 14px;
+  margin-bottom: 12px;
 }
 body.ios[data-group="me"] .ios-list { display: flex; }
 .ios-list button, .ios-list a {
@@ -163,7 +462,7 @@ body.ios[data-group="me"] .ios-list { display: flex; }
   align-items: center;
   justify-content: space-between;
   width: 100%;
-  padding: 14px 16px;
+  padding: 13px 16px;
   border: none;
   border-bottom: 1px solid var(--divider);
   background: transparent;
@@ -175,22 +474,21 @@ body.ios[data-group="me"] .ios-list { display: flex; }
 }
 .ios-list .chev { color: var(--muted-2); font-size: 18px; line-height: 1; }
 .ios-hint {
-  padding: 12px 16px;
+  padding: 11px 16px;
   font-size: 12px;
-  line-height: 1.55;
+  line-height: 1.5;
   color: var(--muted);
   background: var(--surface-sub);
 }
 
 /* Mobile Panels & Bento Adjustments */
 body.ios .panel-card, body.ios .bento-outer, body.ios .v3-card {
-  padding: 16px;
-  border-radius: 16px;
+  padding: 12px;
+  border-radius: 14px;
 }
 body.ios .bento-top-grid { grid-template-columns: 1fr; }
 body.ios .bento-quick-grid { grid-template-columns: 1fr 1fr; }
 body.ios .bento-kpi-grid { grid-template-columns: 1fr 1fr; }
-body.ios .srs-rate-bar { grid-template-columns: repeat(2, 1fr); }
 body.ios .v3-srow { grid-template-columns: 110px minmax(0, 1fr) 40px; font-size: 12px; }
 body.ios .v3-set { grid-template-columns: 1fr; gap: 6px; }
 body.ios .az-grid { grid-template-columns: repeat(2, 1fr); }
@@ -223,11 +521,11 @@ body.ios.theme-dark .ios-tabbar {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 3px;
+  gap: 2px;
   font-size: 10.5px;
   font-weight: 500;
   cursor: pointer;
-  padding: 6px 0;
+  padding: 5px 0;
 }
 .ios-tab svg {
   width: 21px;
@@ -245,7 +543,7 @@ body.ios.theme-dark .ios-tabbar {
 .ios-tab.on svg { stroke-width: 2; }
 .ios-badge {
   position: absolute;
-  top: 5px;
+  top: 4px;
   right: calc(50% - 19px);
   min-width: 16px;
   height: 16px;

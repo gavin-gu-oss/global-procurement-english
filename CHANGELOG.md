@@ -1,3 +1,33 @@
+## [4.7.1] - 2026-12-14
+
+- **更新内容**：
+  1. **手机版全局顶部减重（多出约 100–120px 首屏空间）**：将手机版 `.topbar` 压缩为 44px 单行不折行布局；在「学习 / 复习 / 口语」三个高频操作页隐藏重复的大号标题条与桌面端子导航条（`.subview-bar`），保留「今日 / 我的」紧凑单行标题。
+  2. **手机版词卡复习（FSRS）一屏直达翻卡**：将原先占 4 行的 7 个卡组按钮改为 1 行原生下拉选框（`#iosSrsScopeSelect`）+ 精简「到期/总数」徽标；词卡主体与「翻卡看答案」/ 评分按钮直接置顶首屏；将完整 4 项统计与 Anki CSV 导出按钮收纳至词卡下方折叠面板（`#iosSrsMoreFold`，默认收起）。
+  3. **手机版盲听听写一屏全显**：隐藏顶部 2 行冗余说明并压缩工具栏为单行；卡片内「1.0x 原声 / 0.75x 慢速 / 提示中文」排成单行，优化题干与选项间距，确保题干 + A/B/C/D 四选项 + 「上一句/下一句」无需滚动即可操作。
+  4. **手机版口语页修复大播放器占位并折叠 AI 扮演**：补齐 `body.ios[data-group="speak"] .player-card { display: none; }` 规则（修复点进「口语」时顶部剧集播放器把跟读推离首屏的问题）；将「AI 语音角色扮演」收纳至底部折叠面板（`#iosAiRpFold`），点进即直达开口跟读。
+  5. **手机版剧集学习与导图首屏优化**：剧场画面微调至 168px 保证核心播放 4 键稳居首屏；将倍速、字幕模式、通勤连播 S1–S4 与本地 MP4 收进带实时摘要的折叠抽屉（`#iosPlayerOptsFold`）；导图 6 个主题按钮收为 1 行原生下拉选框（`#iosMmSelect`）；40 集季筛选改为单行横滑。
+  6. **4 句错配台词重录音频回填 + 4 集整集 MP3 同步重建**：将 Gemini 重录的 4 条 WAV（`EP24_L08_Elena`=Aoede 女声、`EP20_L14_Marcus`=Puck 男声、`EP31_L14_Sarah`=Kore 女声、`EP05_L02_Alex`=Charon 男声）按仓库既有规格（24 kHz / 单声道 / 64 kbps MP3）转码，替换 `docs/audio/dialogue/` 下的 `EP24_L008.mp3`、`EP20_L014.mp3`、`EP31_L014.mp3`、`EP05_L002.mp3` 共 4 条单句音频；其余 688 句对白与 3,253 条词汇 MP3 零改动。随后执行 `python3 scripts/05_build_episode_audio.py --from-dialogue docs/audio/dialogue --force --eps EP05 EP20 EP24 EP31`，同步重建 EP05 / EP20 / EP24 / EP31 四集的整集常速（1.0x）、0.8 倍速跟读、Alex 消音对练 MP3（共 12 个文件，输出至 `commute_audio/`，供手机离线通勤磨耳使用）。替换后实测中位基频：Elena 170.2 Hz、Marcus 119.4 Hz、Sarah 145.5 Hz、Alex 119.4 Hz，与角色性别音色一致（被替换的旧文件为 112.3 / 225.4 / 106.0 / 150.9 Hz 的错配音色）。
+- **更新原因**：根据 iPhone 实机截图反馈，手机版原有顶部双层标题、多行筛选按钮及口语页残留剧集播放器占用了过多首屏高度，导致用户切到词卡、听写、口语时必须先下拉才能操作；电脑版保持零改动。同时完成 v4.7.0 第 2 项遗留的 4 句音色错配修复，用重录音频替换错误单句并同步重建对应 4 集整集 MP3，保证网页点读、通勤连播与离线整集三处听感一致。
+- **更新时间**：2026-12-14
+- **更新人**：Gavin Gu (gavin-gu-oss)
+- **验证方式**：执行 `python3 scripts/03_build_web_pack.py` 与 `python3 scripts/00_verify_all.py`，8/8 门禁全部通过（桌面端 64/64、手机端 31/31，含新增手机端下拉选框、折叠收纳与口语页隐藏播放器自动化断言）；音频部分逐句实测基频与时长，确认 4 条单句与 4 集整集 MP3 均已使用重录音频，且 `docs/audio/` 仍为 692 句对白 + 3,253 条词汇 MP3。
+
+## [4.7.0] - 2026-12-14
+
+- **更新内容**：
+  1. **AI 角色扮演实时语音升级为正式 GA 模型并集中配置**：依据 Google Gemini API 官方文档与停用页核实结果，将已停用的预览版模型 `gemini-2.5-flash-preview-tts` 替换为正式版 `gemini-3.8-flash-lite-tts`；在 `web-src/js/v4_engine.js` 中集中定义 `V4_AI_CONFIG` 并在「设置」面板开放「Gemini 语音模型」输入框（方便日后单点替换）；同步修复此前读取 `gpe_byok_key` 与设置项存储键 `gpe_gemini_byok_v15` 不一致的隐性缺陷；增加 15 秒超时与失败自动退回浏览器语音（`speechSynthesis`）机制，失败时在对话区与顶部 Toast 给出一行明确提示，确保对话永不卡住。
+  2. **音色一致性核查与 Gemini 单句重录任务卡 + 整集同步支持**：对比仓库 `docs/audio/dialogue/` 与 Google 云盘「英语学习/Gemini语音/输出_音频」实测基频（F0）与时长，确认仓库已是云盘最新版，问题出在原始录音串音色（`EP24 L08 Elena` 112.7Hz 男声、`EP20 L14 Marcus` 222.2Hz 女声、`EP31 L14 Sarah` 106.0Hz 男声、`EP05 L02 Alex` 146.8Hz 异常偏高）。新增独立重录任务卡 `任务卡_Gemini语音单句重录_v4.7.0.md`（锁定 Elena=`Aoede` en-GB、Marcus=`Puck` en-AU、Sarah=`Kore` en-GB、Alex=`Charon` en-US）；并为 `scripts/05_build_episode_audio.py` 新增 `--from-dialogue` 与 `--force` 参数，重录回填后可一键同步重建对应 4 集的常速 / 0.8 倍速跟读 / Alex 消音对练整集 MP3。
+  3. **iPhone Safari 音频播放与进度拖动修复（Service Worker）**：升级 `scripts/03_build_web_pack.py` 生成的 `docs/sw.js`，对携带 `Range` 请求头、`destination === "audio"` 或命中 `/audio/` 及 `.mp3/.m4a/.wav/.ogg/.aac` 的请求完全绕过 Cache API 直连网络，同时严格仅缓存 HTTP `200` 完整响应（禁止缓存 `206 Partial Content`），彻底规避 iOS Safari 音频播不出或拖动进度报错问题。
+  4. **GitHub Gist 云同步端到端加密与邮件草稿默认不同步**：在云同步模块接入浏览器原生 Web Crypto（`PBKDF2-SHA256` 210,000 次迭代 + `AES-GCM` 256 位）本地加密，上传前强制使用用户自设同步口令在本地加密（口令仅存本机浏览器，不上传、不写进代码）；新增「同步商务邮件草稿」开关且**默认关闭**（开启前载荷不包含 `emailDrafts`）；检测到旧版未加密 Gist 时自动无缝迁移合并至新加密 Gist，并弹出持久化提醒链接引导用户手动删除旧 Gist（以清除 GitHub 历史明文版本）。
+  5. **自动化测试全面升级并接入发布前硬门禁**：将 `tests/smoke.js` 与 `tests/mobile_check.js` 从 v3.1.0 全面升级至 v4.7.0，修复全部 4 项历史失败用例，新增真人语音索引与播控、AI 语音正式模型与降级提示、通勤连播与锁屏 MediaSession、AES-GCM 加解密与错口令拦截、邮件草稿默认不同步、150 条软表达与 55 个品类术语、Service Worker Range 绕过等全量覆盖，并改为失败返回非零退出码；升级 `scripts/00_verify_all.py` 为 8 项门禁（扩展个人邮箱与 Fine-grained Token 扫描 + 第 8 项强制执行桌面/手机自动化测试），同步更新 `.github/workflows/deploy-pages.yml` 在发布 GitHub Pages 前强制安装测试依赖并执行全量门禁，测试不通过即阻断发布。
+  6. **学习目标动态自动计算（取消写死 982）**：在 `web-src/js/app.js` 新增 `computeTotalTargets()`，将 40 集核心词与搭配（982）、150 条职场软表达与 55 个品类运营术语全部计入学习目标（当前自动统计为 **1,187**），顶部进度条、今日看板与词卡复习统计同步更新。
+- **验证方式**：
+  - 本地执行 `python3 scripts/03_build_web_pack.py` 重新生成电脑版、手机版、离线单文件与 `docs/sw.js`；
+  - 执行 `python3 scripts/00_verify_all.py` 全部 8 项门禁一次通过（含桌面端自动化测试、手机端自动化测试、敏感信息与个人邮箱零检出、产物一致性校验）。
+- **更新原因**：修复 AI 语音预览模型停用风险、iPhone Safari 音频 Range/206 缓存隐患、Gist 明文同步与邮件草稿隐私风险、EP24 等 4 句音色异常定位、过时自动化测试未接入发布门禁以及学习目标未计入 v4.6 新增词库等 6 项核心问题，在零删除旧功能与内容的前提下全面提升稳定性、隐私性与可维护性。
+- **更新时间**：2026-12-14
+- **更新人**：Gavin Gu (gavin-gu-oss)
+
 ## [4.6.0] - 2026-12-14
 
 - **更新内容**：

@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
-<title>GP English 手机版 · v4.6.0 全球采购英语工作台</title>
+<title>GP English 手机版 · v4.7.1 全球采购英语工作台</title>
 <link rel="stylesheet" href="../assets/app.css?v=fdcf1097e6" />
-  <link rel="stylesheet" href="../assets/mobile.css?v=85dcf59199" />
+  <link rel="stylesheet" href="../assets/mobile.css?v=8ae3d686e2" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="theme-color" content="#FFFFFF" />
@@ -27,7 +27,7 @@
             </svg>
           </span>
           <span class="sb-brand-name">采购英语台</span>
-          <span class="sb-ver">v4.6.0</span>
+          <span class="sb-ver">v4.7.1</span>
         </div>
         <button id="btnTogglePlayer" class="sb-icon-btn" type="button" title="展开或收起剧场播放器" aria-label="切换剧场播放器">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
@@ -97,7 +97,7 @@
             </svg>
           </span>
           <h1 id="deskPageTitle">今日与进度</h1>
-          <span class="brand-badge mobile-only-badge">v4.6.0</span>
+          <span class="brand-badge mobile-only-badge">v4.7.1</span>
         </div>
         <div class="top-actions status-pills-row">
           <span class="status-pill"><i class="status-dot"></i><span id="deskAudioStatusPill">真人语音就绪</span></span>
@@ -427,24 +427,27 @@
   <div id="syncModal" class="modal-backdrop" onclick="if(event.target===this) closeSyncModal()">
     <div class="modal-panel">
       <div class="modal-header">
-        <h3 class="modal-title">设置 · 真人音频 · 进度备份 · AI (v4.6.0)</h3>
+        <h3 class="modal-title">设置 · 真人音频 · 进度备份 · AI (v4.7.1)</h3>
         <button class="btn" onclick="closeSyncModal()">关闭</button>
       </div>
 
       <div class="modal-row">
-        <div class="modal-row-title">1. 跨端无感云同步（GitHub 私有 Gist · 手机与电脑自动同步）</div>
-        <div class="modal-row-desc">填一次带 <code>gist</code> 权限的 GitHub Personal Access Token（仅存本机浏览器），首次同步自动创建私有 Gist；另一台设备填同一个 Token 即自动发现并双向合并全部 40 集打卡、FSRS 词卡、听写与邮件草稿。</div>
+        <div class="modal-row-title">1. 跨端加密云同步（GitHub 私有 Gist · 本地 AES-GCM 端到端加密）</div>
+        <div class="modal-row-desc">上传前使用你自设的同步口令在本地通过 Web Crypto（PBKDF2-SHA256 + AES-GCM 256 位）加密，口令与 Token 仅存本机浏览器、绝不上传也不写入代码。商务邮件草稿默认不同步，可按需开启。</div>
         <div class="v3-set">
           <span>GitHub Token</span><input id="v4GistToken" class="dict-input" type="password" placeholder="ghp_... 或 github_pat_...（仅需 gist 权限）" />
-          <span>Gist ID（可选）</span><input id="v4GistId" class="dict-input" type="text" placeholder="留空则自动创建或自动发现已有云端备份" />
+          <span>加密同步口令</span><input id="v4GistPassphrase" class="dict-input" type="password" placeholder="自设同步口令（仅存本机，双端填同一口令解密）" />
+          <span>Gist ID（可选）</span><input id="v4GistId" class="dict-input" type="text" placeholder="留空则自动创建或自动发现已有加密云端备份" />
         </div>
         <div class="v3-row">
-          <button id="btnGistSync" class="btn primary" type="button" onclick="v4GistSync('merge')">保存并智能同步</button>
-          <button id="btnGistPush" class="btn" type="button" onclick="v4GistSync('push')">上传覆盖云端</button>
-          <button id="btnGistPull" class="btn" type="button" onclick="v4GistSync('pull')">从云端拉取</button>
+          <button id="btnGistSync" class="btn primary" type="button" onclick="v4GistSync('merge')">保存并加密同步</button>
+          <button id="btnGistPush" class="btn" type="button" onclick="v4GistSync('push')">加密上传覆盖云端</button>
+          <button id="btnGistPull" class="btn" type="button" onclick="v4GistSync('pull')">从云端拉取解密</button>
           <label class="v3-check"><input type="checkbox" id="v4GistAuto" checked> 打开/学习后自动静默同步</label>
+          <label class="v3-check"><input type="checkbox" id="v4GistSyncEmail"> 同步商务邮件草稿（默认关闭）</label>
         </div>
         <div id="v4GistStatus" class="status-ok-text"></div>
+        <div id="v4GistMigrateWarn" class="status-ok-text" style="display:none;margin-top:8px;padding:8px 10px;border-radius:8px;background:rgba(217,119,6,0.1);color:#B45309;font-size:12px;line-height:1.5;"></div>
         <div class="v3-row" style="margin-top:12px;padding-top:10px;border-top:1px dashed var(--divider);">
           <button class="btn emerald" onclick="exportProgressJson()">手动导出 JSON 备份</button>
           <label class="btn" style="cursor:pointer;">手动导入 JSON 恢复<input id="importProgressInput" type="file" accept=".json" style="display:none" /></label>
@@ -456,13 +459,13 @@
         <div class="modal-row-desc">支持导入任意符合 <code>PACK_SPEC.md</code> 规范的自定义剧集 JSON（如销售、产品、跨境电商、金融词包），零代码复用整套学习引擎。</div>
         <div class="btn-group-inline">
           <label class="btn" style="cursor:pointer;">加载外部行业词包 (.json)<input id="importPackInput" type="file" accept=".json" style="display:none" /></label>
-          <span id="packStatusText" class="status-ok-text">当前内置：全球间接采购 40 集（400 个岗位词 + 582 个地道搭配，共 653 处原句讲解）</span>
+          <span id="packStatusText" class="status-ok-text">当前内置：全球间接采购 40 集（岗位词 + 地道搭配 + 150 条职场软表达 + 55 个品类运营术语，学习目标自动统计）</span>
         </div>
       </div>
 
       <div class="modal-row">
         <div class="modal-row-title">3. 6 位主角真人语音包（在线自动播放 · 离线支持 ZIP 一键导入）</div>
-        <div class="modal-row-desc">GitHub Pages 在线打开时会自动加载 692 句对白与 3,048 个单词真人发音；离线打开本地 HTML 时，可一次多选导入 <code>GP_Dialogue_Audio_*.zip</code> 与 <code>GP_Word_Audio_*.zip</code>，浏览器会永久缓存，无需重复导入。</div>
+        <div class="modal-row-desc">GitHub Pages 在线打开时会自动加载 692 句对白与 3,253 条词汇/短语/软表达真人发音；离线打开本地 HTML 时，可一次多选导入 <code>GP_Dialogue_Audio_*.zip</code> 与 <code>GP_Word_Audio_*.zip</code>，浏览器会永久缓存，无需重复导入。</div>
         <div class="v3-row">
           <label class="btn primary" style="cursor:pointer;">导入真人音频包 (.zip)<input id="v4AudioZip" type="file" accept=".zip,application/zip" multiple style="display:none" /></label>
           <label class="btn emerald" style="cursor:pointer;">导入音频文件夹<input id="v3AudioDir" type="file" webkitdirectory multiple style="display:none" /></label>
@@ -477,7 +480,8 @@
         <div class="modal-row-desc">Gemini 用于语音角色扮演与邮件批改；Azure 语音用于发音评测（准确度、流利度、完整度、韵律）。未填 Key 时全部核心学习功能离线可用。</div>
         <div class="v3-set">
           <span>Gemini API Key</span><input id="byokKeyInput" class="dict-input" type="password" placeholder="粘贴你自己的 Gemini API Key" />
-          <span>Gemini 模型名</span><input id="v3GemModel" class="dict-input" type="text" placeholder="gemini-2.5-flash" />
+          <span>Gemini 对话模型</span><input id="v3GemModel" class="dict-input" type="text" placeholder="gemini-2.5-flash" />
+          <span>Gemini 语音模型</span><input id="v4GemTtsModel" class="dict-input" type="text" placeholder="gemini-3.8-flash-lite-tts" />
           <span>Azure 语音 Key</span><input id="v3AzKey" class="dict-input" type="password" placeholder="Azure Speech 资源的 Key" />
           <span>Azure 区域</span><input id="v3AzRegion" class="dict-input" type="text" placeholder="例如 eastasia / southeastasia" />
           <span>音频地址（可选）</span><input id="v3AudioBase" class="dict-input" type="text" placeholder="例如 ./audio 或 http://localhost:8000/audio" />
@@ -490,9 +494,9 @@
 <script src="../assets/ts-fsrs.umd.js?v=7b043274af"></script>
 <script src="../assets/dict_email.js?v=a172a99b25"></script>
 <script src="../assets/data.js?v=acf8830058"></script>
-<script src="../assets/app.js?v=b1fa666293"></script>
-<script src="../assets/v4_engine.js?v=7a04249a5a"></script>
-<script src="../assets/mobile.js?v=fb08e9177c"></script>
+<script src="../assets/app.js?v=3e78db1dd9"></script>
+<script src="../assets/v4_engine.js?v=be40c11d8b"></script>
+<script src="../assets/mobile.js?v=07f27b1084"></script>
 <script>
 if ('serviceWorker' in navigator && location.protocol === 'https:') {
   navigator.serviceWorker.register('../sw.js', { scope: '../' }).catch(function () {});

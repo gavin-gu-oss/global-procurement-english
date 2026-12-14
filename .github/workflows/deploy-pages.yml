@@ -31,10 +31,14 @@ jobs:
         with:
           node-version: "20"
 
+      - name: Install automated test dependencies (jsdom + fake-indexeddb)
+        working-directory: tests
+        run: npm install --no-audit --no-fund
+
       - name: Build web app (desktop + phone + offline single files) and pack
         run: python3 scripts/03_build_web_pack.py
 
-      - name: Run 7-point release gate (stops the deploy on any failure)
+      - name: Run 8-point release gate including automated desktop & mobile tests
         run: python3 scripts/00_verify_all.py
 
       - name: Setup GitHub Pages

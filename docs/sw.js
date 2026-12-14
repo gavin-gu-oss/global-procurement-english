@@ -1,6 +1,6 @@
-/* Service worker v4.6.0: keeps the app usable offline after the first visit.
-   Only same-origin files are cached. Requests to Gemini / Azure / any other site go straight to the network. */
-const CACHE = "gpe-4.6.0-ebb32aecc2";
+/* Service worker v4.7.1: keeps the app usable offline after the first visit.
+   iPhone Safari audio fix: Range requests and audio files bypass Cache API (network-only) so HTTP 206 playback & seeking never break. */
+const CACHE = "gpe-4.7.1-a38ea3d870";
 const PRECACHE = [
   "./",
   "./index.html",
@@ -20,6 +20,7 @@ const PRECACHE = [
   "./icons/icon-512.png",
   "./icons/icon-maskable-512.png"
 ];
+const AUDIO_RE = /\/audio\/|\.(mp3|m4a|wav|ogg|aac)(\?|$)/i;
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(PRECACHE)).then(() => self.skipWaiting()));
 });
@@ -29,16 +30,22 @@ self.addEventListener("activate", e => {
 });
 self.addEventListener("fetch", e => {
   const req = e.request;
-  if (req.method !== "GET" || new URL(req.url).origin !== self.location.origin) return;
+  if (req.method !== "GET") return;
+  const url = new URL(req.url);
+  if (url.origin !== self.location.origin) return;
+  // Network-first / direct bypass for Range requests and audio assets (prevents iOS Safari HTTP 206 / scrubbing failures)
+  if (req.headers.has("range") || req.destination === "audio" || AUDIO_RE.test(url.pathname)) {
+    return;
+  }
   if (req.mode === "navigate") {
-    e.respondWith(fetch(req).then(r => { const copy = r.clone(); caches.open(CACHE).then(c => c.put(req, copy)); return r; })
+    e.respondWith(fetch(req).then(r => { if (r.status === 200) { const copy = r.clone(); caches.open(CACHE).then(c => c.put(req, copy)); } return r; })
       .catch(() => caches.match(req, { ignoreSearch: true }).then(r => r || caches.match("./m/index.html"))));
     return;
   }
   // Exact match first, so a new ?v=hash after a release is fetched fresh instead of served from the old copy.
-  // Only when offline does it fall back to any cached copy of the same file.
+  // Never cache HTTP 206 partial responses.
   e.respondWith(caches.match(req).then(hit => hit || fetch(req).then(r => {
-    if (r.ok) { const copy = r.clone(); caches.open(CACHE).then(c => c.put(req, copy)); }
+    if (r.status === 200 && r.type === "basic") { const copy = r.clone(); caches.open(CACHE).then(c => c.put(req, copy)); }
     return r;
   }).catch(() => caches.match(req, { ignoreSearch: true }))));
 });

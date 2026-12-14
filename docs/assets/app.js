@@ -798,7 +798,7 @@ function switchTabBase(tabName) {
 
 function switchTab(t) { switchTabBase(t); if (t === "today") v3RenderToday(); if (t === "placement") v3RenderPlacement(); if (t === "email") v3RenderEmail(); }
 
-const APP_VERSION = "4.6.0";
+const APP_VERSION = "4.7.1";
 
 const V3 = {
   store(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
@@ -817,7 +817,16 @@ const TOTAL_DOMAIN = new Set(EPISODES_CATALOG.flatMap(e => e.domain_words.map(w 
 
 const TOTAL_CHUNK_ENTRIES = Object.values(BUILTIN_SCRIPTS).reduce((a, s) => a + (s.chunks || []).length, 0);
 
-const TOTAL_TARGETS = new Set(Object.values(BUILTIN_SCRIPTS).flatMap(s => Object.keys(s.vocab_details || {}).map(k => k.toLowerCase()))).size;
+function computeTotalTargets() {
+  const baseSet = new Set(Object.values(BUILTIN_SCRIPTS).flatMap(s => Object.keys(s.vocab_details || {}).map(k => k.toLowerCase())));
+  const softCount = (typeof V46_EXPANSION !== "undefined" && Array.isArray(V46_EXPANSION.soft_expressions))
+    ? new Set(V46_EXPANSION.soft_expressions.map(x => "soft:" + x.id)).size : 0;
+  const opsCount = (typeof V46_EXPANSION !== "undefined" && Array.isArray(V46_EXPANSION.ops_terms))
+    ? new Set(V46_EXPANSION.ops_terms.map(x => "ops:" + x.id)).size : 0;
+  return baseSet.size + softCount + opsCount;
+}
+window.computeTotalTargets = computeTotalTargets;
+const TOTAL_TARGETS = computeTotalTargets();
 
 function v3Log(type, n) {
   const act = V3.load(K_ACT, {});
@@ -2151,6 +2160,12 @@ document.getElementById("importProgressInput").addEventListener("change", (e) =>
 
 function v3InitSettings() {
   const gm = document.getElementById("v3GemModel"); if (gm) gm.value = localStorage.getItem(K_GEM_MODEL) || "gemini-2.5-flash";
+  const ttsEl = document.getElementById("v4GemTtsModel");
+  if (ttsEl) {
+    const defTts = (typeof V4_AI_CONFIG !== "undefined" && V4_AI_CONFIG.ttsModel) || "gemini-3.8-flash-lite-tts";
+    const ttsKey = (typeof V4_AI_CONFIG !== "undefined" && V4_AI_CONFIG.ttsModelStorageKey) || "gpe_gemini_tts_model_v47";
+    ttsEl.value = localStorage.getItem(ttsKey) || defTts;
+  }
   const az = V3.load(K_AZURE, {}) || {};
   if (document.getElementById("v3AzKey")) { document.getElementById("v3AzKey").value = az.key || ""; document.getElementById("v3AzRegion").value = az.region || ""; }
   if (document.getElementById("v3AudioBase")) document.getElementById("v3AudioBase").value = localStorage.getItem(K_AUDIO_BASE) || "";
@@ -2160,6 +2175,12 @@ function v3InitSettings() {
 window.v3SaveSettings = function () {
   localStorage.setItem(BYOK_KEY_STORAGE, document.getElementById("byokKeyInput").value.trim());
   localStorage.setItem(K_GEM_MODEL, document.getElementById("v3GemModel").value.trim() || "gemini-2.5-flash");
+  const ttsEl = document.getElementById("v4GemTtsModel");
+  if (ttsEl) {
+    const defTts = (typeof V4_AI_CONFIG !== "undefined" && V4_AI_CONFIG.ttsModel) || "gemini-3.8-flash-lite-tts";
+    const ttsKey = (typeof V4_AI_CONFIG !== "undefined" && V4_AI_CONFIG.ttsModelStorageKey) || "gpe_gemini_tts_model_v47";
+    localStorage.setItem(ttsKey, ttsEl.value.trim() || defTts);
+  }
   V3.store(K_AZURE, { key: document.getElementById("v3AzKey").value.trim(), region: document.getElementById("v3AzRegion").value.trim() });
   const base = document.getElementById("v3AudioBase").value.trim();
   if (base) localStorage.setItem(K_AUDIO_BASE, base); else localStorage.removeItem(K_AUDIO_BASE);

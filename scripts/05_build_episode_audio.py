@@ -53,17 +53,33 @@ def safe(name: str) -> str:
     return "".join(c for c in name if c not in '\\/:*?"<>|').strip()
 
 
-def build_track(engine, ep: dict, idx: int, mode: str, out_mp3: Path, work: Path) -> float:
+def decode_dialogue_mp3(src_mp3: Path, speed: float, dst_wav: Path) -> Path:
+    af = f"atempo={speed}" if abs(speed - 1.0) > 1e-3 else "anull"
+    subprocess.run(
+        ["ffmpeg", "-y", "-loglevel", "error", "-i", str(src_mp3), "-af", af, "-ar", "24000", "-ac", "1", str(dst_wav)],
+        check=True,
+    )
+    return dst_wav
+
+
+def build_track(engine, ep: dict, idx: int, mode: str, out_mp3: Path, work: Path, dialogue_dir: Path | None = None) -> float:
     m = MODES[mode]
     parts = []
-    intro = f"Episode {NUM_WORDS[idx]}. {ep['title_en']}."
-    parts.append(engine.synth(intro, "_narrator", 1.0, work / "intro.wav"))
-    parts.append(silence_wav(work / "sil_1.2.wav", 1.2))
+    if engine is not None:
+        intro = f"Episode {NUM_WORDS[idx]}. {ep['title_en']}."
+        parts.append(engine.synth(intro, "_narrator", 1.0, work / "intro.wav"))
+        parts.append(silence_wav(work / "sil_1.2.wav", 1.2))
     for line in ep["dialogue"]:
         lid = int(line["line_id"])
         wav = work / f"L{lid:03d}_{m['speed']}.wav"
         if not wav.exists():
-            engine.synth(line["en"], line["speaker"], m["speed"], wav)
+            src_mp3 = (dialogue_dir / f"{ep['episode_id']}_L{lid:03d}.mp3") if dialogue_dir else None
+            if src_mp3 and src_mp3.exists():
+                decode_dialogue_mp3(src_mp3, m["speed"], wav)
+            elif engine is not None:
+                engine.synth(line["en"], line["speaker"], m["speed"], wav)
+            else:
+                raise FileNotFoundError(f"Missing dialogue MP3: {src_mp3}")
         dur = wav_seconds(wav)
         if m["mute"] and line["speaker"] == m["mute"]:
             # your turn: silence as long as the line plus one second
@@ -94,13 +110,16 @@ def build_track(engine, ep: dict, idx: int, mode: str, out_mp3: Path, work: Path
 def main():
     ap = argparse.ArgumentParser(description="Whole-episode commute MP3s")
     ap.add_argument("--engine", choices=["kokoro", "edge", "test"], default="kokoro")
+    ap.add_argument("--from-dialogue", dest="from_dialogue", default="", help="复用已有真人单句 MP3 目录（如 docs/audio/dialogue）直接拼接整集")
+    ap.add_argument("--force", action="store_true", help="强制覆盖已存在的整集 MP3（单句重录后同步用）")
     ap.add_argument("--eps", nargs="*", help="e.g. EP01 EP02 (default: all 40)")
     ap.add_argument("--modes", nargs="*", choices=list(MODES), default=list(MODES))
     ap.add_argument("--out", default=str(ROOT / "commute_audio"))
     ap.add_argument("--keep-temp", action="store_true")
     a = ap.parse_args()
     need_ffmpeg()
-    engine = make_engine(a.engine)
+    dialogue_dir = Path(a.from_dialogue).resolve() if a.from_dialogue else None
+    engine = None if dialogue_dir else make_engine(a.engine)
     ids = a.eps or [f"EP{i:02d}" for i in range(1, 41)]
     out = Path(a.out)
     playlists = {m: [] for m in a.modes}
@@ -108,15 +127,15 @@ def main():
     for ep_id in ids:
         idx = int(ep_id[2:])
         ep = json.loads((EPISODES_DIR / ep_id / f"{ep_id}_script.json").read_text(encoding="utf-8"))
-        work = Path(tempfile.gettempdir()) / "gpe_commute" / a.engine / ep_id
+        work = Path(tempfile.gettempdir()) / "gpe_commute" / ("dialogue" if dialogue_dir else a.engine) / ep_id
         work.mkdir(parents=True, exist_ok=True)
         for mode in a.modes:
             mp3 = out / mode / f"{ep_id}_{safe(ep['title_en'])}_{mode}.mp3"
             playlists[mode].append(mp3.name)
-            if mp3.exists() and mp3.stat().st_size > 20000:
+            if not a.force and mp3.exists() and mp3.stat().st_size > 20000:
                 print(f"  跳过（已存在）{mp3.name}")
                 continue
-            secs = build_track(engine, ep, idx, mode, mp3, work)
+            secs = build_track(engine, ep, idx, mode, mp3, work, dialogue_dir=dialogue_dir)
             total += secs
             print(f"[OK] {mp3.relative_to(out)}  {secs / 60:.1f} 分钟")
         if not a.keep_temp:

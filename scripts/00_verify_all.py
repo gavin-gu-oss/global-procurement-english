@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Step 0 (v4.2.0): release gate. GitHub Actions runs it after 03_build_web_pack.py and stops the
+Step 0 (v4.7.0): 8-point release gate (including automated desktop & mobile tests). GitHub Actions runs it after 03_build_web_pack.py and stops the
 Pages deploy when anything fails. Run it locally before every push:  python3 scripts/00_verify_all.py
 
  1) Config: 6 characters, each with a voice; the TTS voice maps cover all of them
@@ -30,10 +30,13 @@ SKIP_DIRS = {".git", "node_modules", "__pycache__", "commute_audio", "line_audio
 KEY_PATTERNS = {
     "Google API key": r"AIza[0-9A-Za-z_\-]{35}",
     "OpenAI key": r"sk-[A-Za-z0-9]{20,}",
-    "GitHub token": r"gh[pousr]_[A-Za-z0-9]{30,}",
+    "GitHub classic token": r"gh[pousr]_[A-Za-z0-9]{30,}",
+    "GitHub fine-grained token": r"github_pat_[A-Za-z0-9_]{20,}",
     "key in URL": r"[?&]key=\$?\{",
     "Azure key assignment": r"(?i)(subscription[-_ ]?key|ocp-apim-subscription-key)\s*[:=]\s*['\"][0-9a-f]{32}['\"]",
 }
+SAFE_EMAIL_DOMAINS = {"users.noreply.github.com", "example.com", "example.test", "company.com", "vendor.com", "acme.com", "domain.com"}
+EMAIL_RE = re.compile(r"[A-Za-z0-9._%+\-]+@([A-Za-z0-9.\-]+\.[A-Za-z]{2,})")
 
 
 def node_check(js: str, label: str, errors: list) -> None:
@@ -103,7 +106,13 @@ def main() -> None:
     uniq = len(set(chunks))
     if uniq < 582:
         errors.append(f"unique chunks {uniq} < 582")
-    info.append(f"Targets: {len(domain) - len(missing)}/400 domain words + {uniq} unique chunks ({len(chunks)} entries) = {len(domain) - len(missing) + uniq}")
+    v46 = json.loads((ROOT / "web-src" / "data" / "v46_expansion.json").read_text(encoding="utf-8"))
+    soft_n = len(v46.get("soft_expressions", []))
+    ops_n = len(v46.get("ops_terms", []))
+    if soft_n < 150 or ops_n < 55:
+        errors.append(f"v46_expansion incomplete: soft={soft_n}, ops={ops_n}")
+    total_dyn = len(domain) - len(missing) + uniq + soft_n + ops_n
+    info.append(f"Targets (dynamic): {len(domain) - len(missing)}/400 domain + {uniq} chunks + {soft_n} soft + {ops_n} ops = {total_dyn}")
 
     # 4. power-law anchors
     anchors = ["vendor", "budget", "contract", "savings", "risk", "cost", "audit", "approval", "sla", "compliance", "tco"]
@@ -200,6 +209,10 @@ def main() -> None:
         for label, pat in KEY_PATTERNS.items():
             if re.search(pat, text):
                 found.append(f"{label} in {p.relative_to(ROOT)}")
+        for em in EMAIL_RE.finditer(text):
+            dom = em.group(1).lower()
+            if dom not in SAFE_EMAIL_DOMAINS and not dom.endswith(".example.com"):
+                found.append(f"personal email ({em.group(0)}) in {p.relative_to(ROOT)}")
         for w in deny:
             if w.lower() in text.lower():
                 found.append(f"denylisted word in {p.relative_to(ROOT)}")
@@ -207,12 +220,30 @@ def main() -> None:
         errors.extend(sorted(set(found)))
     info.append(f"Secrets scan: {'clean' if not found else len(found)} | private-word list: {len(deny)} words" + ("" if deny else " (no .public_denylist on this machine)"))
 
+    # 8. automated desktop & mobile tests (hard release gate)
+    test_dir = ROOT / "tests"
+    if not (test_dir / "node_modules" / "jsdom").exists():
+        errors.append("tests/node_modules missing (run: cd tests && npm install)")
+    else:
+        for label, script, target in [
+            ("desktop smoke", test_dir / "smoke.js", ROOT / "web" / "index.html"),
+            ("mobile check", test_dir / "mobile_check.js", ROOT / "web" / "mobile.html"),
+        ]:
+            res = subprocess.run(["node", str(script), str(target)], capture_output=True, text=True, cwd=str(ROOT))
+            tail = [ln for ln in (res.stdout + "\n" + res.stderr).splitlines() if ln.strip()][-3:]
+            if res.returncode != 0:
+                failed_lines = [ln for ln in res.stdout.splitlines() if ln.startswith("FAIL")]
+                errors.append(f"{label} failed (exit {res.returncode}): " + "; ".join(failed_lines[:5] or tail))
+            else:
+                summary_ln = next((ln for ln in reversed(res.stdout.splitlines()) if "通过" in ln), "ok")
+                info.append(f"Automated test ({label}): {summary_ln}")
+
     if errors:
         print("[FAIL] Quality gate failed:")
         for e in errors:
             print("  -", e)
         sys.exit(1)
-    print("[PASS] ALL 7 QUALITY GATES PASSED")
+    print("[PASS] ALL 8 QUALITY GATES PASSED")
     for line in info:
         print("  -", line)
 

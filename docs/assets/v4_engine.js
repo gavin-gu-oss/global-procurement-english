@@ -297,15 +297,52 @@ function v4PcmToWavBlob(pcmBytes, sampleRate = 24000) {
   return new Blob([wav], { type: "audio/wav" });
 }
 
+/* v4.7.0 Centralized AI Voice Config (official GA TTS model; easy single-point replacement) */
+const V4_AI_CONFIG = window.V4_AI_CONFIG = {
+  ttsModel: "gemini-3.8-flash-lite-tts",
+  ttsModelStorageKey: "gpe_gemini_tts_model_v47",
+  ttsEndpointBase: "https://generativelanguage.googleapis.com/v1beta/models",
+  ttsTimeoutMs: 15000
+};
+
+function v4ShowRpVoiceNotice(msg) {
+  try {
+    const log = document.getElementById("aiChatLog");
+    if (log) {
+      let el = log.querySelector(".rp-voice-notice");
+      if (!el) {
+        el = document.createElement("div");
+        el.className = "rp-voice-notice";
+        el.style.cssText = "font-size:12px;color:var(--muted,#64748B);padding:4px 8px;margin:4px 0;border-left:2px solid #D97706;background:rgba(217,119,6,0.06);border-radius:4px;";
+        log.appendChild(el);
+      }
+      el.textContent = msg;
+      log.scrollTop = log.scrollHeight;
+    }
+    if (typeof v3Toast === "function") v3Toast(msg);
+  } catch (e) {}
+}
+
 window.v3RpSpeak = async function(text) {
-  const key = (localStorage.getItem("gpe_byok_key") || "").trim();
+  const key = (
+    (typeof v3GemKey === "function" ? v3GemKey() : "") ||
+    localStorage.getItem("gpe_gemini_byok_v15") ||
+    localStorage.getItem("gpe_byok_key") ||
+    ""
+  ).trim();
   const persona = (typeof v3Rp !== "undefined" && v3Rp.persona) ? v3Rp.persona : "Sarah";
   const voiceName = V4_VOICE_MAP[persona] || "Kore";
+  const ttsModel = (localStorage.getItem(V4_AI_CONFIG.ttsModelStorageKey) || V4_AI_CONFIG.ttsModel).trim();
+  let fellBack = false;
   if (key) {
+    const ctrl = typeof AbortController !== "undefined" ? new AbortController() : null;
+    const timer = ctrl ? setTimeout(() => ctrl.abort(), V4_AI_CONFIG.ttsTimeoutMs) : null;
     try {
-      const resp = await fetch("https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-tts:generateContent", {
+      const url = `${V4_AI_CONFIG.ttsEndpointBase}/${encodeURIComponent(ttsModel)}:generateContent`;
+      const resp = await fetch(url, {
         method: "POST",
         headers: { "Content-Type": "application/json", "x-goog-api-key": key },
+        signal: ctrl ? ctrl.signal : undefined,
         body: JSON.stringify({
           contents: [{ parts: [{ text: String(text) }] }],
           generationConfig: {
@@ -314,7 +351,8 @@ window.v3RpSpeak = async function(text) {
           }
         })
       });
-      if (resp.ok) {
+      if (timer) clearTimeout(timer);
+      if (resp && resp.ok) {
         const data = await resp.json();
         const b64 = data?.candidates?.[0]?.content?.parts?.[0]?.inlineData?.data;
         if (b64) {
@@ -330,10 +368,18 @@ window.v3RpSpeak = async function(text) {
           return;
         }
       }
-    } catch (e) { console.warn("Gemini RP TTS fallback:", e); }
+      fellBack = true;
+    } catch (e) {
+      if (timer) clearTimeout(timer);
+      fellBack = true;
+      console.warn("Gemini RP TTS fallback:", e);
+    }
+  }
+  if (fellBack) {
+    v4ShowRpVoiceNotice(`Gemini 语音（${ttsModel}）调用失败，已自动切换浏览器语音朗读，对话不受影响。`);
   }
   if ("speechSynthesis" in window) {
-    v3SpeakTts({ en: text, speaker: persona }, 0.96, null);
+    try { v3SpeakTts({ en: text, speaker: persona }, 0.96, null); } catch (e) {}
   }
 };
 
@@ -479,16 +525,97 @@ window.v3RpSpeak = async function(text) {
 })();
 
 /* ==========================================================================
-   v4.4.0 Zero-Backend GitHub Gist Cloud Sync (Auto-Discover + Conflict-Free Merge)
+   v4.7.0 Encrypted GitHub Gist Cloud Sync (Web Crypto AES-GCM + Email Opt-In)
    ========================================================================== */
 (function initV4GistSync() {
   const K_TOKEN = "gpe_gist_token";
   const K_GIST_ID = "gpe_gist_id";
+  const K_PASS = "gpe_gist_passphrase";
+  const K_SYNC_EMAIL = "gpe_gist_sync_email";
   const K_AUTO = "gpe_gist_auto";
   const K_LAST = "gpe_gist_last";
-  const GIST_FILE = "gpe_progress_backup.json";
+  const K_LEGACY_WARN = "gpe_gist_legacy_old_id";
+  const ENC_GIST_FILE = "gpe_progress_encrypted.json";
+  const LEGACY_GIST_FILE = "gpe_progress_backup.json";
+  const PBKDF2_ITER = 210000;
   let syncInFlight = false;
   let debounceTimer = null;
+
+  function toB64(bytes) {
+    let bin = "";
+    const arr = bytes instanceof Uint8Array ? bytes : new Uint8Array(bytes);
+    for (let i = 0; i < arr.length; i++) bin += String.fromCharCode(arr[i]);
+    return btoa(bin);
+  }
+  function fromB64(b64) {
+    const bin = atob(b64);
+    const out = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+    return out;
+  }
+  function getCryptoSubtle() {
+    const c = (typeof window !== "undefined" && window.crypto) || (typeof globalThis !== "undefined" && globalThis.crypto);
+    if (!c || !c.subtle) throw new Error("当前浏览器环境不支持 Web Crypto（需 HTTPS 或 localhost）");
+    return c;
+  }
+  async function deriveAesKey(passphrase, saltBytes, iterations) {
+    const c = getCryptoSubtle();
+    const enc = new TextEncoder();
+    const keyMat = await c.subtle.importKey("raw", enc.encode(passphrase), { name: "PBKDF2" }, false, ["deriveKey"]);
+    return c.subtle.deriveKey(
+      { name: "PBKDF2", salt: saltBytes, iterations: iterations || PBKDF2_ITER, hash: "SHA-256" },
+      keyMat,
+      { name: "AES-GCM", length: 256 },
+      false,
+      ["encrypt", "decrypt"]
+    );
+  }
+  async function encryptPayload(obj, passphrase) {
+    if (!passphrase || !String(passphrase).trim()) throw new Error("缺少加密同步口令");
+    const c = getCryptoSubtle();
+    const salt = c.getRandomValues(new Uint8Array(16));
+    const iv = c.getRandomValues(new Uint8Array(12));
+    const key = await deriveAesKey(String(passphrase), salt, PBKDF2_ITER);
+    const plain = new TextEncoder().encode(JSON.stringify(obj));
+    const ct = await c.subtle.encrypt({ name: "AES-GCM", iv }, key, plain);
+    return {
+      format: "gpe_enc_v1",
+      alg: "AES-GCM",
+      kdf: "PBKDF2-SHA256",
+      iter: PBKDF2_ITER,
+      salt: toB64(salt),
+      iv: toB64(iv),
+      ciphertext: toB64(new Uint8Array(ct))
+    };
+  }
+  function isEncryptedEnvelope(obj) {
+    return !!(obj && typeof obj === "object" && obj.format === "gpe_enc_v1" && obj.alg === "AES-GCM" && obj.salt && obj.iv && obj.ciphertext);
+  }
+  async function decryptPayload(envelope, passphrase) {
+    if (!isEncryptedEnvelope(envelope)) throw new Error("不是有效的加密同步格式");
+    if (!passphrase || !String(passphrase).trim()) throw new Error("请填入加密同步口令以解密云端数据");
+    const c = getCryptoSubtle();
+    const salt = fromB64(envelope.salt);
+    const iv = fromB64(envelope.iv);
+    const ct = fromB64(envelope.ciphertext);
+    const key = await deriveAesKey(String(passphrase), salt, envelope.iter || PBKDF2_ITER);
+    try {
+      const pt = await c.subtle.decrypt({ name: "AES-GCM", iv }, key, ct);
+      return JSON.parse(new TextDecoder().decode(pt));
+    } catch (e) {
+      throw new Error("解密失败：同步口令不正确或云端密文已损坏");
+    }
+  }
+
+  window.v4Crypto = { encryptPayload, decryptPayload, isEncryptedEnvelope };
+
+  function showMigrateWarn(oldGistId) {
+    const el = document.getElementById("v4GistMigrateWarn");
+    if (!el) return;
+    if (!oldGistId) { el.style.display = "none"; el.textContent = ""; return; }
+    el.style.display = "block";
+    el.innerHTML = `已将旧版未加密进度安全迁移至新的 AES-GCM 加密 Gist。由于 GitHub Gist 会保留历史明文版本，请前往 <a href="https://gist.github.com/${encodeURIComponent(oldGistId)}" target="_blank" rel="noopener" style="color:#B45309;text-decoration:underline;font-weight:600;">旧 Gist（${oldGistId}）</a> 手动删除旧记录，并点击 <button type="button" class="btn" style="padding:2px 8px;font-size:11px;margin-left:4px;" onclick="localStorage.removeItem('gpe_gist_legacy_old_id');document.getElementById('v4GistMigrateWarn').style.display='none';">我已删除</button>`;
+  }
 
   function setStatus(msg, isErr) {
     const el = document.getElementById("v4GistStatus");
@@ -502,28 +629,39 @@ window.v3RpSpeak = async function(text) {
       qbtn.style.display = hasTok ? "inline-flex" : "none";
       if (!isErr && msg.includes("已同步")) {
         const tm = new Date().toTimeString().slice(0, 5);
-        qbtn.textContent = "已云同步 " + tm;
+        qbtn.textContent = "已加密同步 " + tm;
       }
     }
   }
 
-  function buildPayload() {
+  function shouldSyncEmail() {
+    const el = document.getElementById("v4GistSyncEmail");
+    if (el) return !!el.checked;
+    return localStorage.getItem(K_SYNC_EMAIL) === "1";
+  }
+
+  function buildPayload(includeEmailOpt) {
+    const includeEmail = typeof includeEmailOpt === "boolean" ? includeEmailOpt : shouldSyncEmail();
+    const v3Obj = {
+      activity: V3.load(K_ACT, {}),
+      placement: V3.load(K_PLACE, []),
+      speakingHistory: V3.load(K_SPKHIST, []),
+      targetDate: localStorage.getItem(K_TARGET) || ""
+    };
+    if (includeEmail) {
+      v3Obj.emailDrafts = V3.load(K_EMAIL, {});
+    }
     return {
-      version: typeof APP_VERSION !== "undefined" ? APP_VERSION : "4.4.0",
+      version: typeof APP_VERSION !== "undefined" ? APP_VERSION : "4.7.0",
       updatedAt: new Date().toISOString(),
       doneEps: Array.isArray(state.doneEps) ? [...new Set(state.doneEps)] : [],
       srsStore: typeof srsStore === "object" && srsStore ? srsStore : {},
-      v3: {
-        activity: V3.load(K_ACT, {}),
-        placement: V3.load(K_PLACE, []),
-        emailDrafts: V3.load(K_EMAIL, {}),
-        speakingHistory: V3.load(K_SPKHIST, []),
-        targetDate: localStorage.getItem(K_TARGET) || ""
-      }
+      v3: v3Obj
     };
   }
+  window.v4BuildGistPayload = buildPayload;
 
-  function mergePayloads(localP, remoteP) {
+  function mergePayloads(localP, remoteP, includeEmail) {
     if (!remoteP || typeof remoteP !== "object") return localP;
     const doneEps = [...new Set([...(localP.doneEps || []), ...(remoteP.doneEps || [])])].sort();
 
@@ -550,16 +688,6 @@ window.v3RpSpeak = async function(text) {
       act[day] = m;
     }
 
-    // Merge email drafts: prefer non-empty / longer text
-    const le = (localP.v3 && localP.v3.emailDrafts) || {};
-    const re = (remoteP.v3 && remoteP.v3.emailDrafts) || {};
-    const emailDrafts = { ...re };
-    for (const [k, v] of Object.entries(le)) {
-      if (!emailDrafts[k] || String(v || "").length >= String(emailDrafts[k] || "").length) {
-        emailDrafts[k] = v;
-      }
-    }
-
     // Merge speaking history & placement history deduplicated by timestamp
     const dedupArr = (a, b, cap) => {
       const map = new Map();
@@ -574,16 +702,29 @@ window.v3RpSpeak = async function(text) {
     const placement = dedupArr(localP.v3 && localP.v3.placement, remoteP.v3 && remoteP.v3.placement, 50);
     const targetDate = (localP.v3 && localP.v3.targetDate) || (remoteP.v3 && remoteP.v3.targetDate) || "";
 
+    const v3Merged = { activity: act, placement, speakingHistory, targetDate };
+    if (includeEmail) {
+      const le = (localP.v3 && localP.v3.emailDrafts) || {};
+      const re = (remoteP.v3 && remoteP.v3.emailDrafts) || {};
+      const emailDrafts = { ...re };
+      for (const [k, v] of Object.entries(le)) {
+        if (!emailDrafts[k] || String(v || "").length >= String(emailDrafts[k] || "").length) {
+          emailDrafts[k] = v;
+        }
+      }
+      v3Merged.emailDrafts = emailDrafts;
+    }
+
     return {
       version: localP.version,
       updatedAt: new Date().toISOString(),
       doneEps,
       srsStore: srs,
-      v3: { activity: act, placement, emailDrafts, speakingHistory, targetDate }
+      v3: v3Merged
     };
   }
 
-  function applyPayload(p) {
+  function applyPayload(p, includeEmail) {
     if (!p || typeof p !== "object") return;
     if (Array.isArray(p.doneEps)) {
       state.doneEps = [...new Set(p.doneEps)];
@@ -597,7 +738,9 @@ window.v3RpSpeak = async function(text) {
     if (p.v3) {
       V3.store(K_ACT, p.v3.activity || {});
       V3.store(K_PLACE, p.v3.placement || []);
-      V3.store(K_EMAIL, p.v3.emailDrafts || {});
+      if (includeEmail && p.v3.emailDrafts && typeof p.v3.emailDrafts === "object") {
+        V3.store(K_EMAIL, p.v3.emailDrafts);
+      }
       V3.store(K_SPKHIST, p.v3.speakingHistory || []);
       if (p.v3.targetDate) localStorage.setItem(K_TARGET, p.v3.targetDate);
     }
@@ -624,22 +767,13 @@ window.v3RpSpeak = async function(text) {
     return resp.json();
   }
 
-  async function findOrCreateGist(token, existingId, initialPayload) {
-    if (existingId) return existingId;
-    const list = await ghReq("https://api.github.com/gists?per_page=30", token);
-    const found = Array.isArray(list) ? list.find(g => g.files && g.files[GIST_FILE]) : null;
-    if (found && found.id) {
-      localStorage.setItem(K_GIST_ID, found.id);
-      const idEl = document.getElementById("v4GistId");
-      if (idEl) idEl.value = found.id;
-      return found.id;
-    }
+  async function createEncryptedGist(token, encryptedEnvelope) {
     const created = await ghReq("https://api.github.com/gists", token, {
       method: "POST",
       body: JSON.stringify({
-        description: "Global Procurement English - Private Progress Cloud Sync",
+        description: "Global Procurement English - Encrypted Progress Cloud Sync (AES-GCM)",
         public: false,
-        files: { [GIST_FILE]: { content: JSON.stringify(initialPayload, null, 2) } }
+        files: { [ENC_GIST_FILE]: { content: JSON.stringify(encryptedEnvelope, null, 2) } }
       })
     });
     localStorage.setItem(K_GIST_ID, created.id);
@@ -648,52 +782,108 @@ window.v3RpSpeak = async function(text) {
     return created.id;
   }
 
+  async function findOrCreateGist(token, existingId, initialEnvelope) {
+    if (existingId) return { id: existingId, isLegacyOnly: false };
+    const list = await ghReq("https://api.github.com/gists?per_page=30", token);
+    if (Array.isArray(list)) {
+      const encFound = list.find(g => g.files && g.files[ENC_GIST_FILE]);
+      if (encFound && encFound.id) {
+        localStorage.setItem(K_GIST_ID, encFound.id);
+        const idEl = document.getElementById("v4GistId");
+        if (idEl) idEl.value = encFound.id;
+        return { id: encFound.id, isLegacyOnly: false };
+      }
+      const legFound = list.find(g => g.files && g.files[LEGACY_GIST_FILE]);
+      if (legFound && legFound.id) {
+        return { id: legFound.id, isLegacyOnly: true };
+      }
+    }
+    const newId = await createEncryptedGist(token, initialEnvelope);
+    return { id: newId, isLegacyOnly: false };
+  }
+
   window.v4GistSync = async function(mode = "merge", silent = false) {
     if (syncInFlight) return;
     const tokEl = document.getElementById("v4GistToken");
+    const passEl = document.getElementById("v4GistPassphrase");
     const idEl = document.getElementById("v4GistId");
     const autoEl = document.getElementById("v4GistAuto");
+    const emailEl = document.getElementById("v4GistSyncEmail");
 
     const token = (tokEl && tokEl.value.trim()) || (localStorage.getItem(K_TOKEN) || "").trim();
+    const passphrase = (passEl && passEl.value) || (localStorage.getItem(K_PASS) || "");
     let gistId = (idEl && idEl.value.trim()) || (localStorage.getItem(K_GIST_ID) || "").trim();
     if (autoEl) localStorage.setItem(K_AUTO, autoEl.checked ? "1" : "0");
+    if (emailEl) localStorage.setItem(K_SYNC_EMAIL, emailEl.checked ? "1" : "0");
+    const includeEmail = shouldSyncEmail();
 
     if (!token) {
       if (!silent) setStatus("请先填入带 gist 权限的 GitHub Token", true);
       return;
     }
+    if (!passphrase.trim()) {
+      if (!silent) setStatus("请先设置「加密同步口令」再同步（本地 AES-GCM 加密，口令不会上传）", true);
+      return;
+    }
     localStorage.setItem(K_TOKEN, token);
+    localStorage.setItem(K_PASS, passphrase);
     if (gistId) localStorage.setItem(K_GIST_ID, gistId);
 
     syncInFlight = true;
-    if (!silent) setStatus("正在连接 GitHub 云端同步…", false);
+    if (!silent) setStatus("正在本地加密并连接 GitHub 云端同步…", false);
     try {
-      const localP = buildPayload();
-      gistId = await findOrCreateGist(token, gistId, localP);
+      const localP = buildPayload(includeEmail);
+      const initialEnv = await encryptPayload(localP, passphrase);
+      const found = await findOrCreateGist(token, gistId, initialEnv);
+      gistId = found.id;
 
       let finalPayload = localP;
+      let migratedFromLegacyId = null;
+
       if (mode === "pull" || mode === "merge") {
         const remoteGist = await ghReq(`https://api.github.com/gists/${gistId}`, token);
-        const fileObj = remoteGist && remoteGist.files && remoteGist.files[GIST_FILE];
-        if (fileObj && fileObj.content) {
-          const remoteP = JSON.parse(fileObj.content);
-          finalPayload = mode === "pull" ? remoteP : mergePayloads(localP, remoteP);
-          applyPayload(finalPayload);
+        const encObj = remoteGist && remoteGist.files && remoteGist.files[ENC_GIST_FILE];
+        const legObj = remoteGist && remoteGist.files && remoteGist.files[LEGACY_GIST_FILE];
+        const rawContent = (encObj && encObj.content) || (legObj && legObj.content) || "";
+        if (rawContent) {
+          const parsed = JSON.parse(rawContent);
+          let remoteP;
+          if (isEncryptedEnvelope(parsed)) {
+            remoteP = await decryptPayload(parsed, passphrase);
+          } else {
+            // Legacy unencrypted Gist detected -> migrate seamlessly and prompt user to delete old Gist
+            remoteP = parsed;
+            migratedFromLegacyId = gistId;
+          }
+          finalPayload = mode === "pull" ? remoteP : mergePayloads(localP, remoteP, includeEmail);
+          applyPayload(finalPayload, includeEmail);
         }
       }
+
       if (mode === "push" || mode === "merge") {
-        await ghReq(`https://api.github.com/gists/${gistId}`, token, {
-          method: "PATCH",
-          body: JSON.stringify({
-            files: { [GIST_FILE]: { content: JSON.stringify(finalPayload, null, 2) } }
-          })
-        });
+        const encToUpload = await encryptPayload(finalPayload, passphrase);
+        if (migratedFromLegacyId) {
+          // Create a fresh encrypted Gist so user can safely delete the legacy Gist and its plaintext revision history
+          gistId = await createEncryptedGist(token, encToUpload);
+          localStorage.setItem(K_LEGACY_WARN, migratedFromLegacyId);
+          showMigrateWarn(migratedFromLegacyId);
+        } else {
+          await ghReq(`https://api.github.com/gists/${gistId}`, token, {
+            method: "PATCH",
+            body: JSON.stringify({
+              files: { [ENC_GIST_FILE]: { content: JSON.stringify(encToUpload, null, 2) } }
+            })
+          });
+        }
       }
       const nowStr = new Date().toLocaleTimeString("zh-CN", { hour12: false });
       localStorage.setItem(K_LAST, nowStr);
-      const actionLabel = mode === "pull" ? "已从云端拉取" : (mode === "push" ? "已上传覆盖云端" : "已同步");
-      setStatus(`${actionLabel}（${nowStr} · ${finalPayload.doneEps.length}/40 集 · ${Object.keys(finalPayload.srsStore || {}).length} 张词卡）`, false);
-      if (!silent && typeof v3Toast === "function") v3Toast("云端进度同步完成");
+      const actionLabel = mode === "pull" ? "已解密拉取" : (mode === "push" ? "已加密覆盖云端" : "已加密同步");
+      const emailTag = includeEmail ? "含邮件草稿" : "不含邮件草稿";
+      setStatus(`${actionLabel}（${nowStr} · ${finalPayload.doneEps.length}/40 集 · ${Object.keys(finalPayload.srsStore || {}).length} 张词卡 · ${emailTag}）`, false);
+      if (!silent && typeof v3Toast === "function") {
+        v3Toast(migratedFromLegacyId ? "已迁移至 AES-GCM 加密 Gist，请手动删除旧未加密 Gist" : "云端进度已加密同步完成");
+      }
     } catch (e) {
       console.warn("Gist sync failed:", e);
       if (!silent) setStatus("同步失败：" + e.message, true);
@@ -705,21 +895,30 @@ window.v3RpSpeak = async function(text) {
   function scheduleAutoSync() {
     if (localStorage.getItem(K_AUTO) === "0") return;
     if (!(localStorage.getItem(K_TOKEN) || "").trim()) return;
+    if (!(localStorage.getItem(K_PASS) || "").trim()) return;
     if (debounceTimer) clearTimeout(debounceTimer);
     debounceTimer = setTimeout(() => { v4GistSync("merge", true); }, 10000);
   }
 
   // Hydrate saved Gist settings
   const tok = localStorage.getItem(K_TOKEN) || "";
+  const pass = localStorage.getItem(K_PASS) || "";
   const gid = localStorage.getItem(K_GIST_ID) || "";
   const auto = localStorage.getItem(K_AUTO) !== "0";
+  const syncEmail = localStorage.getItem(K_SYNC_EMAIL) === "1";
   const last = localStorage.getItem(K_LAST) || "";
+  const oldWarnId = localStorage.getItem(K_LEGACY_WARN) || "";
   const tokEl = document.getElementById("v4GistToken"); if (tokEl) tokEl.value = tok;
+  const passEl = document.getElementById("v4GistPassphrase"); if (passEl) passEl.value = pass;
   const idEl = document.getElementById("v4GistId"); if (idEl) idEl.value = gid;
   const autoEl = document.getElementById("v4GistAuto"); if (autoEl) autoEl.checked = auto;
-  if (tok) {
-    setStatus(last ? `已配置自动云同步（上次同步 ${last}）` : "已配置自动云同步", false);
+  const emailEl = document.getElementById("v4GistSyncEmail"); if (emailEl) emailEl.checked = syncEmail;
+  if (oldWarnId) showMigrateWarn(oldWarnId);
+  if (tok && pass) {
+    setStatus(last ? `已配置加密自动云同步（上次同步 ${last}）` : "已配置加密自动云同步", false);
     if (auto) setTimeout(() => v4GistSync("merge", true), 1800);
+  } else if (tok && !pass) {
+    setStatus("检测到已填 GitHub Token，请补充「加密同步口令」以启用 AES-GCM 加密同步", true);
   }
 
   // Hook study mutations for automatic background cloud sync
