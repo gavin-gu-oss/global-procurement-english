@@ -1,3 +1,11 @@
+## v4.7.2 (2026-12-15) — 桌面版 + 手机版全端 UI Motion Craft 物理动效升级
+
+- **同心圆角与中性工作室表面**：手机版外层卡片统一 `18px` 圆角 + `10px` 内边距、内层子块统一 `8px`（`18 - 10 = 8`），分段控制器 `12px - 3px = 9px`，消除圆角失配与 AI 霓虹发光。
+- **等宽数字与滚动里程表（Odometer）**：全局开启 `tabular-nums`，词卡到期/总数升级为垂直滚动数字槽（`#iosOdoDue` / `#iosOdoTotal`），数字变化零水平抖动。
+- **三档弹簧物理引擎（`window.uiMotion`）**：以解析/实时阻尼弹簧（`pointer 420/41`、`landing 300/24`、`panel 180/26`）替代通用 `ease-in-out`，落地于分段控制器滑块跟随（`.ios-seg-thumb`）、按钮按压回弹、底栏图标微抬、词卡翻转脉冲、听写正误阻尼反馈与底部设置抽屉拖拽关闭。
+- **双层交叉淡入（零 50% 硬切）**：大标题与播放器设置摘要改用 sibling ghost 层叠加淡入淡出，同时保持 DOM `textContent` 精确不变。
+- **确定性时间校验与无障碍**：提供 `window.uiMotion.renderAt(t)` 与乱序拖拽自检 `scrubSelfTest()`，完整支持 `@media (prefers-reduced-motion: reduce)`；桌面端同步接入同心圆角、tabular-nums、三档阻尼弹簧反馈与 `window.uiMotion` 确定性校验，全量测试扩至桌面 66/66 + 手机 34/34。
+
 ## [4.7.1] - 2026-12-14
 
 - **更新内容**：

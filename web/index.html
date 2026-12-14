@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-<title>Global Procurement English · v4.7.1 全球采购英语工作台</title>
+<title>Global Procurement English · v4.7.2 全球采购英语工作台</title>
 <style>
 /* ==========================================================================
    Global Procurement English · v4.3.0 Swiss Editorial Design System
@@ -1866,6 +1866,111 @@ body.ios .theater-inline-bar .tab-btn {
   line-height: 1.45;
   letter-spacing: -0.01em;
 }
+
+
+/* === v4.7.2 UI Motion Craft (Studio Surface, Concentric Geometry & Tabular Figures) === */
+.bento-kpi-val,
+.srs-stat-pill,
+.tab-badge,
+.status-pill,
+.progress-pill,
+.scrubber-time,
+.v3-srow {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+body:not(.ios) .panel-card,
+body:not(.ios) .bento-outer,
+body:not(.ios) .player-card,
+body:not(.ios) .v3-card {
+  border-radius: 18px;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), inset 0 1px 0 rgba(255, 255, 255, 0.72);
+}
+body.theme-dark:not(.ios) .panel-card,
+body.theme-dark:not(.ios) .bento-outer,
+body.theme-dark:not(.ios) .player-card,
+body.theme-dark:not(.ios) .v3-card {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+body:not(.ios) .srs-card-stage {
+  perspective: 900px;
+}
+body:not(.ios) .srs-card,
+body:not(.ios) .dict-opt,
+body:not(.ios) .srs-rate-btn,
+body:not(.ios) .bento-quick-btn,
+body:not(.ios) .btn,
+body:not(.ios) .modal-panel {
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* Compact 5-Group Desktop Sidebar Alignment */
+body:not(.ios) .sb-nav { gap: 4px; }
+body:not(.ios) .sb-sub-group { margin-top: 6px; gap: 2px; }
+body:not(.ios) .sb-group-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--muted-2);
+  padding: 2px 10px 3px;
+  letter-spacing: 0.02em;
+}
+body:not(.ios) .sb-nav .tab-btn {
+  padding: 6px 10px;
+  font-size: 13px;
+  border-radius: 8px;
+}
+
+/* Prominent Linear Speaker Icon Button (.btn-speak) — Desktop & Mobile */
+.btn.btn-speak {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 5px 11px;
+  min-height: 28px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.2;
+  border-radius: 999px;
+  background: var(--blue-soft);
+  color: var(--blue);
+  border: 1px solid var(--blue-border);
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+}
+.btn.btn-speak:hover {
+  background: var(--blue);
+  color: #FFFFFF;
+  border-color: var(--blue);
+}
+body.ios .btn.btn-speak {
+  min-height: 30px;
+  padding: 5px 12px;
+  font-size: 12.5px;
+}
+.btn.btn-speak-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+.speak-ico {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+  display: inline-block;
+  vertical-align: -2px;
+}
 </style>
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -1884,7 +1989,7 @@ body.ios .theater-inline-bar .tab-btn {
             </svg>
           </span>
           <span class="sb-brand-name">采购英语台</span>
-          <span class="sb-ver">v4.7.1</span>
+          <span class="sb-ver">v4.7.2</span>
         </div>
         <button id="btnTogglePlayer" class="sb-icon-btn" type="button" title="展开或收起剧场播放器" aria-label="切换剧场播放器">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
@@ -1902,42 +2007,82 @@ body.ios .theater-inline-bar .tab-btn {
       <nav class="tabs-bar sb-nav">
         <div class="sb-primary-group">
           <button class="tab-btn" data-tab="today">
-            <svg class="sb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1"/></svg>
-            <span class="sb-lbl">今日与进度</span>
-          </button>
-          <button class="tab-btn" data-tab="live">
-            <svg class="sb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M10 9.5v5l4.5-2.5z"/></svg>
-            <span class="sb-lbl">剧场精学</span>
-            <span id="liveCountBadge" class="tab-badge">0</span>
-          </button>
-          <button class="tab-btn" data-tab="srs">
-            <svg class="sb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="13" height="15" rx="2"/><path d="M8 3h10a2 2 0 0 1 2 2v12"/><path d="M7.5 13l2 2 4-4"/></svg>
-            <span class="sb-lbl">词卡与导图</span>
-            <span id="srsDueBadge" class="tab-badge">0</span>
-          </button>
-          <button class="tab-btn" data-tab="episodes">
-            <svg class="sb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>
-            <span class="sb-lbl">40 集目录</span>
+            <svg class="sb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="16" rx="3"/><path d="M3.5 9.5h17M8 2.8v3.4M16 2.8v3.4"/><circle cx="12" cy="15" r="2"/></svg>
+            <span class="sb-lbl">今日计划与进度</span>
           </button>
         </div>
 
-        <div class="sb-divider"></div>
+        <div class="sb-sub-group">
+          <div class="sb-group-label">剧集学习</div>
+          <button class="tab-btn" data-tab="live">
+            <svg class="sb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3.5"/><path d="M10 9.2v5.6l4.8-2.8z"/></svg>
+            <span class="sb-lbl">词汇</span>
+            <span id="liveCountBadge" class="tab-badge">0</span>
+          </button>
+          <button class="tab-btn" data-tab="script">
+            <svg class="sb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3.5" width="16" height="17" rx="2.5"/><path d="M8 8.5h8M8 12.5h8M8 16.5h5"/></svg>
+            <span class="sb-lbl">台词</span>
+          </button>
+          <button class="tab-btn" data-tab="review">
+            <svg class="sb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 12.2l2.3 2.3 4.7-4.8"/></svg>
+            <span class="sb-lbl">复盘测验</span>
+          </button>
+          <button class="tab-btn" data-tab="episodes">
+            <svg class="sb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>
+            <span class="sb-lbl">40 集</span>
+          </button>
+        </div>
 
         <div class="sb-sub-group">
-          <div class="sb-group-label">实战训练</div>
-          <button class="tab-btn" data-tab="dictation">盲听与整句听打</button>
-          <button class="tab-btn" data-tab="speaking">跟读与口语扮演</button>
-          <button class="tab-btn" data-tab="email">商务邮件写作</button>
+          <div class="sb-group-label">复习</div>
+          <button class="tab-btn" data-tab="srs">
+            <svg class="sb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6" width="13" height="15" rx="2.5"/><path d="M8 3h10.5A2.5 2.5 0 0 1 21 5.5V17"/><path d="M7.5 12.5l2.2 2.2 4-4.2"/></svg>
+            <span class="sb-lbl">词卡</span>
+            <span id="srsDueBadge" class="tab-badge">0</span>
+          </button>
+          <button class="tab-btn" data-tab="dictation">
+            <svg class="sb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 13.5a7.5 7.5 0 0 1 15 0"/><rect x="3.5" y="13.5" width="3.5" height="6" rx="1.5"/><rect x="17" y="13.5" width="3.5" height="6" rx="1.5"/></svg>
+            <span class="sb-lbl">听写</span>
+          </button>
+          <button class="tab-btn" data-tab="mindmap">
+            <svg class="sb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="12" r="2.2"/><circle cx="18.5" cy="6.5" r="2.2"/><circle cx="18.5" cy="17.5" r="2.2"/><path d="M7.7 11.2l8.6-3.9M7.7 12.8l8.6 3.9"/></svg>
+            <span class="sb-lbl">导图</span>
+          </button>
+        </div>
+
+        <div class="sb-sub-group">
+          <div class="sb-group-label">口语与写作</div>
+          <button class="tab-btn" data-tab="speaking">
+            <svg class="sb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.8" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5v3.7M8.5 21.2h7"/></svg>
+            <span class="sb-lbl">跟读对话</span>
+          </button>
+          <button class="tab-btn" data-tab="shadowing">
+            <svg class="sb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 10.5v3M8.2 7.5v9M12 4.5v15M15.8 7.5v9M19.5 10.5v3"/></svg>
+            <span class="sb-lbl">真实素材</span>
+          </button>
+          <button class="tab-btn" data-tab="email">
+            <svg class="sb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5"/><path d="M4.5 7l7.5 5.5L19.5 7"/></svg>
+            <span class="sb-lbl">邮件</span>
+          </button>
+        </div>
+
+        <div class="sb-sub-group">
+          <div class="sb-group-label">我的</div>
+          <button class="tab-btn" data-tab="placement">
+            <svg class="sb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H6.5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H15"/><rect x="9" y="3" width="6" height="3.5" rx="1"/><path d="M8.5 11.5h7M8.5 15.5h4.5"/></svg>
+            <span class="sb-lbl">入学测试</span>
+          </button>
+          <button class="tab-btn" data-tab="cast">
+            <svg class="sb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9.5" cy="8.5" r="3.2"/><path d="M3.5 19.5c1-3.2 3.3-4.7 6-4.7s5 1.5 6 4.7"/><circle cx="17" cy="9.5" r="2.3"/><path d="M16.6 14.8c1.9.3 3.4 1.6 4.1 4.2"/></svg>
+            <span class="sb-lbl">6 位主角</span>
+          </button>
         </div>
       </nav>
 
       <div class="sb-footer">
-        <div class="sb-footer-row">
-          <a class="btn" id="lnkMobile" href="mobile.html">手机版</a>
-      <button id="btnOpenSyncModal" class="btn sb-foot-btn">设置 · 音频 · 备份</button>
-        </div>
         <div class="sb-footer-row sb-footer-split">
-          <button class="tab-btn" data-tab="placement">入学测试</button>
+          <a class="btn" id="lnkMobile" href="mobile.html">手机版</a>
+      <button id="btnOpenSyncModal" class="btn sb-foot-btn">设置与备份</button>
           <button class="btn sb-foot-btn" id="btnThemeToggle" title="切换暗夜/浅色主题">暗夜</button>
         </div>
         <button id="btnJumpReview" style="display:none" aria-hidden="true">完播复盘</button>
@@ -1954,8 +2099,8 @@ body.ios .theater-inline-bar .tab-btn {
               <path d="M8 7h6M8 11h8"/>
             </svg>
           </span>
-          <h1 id="deskPageTitle">今日与进度</h1>
-          <span class="brand-badge mobile-only-badge">v4.7.1</span>
+          <h1 id="deskPageTitle">今日计划与进度</h1>
+          <span class="brand-badge mobile-only-badge">v4.7.2</span>
         </div>
         <div class="top-actions status-pills-row">
           <span class="status-pill"><i class="status-dot"></i><span id="deskAudioStatusPill">真人语音就绪</span></span>
@@ -2285,7 +2430,7 @@ body.ios .theater-inline-bar .tab-btn {
   <div id="syncModal" class="modal-backdrop" onclick="if(event.target===this) closeSyncModal()">
     <div class="modal-panel">
       <div class="modal-header">
-        <h3 class="modal-title">设置 · 真人音频 · 进度备份 · AI (v4.7.1)</h3>
+        <h3 class="modal-title">设置 · 真人音频 · 进度备份 · AI (v4.7.2)</h3>
         <button class="btn" onclick="closeSyncModal()">关闭</button>
       </div>
 
@@ -7605,6 +7750,7 @@ let state = {
 
 const realVideo = document.getElementById("realVideo");
 
+const SPEAK_ICO = '<svg class="speak-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
 function speakWord(word) {
   pausePlayback();
   if ("speechSynthesis" in window) {
@@ -8009,7 +8155,7 @@ function renderDictationViewBase() {
     <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
       <span class="speaker-pill">${item.line.speaker} · 第 ${dictState.idx + 1} / ${dictState.items.length} 句</span>
       <div style="display:flex;gap:6px;flex-wrap:wrap;">
-        <button class="btn primary" onclick="speakDictationLine(1.0)">播放 1.0x 原声</button>
+        <button class="btn primary btn-speak-primary" onclick="speakDictationLine(1.0)">${SPEAK_ICO}<span>播放 1.0x 原声</span></button>
         <button class="btn" onclick="speakDictationLine(0.75)">0.75x 慢速拆连读</button>
         <button class="btn" onclick="dictState.showZh=!dictState.showZh;renderDictationView()">${dictState.showZh ? "隐藏中文" : "提示中文"}</button>
       </div>
@@ -8147,7 +8293,7 @@ function renderMindMapView() {
               <div class="mm-phrase-zh">${V3.esc(p.zh)}</div>
             </div>
             <div class="mm-phrase-actions">
-              <button class="btn" style="padding:5px 10px;font-size:11px;" onclick="speakWord('${p.en.replace(/'/g, "\\'")}')">朗读</button>
+              <button class="btn btn-speak" onclick="speakWord('${p.en.replace(/'/g, "\\'")}')">${SPEAK_ICO}<span>朗读</span></button>
               ${p.ep ? `<button class="btn primary" style="padding:5px 10px;font-size:11px;" onclick="jumpToEpisode('${p.ep}')">跳至 ${p.ep}</button>` : ""}
             </div>
           </div>
@@ -8226,7 +8372,7 @@ function renderDictationView() {
     <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
       <span class="speaker-pill">${line.speaker} · 第 ${(dictState.idx % lines.length) + 1} / ${lines.length} 句</span>
       <div style="display:flex;gap:6px;flex-wrap:wrap;">
-        <button class="btn primary" onclick="speakEwLine(1.0)">播放 1.0x 原声</button>
+        <button class="btn primary btn-speak-primary" onclick="speakEwLine(1.0)">${SPEAK_ICO}<span>播放 1.0x 原声</span></button>
         <button class="btn" onclick="speakEwLine(0.75)">0.75x 慢速</button>
         <button class="btn" onclick="dictState.showZh=!dictState.showZh;renderDictationView()">${dictState.showZh ? "隐藏中文" : "提示中文"}</button>
       </div>
@@ -8385,7 +8531,7 @@ function switchTabBase(tabName) {
 
 function switchTab(t) { switchTabBase(t); if (t === "today") v3RenderToday(); if (t === "placement") v3RenderPlacement(); if (t === "email") v3RenderEmail(); }
 
-const APP_VERSION = "4.7.1";
+const APP_VERSION = "4.7.2";
 
 const V3 = {
   store(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
@@ -8490,8 +8636,8 @@ function v3ShowLookup(word, el) {
   const rect = el.getBoundingClientRect();
   pop.innerHTML = r
     ? `<div class="dp-head"><b>${V3.esc(r.key)}</b> <span class="dp-ipa">${V3.esc(r.ipa || "")}</span></div><div class="dp-zh">${V3.esc(r.zh)}</div>${r.explain ? `<div class="dp-ex">${V3.esc(r.explain)}</div>` : ""}<div class="dp-src">${r.src}</div>
-       <div class="dp-act"><button class="btn" onclick="speakWord('${V3.jsq(r.key)}')">朗读</button><button class="btn emerald" onclick="v3AddCustomCard('${V3.jsq(r.key)}')">加入词卡</button></div>`
-    : `<div class="dp-head"><b>${V3.esc(word)}</b></div><div class="dp-zh">内置词典没有收这个词</div><div class="dp-act"><button class="btn" onclick="speakWord('${V3.jsq(word)}')">朗读</button></div>`;
+       <div class="dp-act"><button class="btn btn-speak" onclick="speakWord('${V3.jsq(r.key)}')">${SPEAK_ICO}<span>朗读</span></button><button class="btn emerald" onclick="v3AddCustomCard('${V3.jsq(r.key)}')">加入词卡</button></div>`
+    : `<div class="dp-head"><b>${V3.esc(word)}</b></div><div class="dp-zh">内置词典没有收这个词</div><div class="dp-act"><button class="btn btn-speak" onclick="speakWord('${V3.jsq(word)}')">${SPEAK_ICO}<span>朗读</span></button></div>`;
   pop.style.display = "block";
   const top = Math.min(window.innerHeight - 170, rect.bottom + 6), left = Math.min(window.innerWidth - 290, Math.max(6, rect.left - 20));
   pop.style.top = top + "px"; pop.style.left = left + "px";
@@ -8521,7 +8667,7 @@ function buildVocabCardHTML(word, info, isLatest) {
           <span class="we-ipa">${V3.esc(info.ipa || "")} ${isDom ? V3.esc(info.pos || "") : ""}</span>
           <span class="we-tag ${isDom ? "" : "general"}">${isDom ? "岗位核心词" : V3.esc(info.pos || "地道搭配")}</span>
         </div>
-        <button class="btn" style="padding:4px 9px;font-size:11px;" onclick="speakWord('${V3.jsq(info.surface || word)}')">朗读</button>
+        <button class="btn btn-speak" onclick="speakWord('${V3.jsq(info.surface || word)}')">${SPEAK_ICO}<span>朗读</span></button>
       </div>
       <div class="we-zh">${V3.esc(info.zh)}</div>
       <div class="we-explain">${V3.esc(info.explain)}</div>
@@ -8589,7 +8735,7 @@ function renderFullReviewAndQuiz() {
   const box = document.getElementById("v3CheatBox");
   if (!box) return;
   const cs = state.script?.cheatsheet_phrases || [];
-  box.innerHTML = cs.length ? cs.map(c => `<div class="mm-phrase-item"><div><div class="mm-phrase-en">${V3.esc(c.en)}</div><div class="mm-phrase-zh">${V3.esc(c.zh)} · <span class="txt-accent">${V3.esc(c.scenario || "")}</span></div></div><div class="mm-phrase-actions"><button class="btn" style="padding:5px 10px;font-size:11px;" onclick="speakWord('${V3.jsq(c.en)}')">朗读</button></div></div>`).join("") : `<div class="empty-state">本集无速查句。</div>`;
+  box.innerHTML = cs.length ? cs.map(c => `<div class="mm-phrase-item"><div><div class="mm-phrase-en">${V3.esc(c.en)}</div><div class="mm-phrase-zh">${V3.esc(c.zh)} · <span class="txt-accent">${V3.esc(c.scenario || "")}</span></div></div><div class="mm-phrase-actions"><button class="btn btn-speak" onclick="speakWord('${V3.jsq(c.en)}')">${SPEAK_ICO}<span>朗读</span></button></div></div>`).join("") : `<div class="empty-state">本集无速查句。</div>`;
 }
 
 window.answerQuiz = function (qIdx, oIdx) {
@@ -8836,7 +8982,7 @@ function renderSrsView() {
     const exts = (c.extensions || []).map(x => `<span class="we-ext-chip">${V3.esc(x)}</span>`).join("");
     box.innerHTML = `
       <div class="srs-card-meta"><span>${c.epId} · ${V3.esc(c.pos)} · ${statusTag}</span>
-        <button class="btn" style="padding:4px 10px;font-size:11px;" onclick="event.stopPropagation();speakWord('${V3.jsq(target)}')">朗读</button></div>
+        <button class="btn btn-speak" onclick="event.stopPropagation();speakWord('${V3.jsq(target)}')">${SPEAK_ICO}<span>朗读</span></button></div>
       <div>
         <div class="srs-back-word ${c.isSoft ? 'v46-soft-word' : ''}">${V3.esc(target)}</div>
         <div class="srs-back-ipa">${c.ipa ? `${V3.esc(c.ipa)} · ` : ""}${V3.esc(c.zh)}</div>
@@ -9130,11 +9276,11 @@ function renderSpeakingView() {
       <span class="speaker-pill">${line.speaker} · 第 ${(spkState.idx % pool.length) + 1} / ${pool.length} 句</span>
       <div style="display:flex;gap:6px;flex-wrap:wrap;">
         <label class="v3-check"><input type="checkbox" ${onlyAlex ? "checked" : ""} onchange="spkState.onlyAlex=this.checked;spkState.idx=0;v3SpkReset();renderSpeakingView()"> 只练 Alex（剧本角色扮演）</label>
-        <button class="btn" onclick="v3SpeakLine(v3SpkLine(),false,null)">听示范</button>
+        <button class="btn btn-speak" onclick="v3SpeakLine(v3SpkLine(),false,null)">${SPEAK_ICO}<span>听示范</span></button>
         <button class="btn" onclick="v3SpeakLine(v3SpkLine(),true,null)">慢速示范</button>
       </div>
     </div>
-    ${onlyAlex && prev ? `<div class="v3-cue">${V3.esc(prev.speaker)} 说：${V3.esc(prev.en)} <button class="btn" style="padding:2px 8px;font-size:11px;" onclick="v3SpeakLine(state.script.dialogue[${li - 1}],false,null)">播放</button><br><span>轮到你（Alex）接话：</span></div>` : ""}
+    ${onlyAlex && prev ? `<div class="v3-cue">${V3.esc(prev.speaker)} 说：${V3.esc(prev.en)} <button class="btn btn-speak" style="padding:3px 9px;min-height:24px;font-size:11px;" onclick="v3SpeakLine(state.script.dialogue[${li - 1}],false,null)">${SPEAK_ICO}<span>听上句</span></button><br><span>轮到你（Alex）接话：</span></div>` : ""}
     <div class="spk-target-en">${v3Decorate(line.en, (line.domain_words_in_line || []), line)}</div>
     <div class="spk-target-zh">${V3.esc(line.zh)}</div>
     <div class="spk-controls">
@@ -9496,7 +9642,7 @@ function v3RenderPlacement() {
   const it = v3Place.items[v3Place.idx];
   host.innerHTML = `<div class="v3-card"><div class="srs-card-meta"><span>${it.type}</span><span>${v3Place.idx + 1} / ${v3Place.items.length}</span></div>
     <div class="v3-q">${V3.esc(it.q)}</div>
-    ${it.audio ? `<div class="v3-row"><button class="btn primary" onclick="v4PlayPlaceAudio(${v3Place.idx})">播放（可重复听）</button></div>` : ""}
+    ${it.audio ? `<div class="v3-row"><button class="btn primary btn-speak-primary" onclick="v4PlayPlaceAudio(${v3Place.idx})">${SPEAK_ICO}<span>播放（可重复听）</span></button></div>` : ""}
     <div class="dict-options">${it.opts.map((o, i) => `<button class="dict-opt" onclick="v3PlaceAnswer(${i})">${String.fromCharCode(65 + i)}. ${V3.esc(o)}</button>`).join("")}</div></div>`;
   if (it.audio) setTimeout(() => { if (!v3Place.running || v3Place.items[v3Place.idx] !== it) return; const ep = state.epId; state.epId = it.ep; v3SpeakLine(it.audio, false, null); state.epId = ep; }, 300);
 }
@@ -9806,6 +9952,193 @@ renderSrsView();
   dictState = { items: buildDictationItems(), idx: 0, mode: "choice", answered: false, showZh: false, correct: 0, total: 0 };
   renderAll(); renderSrsView(); renderDictationView(); renderSpeakingView(); renderMindMapView(); v3RenderEmail(); v3RenderPlacement(); v3RenderShadow();
   switchTab("today");
+})();
+
+
+/* === v4.7.2 UI Motion Craft Engine (Desktop + Shared) === */
+(function initDesktopMotionCraft() {
+  "use strict";
+  const REDUCED = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  const RAF = typeof window.requestAnimationFrame === "function"
+    ? window.requestAnimationFrame.bind(window)
+    : function (cb) { return setTimeout(() => cb(Date.now()), 16); };
+  const CAF = typeof window.cancelAnimationFrame === "function"
+    ? window.cancelAnimationFrame.bind(window)
+    : clearTimeout;
+  const NOW = () => (window.performance && typeof window.performance.now === "function"
+    ? window.performance.now()
+    : Date.now());
+
+  const PRESETS = {
+    pointer: { stiffness: 420, damping: 41, mass: 1 },
+    landing: { stiffness: 300, damping: 24, mass: 1 },
+    tab: { stiffness: 360, damping: 36, mass: 1 },
+    panel: { stiffness: 180, damping: 26, mass: 1 }
+  };
+
+  function springProgress(dt, preset) {
+    if (dt <= 0) return 0;
+    const p = typeof preset === "string" ? (PRESETS[preset] || PRESETS.landing) : (preset || PRESETS.landing);
+    const k = p.stiffness, c = p.damping, m = p.mass || 1;
+    const w0 = Math.sqrt(k / m);
+    const zeta = c / (2 * Math.sqrt(k * m));
+    if (zeta < 1) {
+      const wd = w0 * Math.sqrt(1 - zeta * zeta);
+      return 1 - Math.exp(-zeta * w0 * dt) * (Math.cos(wd * dt) + (zeta * w0 / wd) * Math.sin(wd * dt));
+    }
+    if (Math.abs(zeta - 1) < 1e-4) {
+      return 1 - Math.exp(-w0 * dt) * (1 + w0 * dt);
+    }
+    const sq = Math.sqrt(zeta * zeta - 1);
+    const s1 = -w0 * (zeta - sq);
+    const s2 = -w0 * (zeta + sq);
+    return 1 - (s2 * Math.exp(s1 * dt) - s1 * Math.exp(s2 * dt)) / (s2 - s1);
+  }
+
+  function animateSpring(durationSec, preset, onFrame, onDone) {
+    if (REDUCED) {
+      onFrame(1);
+      if (onDone) onDone();
+      return { cancel() {} };
+    }
+    let rafId = 0, alive = true;
+    const t0 = NOW();
+    const step = (now) => {
+      if (!alive) return;
+      const dt = Math.max(0, (now - t0) / 1000);
+      const p = dt >= durationSec ? 1 : springProgress(dt, preset);
+      onFrame(p);
+      if (dt < durationSec) {
+        rafId = RAF(step);
+      } else {
+        alive = false;
+        if (onDone) onDone();
+      }
+    };
+    rafId = RAF(step);
+    return { cancel() { alive = false; CAF(rafId); } };
+  }
+
+  const DEMO_DURATION = 4.0;
+  function renderAt(tRaw) {
+    const t = Math.max(0, Math.min(DEMO_DURATION, Number(tRaw) || 0));
+    const segP = springProgress(Math.max(0, t - 0.2), PRESETS.landing);
+    const odoP = springProgress(Math.max(0, t - 0.6), PRESETS.landing);
+    const xfadeDt = Math.max(0, Math.min(0.28, t - 1.4));
+    const xfadeP = xfadeDt / 0.28;
+    const pressIn = t >= 1.2 && t < 1.38 ? springProgress(t - 1.2, PRESETS.pointer) : 0;
+    const pressOut = t >= 1.38 ? springProgress(t - 1.38, PRESETS.landing) : 0;
+    const pressScale = t < 1.2 ? 1 : (t < 1.38 ? 1 - 0.032 * pressIn : 0.968 + 0.032 * pressOut);
+    const sheetP = springProgress(Math.max(0, t - 2.2), PRESETS.panel);
+    return {
+      t: Number(t.toFixed(4)),
+      segThumbX: Number((100 * segP).toFixed(4)),
+      segThumbW: Number((84 + 12 * segP).toFixed(4)),
+      odometerDigit: Number((7 * odoP).toFixed(4)),
+      crossfadeOutOpacity: Number((1 - xfadeP).toFixed(4)),
+      crossfadeInOpacity: Number(xfadeP.toFixed(4)),
+      pressScale: Number(pressScale.toFixed(4)),
+      sheetTranslateY: Number((100 * (1 - sheetP)).toFixed(4))
+    };
+  }
+
+  function scrubSelfTest() {
+    const frameA = renderAt(3.2);
+    const frameB = renderAt(0.4);
+    const frameC = renderAt(3.2);
+    const ok = JSON.stringify(frameA) === JSON.stringify(frameC) &&
+      JSON.stringify(frameA) !== JSON.stringify(frameB);
+    return { ok, frameA, frameB, frameC };
+  }
+
+  if (!window.uiMotion) {
+    window.uiMotion = {
+      version: "4.7.2",
+      presets: PRESETS,
+      springProgress,
+      duration: DEMO_DURATION,
+      renderAt,
+      scrubSelfTest
+    };
+  }
+
+  // Desktop-only interactive bindings (mobile.js owns mobile interactions when body.ios is active)
+  const isMobile = () => document.body.classList.contains("ios");
+
+  document.addEventListener("pointerdown", (e) => {
+    if (REDUCED || isMobile()) return;
+    const el = e.target.closest(".btn, .tab-btn, .srs-rate-btn, .dict-opt, .bento-quick-btn, .srs-card");
+    if (!el || el.disabled) return;
+    if (el._deskPress) el._deskPress.cancel();
+    const isTab = el.classList.contains("tab-btn");
+    const drop = isTab ? 0.012 : 0.020;
+    const relPreset = isTab ? PRESETS.tab : PRESETS.landing;
+    const relDur = isTab ? 0.18 : 0.24;
+    el._deskPress = animateSpring(0.12, PRESETS.pointer, (p) => {
+      el.style.transform = "scale(" + (1 - drop * Math.min(1, p)).toFixed(4) + ")";
+    });
+    const up = () => {
+      if (el._deskPress) el._deskPress.cancel();
+      el._deskPress = animateSpring(relDur, relPreset, (p) => {
+        el.style.transform = "scale(" + ((1 - drop) + drop * p).toFixed(4) + ")";
+      }, () => { el.style.transform = ""; });
+    };
+    window.addEventListener("pointerup", up, { once: true });
+    window.addEventListener("pointercancel", up, { once: true });
+  }, { passive: true });
+
+  const srsBox = document.getElementById("srsCardBox");
+  if (srsBox) {
+    let srsAnim = null;
+    new MutationObserver(() => {
+      if (REDUCED || isMobile()) return;
+      if (srsAnim) srsAnim.cancel();
+      srsAnim = animateSpring(0.34, PRESETS.landing, (p) => {
+        const s = 0.978 + 0.022 * p;
+        const rx = 4 * (1 - p);
+        const op = Math.min(1, 0.6 + 0.4 * p);
+        srsBox.style.transform = "scale(" + s.toFixed(4) + ") rotateX(" + rx.toFixed(2) + "deg)";
+        srsBox.style.opacity = String(op.toFixed(3));
+      }, () => { srsBox.style.transform = ""; srsBox.style.opacity = ""; });
+    }).observe(srsBox, { childList: true });
+  }
+
+  const dictStage = document.getElementById("dictStage");
+  if (dictStage) {
+    new MutationObserver((muts) => {
+      if (REDUCED || isMobile()) return;
+      muts.forEach(m => {
+        if (m.type !== "attributes" || m.attributeName !== "class") return;
+        const el = m.target;
+        if (!el.classList || !el.classList.contains("dict-opt")) return;
+        if (el.classList.contains("ok")) {
+          animateSpring(0.3, PRESETS.landing, (p) => {
+            el.style.transform = "scale(" + (0.97 + 0.03 * p).toFixed(4) + ")";
+          }, () => { el.style.transform = ""; });
+        } else if (el.classList.contains("err")) {
+          animateSpring(0.28, PRESETS.panel, (p) => {
+            const x = Math.sin(p * Math.PI * 3) * (1 - p) * 4;
+            el.style.transform = "translate3d(" + x.toFixed(2) + "px,0,0)";
+          }, () => { el.style.transform = ""; });
+        }
+      });
+    }).observe(dictStage, { attributes: true, attributeFilter: ["class"], subtree: true });
+  }
+
+  const modal = document.getElementById("syncModal");
+  const modalPanel = modal && modal.querySelector(".modal-panel");
+  if (modal && modalPanel) {
+    let mAnim = null;
+    new MutationObserver(() => {
+      if (REDUCED || isMobile() || !modal.classList.contains("open")) return;
+      if (mAnim) mAnim.cancel();
+      mAnim = animateSpring(0.36, PRESETS.panel, (p) => {
+        const c = Math.max(0, Math.min(1, p));
+        modalPanel.style.opacity = String((0.4 + 0.6 * c).toFixed(3));
+        modalPanel.style.transform = "translate3d(0," + (10 * (1 - c)).toFixed(2) + "px,0) scale(" + (0.985 + 0.015 * c).toFixed(4) + ")";
+      }, () => { modalPanel.style.opacity = ""; modalPanel.style.transform = ""; });
+    }).observe(modal, { attributes: true, attributeFilter: ["class"] });
+  }
 })();
 
 </script>
@@ -10239,19 +10572,19 @@ window.v3RpSpeak = async function(text) {
    ========================================================================== */
 (function initV5Shell() {
   const TAB_TITLES = {
-    today: "今日与进度",
-    live: "剧场词汇精讲",
-    review: "完播复盘与测试",
-    script: "全集台词导航",
-    episodes: "40 集剧集目录",
-    srs: "词卡复习 (FSRS)",
-    dictation: "盲听与整句听打",
-    speaking: "跟读与角色扮演",
-    mindmap: "场景语块导图",
-    email: "商务邮件写作",
-    shadowing: "真实素材跟读",
-    placement: "入学水平测试",
-    cast: "6 位锁定主角"
+    today: "今日计划与进度",
+    live: "剧集学习 · 词汇",
+    script: "剧集学习 · 台词",
+    review: "剧集学习 · 复盘测验",
+    episodes: "剧集学习 · 40 集",
+    srs: "复习 · 词卡",
+    dictation: "复习 · 听写",
+    mindmap: "复习 · 导图",
+    speaking: "口语与写作 · 跟读对话",
+    shadowing: "口语与写作 · 真实素材",
+    email: "口语与写作 · 邮件",
+    placement: "我的 · 入学测试",
+    cast: "我的 · 6 位主角"
   };
   const THEATER_TABS = new Set(["live", "script", "review", "dictation", "speaking"]);
   let userManualTheater = null;

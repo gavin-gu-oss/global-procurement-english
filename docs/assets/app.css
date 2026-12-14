@@ -1859,3 +1859,108 @@ body.ios .theater-inline-bar .tab-btn {
   line-height: 1.45;
   letter-spacing: -0.01em;
 }
+
+
+/* === v4.7.2 UI Motion Craft (Studio Surface, Concentric Geometry & Tabular Figures) === */
+.bento-kpi-val,
+.srs-stat-pill,
+.tab-badge,
+.status-pill,
+.progress-pill,
+.scrubber-time,
+.v3-srow {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+body:not(.ios) .panel-card,
+body:not(.ios) .bento-outer,
+body:not(.ios) .player-card,
+body:not(.ios) .v3-card {
+  border-radius: 18px;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), inset 0 1px 0 rgba(255, 255, 255, 0.72);
+}
+body.theme-dark:not(.ios) .panel-card,
+body.theme-dark:not(.ios) .bento-outer,
+body.theme-dark:not(.ios) .player-card,
+body.theme-dark:not(.ios) .v3-card {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+body:not(.ios) .srs-card-stage {
+  perspective: 900px;
+}
+body:not(.ios) .srs-card,
+body:not(.ios) .dict-opt,
+body:not(.ios) .srs-rate-btn,
+body:not(.ios) .bento-quick-btn,
+body:not(.ios) .btn,
+body:not(.ios) .modal-panel {
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* Compact 5-Group Desktop Sidebar Alignment */
+body:not(.ios) .sb-nav { gap: 4px; }
+body:not(.ios) .sb-sub-group { margin-top: 6px; gap: 2px; }
+body:not(.ios) .sb-group-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--muted-2);
+  padding: 2px 10px 3px;
+  letter-spacing: 0.02em;
+}
+body:not(.ios) .sb-nav .tab-btn {
+  padding: 6px 10px;
+  font-size: 13px;
+  border-radius: 8px;
+}
+
+/* Prominent Linear Speaker Icon Button (.btn-speak) — Desktop & Mobile */
+.btn.btn-speak {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 5px 11px;
+  min-height: 28px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.2;
+  border-radius: 999px;
+  background: var(--blue-soft);
+  color: var(--blue);
+  border: 1px solid var(--blue-border);
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+}
+.btn.btn-speak:hover {
+  background: var(--blue);
+  color: #FFFFFF;
+  border-color: var(--blue);
+}
+body.ios .btn.btn-speak {
+  min-height: 30px;
+  padding: 5px 12px;
+  font-size: 12.5px;
+}
+.btn.btn-speak-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+.speak-ico {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+  display: inline-block;
+  vertical-align: -2px;
+}

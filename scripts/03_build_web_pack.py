@@ -29,7 +29,7 @@ import json
 import shutil
 from pathlib import Path
 
-VERSION = "4.7.1"
+VERSION = "4.7.2"
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "web-src"
 EPISODES_DIR = ROOT / "episodes"

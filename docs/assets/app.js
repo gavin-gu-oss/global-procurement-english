@@ -18,6 +18,7 @@ let state = {
 
 const realVideo = document.getElementById("realVideo");
 
+const SPEAK_ICO = '<svg class="speak-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
 function speakWord(word) {
   pausePlayback();
   if ("speechSynthesis" in window) {
@@ -422,7 +423,7 @@ function renderDictationViewBase() {
     <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
       <span class="speaker-pill">${item.line.speaker} · 第 ${dictState.idx + 1} / ${dictState.items.length} 句</span>
       <div style="display:flex;gap:6px;flex-wrap:wrap;">
-        <button class="btn primary" onclick="speakDictationLine(1.0)">播放 1.0x 原声</button>
+        <button class="btn primary btn-speak-primary" onclick="speakDictationLine(1.0)">${SPEAK_ICO}<span>播放 1.0x 原声</span></button>
         <button class="btn" onclick="speakDictationLine(0.75)">0.75x 慢速拆连读</button>
         <button class="btn" onclick="dictState.showZh=!dictState.showZh;renderDictationView()">${dictState.showZh ? "隐藏中文" : "提示中文"}</button>
       </div>
@@ -560,7 +561,7 @@ function renderMindMapView() {
               <div class="mm-phrase-zh">${V3.esc(p.zh)}</div>
             </div>
             <div class="mm-phrase-actions">
-              <button class="btn" style="padding:5px 10px;font-size:11px;" onclick="speakWord('${p.en.replace(/'/g, "\\'")}')">朗读</button>
+              <button class="btn btn-speak" onclick="speakWord('${p.en.replace(/'/g, "\\'")}')">${SPEAK_ICO}<span>朗读</span></button>
               ${p.ep ? `<button class="btn primary" style="padding:5px 10px;font-size:11px;" onclick="jumpToEpisode('${p.ep}')">跳至 ${p.ep}</button>` : ""}
             </div>
           </div>
@@ -639,7 +640,7 @@ function renderDictationView() {
     <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
       <span class="speaker-pill">${line.speaker} · 第 ${(dictState.idx % lines.length) + 1} / ${lines.length} 句</span>
       <div style="display:flex;gap:6px;flex-wrap:wrap;">
-        <button class="btn primary" onclick="speakEwLine(1.0)">播放 1.0x 原声</button>
+        <button class="btn primary btn-speak-primary" onclick="speakEwLine(1.0)">${SPEAK_ICO}<span>播放 1.0x 原声</span></button>
         <button class="btn" onclick="speakEwLine(0.75)">0.75x 慢速</button>
         <button class="btn" onclick="dictState.showZh=!dictState.showZh;renderDictationView()">${dictState.showZh ? "隐藏中文" : "提示中文"}</button>
       </div>
@@ -798,7 +799,7 @@ function switchTabBase(tabName) {
 
 function switchTab(t) { switchTabBase(t); if (t === "today") v3RenderToday(); if (t === "placement") v3RenderPlacement(); if (t === "email") v3RenderEmail(); }
 
-const APP_VERSION = "4.7.1";
+const APP_VERSION = "4.7.2";
 
 const V3 = {
   store(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
@@ -903,8 +904,8 @@ function v3ShowLookup(word, el) {
   const rect = el.getBoundingClientRect();
   pop.innerHTML = r
     ? `<div class="dp-head"><b>${V3.esc(r.key)}</b> <span class="dp-ipa">${V3.esc(r.ipa || "")}</span></div><div class="dp-zh">${V3.esc(r.zh)}</div>${r.explain ? `<div class="dp-ex">${V3.esc(r.explain)}</div>` : ""}<div class="dp-src">${r.src}</div>
-       <div class="dp-act"><button class="btn" onclick="speakWord('${V3.jsq(r.key)}')">朗读</button><button class="btn emerald" onclick="v3AddCustomCard('${V3.jsq(r.key)}')">加入词卡</button></div>`
-    : `<div class="dp-head"><b>${V3.esc(word)}</b></div><div class="dp-zh">内置词典没有收这个词</div><div class="dp-act"><button class="btn" onclick="speakWord('${V3.jsq(word)}')">朗读</button></div>`;
+       <div class="dp-act"><button class="btn btn-speak" onclick="speakWord('${V3.jsq(r.key)}')">${SPEAK_ICO}<span>朗读</span></button><button class="btn emerald" onclick="v3AddCustomCard('${V3.jsq(r.key)}')">加入词卡</button></div>`
+    : `<div class="dp-head"><b>${V3.esc(word)}</b></div><div class="dp-zh">内置词典没有收这个词</div><div class="dp-act"><button class="btn btn-speak" onclick="speakWord('${V3.jsq(word)}')">${SPEAK_ICO}<span>朗读</span></button></div>`;
   pop.style.display = "block";
   const top = Math.min(window.innerHeight - 170, rect.bottom + 6), left = Math.min(window.innerWidth - 290, Math.max(6, rect.left - 20));
   pop.style.top = top + "px"; pop.style.left = left + "px";
@@ -934,7 +935,7 @@ function buildVocabCardHTML(word, info, isLatest) {
           <span class="we-ipa">${V3.esc(info.ipa || "")} ${isDom ? V3.esc(info.pos || "") : ""}</span>
           <span class="we-tag ${isDom ? "" : "general"}">${isDom ? "岗位核心词" : V3.esc(info.pos || "地道搭配")}</span>
         </div>
-        <button class="btn" style="padding:4px 9px;font-size:11px;" onclick="speakWord('${V3.jsq(info.surface || word)}')">朗读</button>
+        <button class="btn btn-speak" onclick="speakWord('${V3.jsq(info.surface || word)}')">${SPEAK_ICO}<span>朗读</span></button>
       </div>
       <div class="we-zh">${V3.esc(info.zh)}</div>
       <div class="we-explain">${V3.esc(info.explain)}</div>
@@ -1002,7 +1003,7 @@ function renderFullReviewAndQuiz() {
   const box = document.getElementById("v3CheatBox");
   if (!box) return;
   const cs = state.script?.cheatsheet_phrases || [];
-  box.innerHTML = cs.length ? cs.map(c => `<div class="mm-phrase-item"><div><div class="mm-phrase-en">${V3.esc(c.en)}</div><div class="mm-phrase-zh">${V3.esc(c.zh)} · <span class="txt-accent">${V3.esc(c.scenario || "")}</span></div></div><div class="mm-phrase-actions"><button class="btn" style="padding:5px 10px;font-size:11px;" onclick="speakWord('${V3.jsq(c.en)}')">朗读</button></div></div>`).join("") : `<div class="empty-state">本集无速查句。</div>`;
+  box.innerHTML = cs.length ? cs.map(c => `<div class="mm-phrase-item"><div><div class="mm-phrase-en">${V3.esc(c.en)}</div><div class="mm-phrase-zh">${V3.esc(c.zh)} · <span class="txt-accent">${V3.esc(c.scenario || "")}</span></div></div><div class="mm-phrase-actions"><button class="btn btn-speak" onclick="speakWord('${V3.jsq(c.en)}')">${SPEAK_ICO}<span>朗读</span></button></div></div>`).join("") : `<div class="empty-state">本集无速查句。</div>`;
 }
 
 window.answerQuiz = function (qIdx, oIdx) {
@@ -1249,7 +1250,7 @@ function renderSrsView() {
     const exts = (c.extensions || []).map(x => `<span class="we-ext-chip">${V3.esc(x)}</span>`).join("");
     box.innerHTML = `
       <div class="srs-card-meta"><span>${c.epId} · ${V3.esc(c.pos)} · ${statusTag}</span>
-        <button class="btn" style="padding:4px 10px;font-size:11px;" onclick="event.stopPropagation();speakWord('${V3.jsq(target)}')">朗读</button></div>
+        <button class="btn btn-speak" onclick="event.stopPropagation();speakWord('${V3.jsq(target)}')">${SPEAK_ICO}<span>朗读</span></button></div>
       <div>
         <div class="srs-back-word ${c.isSoft ? 'v46-soft-word' : ''}">${V3.esc(target)}</div>
         <div class="srs-back-ipa">${c.ipa ? `${V3.esc(c.ipa)} · ` : ""}${V3.esc(c.zh)}</div>
@@ -1543,11 +1544,11 @@ function renderSpeakingView() {
       <span class="speaker-pill">${line.speaker} · 第 ${(spkState.idx % pool.length) + 1} / ${pool.length} 句</span>
       <div style="display:flex;gap:6px;flex-wrap:wrap;">
         <label class="v3-check"><input type="checkbox" ${onlyAlex ? "checked" : ""} onchange="spkState.onlyAlex=this.checked;spkState.idx=0;v3SpkReset();renderSpeakingView()"> 只练 Alex（剧本角色扮演）</label>
-        <button class="btn" onclick="v3SpeakLine(v3SpkLine(),false,null)">听示范</button>
+        <button class="btn btn-speak" onclick="v3SpeakLine(v3SpkLine(),false,null)">${SPEAK_ICO}<span>听示范</span></button>
         <button class="btn" onclick="v3SpeakLine(v3SpkLine(),true,null)">慢速示范</button>
       </div>
     </div>
-    ${onlyAlex && prev ? `<div class="v3-cue">${V3.esc(prev.speaker)} 说：${V3.esc(prev.en)} <button class="btn" style="padding:2px 8px;font-size:11px;" onclick="v3SpeakLine(state.script.dialogue[${li - 1}],false,null)">播放</button><br><span>轮到你（Alex）接话：</span></div>` : ""}
+    ${onlyAlex && prev ? `<div class="v3-cue">${V3.esc(prev.speaker)} 说：${V3.esc(prev.en)} <button class="btn btn-speak" style="padding:3px 9px;min-height:24px;font-size:11px;" onclick="v3SpeakLine(state.script.dialogue[${li - 1}],false,null)">${SPEAK_ICO}<span>听上句</span></button><br><span>轮到你（Alex）接话：</span></div>` : ""}
     <div class="spk-target-en">${v3Decorate(line.en, (line.domain_words_in_line || []), line)}</div>
     <div class="spk-target-zh">${V3.esc(line.zh)}</div>
     <div class="spk-controls">
@@ -1909,7 +1910,7 @@ function v3RenderPlacement() {
   const it = v3Place.items[v3Place.idx];
   host.innerHTML = `<div class="v3-card"><div class="srs-card-meta"><span>${it.type}</span><span>${v3Place.idx + 1} / ${v3Place.items.length}</span></div>
     <div class="v3-q">${V3.esc(it.q)}</div>
-    ${it.audio ? `<div class="v3-row"><button class="btn primary" onclick="v4PlayPlaceAudio(${v3Place.idx})">播放（可重复听）</button></div>` : ""}
+    ${it.audio ? `<div class="v3-row"><button class="btn primary btn-speak-primary" onclick="v4PlayPlaceAudio(${v3Place.idx})">${SPEAK_ICO}<span>播放（可重复听）</span></button></div>` : ""}
     <div class="dict-options">${it.opts.map((o, i) => `<button class="dict-opt" onclick="v3PlaceAnswer(${i})">${String.fromCharCode(65 + i)}. ${V3.esc(o)}</button>`).join("")}</div></div>`;
   if (it.audio) setTimeout(() => { if (!v3Place.running || v3Place.items[v3Place.idx] !== it) return; const ep = state.epId; state.epId = it.ep; v3SpeakLine(it.audio, false, null); state.epId = ep; }, 300);
 }
@@ -2219,4 +2220,191 @@ renderSrsView();
   dictState = { items: buildDictationItems(), idx: 0, mode: "choice", answered: false, showZh: false, correct: 0, total: 0 };
   renderAll(); renderSrsView(); renderDictationView(); renderSpeakingView(); renderMindMapView(); v3RenderEmail(); v3RenderPlacement(); v3RenderShadow();
   switchTab("today");
+})();
+
+
+/* === v4.7.2 UI Motion Craft Engine (Desktop + Shared) === */
+(function initDesktopMotionCraft() {
+  "use strict";
+  const REDUCED = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  const RAF = typeof window.requestAnimationFrame === "function"
+    ? window.requestAnimationFrame.bind(window)
+    : function (cb) { return setTimeout(() => cb(Date.now()), 16); };
+  const CAF = typeof window.cancelAnimationFrame === "function"
+    ? window.cancelAnimationFrame.bind(window)
+    : clearTimeout;
+  const NOW = () => (window.performance && typeof window.performance.now === "function"
+    ? window.performance.now()
+    : Date.now());
+
+  const PRESETS = {
+    pointer: { stiffness: 420, damping: 41, mass: 1 },
+    landing: { stiffness: 300, damping: 24, mass: 1 },
+    tab: { stiffness: 360, damping: 36, mass: 1 },
+    panel: { stiffness: 180, damping: 26, mass: 1 }
+  };
+
+  function springProgress(dt, preset) {
+    if (dt <= 0) return 0;
+    const p = typeof preset === "string" ? (PRESETS[preset] || PRESETS.landing) : (preset || PRESETS.landing);
+    const k = p.stiffness, c = p.damping, m = p.mass || 1;
+    const w0 = Math.sqrt(k / m);
+    const zeta = c / (2 * Math.sqrt(k * m));
+    if (zeta < 1) {
+      const wd = w0 * Math.sqrt(1 - zeta * zeta);
+      return 1 - Math.exp(-zeta * w0 * dt) * (Math.cos(wd * dt) + (zeta * w0 / wd) * Math.sin(wd * dt));
+    }
+    if (Math.abs(zeta - 1) < 1e-4) {
+      return 1 - Math.exp(-w0 * dt) * (1 + w0 * dt);
+    }
+    const sq = Math.sqrt(zeta * zeta - 1);
+    const s1 = -w0 * (zeta - sq);
+    const s2 = -w0 * (zeta + sq);
+    return 1 - (s2 * Math.exp(s1 * dt) - s1 * Math.exp(s2 * dt)) / (s2 - s1);
+  }
+
+  function animateSpring(durationSec, preset, onFrame, onDone) {
+    if (REDUCED) {
+      onFrame(1);
+      if (onDone) onDone();
+      return { cancel() {} };
+    }
+    let rafId = 0, alive = true;
+    const t0 = NOW();
+    const step = (now) => {
+      if (!alive) return;
+      const dt = Math.max(0, (now - t0) / 1000);
+      const p = dt >= durationSec ? 1 : springProgress(dt, preset);
+      onFrame(p);
+      if (dt < durationSec) {
+        rafId = RAF(step);
+      } else {
+        alive = false;
+        if (onDone) onDone();
+      }
+    };
+    rafId = RAF(step);
+    return { cancel() { alive = false; CAF(rafId); } };
+  }
+
+  const DEMO_DURATION = 4.0;
+  function renderAt(tRaw) {
+    const t = Math.max(0, Math.min(DEMO_DURATION, Number(tRaw) || 0));
+    const segP = springProgress(Math.max(0, t - 0.2), PRESETS.landing);
+    const odoP = springProgress(Math.max(0, t - 0.6), PRESETS.landing);
+    const xfadeDt = Math.max(0, Math.min(0.28, t - 1.4));
+    const xfadeP = xfadeDt / 0.28;
+    const pressIn = t >= 1.2 && t < 1.38 ? springProgress(t - 1.2, PRESETS.pointer) : 0;
+    const pressOut = t >= 1.38 ? springProgress(t - 1.38, PRESETS.landing) : 0;
+    const pressScale = t < 1.2 ? 1 : (t < 1.38 ? 1 - 0.032 * pressIn : 0.968 + 0.032 * pressOut);
+    const sheetP = springProgress(Math.max(0, t - 2.2), PRESETS.panel);
+    return {
+      t: Number(t.toFixed(4)),
+      segThumbX: Number((100 * segP).toFixed(4)),
+      segThumbW: Number((84 + 12 * segP).toFixed(4)),
+      odometerDigit: Number((7 * odoP).toFixed(4)),
+      crossfadeOutOpacity: Number((1 - xfadeP).toFixed(4)),
+      crossfadeInOpacity: Number(xfadeP.toFixed(4)),
+      pressScale: Number(pressScale.toFixed(4)),
+      sheetTranslateY: Number((100 * (1 - sheetP)).toFixed(4))
+    };
+  }
+
+  function scrubSelfTest() {
+    const frameA = renderAt(3.2);
+    const frameB = renderAt(0.4);
+    const frameC = renderAt(3.2);
+    const ok = JSON.stringify(frameA) === JSON.stringify(frameC) &&
+      JSON.stringify(frameA) !== JSON.stringify(frameB);
+    return { ok, frameA, frameB, frameC };
+  }
+
+  if (!window.uiMotion) {
+    window.uiMotion = {
+      version: "4.7.2",
+      presets: PRESETS,
+      springProgress,
+      duration: DEMO_DURATION,
+      renderAt,
+      scrubSelfTest
+    };
+  }
+
+  // Desktop-only interactive bindings (mobile.js owns mobile interactions when body.ios is active)
+  const isMobile = () => document.body.classList.contains("ios");
+
+  document.addEventListener("pointerdown", (e) => {
+    if (REDUCED || isMobile()) return;
+    const el = e.target.closest(".btn, .tab-btn, .srs-rate-btn, .dict-opt, .bento-quick-btn, .srs-card");
+    if (!el || el.disabled) return;
+    if (el._deskPress) el._deskPress.cancel();
+    const isTab = el.classList.contains("tab-btn");
+    const drop = isTab ? 0.012 : 0.020;
+    const relPreset = isTab ? PRESETS.tab : PRESETS.landing;
+    const relDur = isTab ? 0.18 : 0.24;
+    el._deskPress = animateSpring(0.12, PRESETS.pointer, (p) => {
+      el.style.transform = "scale(" + (1 - drop * Math.min(1, p)).toFixed(4) + ")";
+    });
+    const up = () => {
+      if (el._deskPress) el._deskPress.cancel();
+      el._deskPress = animateSpring(relDur, relPreset, (p) => {
+        el.style.transform = "scale(" + ((1 - drop) + drop * p).toFixed(4) + ")";
+      }, () => { el.style.transform = ""; });
+    };
+    window.addEventListener("pointerup", up, { once: true });
+    window.addEventListener("pointercancel", up, { once: true });
+  }, { passive: true });
+
+  const srsBox = document.getElementById("srsCardBox");
+  if (srsBox) {
+    let srsAnim = null;
+    new MutationObserver(() => {
+      if (REDUCED || isMobile()) return;
+      if (srsAnim) srsAnim.cancel();
+      srsAnim = animateSpring(0.34, PRESETS.landing, (p) => {
+        const s = 0.978 + 0.022 * p;
+        const rx = 4 * (1 - p);
+        const op = Math.min(1, 0.6 + 0.4 * p);
+        srsBox.style.transform = "scale(" + s.toFixed(4) + ") rotateX(" + rx.toFixed(2) + "deg)";
+        srsBox.style.opacity = String(op.toFixed(3));
+      }, () => { srsBox.style.transform = ""; srsBox.style.opacity = ""; });
+    }).observe(srsBox, { childList: true });
+  }
+
+  const dictStage = document.getElementById("dictStage");
+  if (dictStage) {
+    new MutationObserver((muts) => {
+      if (REDUCED || isMobile()) return;
+      muts.forEach(m => {
+        if (m.type !== "attributes" || m.attributeName !== "class") return;
+        const el = m.target;
+        if (!el.classList || !el.classList.contains("dict-opt")) return;
+        if (el.classList.contains("ok")) {
+          animateSpring(0.3, PRESETS.landing, (p) => {
+            el.style.transform = "scale(" + (0.97 + 0.03 * p).toFixed(4) + ")";
+          }, () => { el.style.transform = ""; });
+        } else if (el.classList.contains("err")) {
+          animateSpring(0.28, PRESETS.panel, (p) => {
+            const x = Math.sin(p * Math.PI * 3) * (1 - p) * 4;
+            el.style.transform = "translate3d(" + x.toFixed(2) + "px,0,0)";
+          }, () => { el.style.transform = ""; });
+        }
+      });
+    }).observe(dictStage, { attributes: true, attributeFilter: ["class"], subtree: true });
+  }
+
+  const modal = document.getElementById("syncModal");
+  const modalPanel = modal && modal.querySelector(".modal-panel");
+  if (modal && modalPanel) {
+    let mAnim = null;
+    new MutationObserver(() => {
+      if (REDUCED || isMobile() || !modal.classList.contains("open")) return;
+      if (mAnim) mAnim.cancel();
+      mAnim = animateSpring(0.36, PRESETS.panel, (p) => {
+        const c = Math.max(0, Math.min(1, p));
+        modalPanel.style.opacity = String((0.4 + 0.6 * c).toFixed(3));
+        modalPanel.style.transform = "translate3d(0," + (10 * (1 - c)).toFixed(2) + "px,0) scale(" + (0.985 + 0.015 * c).toFixed(4) + ")";
+      }, () => { modalPanel.style.opacity = ""; modalPanel.style.transform = ""; });
+    }).observe(modal, { attributes: true, attributeFilter: ["class"] });
+  }
 })();

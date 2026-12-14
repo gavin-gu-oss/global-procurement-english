@@ -427,19 +427,19 @@ window.v3RpSpeak = async function(text) {
    ========================================================================== */
 (function initV5Shell() {
   const TAB_TITLES = {
-    today: "今日与进度",
-    live: "剧场词汇精讲",
-    review: "完播复盘与测试",
-    script: "全集台词导航",
-    episodes: "40 集剧集目录",
-    srs: "词卡复习 (FSRS)",
-    dictation: "盲听与整句听打",
-    speaking: "跟读与角色扮演",
-    mindmap: "场景语块导图",
-    email: "商务邮件写作",
-    shadowing: "真实素材跟读",
-    placement: "入学水平测试",
-    cast: "6 位锁定主角"
+    today: "今日计划与进度",
+    live: "剧集学习 · 词汇",
+    script: "剧集学习 · 台词",
+    review: "剧集学习 · 复盘测验",
+    episodes: "剧集学习 · 40 集",
+    srs: "复习 · 词卡",
+    dictation: "复习 · 听写",
+    mindmap: "复习 · 导图",
+    speaking: "口语与写作 · 跟读对话",
+    shadowing: "口语与写作 · 真实素材",
+    email: "口语与写作 · 邮件",
+    placement: "我的 · 入学测试",
+    cast: "我的 · 6 位主角"
   };
   const THEATER_TABS = new Set(["live", "script", "review", "dictation", "speaking"]);
   let userManualTheater = null;
