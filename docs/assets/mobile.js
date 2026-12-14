@@ -167,7 +167,7 @@
   }
 
   window.uiMotion = {
-    version: "4.7.2",
+    version: "4.7.3",
     presets: PRESETS,
     springProgress,
     duration: DEMO_DURATION,
@@ -251,7 +251,7 @@
   };
   const GROUPS = [
     { id: "today", label: "今日", title: "今日", tabs: [["today", "今日计划与进度"]] },
-    { id: "learn", label: "学习", title: "剧集学习", tabs: [["live", "词汇"], ["script", "台词"], ["review", "复盘测验"], ["episodes", "40 集"]] },
+    { id: "learn", label: "学习", title: "剧集学习", tabs: [["episodes", "剧集"], ["live", "词汇"], ["script", "台词"], ["review", "复盘测验"]] },
     { id: "review", label: "复习", title: "复习", tabs: [["srs", "词卡"], ["dictation", "听写"], ["mindmap", "导图"]], badgeFrom: "srsDueBadge" },
     { id: "speak", label: "口语", title: "口语与写作", tabs: [["speaking", "跟读对话"], ["shadowing", "真实素材"], ["email", "邮件"]] },
     { id: "me", label: "我的", title: "我的", tabs: [["placement", "入学测试"], ["cast", "6 位主角"]] }

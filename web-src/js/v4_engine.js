@@ -431,7 +431,7 @@ window.v3RpSpeak = async function(text) {
     live: "剧集学习 · 词汇",
     script: "剧集学习 · 台词",
     review: "剧集学习 · 复盘测验",
-    episodes: "剧集学习 · 40 集",
+    episodes: "剧集学习 · 剧集",
     srs: "复习 · 词卡",
     dictation: "复习 · 听写",
     mindmap: "复习 · 导图",

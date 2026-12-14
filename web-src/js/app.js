@@ -586,6 +586,16 @@ function jumpToEpisode(epId) {
   }
 }
 
+function toggleSrsDrawer(forceState) {
+  const drawer = document.getElementById("srsDrawer");
+  const btn = document.getElementById("btnToggleSrsDrawer");
+  if (!drawer) return;
+  const open = typeof forceState === "boolean" ? forceState : !drawer.classList.contains("open");
+  drawer.classList.toggle("open", open);
+  if (btn) btn.textContent = open ? "收起卡组与导出 ▴" : "切换卡组 / 导出 ▾";
+}
+window.toggleSrsDrawer = toggleSrsDrawer;
+
 document.querySelectorAll("#srsScopeGroup button").forEach(btn => {
   btn.addEventListener("click", () => {
     document.querySelectorAll("#srsScopeGroup button").forEach(b => b.classList.remove("active"));
@@ -594,6 +604,7 @@ document.querySelectorAll("#srsScopeGroup button").forEach(btn => {
     srsState.idx = 0;
     srsState.flipped = false;
     renderSrsView();
+    toggleSrsDrawer(false);
   });
 });
 
@@ -797,7 +808,7 @@ function switchTabBase(tabName) {
   document.querySelectorAll(".tab-panel").forEach(p => p.classList.toggle("active", p.id === "tab-" + tabName));
 }
 
-function switchTab(t) { switchTabBase(t); if (t === "today") v3RenderToday(); if (t === "placement") v3RenderPlacement(); if (t === "email") v3RenderEmail(); }
+function switchTab(t) { switchTabBase(t); const ws = document.querySelector(".workspace"); if (ws) ws.scrollTop = 0; if (t === "today") v3RenderToday(); if (t === "placement") v3RenderPlacement(); if (t === "email") v3RenderEmail(); }
 
 const APP_VERSION = "{{VERSION}}";
 
@@ -1226,6 +1237,11 @@ function renderSrsView() {
     <span class="srs-stat-pill">今日到期：<b>${due}</b></span>
     <span class="srs-stat-pill">进入长期复习：<b>${mastered}</b> / ${TOTAL_TARGETS}</span>
     <span class="srs-stat-pill" title="算法：ts-fsrs 6.0.1（MIT），目标记忆保持率 90%">FSRS-6 平均稳定度：<b>${avgS} 天</b></span>`;
+  const deckNames = { ep: "本集词卡", anchors: "CFO/采购高频锚点", all: "全剧 400 岗位词", chunks: "地道搭配", soft: "职场软表达", ops: "品类运营术语", mistakes: "错题与待复习" };
+  const deckEl = document.getElementById("srsCurrentDeckLabel");
+  const metaEl = document.getElementById("srsCompactMeta");
+  if (deckEl) deckEl.textContent = deckNames[srsState.scope] || "当前词卡";
+  if (metaEl) metaEl.textContent = `今日到期 ${due} · 共 ${srsState.queue.length} 张`;
   const box = document.getElementById("srsCardBox"), rateBar = document.getElementById("srsRateBar");
   if (!srsState.queue.length) { box.innerHTML = `<div class="empty-state">这个卡组暂时没有卡片。可以切到「本集词卡」或「地道搭配」开始。</div>`; rateBar.style.display = "none"; return; }
   const c = srsState.queue[srsState.idx];
@@ -1545,7 +1561,7 @@ function renderSpeakingView() {
       <div style="display:flex;gap:6px;flex-wrap:wrap;">
         <label class="v3-check"><input type="checkbox" ${onlyAlex ? "checked" : ""} onchange="spkState.onlyAlex=this.checked;spkState.idx=0;v3SpkReset();renderSpeakingView()"> 只练 Alex（剧本角色扮演）</label>
         <button class="btn btn-speak" onclick="v3SpeakLine(v3SpkLine(),false,null)">${SPEAK_ICO}<span>听示范</span></button>
-        <button class="btn" onclick="v3SpeakLine(v3SpkLine(),true,null)">慢速示范</button>
+        <button class="btn" onclick="v3SpeakLine(v3SpkLine(),true,null)">${SPEAK_ICO}<span>慢速示范</span></button>
       </div>
     </div>
     ${onlyAlex && prev ? `<div class="v3-cue">${V3.esc(prev.speaker)} 说：${V3.esc(prev.en)} <button class="btn btn-speak" style="padding:3px 9px;min-height:24px;font-size:11px;" onclick="v3SpeakLine(state.script.dialogue[${li - 1}],false,null)">${SPEAK_ICO}<span>听上句</span></button><br><span>轮到你（Alex）接话：</span></div>` : ""}
@@ -2321,7 +2337,7 @@ renderSrsView();
 
   if (!window.uiMotion) {
     window.uiMotion = {
-      version: "4.7.2",
+      version: "4.7.3",
       presets: PRESETS,
       springProgress,
       duration: DEMO_DURATION,

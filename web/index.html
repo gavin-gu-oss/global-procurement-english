@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-<title>Global Procurement English · v4.7.2 全球采购英语工作台</title>
+<title>Global Procurement English · v4.7.3 全球采购英语工作台</title>
 <style>
 /* ==========================================================================
    Global Procurement English · v4.3.0 Swiss Editorial Design System
@@ -1929,33 +1929,38 @@ body:not(.ios) .sb-nav .tab-btn {
   border-radius: 8px;
 }
 
-/* Prominent Linear Speaker Icon Button (.btn-speak) — Desktop & Mobile */
+/* Unified Linear Speaker Icon Button (.btn-speak) — Matches .btn / .btn.emerald */
 .btn.btn-speak {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 5px;
-  padding: 5px 11px;
-  min-height: 28px;
-  font-size: 12px;
+  gap: 6px;
+  padding: 6px 12px;
+  min-height: 30px;
+  font-size: 12.5px;
   font-weight: 600;
-  line-height: 1.2;
-  border-radius: 999px;
+  line-height: 1.3;
+  border-radius: var(--r-ctrl);
   background: var(--blue-soft);
   color: var(--blue);
   border: 1px solid var(--blue-border);
   white-space: nowrap;
   flex-shrink: 0;
-  transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
 }
 .btn.btn-speak:hover {
-  background: var(--blue);
-  color: #FFFFFF;
-  border-color: var(--blue);
+  background: #DBEAFE;
+  border-color: #93C5FD;
+  color: var(--blue);
+}
+body.theme-dark .btn.btn-speak:hover {
+  background: rgba(96, 165, 250, 0.22);
+  border-color: rgba(96, 165, 250, 0.45);
+  color: var(--blue);
 }
 body.ios .btn.btn-speak {
   min-height: 30px;
-  padding: 5px 12px;
+  padding: 6px 12px;
   font-size: 12.5px;
 }
 .btn.btn-speak-primary {
@@ -1970,6 +1975,314 @@ body.ios .btn.btn-speak {
   flex-shrink: 0;
   display: inline-block;
   vertical-align: -2px;
+}
+
+/* ==========================================================================
+   v4.7.3 Desktop Viewport Lock (Left 2 Columns Fixed, Only Workspace Scrolls)
+   + Decluttered Flashcards & Redundant Subview Bar Removal
+   ========================================================================== */
+body:not(.ios) .subview-bar,
+body:not(.ios) .theater-inline-bar .tab-btn {
+  display: none !important;
+}
+
+@media (min-width: 861px) {
+  body:not(.ios) {
+    height: 100vh;
+    overflow: hidden;
+  }
+  body:not(.ios) .app-shell {
+    height: 100vh;
+    min-height: 0;
+    overflow: hidden;
+  }
+  body:not(.ios) .desk-sidebar {
+    width: 228px;
+    height: 100vh;
+    position: relative;
+    top: auto;
+    padding: 12px 11px 10px;
+    overflow-y: auto;
+  }
+  body:not(.ios) .sb-top {
+    padding: 0 2px 10px;
+    margin-bottom: 8px;
+    border-bottom: 1px solid var(--divider);
+  }
+  body:not(.ios) .sb-brand-name {
+    font-size: 14px;
+    font-weight: 700;
+  }
+  body:not(.ios) .sb-primary-group {
+    margin-bottom: 6px;
+  }
+  body:not(.ios) .sb-primary-group > .tab-btn {
+    padding: 7px 10px;
+    font-size: 13.5px;
+    border-radius: var(--r-ctrl);
+  }
+  body:not(.ios) .sb-sub-group {
+    gap: 1px;
+    margin-bottom: 6px;
+  }
+  body:not(.ios) .sb-group-label {
+    font-size: 10.5px;
+    padding: 3px 10px 2px;
+  }
+  body:not(.ios) .sb-sub-group > .tab-btn {
+    padding: 6px 10px;
+    font-size: 13px;
+  }
+  body:not(.ios) .sb-ico {
+    width: 15px;
+    height: 15px;
+  }
+  body:not(.ios) .sb-footer {
+    padding-top: 8px;
+  }
+  body:not(.ios) .sb-foot-btn {
+    padding: 6px 8px;
+    font-size: 12px;
+  }
+
+  /* Right container: fixed topbar + 2-col body where ONLY .workspace scrolls */
+  body:not(.ios) .desk-main {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    padding: 14px 24px 16px;
+    max-width: none;
+  }
+  body:not(.ios) .topbar {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 12px;
+    flex-shrink: 0;
+  }
+  body:not(.ios) .brand h1 {
+    font-size: 20px;
+    white-space: nowrap;
+  }
+  body:not(.ios) .status-pills-row {
+    gap: 6px;
+    justify-content: flex-end;
+  }
+  body:not(.ios) .status-pill {
+    padding: 3px 10px;
+    font-size: 11.5px;
+  }
+
+  body:not(.ios) .layout {
+    flex: 1;
+    min-height: 0;
+    grid-template-columns: 352px minmax(0, 1fr);
+    gap: 18px;
+    align-items: stretch;
+    overflow: hidden;
+  }
+  body:not(.ios)[data-theater="closed"] .layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* Column 2: Fixed Theater Player fitting inside 1 viewport */
+  body:not(.ios) .player-card {
+    position: static;
+    height: fit-content;
+    max-height: 100%;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    padding: 12px;
+    gap: 9px;
+  }
+  body:not(.ios) .stage-viewport {
+    height: clamp(144px, 22vh, 198px);
+  }
+  body:not(.ios) .stage-subs-dock {
+    min-height: 76px;
+    padding: 10px 12px;
+  }
+  body:not(.ios) .subs-dock-head {
+    margin-bottom: 4px;
+  }
+  body:not(.ios) .sub-en {
+    font-size: 14px;
+    line-height: 1.42;
+  }
+  body:not(.ios) .sub-zh {
+    margin-top: 3px;
+    font-size: 12px;
+    line-height: 1.4;
+  }
+  body:not(.ios) .controls-box {
+    gap: 7px;
+  }
+  body:not(.ios) .ctrl-row .btn {
+    padding: 6px 5px;
+    font-size: 12px;
+  }
+  body:not(.ios) .seg-btn {
+    padding: 5px 4px;
+    font-size: 11.5px;
+  }
+
+  /* Column 3: The ONLY vertical scroll container */
+  body:not(.ios) .workspace {
+    height: 100%;
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding-right: 4px;
+    padding-bottom: 24px;
+    scrollbar-width: thin;
+  }
+  body:not(.ios) .panel-card {
+    padding: 18px 20px;
+  }
+  body:not(.ios) .feed-header,
+  body:not(.ios) .panel-header-row,
+  body:not(.ios) .dict-toolbar,
+  body:not(.ios) .mm-toolbar {
+    margin-bottom: 12px;
+  }
+}
+
+@media (min-width: 861px) and (max-width: 1160px) {
+  body:not(.ios) .desk-sidebar { width: 206px; }
+  body:not(.ios) .layout { grid-template-columns: 316px minmax(0, 1fr); gap: 14px; }
+}
+
+/* Collapsible secondary player controls */
+.player-more-fold {
+  border-top: 1px solid var(--divider);
+  padding-top: 6px;
+}
+.player-more-sum {
+  list-style: none;
+  cursor: pointer;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 3px 2px;
+  user-select: none;
+}
+.player-more-sum::-webkit-details-marker { display: none; }
+.player-more-sum::after {
+  content: "▾";
+  font-size: 11px;
+  transition: transform 0.18s ease;
+}
+.player-more-fold[open] .player-more-sum::after {
+  transform: rotate(180deg);
+}
+.player-more-sum:hover { color: var(--ink-strong); }
+.player-more-body {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-top: 7px;
+}
+
+/* Flashcards: Hero-first compact bar + collapsible deck/export drawer */
+.srs-compact-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding-bottom: 12px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid var(--divider);
+}
+.srs-compact-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.srs-deck-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 11px;
+  border-radius: var(--r-pill);
+  background: var(--charcoal);
+  color: var(--bg);
+  font-size: 12.5px;
+  font-weight: 600;
+}
+.srs-compact-meta {
+  font-size: 12.5px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.srs-drawer-btn {
+  font-size: 12px;
+  padding: 5px 11px;
+}
+.srs-drawer {
+  display: none;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  border-radius: var(--r-card);
+  background: var(--surface-sub);
+  border: 1px solid var(--border-subtle);
+}
+.srs-drawer.open {
+  display: flex;
+}
+.srs-drawer-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding-top: 8px;
+  border-top: 1px solid var(--divider);
+}
+.srs-drawer .srs-stats {
+  margin-bottom: 0;
+}
+
+/* Optional collapsible panel fold (Speaking AI Roleplay) */
+.panel-fold {
+  margin-top: 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-card);
+  background: var(--surface-sub);
+  padding: 10px 14px;
+}
+.panel-fold-sum {
+  list-style: none;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  user-select: none;
+}
+.panel-fold-sum::-webkit-details-marker { display: none; }
+.panel-fold-sum::after {
+  content: "展开 ▾";
+  font-size: 11.5px;
+  color: var(--muted-2);
+}
+.panel-fold[open] .panel-fold-sum::after {
+  content: "收起 ▴";
+}
+.panel-fold-sum:hover { color: var(--ink-strong); }
+.panel-fold .ai-byok-box {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--divider);
 }
 </style>
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -1988,8 +2301,8 @@ body.ios .btn.btn-speak {
               <path d="M8 7h6M8 11h8"/>
             </svg>
           </span>
-          <span class="sb-brand-name">采购英语台</span>
-          <span class="sb-ver">v4.7.2</span>
+          <span class="sb-brand-name">全球采购英语</span>
+          <span class="sb-ver">v4.7.3</span>
         </div>
         <button id="btnTogglePlayer" class="sb-icon-btn" type="button" title="展开或收起剧场播放器" aria-label="切换剧场播放器">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
@@ -1997,11 +2310,6 @@ body.ios .btn.btn-speak {
             <path d="M9 4v16"/>
           </svg>
         </button>
-      </div>
-
-      <div class="sb-hero">
-        <div class="sb-desk-title">全球采购英语</div>
-        <p class="sb-desk-desc">40 集跨国间接采购实战剧集，含真人语音、FSRS 词卡、跟读与商务邮件。</p>
       </div>
 
       <nav class="tabs-bar sb-nav">
@@ -2014,6 +2322,10 @@ body.ios .btn.btn-speak {
 
         <div class="sb-sub-group">
           <div class="sb-group-label">剧集学习</div>
+          <button class="tab-btn" data-tab="episodes">
+            <svg class="sb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>
+            <span class="sb-lbl">剧集</span>
+          </button>
           <button class="tab-btn" data-tab="live">
             <svg class="sb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3.5"/><path d="M10 9.2v5.6l4.8-2.8z"/></svg>
             <span class="sb-lbl">词汇</span>
@@ -2026,10 +2338,6 @@ body.ios .btn.btn-speak {
           <button class="tab-btn" data-tab="review">
             <svg class="sb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 12.2l2.3 2.3 4.7-4.8"/></svg>
             <span class="sb-lbl">复盘测验</span>
-          </button>
-          <button class="tab-btn" data-tab="episodes">
-            <svg class="sb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>
-            <span class="sb-lbl">40 集</span>
           </button>
         </div>
 
@@ -2100,7 +2408,7 @@ body.ios .btn.btn-speak {
             </svg>
           </span>
           <h1 id="deskPageTitle">今日计划与进度</h1>
-          <span class="brand-badge mobile-only-badge">v4.7.2</span>
+          <span class="brand-badge mobile-only-badge">v4.7.3</span>
         </div>
         <div class="top-actions status-pills-row">
           <span class="status-pill"><i class="status-dot"></i><span id="deskAudioStatusPill">真人语音就绪</span></span>
@@ -2158,24 +2466,29 @@ body.ios .btn.btn-speak {
               <button class="seg-btn" data-audio="shadow">0.8x 跟读</button>
               <button class="seg-btn" data-audio="roleplay">Alex 消音</button>
             </div>
-            <div class="seg-group" id="subModeGroup">
-              <button class="seg-btn active" data-sub="bilingual">双语精学</button>
-              <button class="seg-btn" data-sub="en">纯英进阶</button>
-              <button class="seg-btn" data-sub="blind">盲听模式</button>
-            </div>
-            <div class="commute-bar" id="commuteBar">
-              <button id="btnCommuteMode" class="btn commute-toggle" type="button" title="开启后播完本集自动切本季下一集，整季循环播放">通勤连播：关</button>
-              <div class="commute-seasons" id="commuteSeasonGroup" role="group" aria-label="选择通勤循环季">
-                <button class="commute-s-btn" type="button" data-season="S1">S1</button>
-                <button class="commute-s-btn" type="button" data-season="S2">S2</button>
-                <button class="commute-s-btn" type="button" data-season="S3">S3</button>
-                <button class="commute-s-btn" type="button" data-season="S4">S4</button>
+            <details class="player-more-fold" id="playerMoreFold">
+              <summary class="player-more-sum">更多设置 · 字幕 / 通勤 / MP4</summary>
+              <div class="player-more-body">
+                <div class="seg-group" id="subModeGroup">
+                  <button class="seg-btn active" data-sub="bilingual">双语精学</button>
+                  <button class="seg-btn" data-sub="en">纯英进阶</button>
+                  <button class="seg-btn" data-sub="blind">盲听模式</button>
+                </div>
+                <div class="commute-bar" id="commuteBar">
+                  <button id="btnCommuteMode" class="btn commute-toggle" type="button" title="开启后播完本集自动切本季下一集，整季循环播放">通勤连播：关</button>
+                  <div class="commute-seasons" id="commuteSeasonGroup" role="group" aria-label="选择通勤循环季">
+                    <button class="commute-s-btn" type="button" data-season="S1">S1</button>
+                    <button class="commute-s-btn" type="button" data-season="S2">S2</button>
+                    <button class="commute-s-btn" type="button" data-season="S3">S3</button>
+                    <button class="commute-s-btn" type="button" data-season="S4">S4</button>
+                  </div>
+                </div>
+                <div class="hint-bar">
+                  <span>随时点画面 / 空格暂停</span>
+                  <label class="mp4-label">载入本地成片 MP4<input id="mp4Upload" type="file" accept="video/mp4,video/webm" style="display:none" /></label>
+                </div>
               </div>
-            </div>
-            <div class="hint-bar">
-              <span>随时点画面 / 空格暂停</span>
-              <label class="mp4-label">载入本地成片 MP4<input id="mp4Upload" type="file" accept="video/mp4,video/webm" style="display:none" /></label>
-            </div>
+            </details>
           </div>
         </section>
 
@@ -2283,7 +2596,14 @@ body.ios .btn.btn-speak {
                 <button class="btn active" type="button" onclick="switchTab('srs')">FSRS 词卡复习</button>
                 <button class="tab-btn" data-tab="mindmap">场景语块导图</button>
               </div>
-              <div class="srs-toolbar">
+              <div class="srs-compact-bar">
+                <div class="srs-compact-left">
+                  <span id="srsCurrentDeckLabel" class="srs-deck-pill">本集词卡</span>
+                  <span id="srsCompactMeta" class="srs-compact-meta">今日到期 0 · 共 0 张</span>
+                </div>
+                <button id="btnToggleSrsDrawer" class="btn srs-drawer-btn" type="button" onclick="toggleSrsDrawer()">切换卡组 / 导出 ▾</button>
+              </div>
+              <div id="srsDrawer" class="srs-drawer">
                 <div class="btn-group-inline" id="srsScopeGroup">
                   <button class="btn active" data-srs-scope="ep">本集词卡</button>
                   <button class="btn" data-srs-scope="anchors">CFO/采购高频锚点 (34)</button>
@@ -2293,12 +2613,14 @@ body.ios .btn.btn-speak {
                   <button class="btn" data-srs-scope="ops">品类运营术语 (55)</button>
                   <button class="btn" data-srs-scope="mistakes">错题与待复习</button>
                 </div>
-                <div class="btn-group-inline">
-                  <button id="btnExportAnkiEp" class="btn emerald">导出本集 Anki CSV</button>
-                  <button id="btnExportAnkiAll" class="btn">导出全 40 集 Anki CSV</button>
+                <div class="srs-drawer-foot">
+                  <div class="srs-stats" id="srsStatsBar"></div>
+                  <div class="btn-group-inline">
+                    <button id="btnExportAnkiEp" class="btn emerald">导出本集 Anki CSV</button>
+                    <button id="btnExportAnkiAll" class="btn">导出全 40 集 Anki CSV</button>
+                  </div>
                 </div>
               </div>
-              <div class="srs-stats" id="srsStatsBar"></div>
               <div class="srs-card-stage">
                 <div id="srsCardBox" class="srs-card" title="点击翻转词卡查看英文与职场精讲"></div>
               </div>
@@ -2360,8 +2682,9 @@ body.ios .btn.btn-speak {
               </div>
               <div id="spkStage" class="spk-card"></div>
 
-              <div class="ai-byok-box">
-                <div class="section-heading-sm">AI 语音角色扮演（可选，使用自己的 Gemini Key）</div>
+              <details class="panel-fold ai-byok-fold">
+                <summary class="panel-fold-sum">AI 语音角色扮演（可选 · 需自备 Gemini Key）</summary>
+                <div class="ai-byok-box">
                 <div class="feed-sub">选一个角色，按本集剧情跟你开会。支持打字或「说话输入」用英文回答；对方会用对应角色音色回你。没有 Key 时，上方跟读与剧本消音完全离线可用。</div>
                 <div class="v3-row">
                   <select id="v3RpPersona" class="dict-input select-compact">
@@ -2382,6 +2705,7 @@ body.ios .btn.btn-speak {
                   <button id="btnSendAiReply" class="btn primary" onclick="sendByokReply()">发送</button>
                 </div>
               </div>
+              </details>
             </div>
           </div>
 
@@ -2430,7 +2754,7 @@ body.ios .btn.btn-speak {
   <div id="syncModal" class="modal-backdrop" onclick="if(event.target===this) closeSyncModal()">
     <div class="modal-panel">
       <div class="modal-header">
-        <h3 class="modal-title">设置 · 真人音频 · 进度备份 · AI (v4.7.2)</h3>
+        <h3 class="modal-title">设置 · 真人音频 · 进度备份 · AI (v4.7.3)</h3>
         <button class="btn" onclick="closeSyncModal()">关闭</button>
       </div>
 
@@ -8318,6 +8642,16 @@ function jumpToEpisode(epId) {
   }
 }
 
+function toggleSrsDrawer(forceState) {
+  const drawer = document.getElementById("srsDrawer");
+  const btn = document.getElementById("btnToggleSrsDrawer");
+  if (!drawer) return;
+  const open = typeof forceState === "boolean" ? forceState : !drawer.classList.contains("open");
+  drawer.classList.toggle("open", open);
+  if (btn) btn.textContent = open ? "收起卡组与导出 ▴" : "切换卡组 / 导出 ▾";
+}
+window.toggleSrsDrawer = toggleSrsDrawer;
+
 document.querySelectorAll("#srsScopeGroup button").forEach(btn => {
   btn.addEventListener("click", () => {
     document.querySelectorAll("#srsScopeGroup button").forEach(b => b.classList.remove("active"));
@@ -8326,6 +8660,7 @@ document.querySelectorAll("#srsScopeGroup button").forEach(btn => {
     srsState.idx = 0;
     srsState.flipped = false;
     renderSrsView();
+    toggleSrsDrawer(false);
   });
 });
 
@@ -8529,9 +8864,9 @@ function switchTabBase(tabName) {
   document.querySelectorAll(".tab-panel").forEach(p => p.classList.toggle("active", p.id === "tab-" + tabName));
 }
 
-function switchTab(t) { switchTabBase(t); if (t === "today") v3RenderToday(); if (t === "placement") v3RenderPlacement(); if (t === "email") v3RenderEmail(); }
+function switchTab(t) { switchTabBase(t); const ws = document.querySelector(".workspace"); if (ws) ws.scrollTop = 0; if (t === "today") v3RenderToday(); if (t === "placement") v3RenderPlacement(); if (t === "email") v3RenderEmail(); }
 
-const APP_VERSION = "4.7.2";
+const APP_VERSION = "4.7.3";
 
 const V3 = {
   store(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
@@ -8958,6 +9293,11 @@ function renderSrsView() {
     <span class="srs-stat-pill">今日到期：<b>${due}</b></span>
     <span class="srs-stat-pill">进入长期复习：<b>${mastered}</b> / ${TOTAL_TARGETS}</span>
     <span class="srs-stat-pill" title="算法：ts-fsrs 6.0.1（MIT），目标记忆保持率 90%">FSRS-6 平均稳定度：<b>${avgS} 天</b></span>`;
+  const deckNames = { ep: "本集词卡", anchors: "CFO/采购高频锚点", all: "全剧 400 岗位词", chunks: "地道搭配", soft: "职场软表达", ops: "品类运营术语", mistakes: "错题与待复习" };
+  const deckEl = document.getElementById("srsCurrentDeckLabel");
+  const metaEl = document.getElementById("srsCompactMeta");
+  if (deckEl) deckEl.textContent = deckNames[srsState.scope] || "当前词卡";
+  if (metaEl) metaEl.textContent = `今日到期 ${due} · 共 ${srsState.queue.length} 张`;
   const box = document.getElementById("srsCardBox"), rateBar = document.getElementById("srsRateBar");
   if (!srsState.queue.length) { box.innerHTML = `<div class="empty-state">这个卡组暂时没有卡片。可以切到「本集词卡」或「地道搭配」开始。</div>`; rateBar.style.display = "none"; return; }
   const c = srsState.queue[srsState.idx];
@@ -9277,7 +9617,7 @@ function renderSpeakingView() {
       <div style="display:flex;gap:6px;flex-wrap:wrap;">
         <label class="v3-check"><input type="checkbox" ${onlyAlex ? "checked" : ""} onchange="spkState.onlyAlex=this.checked;spkState.idx=0;v3SpkReset();renderSpeakingView()"> 只练 Alex（剧本角色扮演）</label>
         <button class="btn btn-speak" onclick="v3SpeakLine(v3SpkLine(),false,null)">${SPEAK_ICO}<span>听示范</span></button>
-        <button class="btn" onclick="v3SpeakLine(v3SpkLine(),true,null)">慢速示范</button>
+        <button class="btn" onclick="v3SpeakLine(v3SpkLine(),true,null)">${SPEAK_ICO}<span>慢速示范</span></button>
       </div>
     </div>
     ${onlyAlex && prev ? `<div class="v3-cue">${V3.esc(prev.speaker)} 说：${V3.esc(prev.en)} <button class="btn btn-speak" style="padding:3px 9px;min-height:24px;font-size:11px;" onclick="v3SpeakLine(state.script.dialogue[${li - 1}],false,null)">${SPEAK_ICO}<span>听上句</span></button><br><span>轮到你（Alex）接话：</span></div>` : ""}
@@ -10053,7 +10393,7 @@ renderSrsView();
 
   if (!window.uiMotion) {
     window.uiMotion = {
-      version: "4.7.2",
+      version: "4.7.3",
       presets: PRESETS,
       springProgress,
       duration: DEMO_DURATION,
@@ -10576,7 +10916,7 @@ window.v3RpSpeak = async function(text) {
     live: "剧集学习 · 词汇",
     script: "剧集学习 · 台词",
     review: "剧集学习 · 复盘测验",
-    episodes: "剧集学习 · 40 集",
+    episodes: "剧集学习 · 剧集",
     srs: "复习 · 词卡",
     dictation: "复习 · 听写",
     mindmap: "复习 · 导图",

@@ -74,8 +74,8 @@ const check = (name, cond, extra = "") => results.push(`${cond ? "PASS" : "FAIL"
   const appVer = ev("APP_VERSION");
 
   check("加载无报错", errors.length === 0, errors.join(" || "));
-  check("标题含当前版本号 v4.7.2", d.title.includes("v" + appVer) && appVer === "4.7.2", d.title);
-  check("桌面端 UI Motion Craft 引擎已挂载（pointer/landing/panel）", !!w.uiMotion && w.uiMotion.version === "4.7.2" && !!w.uiMotion.presets.landing);
+  check("标题含当前版本号 v4.7.3", d.title.includes("v" + appVer) && appVer === "4.7.3", d.title);
+  check("桌面端 UI Motion Craft 引擎已挂载（pointer/landing/panel）", !!w.uiMotion && w.uiMotion.version === "4.7.3" && !!w.uiMotion.presets.landing);
   check("桌面端 renderAt(t) 乱序拖拽确定性校验通过", !!(w.uiMotion && w.uiMotion.scrubSelfTest().ok));
   check("默认打开今日页", d.getElementById("tab-today").classList.contains("active"));
   check("今日页有 5 个步骤", d.querySelectorAll("#v3TodayStage .v3-step").length === 5);

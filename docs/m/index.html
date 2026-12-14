@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
-<title>GP English 手机版 · v4.7.2 全球采购英语工作台</title>
-<link rel="stylesheet" href="../assets/app.css?v=407c7f3a09" />
+<title>GP English 手机版 · v4.7.3 全球采购英语工作台</title>
+<link rel="stylesheet" href="../assets/app.css?v=9c5e70a564" />
   <link rel="stylesheet" href="../assets/mobile.css?v=7204a0443f" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -26,8 +26,8 @@
               <path d="M8 7h6M8 11h8"/>
             </svg>
           </span>
-          <span class="sb-brand-name">采购英语台</span>
-          <span class="sb-ver">v4.7.2</span>
+          <span class="sb-brand-name">全球采购英语</span>
+          <span class="sb-ver">v4.7.3</span>
         </div>
         <button id="btnTogglePlayer" class="sb-icon-btn" type="button" title="展开或收起剧场播放器" aria-label="切换剧场播放器">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
@@ -35,11 +35,6 @@
             <path d="M9 4v16"/>
           </svg>
         </button>
-      </div>
-
-      <div class="sb-hero">
-        <div class="sb-desk-title">全球采购英语</div>
-        <p class="sb-desk-desc">40 集跨国间接采购实战剧集，含真人语音、FSRS 词卡、跟读与商务邮件。</p>
       </div>
 
       <nav class="tabs-bar sb-nav">
@@ -52,6 +47,10 @@
 
         <div class="sb-sub-group">
           <div class="sb-group-label">剧集学习</div>
+          <button class="tab-btn" data-tab="episodes">
+            <svg class="sb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>
+            <span class="sb-lbl">剧集</span>
+          </button>
           <button class="tab-btn" data-tab="live">
             <svg class="sb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3.5"/><path d="M10 9.2v5.6l4.8-2.8z"/></svg>
             <span class="sb-lbl">词汇</span>
@@ -64,10 +63,6 @@
           <button class="tab-btn" data-tab="review">
             <svg class="sb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 12.2l2.3 2.3 4.7-4.8"/></svg>
             <span class="sb-lbl">复盘测验</span>
-          </button>
-          <button class="tab-btn" data-tab="episodes">
-            <svg class="sb-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>
-            <span class="sb-lbl">40 集</span>
           </button>
         </div>
 
@@ -137,7 +132,7 @@
             </svg>
           </span>
           <h1 id="deskPageTitle">今日计划与进度</h1>
-          <span class="brand-badge mobile-only-badge">v4.7.2</span>
+          <span class="brand-badge mobile-only-badge">v4.7.3</span>
         </div>
         <div class="top-actions status-pills-row">
           <span class="status-pill"><i class="status-dot"></i><span id="deskAudioStatusPill">真人语音就绪</span></span>
@@ -195,24 +190,29 @@
               <button class="seg-btn" data-audio="shadow">0.8x 跟读</button>
               <button class="seg-btn" data-audio="roleplay">Alex 消音</button>
             </div>
-            <div class="seg-group" id="subModeGroup">
-              <button class="seg-btn active" data-sub="bilingual">双语精学</button>
-              <button class="seg-btn" data-sub="en">纯英进阶</button>
-              <button class="seg-btn" data-sub="blind">盲听模式</button>
-            </div>
-            <div class="commute-bar" id="commuteBar">
-              <button id="btnCommuteMode" class="btn commute-toggle" type="button" title="开启后播完本集自动切本季下一集，整季循环播放">通勤连播：关</button>
-              <div class="commute-seasons" id="commuteSeasonGroup" role="group" aria-label="选择通勤循环季">
-                <button class="commute-s-btn" type="button" data-season="S1">S1</button>
-                <button class="commute-s-btn" type="button" data-season="S2">S2</button>
-                <button class="commute-s-btn" type="button" data-season="S3">S3</button>
-                <button class="commute-s-btn" type="button" data-season="S4">S4</button>
+            <details class="player-more-fold" id="playerMoreFold">
+              <summary class="player-more-sum">更多设置 · 字幕 / 通勤 / MP4</summary>
+              <div class="player-more-body">
+                <div class="seg-group" id="subModeGroup">
+                  <button class="seg-btn active" data-sub="bilingual">双语精学</button>
+                  <button class="seg-btn" data-sub="en">纯英进阶</button>
+                  <button class="seg-btn" data-sub="blind">盲听模式</button>
+                </div>
+                <div class="commute-bar" id="commuteBar">
+                  <button id="btnCommuteMode" class="btn commute-toggle" type="button" title="开启后播完本集自动切本季下一集，整季循环播放">通勤连播：关</button>
+                  <div class="commute-seasons" id="commuteSeasonGroup" role="group" aria-label="选择通勤循环季">
+                    <button class="commute-s-btn" type="button" data-season="S1">S1</button>
+                    <button class="commute-s-btn" type="button" data-season="S2">S2</button>
+                    <button class="commute-s-btn" type="button" data-season="S3">S3</button>
+                    <button class="commute-s-btn" type="button" data-season="S4">S4</button>
+                  </div>
+                </div>
+                <div class="hint-bar">
+                  <span>随时点画面 / 空格暂停</span>
+                  <label class="mp4-label">载入本地成片 MP4<input id="mp4Upload" type="file" accept="video/mp4,video/webm" style="display:none" /></label>
+                </div>
               </div>
-            </div>
-            <div class="hint-bar">
-              <span>随时点画面 / 空格暂停</span>
-              <label class="mp4-label">载入本地成片 MP4<input id="mp4Upload" type="file" accept="video/mp4,video/webm" style="display:none" /></label>
-            </div>
+            </details>
           </div>
         </section>
 
@@ -320,7 +320,14 @@
                 <button class="btn active" type="button" onclick="switchTab('srs')">FSRS 词卡复习</button>
                 <button class="tab-btn" data-tab="mindmap">场景语块导图</button>
               </div>
-              <div class="srs-toolbar">
+              <div class="srs-compact-bar">
+                <div class="srs-compact-left">
+                  <span id="srsCurrentDeckLabel" class="srs-deck-pill">本集词卡</span>
+                  <span id="srsCompactMeta" class="srs-compact-meta">今日到期 0 · 共 0 张</span>
+                </div>
+                <button id="btnToggleSrsDrawer" class="btn srs-drawer-btn" type="button" onclick="toggleSrsDrawer()">切换卡组 / 导出 ▾</button>
+              </div>
+              <div id="srsDrawer" class="srs-drawer">
                 <div class="btn-group-inline" id="srsScopeGroup">
                   <button class="btn active" data-srs-scope="ep">本集词卡</button>
                   <button class="btn" data-srs-scope="anchors">CFO/采购高频锚点 (34)</button>
@@ -330,12 +337,14 @@
                   <button class="btn" data-srs-scope="ops">品类运营术语 (55)</button>
                   <button class="btn" data-srs-scope="mistakes">错题与待复习</button>
                 </div>
-                <div class="btn-group-inline">
-                  <button id="btnExportAnkiEp" class="btn emerald">导出本集 Anki CSV</button>
-                  <button id="btnExportAnkiAll" class="btn">导出全 40 集 Anki CSV</button>
+                <div class="srs-drawer-foot">
+                  <div class="srs-stats" id="srsStatsBar"></div>
+                  <div class="btn-group-inline">
+                    <button id="btnExportAnkiEp" class="btn emerald">导出本集 Anki CSV</button>
+                    <button id="btnExportAnkiAll" class="btn">导出全 40 集 Anki CSV</button>
+                  </div>
                 </div>
               </div>
-              <div class="srs-stats" id="srsStatsBar"></div>
               <div class="srs-card-stage">
                 <div id="srsCardBox" class="srs-card" title="点击翻转词卡查看英文与职场精讲"></div>
               </div>
@@ -397,8 +406,9 @@
               </div>
               <div id="spkStage" class="spk-card"></div>
 
-              <div class="ai-byok-box">
-                <div class="section-heading-sm">AI 语音角色扮演（可选，使用自己的 Gemini Key）</div>
+              <details class="panel-fold ai-byok-fold">
+                <summary class="panel-fold-sum">AI 语音角色扮演（可选 · 需自备 Gemini Key）</summary>
+                <div class="ai-byok-box">
                 <div class="feed-sub">选一个角色，按本集剧情跟你开会。支持打字或「说话输入」用英文回答；对方会用对应角色音色回你。没有 Key 时，上方跟读与剧本消音完全离线可用。</div>
                 <div class="v3-row">
                   <select id="v3RpPersona" class="dict-input select-compact">
@@ -419,6 +429,7 @@
                   <button id="btnSendAiReply" class="btn primary" onclick="sendByokReply()">发送</button>
                 </div>
               </div>
+              </details>
             </div>
           </div>
 
@@ -467,7 +478,7 @@
   <div id="syncModal" class="modal-backdrop" onclick="if(event.target===this) closeSyncModal()">
     <div class="modal-panel">
       <div class="modal-header">
-        <h3 class="modal-title">设置 · 真人音频 · 进度备份 · AI (v4.7.2)</h3>
+        <h3 class="modal-title">设置 · 真人音频 · 进度备份 · AI (v4.7.3)</h3>
         <button class="btn" onclick="closeSyncModal()">关闭</button>
       </div>
 
@@ -534,9 +545,9 @@
 <script src="../assets/ts-fsrs.umd.js?v=7b043274af"></script>
 <script src="../assets/dict_email.js?v=a172a99b25"></script>
 <script src="../assets/data.js?v=acf8830058"></script>
-<script src="../assets/app.js?v=a33776282f"></script>
-<script src="../assets/v4_engine.js?v=a914e8d5d5"></script>
-<script src="../assets/mobile.js?v=9b6fc05715"></script>
+<script src="../assets/app.js?v=afaab450e0"></script>
+<script src="../assets/v4_engine.js?v=86a0a35ede"></script>
+<script src="../assets/mobile.js?v=773873dc11"></script>
 <script>
 if ('serviceWorker' in navigator && location.protocol === 'https:') {
   navigator.serviceWorker.register('../sw.js', { scope: '../' }).catch(function () {});
