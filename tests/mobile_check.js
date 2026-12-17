@@ -43,7 +43,7 @@ setTimeout(() => {
   const tabs = [...d.querySelectorAll(".ios-tab")];
   check("底部 5 个标签", tabs.length === 5, tabs.map(t => t.textContent.trim()).join("/"));
   check("body 带 ios 样式", d.body.classList.contains("ios"));
-  check("手机版标题含 v4.7.4", d.title.includes("v4.7.4"), d.title);
+  check("手机版标题含 v4.7.5", d.title.includes("v4.7.5"), d.title);
 
   const mCss = [...d.querySelectorAll("style")].map(x => x.textContent).join("\n");
   check("手机端人物窗口为正方形（最大 280px）", /body\.ios \.stage-viewport\s*\{[^}]*width:\s*min\(100%,\s*280px\)[^}]*aspect-ratio:\s*1\s*\/\s*1/.test(mCss));
@@ -72,13 +72,14 @@ setTimeout(() => {
   check("手机端设置含加密口令、邮件默认不同步开关与正式语音模型", !!d.getElementById("v4GistPassphrase") && d.getElementById("v4GistSyncEmail")?.checked === false && w.V4_AI_CONFIG?.ttsModel === "gemini-3.8-flash-lite-tts");
   check("手机端学习目标自动计入软表达与品类术语（1187）", w.eval("TOTAL_TARGETS") === 1187, String(w.eval("TOTAL_TARGETS")));
   check("手机端含通勤连播按钮与四季切换", !!d.getElementById("btnCommuteMode") && d.querySelectorAll("#commuteSeasonGroup .commute-s-btn").length === 4);
+  check("手机端同样启用「每句只播一个声音」保护", w.eval("typeof v3IsAbortErr") === "function" && w.eval("typeof window.v4StopWordAudio") === "function" && w.eval("typeof v3Audio.gen") === "number");
   check("复习角标同步", d.getElementById("iosBadge-review") !== null);
   check("手机端词卡下拉选框与底部折叠统计/Anki", !!d.getElementById("iosSrsScopeSelect") && d.getElementById("iosSrsScopeSelect").options.length >= 7 && !!d.getElementById("iosSrsMoreFold"));
   check("手机端播放器倍速/字幕/通勤收纳折叠", !!d.getElementById("iosPlayerOptsFold") && !!d.getElementById("iosPlayerOptsSummary"));
   check("手机端导图下拉选框与 AI 角色扮演折叠", !!d.getElementById("iosMmSelect") && !!d.getElementById("iosAiRpFold"));
   tabs[3].click();
   check("手机端口语页隐藏剧集播放器（首屏直达跟读）", d.body.getAttribute("data-group") === "speak");
-  check("手机端 UI Motion Craft 引擎已挂载（含 pointer/landing/panel 弹簧预设）", !!w.uiMotion && w.uiMotion.version === "4.7.4" && !!w.uiMotion.presets.pointer && !!w.uiMotion.presets.landing && !!w.uiMotion.presets.panel);
+  check("手机端 UI Motion Craft 引擎已挂载（含 pointer/landing/panel 弹簧预设）", !!w.uiMotion && w.uiMotion.version === "4.7.5" && !!w.uiMotion.presets.pointer && !!w.uiMotion.presets.landing && !!w.uiMotion.presets.panel);
   const scrub = w.uiMotion && w.uiMotion.scrubSelfTest ? w.uiMotion.scrubSelfTest() : { ok: false };
   check("手机端 renderAt(t) 乱序拖拽确定性校验通过（t=3.2->0.4->3.2 一致）", scrub.ok === true);
   check("手机端分段弹簧滑块、词卡滚动数字槽、标题双层淡入层与抽屉拖拽手柄齐全", !!d.querySelector(".ios-seg-thumb") && !!d.getElementById("iosOdoDue") && !!d.getElementById("iosOdoTotal") && !!d.getElementById("iosTitleGhost") && !!d.querySelector(".ios-sheet-handle"));

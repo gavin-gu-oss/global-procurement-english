@@ -1,6 +1,6 @@
-/* Service worker v4.7.4: keeps the app usable offline after the first visit.
+/* Service worker v4.7.5: keeps the app usable offline after the first visit.
    iPhone Safari audio fix: Range requests and audio files bypass Cache API (network-only) so HTTP 206 playback & seeking never break. */
-const CACHE = "gpe-4.7.4-588c368373";
+const CACHE = "gpe-4.7.5-1de9d6cd26";
 const PRECACHE = [
   "./",
   "./index.html",

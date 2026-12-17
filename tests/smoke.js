@@ -74,8 +74,8 @@ const check = (name, cond, extra = "") => results.push(`${cond ? "PASS" : "FAIL"
   const appVer = ev("APP_VERSION");
 
   check("加载无报错", errors.length === 0, errors.join(" || "));
-  check("标题含当前版本号 v4.7.4", d.title.includes("v" + appVer) && appVer === "4.7.4", d.title);
-  check("桌面端 UI Motion Craft 引擎已挂载（pointer/landing/panel）", !!w.uiMotion && w.uiMotion.version === "4.7.4" && !!w.uiMotion.presets.landing);
+  check("标题含当前版本号 v4.7.5", d.title.includes("v" + appVer) && appVer === "4.7.5", d.title);
+  check("桌面端 UI Motion Craft 引擎已挂载（pointer/landing/panel）", !!w.uiMotion && w.uiMotion.version === "4.7.5" && !!w.uiMotion.presets.landing);
   check("桌面端 renderAt(t) 乱序拖拽确定性校验通过", !!(w.uiMotion && w.uiMotion.scrubSelfTest().ok));
   const cssText = [...d.querySelectorAll("style")].map(x => x.textContent).join("\n");
   check("人物窗口为正方形（aspect-ratio 1:1，桌面端按屏高收缩）", /\.stage-viewport\s*\{[^}]*aspect-ratio:\s*1\s*\/\s*1/.test(cssText) && /body:not\(\.ios\) \.stage-viewport\s*\{[^}]*calc\(100vh - 380px\)[^}]*aspect-ratio:\s*1\s*\/\s*1/.test(cssText));
@@ -257,6 +257,36 @@ const check = (name, cond, extra = "") => results.push(`${cond ? "PASS" : "FAIL"
   const swPath = path.resolve(__dirname, "../docs/sw.js");
   const swSrc = fs.existsSync(swPath) ? fs.readFileSync(swPath, "utf8") : "";
   check("Service Worker 对 Range 请求与音频目录走网络直连（防 iPhone 206 故障）", swSrc.includes('req.headers.has("range")') && swSrc.includes("AUDIO_RE") && !swSrc.includes("if (r.ok)"));
+
+  // v4.7.5: one voice per line. A play() that is aborted because the next line started
+  // must not start the computer voice for the old line.
+  {
+    const realPlay = w.HTMLMediaElement.prototype.play;
+    let calls = 0;
+    w.HTMLMediaElement.prototype.play = function () {
+      calls++;
+      const el = this;
+      if (calls === 1) return new Promise((_, rej) => setTimeout(() => { const e = new Error("The play() request was interrupted by a new load request."); e.name = "AbortError"; rej(e); }, 5));
+      setTimeout(() => el.onended && el.onended(), 15);
+      return Promise.resolve();
+    };
+    w.__spoken = 0; w.__ends = [];
+    ev("pausePlayback(); const L = state.script.dialogue; v3PlayClip(state.epId, L[0], false, () => __ends.push('A')); v3PlayClip(state.epId, L[1], false, () => __ends.push('B'));");
+    await sleep(60);
+    check("换句时被打断的上一句不会再冒出电脑音（每句只一个声音）", w.__spoken === 0 && w.__ends.join(",") === "B", `spoken=${w.__spoken} ends=${w.__ends.join(",")}`);
+    w.HTMLMediaElement.prototype.play = function () { const e = new Error("no source"); e.name = "NotSupportedError"; return Promise.reject(e); };
+    w.__spoken = 0; w.__ends = [];
+    ev("v3PlayClip(state.epId, state.script.dialogue[2], false, () => __ends.push('C'));");
+    await sleep(40);
+    check("真人音频加载失败时才回退电脑音，且只读一次", w.__spoken === 1 && w.__ends.join(",") === "C", `spoken=${w.__spoken} ends=${w.__ends.join(",")}`);
+    w.HTMLMediaElement.prototype.play = function () { return new Promise((_, rej) => setTimeout(() => { const e = new Error("aborted"); e.name = "AbortError"; rej(e); }, 5)); };
+    w.__spoken = 0;
+    ev("speakWord('negotiate'); speakWord('supplier');");
+    await sleep(40);
+    check("连点两个词朗读不会叠出电脑音", w.__spoken === 0, `spoken=${w.__spoken}`);
+    w.HTMLMediaElement.prototype.play = realPlay;
+    ev("pausePlayback()");
+  }
 
   // Today after activity
   ev("switchTab('today')");

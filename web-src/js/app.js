@@ -1313,7 +1313,17 @@ function exportAnkiCsv(allEpisodes) {
 
 const K_AUDIO_BASE = "gpe_v3_audio_base";
 
-const v3Audio = { urls: {}, el: new Audio(), db: null, count: 0 };
+const v3Audio = { urls: {}, el: new Audio(), db: null, count: 0, gen: 0 };
+
+/* v4.7.5: one voice at a time. Every new playback (or a pause) bumps v3Audio.gen,
+   so callbacks from an older clip or utterance (play() promise rejected with AbortError
+   when the src changes, cancelled speech firing onerror, etc.) are ignored instead of
+   starting the computer voice for the previous line. */
+function v3IsAbortErr(err) { return !!err && (err.name === "AbortError" || /abort|interrupt/i.test(String(err.message || ""))); }
+function v3StopOtherAudio() {
+  if ("speechSynthesis" in window) { try { window.speechSynthesis.cancel(); } catch (e) {} }
+  if (typeof window.v4StopWordAudio === "function") window.v4StopWordAudio();
+}
 
 function v3IdbOpen() {
   return new Promise((res) => {
@@ -1388,18 +1398,28 @@ function v3PlayClip(epId, line, slow, onEnd) {
   if (!url && slow) { url = v3ClipUrl(epId, line, false); rate = 0.8; }
   if (!url) return false;
   const a = v3Audio.el;
+  const g = ++v3Audio.gen; const live = () => g === v3Audio.gen;
   a.onended = null; a.onerror = null; a.pause();
+  v3StopOtherAudio();
   a.src = url; a.playbackRate = rate;
-  let done = false; const fin = () => { if (done) return; done = true; onEnd && onEnd(); };
+  let done = false; const fin = () => { if (done || !live()) return; done = true; onEnd && onEnd(); };
+  const fallback = () => { if (done || !live()) return; done = true; v3SpeakTts(line, slow ? 0.78 : 0.96, onEnd); };
   a.onended = fin;
-  a.onerror = () => { if (!done) { done = true; v3SpeakTts(line, slow ? 0.78 : 0.96, onEnd); } };
-  a.play().catch(() => { if (!done) { done = true; v3SpeakTts(line, slow ? 0.78 : 0.96, onEnd); } });
+  a.onerror = fallback; // the MP3 really failed to load: only then use the computer voice
+  const p = a.play();
+  if (p && p.catch) p.catch((err) => {
+    if (done || !live() || v3IsAbortErr(err)) return; // superseded by a newer line / paused: stay silent
+    if (err && err.name === "NotAllowedError") { done = true; pausePlayback(); return; } // autoplay blocked: wait for the next tap
+    fallback();
+  });
   return true;
 }
 
 function v3SpeakTts(line, rate, onEnd) {
   if (!("speechSynthesis" in window)) { setTimeout(() => onEnd && onEnd(), 2500); return; }
   window.speechSynthesis.cancel();
+  const g = ++v3Audio.gen; let ttsDone = false;
+  const ttsFin = () => { if (ttsDone || g !== v3Audio.gen) return; ttsDone = true; onEnd && onEnd(); };
   const utt = new SpeechSynthesisUtterance(line.en);
   const cMeta = CAST_META.find(c => c.name === line.speaker) || CAST_META[0];
   utt.lang = cMeta.lang;
@@ -1407,7 +1427,7 @@ function v3SpeakTts(line, rate, onEnd) {
   const v = voices.find(x => x.lang === cMeta.lang) || voices.find(x => x.lang.startsWith("en"));
   if (v) utt.voice = v;
   utt.rate = rate;
-  utt.onend = () => onEnd && onEnd(); utt.onerror = () => onEnd && onEnd();
+  utt.onend = ttsFin; utt.onerror = ttsFin;
   window.speechSynthesis.speak(utt);
 }
 
@@ -1415,7 +1435,7 @@ function v3SpeakLine(line, slow, onEnd) {
   if (!v3PlayClip(state.epId, line, slow, onEnd)) v3SpeakTts(line, slow ? 0.78 : 0.96, onEnd);
 }
 
-function pausePlayback() { try { v3Audio.el.pause(); v3Audio.el.onended = null; } catch (e) {} pausePlaybackBase(); }
+function pausePlayback() { v3Audio.gen++; try { v3Audio.el.pause(); v3Audio.el.onended = null; v3Audio.el.onerror = null; } catch (e) {} if (typeof window.v4StopWordAudio === "function") window.v4StopWordAudio(); pausePlaybackBase(); }
 
 function speakCurrentLine() {
   const lines = state.script?.dialogue || [];
@@ -2339,7 +2359,7 @@ renderSrsView();
 
   if (!window.uiMotion) {
     window.uiMotion = {
-      version: "4.7.4",
+      version: "4.7.5",
       presets: PRESETS,
       springProgress,
       duration: DEMO_DURATION,

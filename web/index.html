@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-<title>Global Procurement English · v4.7.4 全球采购英语工作台</title>
+<title>Global Procurement English · v4.7.5 全球采购英语工作台</title>
 <style>
 /* ==========================================================================
    Global Procurement English · v4.3.0 Swiss Editorial Design System
@@ -2309,7 +2309,7 @@ body:not(.ios) .theater-inline-bar .tab-btn {
             </svg>
           </span>
           <span class="sb-brand-name">全球采购英语</span>
-          <span class="sb-ver">v4.7.4</span>
+          <span class="sb-ver">v4.7.5</span>
         </div>
         <button id="btnTogglePlayer" class="sb-icon-btn" type="button" title="展开或收起剧场播放器" aria-label="切换剧场播放器">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
@@ -2415,7 +2415,7 @@ body:not(.ios) .theater-inline-bar .tab-btn {
             </svg>
           </span>
           <h1 id="deskPageTitle">今日计划与进度</h1>
-          <span class="brand-badge mobile-only-badge">v4.7.4</span>
+          <span class="brand-badge mobile-only-badge">v4.7.5</span>
         </div>
         <div class="top-actions status-pills-row">
           <span class="status-pill"><i class="status-dot"></i><span id="deskAudioStatusPill">真人语音就绪</span></span>
@@ -2761,7 +2761,7 @@ body:not(.ios) .theater-inline-bar .tab-btn {
   <div id="syncModal" class="modal-backdrop" onclick="if(event.target===this) closeSyncModal()">
     <div class="modal-panel">
       <div class="modal-header">
-        <h3 class="modal-title">设置 · 真人音频 · 进度备份 · AI (v4.7.4)</h3>
+        <h3 class="modal-title">设置 · 真人音频 · 进度备份 · AI (v4.7.5)</h3>
         <button class="btn" onclick="closeSyncModal()">关闭</button>
       </div>
 
@@ -8875,7 +8875,7 @@ function switchTabBase(tabName) {
 
 function switchTab(t) { switchTabBase(t); const ws = document.querySelector(".workspace"); if (ws) ws.scrollTop = 0; if (t === "today") v3RenderToday(); if (t === "placement") v3RenderPlacement(); if (t === "email") v3RenderEmail(); }
 
-const APP_VERSION = "4.7.4";
+const APP_VERSION = "4.7.5";
 
 const V3 = {
   store(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
@@ -9376,7 +9376,17 @@ function exportAnkiCsv(allEpisodes) {
 
 const K_AUDIO_BASE = "gpe_v3_audio_base";
 
-const v3Audio = { urls: {}, el: new Audio(), db: null, count: 0 };
+const v3Audio = { urls: {}, el: new Audio(), db: null, count: 0, gen: 0 };
+
+/* v4.7.5: one voice at a time. Every new playback (or a pause) bumps v3Audio.gen,
+   so callbacks from an older clip or utterance (play() promise rejected with AbortError
+   when the src changes, cancelled speech firing onerror, etc.) are ignored instead of
+   starting the computer voice for the previous line. */
+function v3IsAbortErr(err) { return !!err && (err.name === "AbortError" || /abort|interrupt/i.test(String(err.message || ""))); }
+function v3StopOtherAudio() {
+  if ("speechSynthesis" in window) { try { window.speechSynthesis.cancel(); } catch (e) {} }
+  if (typeof window.v4StopWordAudio === "function") window.v4StopWordAudio();
+}
 
 function v3IdbOpen() {
   return new Promise((res) => {
@@ -9451,18 +9461,28 @@ function v3PlayClip(epId, line, slow, onEnd) {
   if (!url && slow) { url = v3ClipUrl(epId, line, false); rate = 0.8; }
   if (!url) return false;
   const a = v3Audio.el;
+  const g = ++v3Audio.gen; const live = () => g === v3Audio.gen;
   a.onended = null; a.onerror = null; a.pause();
+  v3StopOtherAudio();
   a.src = url; a.playbackRate = rate;
-  let done = false; const fin = () => { if (done) return; done = true; onEnd && onEnd(); };
+  let done = false; const fin = () => { if (done || !live()) return; done = true; onEnd && onEnd(); };
+  const fallback = () => { if (done || !live()) return; done = true; v3SpeakTts(line, slow ? 0.78 : 0.96, onEnd); };
   a.onended = fin;
-  a.onerror = () => { if (!done) { done = true; v3SpeakTts(line, slow ? 0.78 : 0.96, onEnd); } };
-  a.play().catch(() => { if (!done) { done = true; v3SpeakTts(line, slow ? 0.78 : 0.96, onEnd); } });
+  a.onerror = fallback; // the MP3 really failed to load: only then use the computer voice
+  const p = a.play();
+  if (p && p.catch) p.catch((err) => {
+    if (done || !live() || v3IsAbortErr(err)) return; // superseded by a newer line / paused: stay silent
+    if (err && err.name === "NotAllowedError") { done = true; pausePlayback(); return; } // autoplay blocked: wait for the next tap
+    fallback();
+  });
   return true;
 }
 
 function v3SpeakTts(line, rate, onEnd) {
   if (!("speechSynthesis" in window)) { setTimeout(() => onEnd && onEnd(), 2500); return; }
   window.speechSynthesis.cancel();
+  const g = ++v3Audio.gen; let ttsDone = false;
+  const ttsFin = () => { if (ttsDone || g !== v3Audio.gen) return; ttsDone = true; onEnd && onEnd(); };
   const utt = new SpeechSynthesisUtterance(line.en);
   const cMeta = CAST_META.find(c => c.name === line.speaker) || CAST_META[0];
   utt.lang = cMeta.lang;
@@ -9470,7 +9490,7 @@ function v3SpeakTts(line, rate, onEnd) {
   const v = voices.find(x => x.lang === cMeta.lang) || voices.find(x => x.lang.startsWith("en"));
   if (v) utt.voice = v;
   utt.rate = rate;
-  utt.onend = () => onEnd && onEnd(); utt.onerror = () => onEnd && onEnd();
+  utt.onend = ttsFin; utt.onerror = ttsFin;
   window.speechSynthesis.speak(utt);
 }
 
@@ -9478,7 +9498,7 @@ function v3SpeakLine(line, slow, onEnd) {
   if (!v3PlayClip(state.epId, line, slow, onEnd)) v3SpeakTts(line, slow ? 0.78 : 0.96, onEnd);
 }
 
-function pausePlayback() { try { v3Audio.el.pause(); v3Audio.el.onended = null; } catch (e) {} pausePlaybackBase(); }
+function pausePlayback() { v3Audio.gen++; try { v3Audio.el.pause(); v3Audio.el.onended = null; v3Audio.el.onerror = null; } catch (e) {} if (typeof window.v4StopWordAudio === "function") window.v4StopWordAudio(); pausePlaybackBase(); }
 
 function speakCurrentLine() {
   const lines = state.script?.dialogue || [];
@@ -10402,7 +10422,7 @@ renderSrsView();
 
   if (!window.uiMotion) {
     window.uiMotion = {
-      version: "4.7.4",
+      version: "4.7.5",
       presets: PRESETS,
       springProgress,
       duration: DEMO_DURATION,
@@ -10502,6 +10522,9 @@ const V4_VOICE_MAP = {
   Marcus: "Puck", Kenji: "Orus", Elena: "Aoede"
 };
 const v4WordAudioEl = new Audio();
+let v4WordGen = 0;
+/* v4.7.5: stop the word/sentence player; a stale play() rejection is then ignored */
+window.v4StopWordAudio = function() { v4WordGen++; try { v4WordAudioEl.pause(); v4WordAudioEl.onerror = null; } catch (e) {} };
 
 /* v4.1.0 Auto-detect GitHub Pages / HTTP(S) static audio root so online users need ZERO manual import */
 function v4OnlineAudioRoot() {
@@ -10757,10 +10780,18 @@ window.speakWord = function(word) {
   if (url) {
     try {
       if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+      const g = ++v4WordGen; let fell = false;
+      const fallback = () => { if (fell || g !== v4WordGen) return; fell = true; v4FallbackSpeakWord(word); };
       v4WordAudioEl.pause();
+      v4WordAudioEl.onerror = fallback; // file missing / failed to load
       v4WordAudioEl.src = url;
       v4WordAudioEl.playbackRate = 1.0;
-      v4WordAudioEl.play().catch(() => v4FallbackSpeakWord(word));
+      const p = v4WordAudioEl.play();
+      if (p && p.catch) p.catch((err) => {
+        if (g !== v4WordGen || (typeof v3IsAbortErr === "function" && v3IsAbortErr(err))) return; // replaced by a newer clip
+        if (err && err.name === "NotAllowedError") return; // blocked until the next tap; no computer voice on top
+        fallback();
+      });
       return;
     } catch (e) {}
   }
@@ -10855,10 +10886,14 @@ window.v3RpSpeak = async function(text) {
           for (let i = 0; i < bin.length; i++) pcm[i] = bin.charCodeAt(i);
           const blob = v4PcmToWavBlob(pcm, 24000);
           const u = URL.createObjectURL(blob);
+          if (typeof v3Audio !== "undefined") { v3Audio.gen++; try { v3Audio.el.pause(); } catch (e) {} }
+          v4WordGen++;
           v4WordAudioEl.pause();
+          v4WordAudioEl.onerror = null;
           v4WordAudioEl.src = u;
           v4WordAudioEl.onended = () => URL.revokeObjectURL(u);
-          await v4WordAudioEl.play();
+          try { await v4WordAudioEl.play(); }
+          catch (pe) { if (pe && pe.name === "AbortError") return; throw pe; } // replaced by newer audio: no computer voice on top
           return;
         }
       }

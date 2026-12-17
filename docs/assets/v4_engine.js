@@ -8,6 +8,9 @@ const V4_VOICE_MAP = {
   Marcus: "Puck", Kenji: "Orus", Elena: "Aoede"
 };
 const v4WordAudioEl = new Audio();
+let v4WordGen = 0;
+/* v4.7.5: stop the word/sentence player; a stale play() rejection is then ignored */
+window.v4StopWordAudio = function() { v4WordGen++; try { v4WordAudioEl.pause(); v4WordAudioEl.onerror = null; } catch (e) {} };
 
 /* v4.1.0 Auto-detect GitHub Pages / HTTP(S) static audio root so online users need ZERO manual import */
 function v4OnlineAudioRoot() {
@@ -263,10 +266,18 @@ window.speakWord = function(word) {
   if (url) {
     try {
       if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+      const g = ++v4WordGen; let fell = false;
+      const fallback = () => { if (fell || g !== v4WordGen) return; fell = true; v4FallbackSpeakWord(word); };
       v4WordAudioEl.pause();
+      v4WordAudioEl.onerror = fallback; // file missing / failed to load
       v4WordAudioEl.src = url;
       v4WordAudioEl.playbackRate = 1.0;
-      v4WordAudioEl.play().catch(() => v4FallbackSpeakWord(word));
+      const p = v4WordAudioEl.play();
+      if (p && p.catch) p.catch((err) => {
+        if (g !== v4WordGen || (typeof v3IsAbortErr === "function" && v3IsAbortErr(err))) return; // replaced by a newer clip
+        if (err && err.name === "NotAllowedError") return; // blocked until the next tap; no computer voice on top
+        fallback();
+      });
       return;
     } catch (e) {}
   }
@@ -361,10 +372,14 @@ window.v3RpSpeak = async function(text) {
           for (let i = 0; i < bin.length; i++) pcm[i] = bin.charCodeAt(i);
           const blob = v4PcmToWavBlob(pcm, 24000);
           const u = URL.createObjectURL(blob);
+          if (typeof v3Audio !== "undefined") { v3Audio.gen++; try { v3Audio.el.pause(); } catch (e) {} }
+          v4WordGen++;
           v4WordAudioEl.pause();
+          v4WordAudioEl.onerror = null;
           v4WordAudioEl.src = u;
           v4WordAudioEl.onended = () => URL.revokeObjectURL(u);
-          await v4WordAudioEl.play();
+          try { await v4WordAudioEl.play(); }
+          catch (pe) { if (pe && pe.name === "AbortError") return; throw pe; } // replaced by newer audio: no computer voice on top
           return;
         }
       }
