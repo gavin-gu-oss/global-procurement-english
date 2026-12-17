@@ -528,7 +528,10 @@ body[data-theater="closed"] .player-card {
 .stage-viewport {
   position: relative;
   width: 100%;
-  height: 256px;
+  max-width: 420px;
+  aspect-ratio: 1 / 1;
+  height: auto;
+  align-self: center;
   flex-shrink: 0;
   border-radius: var(--r-card);
   overflow: hidden;
@@ -2090,8 +2093,12 @@ body:not(.ios) .theater-inline-bar .tab-btn {
     padding: 12px;
     gap: 9px;
   }
+  /* v4.7.4: square portrait window; shrinks with short screens so the whole card still fits one viewport */
   body:not(.ios) .stage-viewport {
-    height: clamp(144px, 22vh, 198px);
+    width: min(100%, max(200px, calc(100vh - 380px)));
+    max-width: none;
+    height: auto;
+    aspect-ratio: 1 / 1;
   }
   body:not(.ios) .stage-subs-dock {
     min-height: 76px;

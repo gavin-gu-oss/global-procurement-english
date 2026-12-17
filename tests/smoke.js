@@ -74,9 +74,11 @@ const check = (name, cond, extra = "") => results.push(`${cond ? "PASS" : "FAIL"
   const appVer = ev("APP_VERSION");
 
   check("加载无报错", errors.length === 0, errors.join(" || "));
-  check("标题含当前版本号 v4.7.3", d.title.includes("v" + appVer) && appVer === "4.7.3", d.title);
-  check("桌面端 UI Motion Craft 引擎已挂载（pointer/landing/panel）", !!w.uiMotion && w.uiMotion.version === "4.7.3" && !!w.uiMotion.presets.landing);
+  check("标题含当前版本号 v4.7.4", d.title.includes("v" + appVer) && appVer === "4.7.4", d.title);
+  check("桌面端 UI Motion Craft 引擎已挂载（pointer/landing/panel）", !!w.uiMotion && w.uiMotion.version === "4.7.4" && !!w.uiMotion.presets.landing);
   check("桌面端 renderAt(t) 乱序拖拽确定性校验通过", !!(w.uiMotion && w.uiMotion.scrubSelfTest().ok));
+  const cssText = [...d.querySelectorAll("style")].map(x => x.textContent).join("\n");
+  check("人物窗口为正方形（aspect-ratio 1:1，桌面端按屏高收缩）", /\.stage-viewport\s*\{[^}]*aspect-ratio:\s*1\s*\/\s*1/.test(cssText) && /body:not\(\.ios\) \.stage-viewport\s*\{[^}]*calc\(100vh - 380px\)[^}]*aspect-ratio:\s*1\s*\/\s*1/.test(cssText));
   check("默认打开今日页", d.getElementById("tab-today").classList.contains("active"));
   check("今日页有 5 个步骤", d.querySelectorAll("#v3TodayStage .v3-step").length === 5);
   check("ts-fsrs 已载入", ev("!!FSRS_ENGINE"));

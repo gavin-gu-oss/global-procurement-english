@@ -233,9 +233,12 @@ body.ios .player-card {
   gap: 8px;
 }
 body.ios .stage-viewport {
-  aspect-ratio: auto;
-  height: 168px;
-  max-height: 168px;
+  /* v4.7.4: square portrait window (was a 168px strip that cut off heads) */
+  width: min(100%, 280px);
+  aspect-ratio: 1 / 1;
+  height: auto;
+  max-height: none;
+  align-self: center;
   border-radius: var(--ios-r-inner);
   overflow: hidden;
 }

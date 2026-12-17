@@ -140,6 +140,8 @@ function renderStage() {
   const cMeta = CAST_META.find(c => c.name === sp) || CAST_META[0];
   const img = document.getElementById("stageImg");
   img.src = CHAR_IMAGES[sp] || CHAR_IMAGES["Alex"];
+  // v4.7.4: per-portrait focus in the square window (Elena's source image has a caption strip at the top)
+  img.style.objectPosition = ({ Elena: "center 75%" })[sp] || "";
   img.classList.toggle("playing", state.isPlaying);
   document.getElementById("stageSpeaker").textContent = `${sp} · ${cMeta.accent.split(" ")[0]}`;
 
@@ -2337,7 +2339,7 @@ renderSrsView();
 
   if (!window.uiMotion) {
     window.uiMotion = {
-      version: "4.7.3",
+      version: "4.7.4",
       presets: PRESETS,
       springProgress,
       duration: DEMO_DURATION,

@@ -43,8 +43,10 @@ setTimeout(() => {
   const tabs = [...d.querySelectorAll(".ios-tab")];
   check("底部 5 个标签", tabs.length === 5, tabs.map(t => t.textContent.trim()).join("/"));
   check("body 带 ios 样式", d.body.classList.contains("ios"));
-  check("手机版标题含 v4.7.3", d.title.includes("v4.7.3"), d.title);
+  check("手机版标题含 v4.7.4", d.title.includes("v4.7.4"), d.title);
 
+  const mCss = [...d.querySelectorAll("style")].map(x => x.textContent).join("\n");
+  check("手机端人物窗口为正方形（最大 280px）", /body\.ios \.stage-viewport\s*\{[^}]*width:\s*min\(100%,\s*280px\)[^}]*aspect-ratio:\s*1\s*\/\s*1/.test(mCss));
   const all = new Set();
   d.querySelectorAll(".tab-btn").forEach(b => all.add(b.dataset.tab));
   const covered = new Set();
@@ -76,7 +78,7 @@ setTimeout(() => {
   check("手机端导图下拉选框与 AI 角色扮演折叠", !!d.getElementById("iosMmSelect") && !!d.getElementById("iosAiRpFold"));
   tabs[3].click();
   check("手机端口语页隐藏剧集播放器（首屏直达跟读）", d.body.getAttribute("data-group") === "speak");
-  check("手机端 UI Motion Craft 引擎已挂载（含 pointer/landing/panel 弹簧预设）", !!w.uiMotion && w.uiMotion.version === "4.7.3" && !!w.uiMotion.presets.pointer && !!w.uiMotion.presets.landing && !!w.uiMotion.presets.panel);
+  check("手机端 UI Motion Craft 引擎已挂载（含 pointer/landing/panel 弹簧预设）", !!w.uiMotion && w.uiMotion.version === "4.7.4" && !!w.uiMotion.presets.pointer && !!w.uiMotion.presets.landing && !!w.uiMotion.presets.panel);
   const scrub = w.uiMotion && w.uiMotion.scrubSelfTest ? w.uiMotion.scrubSelfTest() : { ok: false };
   check("手机端 renderAt(t) 乱序拖拽确定性校验通过（t=3.2->0.4->3.2 一致）", scrub.ok === true);
   check("手机端分段弹簧滑块、词卡滚动数字槽、标题双层淡入层与抽屉拖拽手柄齐全", !!d.querySelector(".ios-seg-thumb") && !!d.getElementById("iosOdoDue") && !!d.getElementById("iosOdoTotal") && !!d.getElementById("iosTitleGhost") && !!d.querySelector(".ios-sheet-handle"));

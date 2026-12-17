@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-<title>Global Procurement English · v4.7.3 全球采购英语工作台</title>
+<title>Global Procurement English · v4.7.4 全球采购英语工作台</title>
 <style>
 /* ==========================================================================
    Global Procurement English · v4.3.0 Swiss Editorial Design System
@@ -535,7 +535,10 @@ body[data-theater="closed"] .player-card {
 .stage-viewport {
   position: relative;
   width: 100%;
-  height: 256px;
+  max-width: 420px;
+  aspect-ratio: 1 / 1;
+  height: auto;
+  align-self: center;
   flex-shrink: 0;
   border-radius: var(--r-card);
   overflow: hidden;
@@ -2097,8 +2100,12 @@ body:not(.ios) .theater-inline-bar .tab-btn {
     padding: 12px;
     gap: 9px;
   }
+  /* v4.7.4: square portrait window; shrinks with short screens so the whole card still fits one viewport */
   body:not(.ios) .stage-viewport {
-    height: clamp(144px, 22vh, 198px);
+    width: min(100%, max(200px, calc(100vh - 380px)));
+    max-width: none;
+    height: auto;
+    aspect-ratio: 1 / 1;
   }
   body:not(.ios) .stage-subs-dock {
     min-height: 76px;
@@ -2302,7 +2309,7 @@ body:not(.ios) .theater-inline-bar .tab-btn {
             </svg>
           </span>
           <span class="sb-brand-name">全球采购英语</span>
-          <span class="sb-ver">v4.7.3</span>
+          <span class="sb-ver">v4.7.4</span>
         </div>
         <button id="btnTogglePlayer" class="sb-icon-btn" type="button" title="展开或收起剧场播放器" aria-label="切换剧场播放器">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
@@ -2408,7 +2415,7 @@ body:not(.ios) .theater-inline-bar .tab-btn {
             </svg>
           </span>
           <h1 id="deskPageTitle">今日计划与进度</h1>
-          <span class="brand-badge mobile-only-badge">v4.7.3</span>
+          <span class="brand-badge mobile-only-badge">v4.7.4</span>
         </div>
         <div class="top-actions status-pills-row">
           <span class="status-pill"><i class="status-dot"></i><span id="deskAudioStatusPill">真人语音就绪</span></span>
@@ -2754,7 +2761,7 @@ body:not(.ios) .theater-inline-bar .tab-btn {
   <div id="syncModal" class="modal-backdrop" onclick="if(event.target===this) closeSyncModal()">
     <div class="modal-panel">
       <div class="modal-header">
-        <h3 class="modal-title">设置 · 真人音频 · 进度备份 · AI (v4.7.3)</h3>
+        <h3 class="modal-title">设置 · 真人音频 · 进度备份 · AI (v4.7.4)</h3>
         <button class="btn" onclick="closeSyncModal()">关闭</button>
       </div>
 
@@ -8196,6 +8203,8 @@ function renderStage() {
   const cMeta = CAST_META.find(c => c.name === sp) || CAST_META[0];
   const img = document.getElementById("stageImg");
   img.src = CHAR_IMAGES[sp] || CHAR_IMAGES["Alex"];
+  // v4.7.4: per-portrait focus in the square window (Elena's source image has a caption strip at the top)
+  img.style.objectPosition = ({ Elena: "center 75%" })[sp] || "";
   img.classList.toggle("playing", state.isPlaying);
   document.getElementById("stageSpeaker").textContent = `${sp} · ${cMeta.accent.split(" ")[0]}`;
 
@@ -8866,7 +8875,7 @@ function switchTabBase(tabName) {
 
 function switchTab(t) { switchTabBase(t); const ws = document.querySelector(".workspace"); if (ws) ws.scrollTop = 0; if (t === "today") v3RenderToday(); if (t === "placement") v3RenderPlacement(); if (t === "email") v3RenderEmail(); }
 
-const APP_VERSION = "4.7.3";
+const APP_VERSION = "4.7.4";
 
 const V3 = {
   store(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} },
@@ -10393,7 +10402,7 @@ renderSrsView();
 
   if (!window.uiMotion) {
     window.uiMotion = {
-      version: "4.7.3",
+      version: "4.7.4",
       presets: PRESETS,
       springProgress,
       duration: DEMO_DURATION,
